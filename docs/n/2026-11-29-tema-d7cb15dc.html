@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High Stakes · Mesa Caliente</title>
+<meta name="description" content="High Stakes Poker Live continúa con sesiones que marcan récords de volatilidad: Andrew Robl pierde $340.000 tras delegar la decisión final, y Kevin Hart sufre u">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../noticia.css">
+<script>try { var tema = localStorage.getItem('mc-tema'); if (tema) document.documentElement.setAttribute('data-theme', tema); } catch (e) {}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap top">
+    <a class="logo" href="../index.html"><span class="chip" aria-hidden="true"></span><b>Mesa Caliente</b></a>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="b-tema" type="button" aria-label="Cambiar entre tema claro y oscuro">◐</button>
+  </div>
+</header>
+
+<main class="wrap nota">
+  <p class="sec">Tema caliente</p>
+  <h1>High Stakes</h1>
+  <p class="fecha">29 de noviembre de 2026</p>
+
+
+  <div class="cuerpo">
+<p>High Stakes Poker Live continúa con sesiones que marcan récords de volatilidad: Andrew Robl pierde $340.000 tras delegar la decisión final, y Kevin Hart sufre un balance de −$1.663.000 en enfrentamiento contra Michael Moncek.</p>  </div>
+
+  <h2>Novedades</h2>
+  <ul class="novedades">
+    <li>Andrew Robl pagó $340.000 sabiendo que perdía contra Eric Wasserson en la tercera sesión; delimitó la decisión a Sameh Elamawy, según vídeo del tercer episodio en PokerGO Studio. <a href="https://www.poker-red.com/noticias/andrew-robl-paga-340.000-USD-sabiendo-que-perdia-contra-wasserson" target="_blank" rel="noopener">Poker Red ↗</a></li>
+    <li>Kevin Hart terminó con −$1.663.000 en la segunda jornada; Michael &#39;Texas Mike&#39; Moncek ganó $2.254.000 en mano que alcanzó $2.653.000 de bote. <a href="https://www.poker-red.com/noticias/kevin-hart-pierde-1.663.000-USD-en-una-noche-de-high-stakes-poker-live" target="_blank" rel="noopener">Poker Red ↗</a></li>
+  </ul>
+
+  <p class="volver"><a href="../index.html">← Volver a Mesa Caliente</a></p>
+</main>
+<script>
+document.getElementById('b-tema').onclick = function () {
+  var r = document.documentElement, actual = r.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var nuevo = actual === 'dark' ? 'light' : 'dark'; r.setAttribute('data-theme', nuevo);
+  try { localStorage.setItem('mc-tema', nuevo); } catch (e) {}
+};
+</script>
+</body>
+</html>

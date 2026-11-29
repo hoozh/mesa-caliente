@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "ventana_dias": 30,
-  "hechos_revisados": 297,
+  "hechos_revisados": 288,
   "personalidades": [
     {
       "texto": "Vladimir Minko",
@@ -83,34 +83,6 @@
           "id": "2026-11-17-cd61c1fc",
           "titulo": "Neymar Jr [nacionalidad a confirmar]. lleva a compañeros del Santos al BSOP Millions 2026; Rodinei se coloca en dinero",
           "fecha": "2026-11-17"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Fabiano Kovalski",
-      "clave": "fabiano kovalski",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-10-29",
-      "ultima": "2026-11-20",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-20-27c5906e",
-          "titulo": "Darci Fantin [nacionalidad a confirmar] lidera Día 2 del 100K Super High Roller en BSOP Millions",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-19-573be004",
-          "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
-          "fecha": "2026-11-19"
-        },
-        {
-          "id": "2026-10-29-bb6e14cd",
-          "titulo": "Fabiano Kovalski gana GGMillion$ US$ 10.000 por US$ 464.794 en su intento 91",
-          "fecha": "2026-10-29"
         }
       ],
       "nuevo": false
@@ -638,6 +610,31 @@
         }
       ],
       "nuevo": false
+    },
+    {
+      "texto": "Gaspar Fernández",
+      "clave": "gaspar fernandez",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-10",
+      "ultima": "2026-11-22",
+      "paises": [
+        "Argentina"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-11-22-4ed80255",
+          "titulo": "Sergio Cobo comanda a 100 sobrevivientes del Main Event del BSOP Millions",
+          "fecha": "2026-11-22"
+        },
+        {
+          "id": "2026-11-10-aa1b4e2e",
+          "titulo": "Gaspar Fernández lidera el Mystery Bounty WSOP Circuit Panamá con 709.000 fichas",
+          "fecha": "2026-11-10"
+        }
+      ],
+      "nuevo": false
     }
   ],
   "palabras_clave": [
@@ -1111,8 +1108,8 @@
       "nuevo": false
     },
     {
-      "texto": "WPT Seúl",
-      "clave": "wpt seul",
+      "texto": "YY Poker Club",
+      "clave": "yy poker club",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
@@ -1134,8 +1131,8 @@
       "nuevo": false
     },
     {
-      "texto": "YY Poker Club",
-      "clave": "yy poker club",
+      "texto": "WPT Seúl",
+      "clave": "wpt seul",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
@@ -1200,7 +1197,7 @@
         }
       ],
       "origen": "frase",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Caesars New Orleans",

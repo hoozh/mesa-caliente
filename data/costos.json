@@ -1229,6 +1229,28 @@
       "truncado": true,
       "tokens_cache_escritura": 111435,
       "documentos_sei": "completos"
+    },
+    {
+      "fecha": "2026-11-29",
+      "id": "2026-11-29T12:00:29Z",
+      "tipo": "seleccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 6605,
+      "tokens_salida": 174,
+      "costo_usd": 0.007475,
+      "estado": "ok"
+    },
+    {
+      "fecha": "2026-11-29",
+      "id": "2026-11-29T12:00:29Z",
+      "tipo": "redaccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 9210,
+      "tokens_salida": 4137,
+      "costo_usd": 0.169203,
+      "estado": "ok",
+      "tokens_cache_escritura": 111446,
+      "documentos_sei": "completos"
     }
   ]
 }

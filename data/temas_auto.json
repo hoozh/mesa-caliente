@@ -482,7 +482,7 @@
         "pokernews.com",
         "pokernoticias.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: ClubWPT",
@@ -514,7 +514,7 @@
         "Triton North Cyprus"
       ],
       "alta": "2026-11-22",
-      "ultima_novedad": "2026-11-28",
+      "ultima_novedad": "2026-11-29",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
