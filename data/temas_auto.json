@@ -56,7 +56,7 @@
         "Purple Jacket."
       ],
       "alta": "2026-10-18",
-      "ultima_novedad": "2026-11-24",
+      "ultima_novedad": "2026-11-30",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
@@ -496,7 +496,7 @@
         "pokernews.com",
         "pokernoticias.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: Triton North Cyprus",
@@ -514,7 +514,7 @@
         "Triton North Cyprus"
       ],
       "alta": "2026-11-22",
-      "ultima_novedad": "2026-11-29",
+      "ultima_novedad": "2026-11-30",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
@@ -552,7 +552,7 @@
         "pokernews.com",
         "pokernoticias.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     }
   ]
 }

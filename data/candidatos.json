@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-29",
+  "fecha": "2026-11-30",
   "ventana_dias": 30,
-  "hechos_revisados": 288,
+  "hechos_revisados": 286,
   "personalidades": [
     {
       "texto": "Vladimir Minko",
@@ -451,29 +451,6 @@
       "nuevo": false
     },
     {
-      "texto": "Pierre Calamusa",
-      "clave": "pierre calamusa",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-10-30",
-      "ultima": "2026-11-01",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-01-8a56da9e",
-          "titulo": "Nacho Barbero (Argentina) es finalista en WSOP Circuit Madrid; Pierre Calamusa gana primer anillo en High Roller",
-          "fecha": "2026-11-01"
-        },
-        {
-          "id": "2026-10-30-e23d6faf",
-          "titulo": "Pierre Calamusa gana High Roller WSOP Circuit Madrid por €77.000, primer anillo",
-          "fecha": "2026-10-30"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Pablo Reynoso",
       "clave": "pablo reynoso",
       "apariciones": 2,
@@ -635,16 +612,39 @@
         }
       ],
       "nuevo": false
+    },
+    {
+      "texto": "Jared Bleznick",
+      "clave": "jared bleznick",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-15",
+      "ultima": "2026-11-20",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-20-330c872b",
+          "titulo": "GucciNIKE gana US$ 600.000 en PLO5 contra Jared Bleznick en CoinPoker",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-15-f04a19cb",
+          "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
+          "fecha": "2026-11-15"
+        }
+      ],
+      "nuevo": false
     }
   ],
   "palabras_clave": [
     {
       "texto": "WSOP Circuit",
       "clave": "wsop circuit",
-      "apariciones": 9,
-      "dias": 8,
+      "apariciones": 8,
+      "dias": 7,
       "fuentes": 5,
-      "primera": "2026-10-30",
+      "primera": "2026-10-31",
       "ultima": "2026-11-20",
       "ejemplos": [
         {
@@ -751,31 +751,31 @@
       "nuevo": false
     },
     {
-      "texto": "PGT Sprint",
-      "clave": "pgt sprint",
-      "apariciones": 4,
+      "texto": "CLSOP Poker Festival",
+      "clave": "clsop poker festival",
+      "apariciones": 6,
       "dias": 4,
-      "fuentes": 2,
-      "primera": "2026-10-30",
-      "ultima": "2026-11-06",
+      "fuentes": 1,
+      "primera": "2026-11-26",
+      "ultima": "2026-11-30",
       "ejemplos": [
         {
-          "id": "2026-11-06-28db849b",
-          "titulo": "Joe McKeehen gana el último evento de la serie PGT Sprint en Las Vegas",
-          "fecha": "2026-11-06"
+          "id": "2026-11-30-f1ef11ce",
+          "titulo": "CLSOP Poker Festival avanza con Main Event que acumula $58.000 en cuatro vuelos",
+          "fecha": "2026-11-30"
         },
         {
-          "id": "2026-11-04-bace1731",
-          "titulo": "Sam Soverel gana su 18º título PGT Sprint, extendiendo récord de la serie",
-          "fecha": "2026-11-04"
+          "id": "2026-11-28-0f196134",
+          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
+          "fecha": "2026-11-28"
         },
         {
-          "id": "2026-10-31-e01dae0f",
-          "titulo": "Brock Wilson y Jesse Lonis ganan eventos PGT Sprint con sumas de seis dígitos",
-          "fecha": "2026-10-31"
+          "id": "2026-11-28-8a411ccb",
+          "titulo": "Gonzalo López gana el High Roller del CLSOP Poker Festival con $7.260",
+          "fecha": "2026-11-28"
         }
       ],
-      "origen": "torneo",
+      "origen": "frase",
       "nuevo": false
     },
     {
@@ -891,31 +891,31 @@
       "nuevo": false
     },
     {
-      "texto": "CLSOP Poker Festival",
-      "clave": "clsop poker festival",
-      "apariciones": 5,
+      "texto": "PGT Sprint",
+      "clave": "pgt sprint",
+      "apariciones": 3,
       "dias": 3,
-      "fuentes": 1,
-      "primera": "2026-11-26",
-      "ultima": "2026-11-28",
+      "fuentes": 2,
+      "primera": "2026-10-31",
+      "ultima": "2026-11-06",
       "ejemplos": [
         {
-          "id": "2026-11-28-0f196134",
-          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
-          "fecha": "2026-11-28"
+          "id": "2026-11-06-28db849b",
+          "titulo": "Joe McKeehen gana el último evento de la serie PGT Sprint en Las Vegas",
+          "fecha": "2026-11-06"
         },
         {
-          "id": "2026-11-28-8a411ccb",
-          "titulo": "Gonzalo López gana el High Roller del CLSOP Poker Festival con $7.260",
-          "fecha": "2026-11-28"
+          "id": "2026-11-04-bace1731",
+          "titulo": "Sam Soverel gana su 18º título PGT Sprint, extendiendo récord de la serie",
+          "fecha": "2026-11-04"
         },
         {
-          "id": "2026-11-27-da7d3339",
-          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
-          "fecha": "2026-11-27"
+          "id": "2026-10-31-e01dae0f",
+          "titulo": "Brock Wilson y Jesse Lonis ganan eventos PGT Sprint con sumas de seis dígitos",
+          "fecha": "2026-10-31"
         }
       ],
-      "origen": "frase",
+      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -1108,8 +1108,8 @@
       "nuevo": false
     },
     {
-      "texto": "YY Poker Club",
-      "clave": "yy poker club",
+      "texto": "WPT Seúl",
+      "clave": "wpt seul",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
@@ -1131,8 +1131,8 @@
       "nuevo": false
     },
     {
-      "texto": "WPT Seúl",
-      "clave": "wpt seul",
+      "texto": "YY Poker Club",
+      "clave": "yy poker club",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
@@ -1174,6 +1174,29 @@
         }
       ],
       "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "BSOP Summer 2027",
+      "clave": "bsop summer 2027",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-11",
+      "ultima": "2026-11-30",
+      "ejemplos": [
+        {
+          "id": "2026-11-30-23f8e396",
+          "titulo": "BSOP Summer 2027 confirmó 53 eventos del 22 al 30 de enero en Costa do Sauípe",
+          "fecha": "2026-11-30"
+        },
+        {
+          "id": "2026-11-11-c84ef840",
+          "titulo": "BSOP Millions 2026 entrega R$ 2 millones extra en entradas a BSOP Summer 2027",
+          "fecha": "2026-11-11"
+        }
+      ],
+      "origen": "frase",
       "nuevo": false
     },
     {
@@ -1243,29 +1266,6 @@
         }
       ],
       "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "Kerryjane Craigie",
-      "clave": "kerryjane craigie",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-11",
-      "ultima": "2026-11-23",
-      "ejemplos": [
-        {
-          "id": "2026-11-23-3cb29873",
-          "titulo": "Kerryjane Craigie lanza comunidad de aprendizaje exclusiva para mujeres con Octopi Poker",
-          "fecha": "2026-11-23"
-        },
-        {
-          "id": "2026-11-11-cc4001fc",
-          "titulo": "Kerryjane Craigie reporta crecimiento récord en poker femenino en Europa",
-          "fecha": "2026-11-11"
-        }
-      ],
-      "origen": "frase",
       "nuevo": false
     }
   ]

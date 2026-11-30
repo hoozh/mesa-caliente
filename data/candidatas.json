@@ -165,48 +165,6 @@
   ],
   "menciones": [
     {
-      "dominio": "vercel.app",
-      "articulo": "https://www.reddit.com/r/poker/comments/1xxddeq/i_built_a_free_opensource_gto_solver_that_runs_in/",
-      "enlace": "https://gto-lite-beryl.vercel.app",
-      "fecha": "2026-11-16"
-    },
-    {
-      "dominio": "pokerstars.net",
-      "articulo": "https://www.reddit.com/r/poker/comments/1xxawu1/tables_are_closed_at_pokerstars_lite_unable_to/",
-      "enlace": "http://pokerstars.net",
-      "fecha": "2026-11-16"
-    },
-    {
-      "dominio": "pokernews.com",
-      "articulo": "https://www.pokernewsdaily.com/resorts-world-york-city-add-poker-49275/",
-      "enlace": "https://www.pokernews.com/news/2026/11/new-york-city-getting-first-poker-room-52734.htm",
-      "fecha": "2026-11-16"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1776166-raoul-kanme-scores-seven-figure-win-in-triton-one-north-cyprus-main-event",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-11-16"
-    },
-    {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/francis-cruz-conquista-su-primer-anillo-y-cierra-con-broche-de-oro-la-wsop-circuit-panama-2026/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-16"
-    },
-    {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/eduardo-ventura-conquista-su-primer-anillo-de-la-wsop-circuit-panama-2026/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-16"
-    },
-    {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/santiago-montes-hace-historia-en-la-wsopc-panama-conquista-el-main-event-y-celebra-su-segundo-anillo/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-16"
-    },
-    {
       "dominio": "makerworld.com",
       "articulo": "https://www.reddit.com/r/poker/comments/1xy28yp/3d_printable_dealerbutton_with_dial_to_change/",
       "enlace": "https://makerworld.com/en/models/3627298-poker-dealer-button-customizable-game-selector#profileId-4159060",
@@ -763,6 +721,108 @@
       "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/ggpoker-navidad",
       "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
       "fecha": "2026-11-29"
+    },
+    {
+      "dominio": "raig.org",
+      "articulo": "https://www.pokernews.com/news/2026/11/martin-hellmuth-wins-the-2026-gukpt-grand-final-52918.htm",
+      "enlace": "https://www.raig.org/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "gamblingtherapy.org",
+      "articulo": "https://www.pokernews.com/news/2026/11/martin-hellmuth-wins-the-2026-gukpt-grand-final-52918.htm",
+      "enlace": "https://www.gamblingtherapy.org/en",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "responsiblegambling.org",
+      "articulo": "https://www.pokernews.com/news/2026/11/martin-hellmuth-wins-the-2026-gukpt-grand-final-52918.htm",
+      "enlace": "https://www.responsiblegambling.org/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "tridentpokerseries.com",
+      "articulo": "https://www.pokermedia.com.au/2026/11/30/making-a-splash-new-trident-poker-series-to-launch-at-sea-via-three-day-singapore-poker-cruise/",
+      "enlace": "https://tridentpokerseries.com/tournaments/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1783370-acr-poker-25th-anniversary-grand-finale-underway-with-2-5m-gtd",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "acrpoker.eu",
+      "articulo": "https://www.cardplayer.com/poker-news/1783370-acr-poker-25th-anniversary-grand-finale-underway-with-2-5m-gtd",
+      "enlace": "https://www.acrpoker.eu/tournaments/25-year-anniversary/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1782892-joris-ruijs-wins-apt-championship-main-event-for-1-1-million",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "tritonpoker.plus",
+      "articulo": "https://codigopoker.com/noticias/torneos/triton/triton-europa/parssinen-plo-mystery-bounty-triton-chipre",
+      "enlace": "https://tritonpoker.plus/festival-event/ead10cdb-a89f-442c-8e97-bb2da522cc09",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "tritonpokerseries.com",
+      "articulo": "https://www.poker-red.com/noticias/matthias-eibinger-gana-su-tercer-main-event-de-triton-por-2.018.000-USD",
+      "enlace": "https://tritonpokerseries.com/en-US/news/headlines/sensational-matthias-eibinger-makes-it-eight-and-claims-unprecedented-third-main-event",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.poker-red.com/noticias/matthias-eibinger-gana-su-tercer-main-event-de-triton-por-2.018.000-USD",
+      "enlace": "https://www.pokernews.com/tours/triton/2026-triton-shrs-north-cyprus/daily-tournament-highlights/?page=31",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "aif.ru",
+      "articulo": "https://www.poker-red.com/noticias/egor-rodionov-lleva-mas-de-un-mes-desaparecido-en-phuket",
+      "enlace": "https://aif.ru/incidents/v-tailande-propal-33-letniy-rossiyanin",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "aseannow.com",
+      "articulo": "https://www.poker-red.com/noticias/egor-rodionov-lleva-mas-de-un-mes-desaparecido-en-phuket",
+      "enlace": "https://aseannow.com/thailand-news/russian-professional-poker-player-missing-in-phuket-r5096/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "ig.me",
+      "articulo": "https://pokernoticias.com/jean-carlos-garcia-y-jhoen-hernandez-lideran-los-vuelos-1c-y-1d-turbo-del-main-event-del-clsop-poker-festival/",
+      "enlace": "https://ig.me/m/pokernoticiaslatam_",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "bsop.com.br",
+      "articulo": "https://codigopoker.com/brazilian-series-of-poker/bsop-summer-primera-fecha-2027",
+      "enlace": "https://bsop.com.br/summer/?utm_source=chatgpt.com",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "theasianpokertour.com",
+      "articulo": "https://www.poker-red.com/noticias/dani-termina-quinto-en-el-main-event-del-apt-por-292.520-USD",
+      "enlace": "https://www.theasianpokertour.com/series/apt-championship-taipei-2026/events/e010bdf5-1e4d-4755-8dd9-934df2e306e4/results",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "worldpokertour.com",
+      "articulo": "https://www.poker-red.com/noticias/el-la-poker-classic-propone-jugar-sin-moviles-auriculares-ni-gafas-de-sol",
+      "enlace": "https://cms.worldpokertour.com/press-release/wpt-lapc-championship-returns-to-the-commerce-casino-hotel-with-more-than-150-events/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "dominio": "poker.org",
+      "articulo": "https://www.poker-red.com/noticias/el-la-poker-classic-propone-jugar-sin-moviles-auriculares-ni-gafas-de-sol",
+      "enlace": "https://www.poker.org/latest-news/wpt-unveils-huge-2027-lapc-schedule-with-10m-in-guarantees-arTgH2J2jcco/",
+      "fecha": "2026-11-30"
     }
   ]
 }

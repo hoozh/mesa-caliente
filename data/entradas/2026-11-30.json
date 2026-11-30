@@ -1,0 +1,545 @@
+{
+  "fecha": "2026-11-30",
+  "corridas": [
+    {
+      "id": "2026-11-30T12:00:35Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/martin-hellmuth-wins-the-2026-gukpt-grand-final-52918.htm",
+          "titular": "Hellmuth Buzzing After Winning the 2026 GUKPT Grand Final",
+          "primera_frase": "Martin Hellmuth was crowned the 2026 GUKPT Grand Final champion."
+        },
+        {
+          "n": 2,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/11/30/making-a-splash-new-trident-poker-series-to-launch-at-sea-via-three-day-singapore-poker-cruise/",
+          "titular": "Making a splash: New Trident Poker Series to launch at sea via three-day Singapore poker cruise",
+          "primera_frase": "If there are plenty of fish in the sea, the inaugural event of the new Trident Poker Series may well be the perfect place to hook them."
+        },
+        {
+          "n": 3,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/jean-carlos-garcia-y-jhoen-hernandez-lideran-los-vuelos-1c-y-1d-turbo-del-main-event-del-clsop-poker-festival/",
+          "titular": "Jean Carlos García y Jhoen Hernández lideran los vuelos 1C y 1D Turbo del Main Event del CLSOP Poker Festival",
+          "primera_frase": "El CLSOP Poker Festival continúa su actividad en las instalaciones del Santo Domingo Bay Convention Resort, en alianza con Reef Poker, donde el Main Event, con un garantizado de US$100.000 y un buy-in"
+        },
+        {
+          "n": 4,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/mini-championship-bsop-millions",
+          "titular": "La Armada quedó lejos en el Mini Championship del BSOP Millions",
+          "primera_frase": ""
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/matthias-eibinger-gana-su-tercer-main-event-de-triton-por-2.018.000-USD",
+          "titular": "Matthias Eibinger gana su tercer Main Event de Triton por 2.018.000 $",
+          "primera_frase": "Triton Poker Chipre"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/2026-wpt-world-championship-festival-52917.htm",
+          "titular": "The 2026 WPT World Championship Festival is Underway at Wynn Las Vegas",
+          "primera_frase": "Get ready for major poker action in Las Vegas."
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/matthias-eibinger-romtriton",
+          "titular": "Matthias Eibinger rompe la historia de Triton y conquista un récord que nadie había conseguido",
+          "primera_frase": ""
+        },
+        {
+          "n": 8,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/egor-rodionov-lleva-mas-de-un-mes-desaparecido-en-phuket",
+          "titular": "Egor Rodionov lleva más de un mes desaparecido en Phuket",
+          "primera_frase": "Sucesos"
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/las-vegas-poker-rooms-ban-items-on-table-52915.htm",
+          "titular": "Las Vegas Poker Rooms Limit Cell Phone Use Amid Cheating Allegations",
+          "primera_frase": "Las Vegas is becoming more difficult for poker cheaters."
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/americo-delgado-conquisto-el-main-event-del-jubilee-monterrey",
+          "titular": "Américo Delgado conquistó el Main Event del Jubilee Monterrey",
+          "primera_frase": ""
+        },
+        {
+          "n": 11,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/iwan-molina-nuevo-campeon-del-cnp-2026-protagonista-del-programa-403",
+          "titular": "Iwan Molina, nuevo campeón del CNP 2026, protagonista del programa 403",
+          "primera_frase": "MarcaPóker"
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/el-insolito-des-de-thorel",
+          "titular": "El insólito despiste de Thorel ante Adrián Mateos que se volvió viral",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-partypoker-tour-arranca-hoy-en-murcia-con-150.000-eu-garantizados",
+          "titular": "El PartyPoker Tour arranca hoy en Murcia con 150.000 € garantizados",
+          "primera_frase": "PartyPoker Tour Murcia"
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/la-trampa-del-makeup-en-el-poker",
+          "titular": "La trampa del makeup en el poker: cuando intentar recuperar lo perdido te hace perder aún más",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-gana-el-sunday-super-high-roller-por-111.103-USD",
+          "titular": "Juan Pardo gana el Sunday Super High Roller por 111.103 $",
+          "primera_frase": "Pinchazos .com"
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-asia/joris-ruijs-de-15-aptc",
+          "titular": "Joris Ruijs, de 15 años de lucha a conquistar su primer millón de dólares en el poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/lucia-navarro-afronta-una-burbuja-agonica-en-su-ultimo-torneo-de-las-wsop",
+          "titular": "Lucía Navarro afronta una burbuja agónica en su último torneo de las WSOP",
+          "primera_frase": "WSOP 2026"
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/castipoker-se-aduena-del-castillo-de-perelada-por-42.550-eu",
+          "titular": "'Castipoker' se adueña del castillo de Perelada por 42.550 €",
+          "primera_frase": "CEP Peralada 2026"
+        },
+        {
+          "n": 19,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1783370-acr-poker-25th-anniversary-grand-finale-underway-with-2-5m-gtd",
+          "titular": "ACR Poker 25th Anniversary Grand Finale Underway With $2.5M GTD",
+          "primera_frase": "The $2.5 million guaranteed 25th Anniversary Grand Finale is already underway on ACR Poker, with 155 starting flights to choose from."
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/carlos-holguin-lidera-el-dia-1b-del-main-event-del-clsop-y-se-lleva-un-bono-de-us2-000/",
+          "titular": "Carlos Holguin lidera el Día 1B del Main Event del CLSOP y se lleva un bono de US$2.000",
+          "primera_frase": "El CLSOP Poker Festival, que se desarrolla en las instalaciones del Santo Domingo Bay Convention Resort, en alianza con Reef Poker, continúa en marcha con su evento principal, que cuenta con US$100.00"
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/michelle-morales-lidera-a-los-nueve-finalistas-del-main-en-jubilee-monterrey",
+          "titular": "Michelle Morales lidera a los nueve finalistas del Main en Jubilee Monterrey",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/didier-alcaraz-aprovecha-un-regalo-para-ponerse-primero-destacado-de-los-18-que-lucharan-por-la-pica",
+          "titular": "Didier Alcaraz aprovecha un \"regalo\" para ponerse primero destacado de los 18 que lucharán por la pica",
+          "primera_frase": "CEP Peralada 2026"
+        },
+        {
+          "n": 23,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1782892-joris-ruijs-wins-apt-championship-main-event-for-1-1-million",
+          "titular": "Joris Ruijs Wins APT Championship Main Event For $1.1 Million",
+          "primera_frase": "Dutch pro Joris Ruijs topped 600 entries in the 2026 APT Championship main event for his first seven-figure score."
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/bsop-summer-primera-fecha-2027",
+          "titular": "Se confirmó la grilla del BSOP Summer, la primera fecha del BSOP en 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ichi-logra-el-ultimo-billete-para-la-gran-final-de-noche-de-poker",
+          "titular": "Ichi logra el último billete para la Gran Final de Noche de Poker",
+          "primera_frase": "Noche de Poker"
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/bsop-championship",
+          "titular": "Augusto Hagen y Valentín Piergentile se quedaron con las ganas en el BSOP Championship",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/dani-termina-quinto-en-el-main-event-del-apt-por-292.520-USD",
+          "titular": "Dani termina quinto en el Main Event del APT por 292.520 $",
+          "primera_frase": "APT Taipei"
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/da-silva-bsop-millions",
+          "titular": "Gustavo Da Silva se quedó con el Uma Milha del BSOP Millions",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/celebra-la-black-week-con-los-torneos-windfall-de-emotivapoker",
+          "titular": "Celebra la Black Week con los torneos Windfall de EmotivaPoker",
+          "primera_frase": "EmotivaPoker"
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/que-jugar-en-ignition-poker",
+          "titular": "Qué jugar en Ignition Poker según tu nivel: formatos, límites y mesas ideales",
+          "primera_frase": ""
+        },
+        {
+          "n": 31,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/emotivapoker-llega-a-educapoker-para-aunar-sinergias",
+          "titular": "EmotivaPoker llega a EducaPoker para aúnar sinergias",
+          "primera_frase": "EmotivaPoker"
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/triton-europa/parssinen-plo-mystery-bounty-triton-chipre",
+          "titular": "Triton: Eelis Parssinen ganó el PLO Mystery Bounty y cobró US$1.774.000",
+          "primera_frase": ""
+        },
+        {
+          "n": 33,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/javitxu-continua-la-saga-de-stacks-asimetricos-desde-sb",
+          "titular": "'Javitxu' continúa la saga de stacks asimétricos desde SB",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 34,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/gustavo-moscon-super-million-bsop-millions",
+          "titular": "Gustavo Moscon lidera el Super Million del BSOP Millions",
+          "primera_frase": ""
+        },
+        {
+          "n": 35,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-la-poker-classic-propone-jugar-sin-moviles-auriculares-ni-gafas-de-sol",
+          "titular": "El LA Poker Classic propone jugar sin móviles, auriculares ni gafas de sol",
+          "primera_frase": "LA Poker Classic 2027"
+        },
+        {
+          "n": 36,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/ley-ludopatia-sponsors-futbol-argentino",
+          "titular": "Ley de ludopatía: los millones que pierden Boca, River, la AFA y el resto de los clubes del fútbol argentino",
+          "primera_frase": ""
+        },
+        {
+          "n": 37,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/sixers-y-sportium-sortearan-mas-de-50-entradas-para-valencia-en-la-gran-final",
+          "titular": "SIXERS y Sportium sortearán más de 50 entradas para Valencia en la Gran Final",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 38,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ggpoker-navidad",
+          "titular": "Por fin de año, GGPoker reparte más de US$26 millones; fechas clave para no quedarte sin Navidad",
+          "primera_frase": ""
+        },
+        {
+          "n": 39,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/llega-el-black-friday-a-winamax",
+          "titular": "Llega el Black Friday a Winamax",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 40,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/mini-championship-ilusion-armada-gigante",
+          "titular": "En el Mini Championship la ilusión de nuestra Armada es gigante",
+          "primera_frase": ""
+        },
+        {
+          "n": 41,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/mikalai-vaskaboinikau-celebra-sus-40-anos-con-otro-tridente-y-536.000-USD",
+          "titular": "Mikalai Vaskaboinikau celebra sus 40 años con otro tridente y 536.000 $",
+          "primera_frase": "Triton Poker Chipre"
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-11-30T12:00:35Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/alex-and-kristen-foxen-cashless-at-wsop-paradise-52916.htm",
+          "titular": "Why Alex and Kristen Foxen Aren't Bringing Cash to WSOP Paradise",
+          "primera_frase": "The poker power couple is using Solana Pay at WSOP Paradise.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1783488-coinpokers-high-stakes-cash-game-world-championship-awards-500000-and-high-stakes-poker-seats",
+          "titular": "CoinPoker’s High Stakes Cash Game World Championship Awards $500,000 And High Stakes Poker Seats",
+          "primera_frase": "CoinPoker’s sixth CGWC to award more than $500,000 and send six players to Las Vegas.",
+          "tema": "High Stakes"
+        },
+        {
+          "n": 3,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1783405-georgiy-klenin-breaks-through-for-first-triton-victory",
+          "titular": "Georgiy Klenin Breaks Through For First Triton Victory",
+          "primera_frase": "Georgiy Klenin avenged an earlier heads-up loss to Gergo Nagy by winning the Triton North Cyprus $25,000 six-max PLO event for $481,000.",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1783382-matthias-eibinger-wins-eighth-triton-poker-title",
+          "titular": "Matthias Eibinger Wins Eighth Triton Poker Title",
+          "primera_frase": "Matthias Eibinger captured his eighth career Triton title in the North Cyprus $100,000 PLO main event for $2,018,000.",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/martin-hellmuth-wins-the-2026-gukpt-grand-final-52918.htm",
+          "titular": "Hellmuth Buzzing After Winning the 2026 GUKPT Grand Final",
+          "primera_frase": "Martin Hellmuth was crowned the 2026 GUKPT Grand Final champion.",
+          "con_extracto": true
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/11/30/making-a-splash-new-trident-poker-series-to-launch-at-sea-via-three-day-singapore-poker-cruise/",
+          "titular": "Making a splash: New Trident Poker Series to launch at sea via three-day Singapore poker cruise",
+          "primera_frase": "If there are plenty of fish in the sea, the inaugural event of the new Trident Poker Series may well be the perfect place to hook them.",
+          "con_extracto": true
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/2026-wpt-world-championship-festival-52917.htm",
+          "titular": "The 2026 WPT World Championship Festival is Underway at Wynn Las Vegas",
+          "primera_frase": "Get ready for major poker action in Las Vegas.",
+          "con_extracto": true
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/las-vegas-poker-rooms-ban-items-on-table-52915.htm",
+          "titular": "Las Vegas Poker Rooms Limit Cell Phone Use Amid Cheating Allegations",
+          "primera_frase": "Las Vegas is becoming more difficult for poker cheaters.",
+          "con_extracto": true
+        },
+        {
+          "n": 9,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1783370-acr-poker-25th-anniversary-grand-finale-underway-with-2-5m-gtd",
+          "titular": "ACR Poker 25th Anniversary Grand Finale Underway With $2.5M GTD",
+          "primera_frase": "The $2.5 million guaranteed 25th Anniversary Grand Finale is already underway on ACR Poker, with 155 starting flights to choose from.",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1782892-joris-ruijs-wins-apt-championship-main-event-for-1-1-million",
+          "titular": "Joris Ruijs Wins APT Championship Main Event For $1.1 Million",
+          "primera_frase": "Dutch pro Joris Ruijs topped 600 entries in the 2026 APT Championship main event for his first seven-figure score.",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/triton-europa/parssinen-plo-mystery-bounty-triton-chipre",
+          "titular": "Triton: Eelis Parssinen ganó el PLO Mystery Bounty y cobró US$1.774.000",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/matthias-eibinger-gana-su-tercer-main-event-de-triton-por-2.018.000-USD",
+          "titular": "Matthias Eibinger gana su tercer Main Event de Triton por 2.018.000 $",
+          "primera_frase": "Triton Poker Chipre",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/matthias-eibinger-romtriton",
+          "titular": "Matthias Eibinger rompe la historia de Triton y conquista un récord que nadie había conseguido",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/egor-rodionov-lleva-mas-de-un-mes-desaparecido-en-phuket",
+          "titular": "Egor Rodionov lleva más de un mes desaparecido en Phuket",
+          "primera_frase": "Sucesos",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/jean-carlos-garcia-y-jhoen-hernandez-lideran-los-vuelos-1c-y-1d-turbo-del-main-event-del-clsop-poker-festival/",
+          "titular": "Jean Carlos García y Jhoen Hernández lideran los vuelos 1C y 1D Turbo del Main Event del CLSOP Poker Festival",
+          "primera_frase": "El CLSOP Poker Festival continúa su actividad en las instalaciones del Santo Domingo Bay Convention Resort, en alianza con Reef Poker, donde el Main Event, con un garantizado de US$100.000 y un buy-in",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/carlos-holguin-lidera-el-dia-1b-del-main-event-del-clsop-y-se-lleva-un-bono-de-us2-000/",
+          "titular": "Carlos Holguin lidera el Día 1B del Main Event del CLSOP y se lleva un bono de US$2.000",
+          "primera_frase": "El CLSOP Poker Festival, que se desarrolla en las instalaciones del Santo Domingo Bay Convention Resort, en alianza con Reef Poker, continúa en marcha con su evento principal, que cuenta con US$100.00"
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/americo-delgado-conquisto-el-main-event-del-jubilee-monterrey",
+          "titular": "Américo Delgado conquistó el Main Event del Jubilee Monterrey",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/el-insolito-des-de-thorel",
+          "titular": "El insólito despiste de Thorel ante Adrián Mateos que se volvió viral",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/bsop-summer-primera-fecha-2027",
+          "titular": "Se confirmó la grilla del BSOP Summer, la primera fecha del BSOP en 2027",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/iwan-molina-nuevo-campeon-del-cnp-2026-protagonista-del-programa-403",
+          "titular": "Iwan Molina, nuevo campeón del CNP 2026, protagonista del programa 403",
+          "primera_frase": "MarcaPóker",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-partypoker-tour-arranca-hoy-en-murcia-con-150.000-eu-garantizados",
+          "titular": "El PartyPoker Tour arranca hoy en Murcia con 150.000 € garantizados",
+          "primera_frase": "PartyPoker Tour Murcia"
+        },
+        {
+          "n": 22,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-gana-el-sunday-super-high-roller-por-111.103-USD",
+          "titular": "Juan Pardo gana el Sunday Super High Roller por 111.103 $",
+          "primera_frase": "Pinchazos .com"
+        },
+        {
+          "n": 23,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/lucia-navarro-afronta-una-burbuja-agonica-en-su-ultimo-torneo-de-las-wsop",
+          "titular": "Lucía Navarro afronta una burbuja agónica en su último torneo de las WSOP",
+          "primera_frase": "WSOP 2026"
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/castipoker-se-aduena-del-castillo-de-perelada-por-42.550-eu",
+          "titular": "'Castipoker' se adueña del castillo de Perelada por 42.550 €",
+          "primera_frase": "CEP Peralada 2026"
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ichi-logra-el-ultimo-billete-para-la-gran-final-de-noche-de-poker",
+          "titular": "Ichi logra el último billete para la Gran Final de Noche de Poker",
+          "primera_frase": "Noche de Poker",
+          "con_extracto": true
+        },
+        {
+          "n": 26,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/dani-termina-quinto-en-el-main-event-del-apt-por-292.520-USD",
+          "titular": "Dani termina quinto en el Main Event del APT por 292.520 $",
+          "primera_frase": "APT Taipei",
+          "con_extracto": true
+        },
+        {
+          "n": 27,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/celebra-la-black-week-con-los-torneos-windfall-de-emotivapoker",
+          "titular": "Celebra la Black Week con los torneos Windfall de EmotivaPoker",
+          "primera_frase": "EmotivaPoker",
+          "con_extracto": true
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/emotivapoker-llega-a-educapoker-para-aunar-sinergias",
+          "titular": "EmotivaPoker llega a EducaPoker para aúnar sinergias",
+          "primera_frase": "EmotivaPoker",
+          "con_extracto": true
+        },
+        {
+          "n": 29,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-la-poker-classic-propone-jugar-sin-moviles-auriculares-ni-gafas-de-sol",
+          "titular": "El LA Poker Classic propone jugar sin móviles, auriculares ni gafas de sol",
+          "primera_frase": "LA Poker Classic 2027",
+          "con_extracto": true
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ggpoker-navidad",
+          "titular": "Por fin de año, GGPoker reparte más de US$26 millones; fechas clave para no quedarte sin Navidad",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 31,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/que-jugar-en-ignition-poker",
+          "titular": "Qué jugar en Ignition Poker según tu nivel: formatos, límites y mesas ideales",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}
