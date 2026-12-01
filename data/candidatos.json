@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-01",
   "ventana_dias": 30,
-  "hechos_revisados": 286,
+  "hechos_revisados": 284,
   "personalidades": [
     {
       "texto": "Vladimir Minko",
@@ -639,34 +639,6 @@
   ],
   "palabras_clave": [
     {
-      "texto": "WSOP Circuit",
-      "clave": "wsop circuit",
-      "apariciones": 8,
-      "dias": 7,
-      "fuentes": 5,
-      "primera": "2026-10-31",
-      "ultima": "2026-11-20",
-      "ejemplos": [
-        {
-          "id": "2026-11-20-049e410f",
-          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-17-e8f8613e",
-          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
-          "fecha": "2026-11-17"
-        },
-        {
-          "id": "2026-11-16-78eb1169",
-          "titulo": "Francis Cruz gana su primer anillo WSOP Circuit en Panamá con High Roller US$ 3.000",
-          "fecha": "2026-11-16"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "BSOP Millions",
       "clave": "bsop millions",
       "apariciones": 12,
@@ -723,42 +695,47 @@
       "nuevo": false
     },
     {
-      "texto": "WSOP Paradise 2026",
-      "clave": "wsop paradise 2026",
-      "apariciones": 4,
-      "dias": 4,
-      "fuentes": 3,
-      "primera": "2026-10-31",
-      "ultima": "2026-11-27",
+      "texto": "WSOP Circuit",
+      "clave": "wsop circuit",
+      "apariciones": 7,
+      "dias": 6,
+      "fuentes": 5,
+      "primera": "2026-11-11",
+      "ultima": "2026-11-20",
       "ejemplos": [
         {
-          "id": "2026-11-27-c796f869",
-          "titulo": "Alex Foxen y Kristen Foxen se alían con Solana como rostros oficiales para WSOP Paradise",
-          "fecha": "2026-11-27"
+          "id": "2026-11-20-049e410f",
+          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
+          "fecha": "2026-11-20"
         },
         {
-          "id": "2026-11-26-e741540e",
-          "titulo": "WSOP anuncia a Stake como socio oficial de WSOP Paradise 2026",
-          "fecha": "2026-11-26"
+          "id": "2026-11-17-e8f8613e",
+          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
+          "fecha": "2026-11-17"
         },
         {
-          "id": "2026-11-03-c8c59298",
-          "titulo": "WSOP Paradise 2026 acepta buy-ins en Solana para evitar comisiones y filas",
-          "fecha": "2026-11-03"
+          "id": "2026-11-16-78eb1169",
+          "titulo": "Francis Cruz gana su primer anillo WSOP Circuit en Panamá con High Roller US$ 3.000",
+          "fecha": "2026-11-16"
         }
       ],
-      "origen": "torneo",
+      "origen": "frase",
       "nuevo": false
     },
     {
       "texto": "CLSOP Poker Festival",
       "clave": "clsop poker festival",
-      "apariciones": 6,
-      "dias": 4,
+      "apariciones": 7,
+      "dias": 5,
       "fuentes": 1,
       "primera": "2026-11-26",
-      "ultima": "2026-11-30",
+      "ultima": "2026-12-01",
       "ejemplos": [
+        {
+          "id": "2026-12-01-9f39a34a",
+          "titulo": "CLSOP Poker Festival avanza: Álvaro Beitia y Daniel López lideran últimos vuelos del Main Event",
+          "fecha": "2026-12-01"
+        },
         {
           "id": "2026-11-30-f1ef11ce",
           "titulo": "CLSOP Poker Festival avanza con Main Event que acumula $58.000 en cuatro vuelos",
@@ -767,11 +744,6 @@
         {
           "id": "2026-11-28-0f196134",
           "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-28-8a411ccb",
-          "titulo": "Gonzalo López gana el High Roller del CLSOP Poker Festival con $7.260",
           "fecha": "2026-11-28"
         }
       ],
@@ -801,6 +773,34 @@
           "id": "2026-11-19-73d9cd08",
           "titulo": "EPT Prague 2026 anuncia cronograma de diciembre con Main Event €5.300",
           "fecha": "2026-11-19"
+        }
+      ],
+      "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "WSOP Paradise 2026",
+      "clave": "wsop paradise 2026",
+      "apariciones": 3,
+      "dias": 3,
+      "fuentes": 3,
+      "primera": "2026-11-03",
+      "ultima": "2026-11-27",
+      "ejemplos": [
+        {
+          "id": "2026-11-27-c796f869",
+          "titulo": "Alex Foxen y Kristen Foxen se alían con Solana como rostros oficiales para WSOP Paradise",
+          "fecha": "2026-11-27"
+        },
+        {
+          "id": "2026-11-26-e741540e",
+          "titulo": "WSOP anuncia a Stake como socio oficial de WSOP Paradise 2026",
+          "fecha": "2026-11-26"
+        },
+        {
+          "id": "2026-11-03-c8c59298",
+          "titulo": "WSOP Paradise 2026 acepta buy-ins en Solana para evitar comisiones y filas",
+          "fecha": "2026-11-03"
         }
       ],
       "origen": "torneo",
@@ -863,6 +863,34 @@
       "nuevo": false
     },
     {
+      "texto": "PartyPoker Tour",
+      "clave": "partypoker tour",
+      "apariciones": 3,
+      "dias": 2,
+      "fuentes": 4,
+      "primera": "2026-11-25",
+      "ultima": "2026-12-01",
+      "ejemplos": [
+        {
+          "id": "2026-12-01-5c741d10",
+          "titulo": "PartyPoker Tour y PokerStars EPT finalizan 2026 en Londres y Praga",
+          "fecha": "2026-12-01"
+        },
+        {
+          "id": "2026-12-01-268b9489",
+          "titulo": "PartyPoker Tour finaliza su paso por España en Murcia con €150.000 garantizados",
+          "fecha": "2026-12-01"
+        },
+        {
+          "id": "2026-11-25-82e38218",
+          "titulo": "PartyPoker Tour expandirá a Canadá en 2027 con nueve paradas",
+          "fecha": "2026-11-25"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
       "texto": "WSOP Circuit Panamá 2026",
       "clave": "wsop circuit panama 2026",
       "apariciones": 3,
@@ -885,34 +913,6 @@
           "id": "2026-11-12-b77edb4d",
           "titulo": "Santiago Montes conquista su primer anillo WSOP Circuit en Panamá",
           "fecha": "2026-11-12"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "PGT Sprint",
-      "clave": "pgt sprint",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 2,
-      "primera": "2026-10-31",
-      "ultima": "2026-11-06",
-      "ejemplos": [
-        {
-          "id": "2026-11-06-28db849b",
-          "titulo": "Joe McKeehen gana el último evento de la serie PGT Sprint en Las Vegas",
-          "fecha": "2026-11-06"
-        },
-        {
-          "id": "2026-11-04-bace1731",
-          "titulo": "Sam Soverel gana su 18º título PGT Sprint, extendiendo récord de la serie",
-          "fecha": "2026-11-04"
-        },
-        {
-          "id": "2026-10-31-e01dae0f",
-          "titulo": "Brock Wilson y Jesse Lonis ganan eventos PGT Sprint con sumas de seis dígitos",
-          "fecha": "2026-10-31"
         }
       ],
       "origen": "torneo",
@@ -959,34 +959,6 @@
           "id": "2026-11-10-563f550b",
           "titulo": "Umut Ozturk gana su tercer MSPT Main Event de 2026",
           "fecha": "2026-11-10"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Main Event WPS Medellín",
-      "clave": "main event wps medellin",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 1,
-      "primera": "2026-10-31",
-      "ultima": "2026-11-02",
-      "ejemplos": [
-        {
-          "id": "2026-11-02-a1cb4ac7",
-          "titulo": "Eduardo Osorio (Venezuela) lidera mesa final Main Event WPS Medellín con $250 millones COP en juego",
-          "fecha": "2026-11-02"
-        },
-        {
-          "id": "2026-11-01-5e18fd54",
-          "titulo": "Daniele Primerano [nacionalidad a confirmar] lidera Main Event WPS Medellín con 2.625.000 fichas tras reunir 671 registros",
-          "fecha": "2026-11-01"
-        },
-        {
-          "id": "2026-10-31-01071a68",
-          "titulo": "Santiago Mesa y Daniel Bernal lideran vuelos clasificatorios del Main Event WPS Medellín",
-          "fecha": "2026-10-31"
         }
       ],
       "origen": "frase",
@@ -1171,6 +1143,29 @@
           "id": "2026-11-06-cec85381",
           "titulo": "WPT Venetian Las Vegas usa slide dealing por primera vez en evento WPT de EE.UU.",
           "fecha": "2026-11-06"
+        }
+      ],
+      "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "PGT Sprint",
+      "clave": "pgt sprint",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-04",
+      "ultima": "2026-11-06",
+      "ejemplos": [
+        {
+          "id": "2026-11-06-28db849b",
+          "titulo": "Joe McKeehen gana el último evento de la serie PGT Sprint en Las Vegas",
+          "fecha": "2026-11-06"
+        },
+        {
+          "id": "2026-11-04-bace1731",
+          "titulo": "Sam Soverel gana su 18º título PGT Sprint, extendiendo récord de la serie",
+          "fecha": "2026-11-04"
         }
       ],
       "origen": "torneo",

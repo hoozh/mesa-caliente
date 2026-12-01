@@ -1,0 +1,670 @@
+{
+  "fecha": "2026-12-01",
+  "corridas": [
+    {
+      "id": "2026-12-01T12:00:39Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/get-ready-for-the-final-leg-of-the-2026-partypoker-tour-52920.htm",
+          "titular": "Get Ready For the Final Leg of the 2026 PartyPoker Tour in London",
+          "primera_frase": "The 2026 PartyPoker Tour concludes in London this December."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-ept-heads-prague-final-stop-2026/",
+          "titular": "PokerStars EPT Heads to Prague for the Final Stop of 2026",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "GamblingNews",
+          "url": "https://www.gamblingnews.com/news/bc-game-paid-players-1-92m-over-video-poker-and-baccarat-algorithm-flaw/",
+          "titular": "BC.Game Paid Players $1.92M Over Video Poker and Baccarat Algorithm Flaw",
+          "primera_frase": "Cryptocurrency casino BC.Game has paid out $1.92 million in compensation to players and promptly suspended the affected games after researchers at ProvablyFair.org found card-shuffling algorithmic bia"
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787031-iago-botelho-wins-bsop-millions-championship",
+          "titular": "Iago Botelho Wins BSOP Millions Championship",
+          "primera_frase": "Brazil's Iago Botelho topped 633 entries in the 2026 BSOP Millions $3,000 Championship to earn a career-best $540,000 payday."
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226825-clubwpt-gold-and-coinpoker-award-1-million",
+          "titular": "ClubWPT Gold and CoinPoker Award $1 Million to Winners of Their Biggest Tournaments",
+          "primera_frase": "Two fast-growing online poker platforms, ClubWPT Gold ( CWG ) and CoinPoker, each awarded $1 million to the winner of their biggest tournaments, with both events reaching their conclusion last night."
+        },
+        {
+          "n": 6,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/triton-plo-main-event-won-by-austrian-legend-matthias-eibinger/",
+          "titular": "Triton PLO Main Event Won by Austrian Legend Matthias Eibinger",
+          "primera_frase": "As the Triton Poker Super High Roller Series draws to a close, one of the biggest events of the series has been won by the Austrian PLO powerhouse Matthias Eibinger."
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-partypoker-tour-se-despide-de-espana-en-murcia-con-150-00-54454.htm",
+          "titular": "El PartyPoker Tour se despide de España en Murcia con 150.000 € garantizados",
+          "primera_frase": "El Orenes Gran Casino Murcia acoge la cuarta y última parada española del circuito en 2026."
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/satelites-wpt-global-dublin-poker-festival-68327.htm",
+          "titular": "Satélites a partir de US$ 0,88 no WPT Global premiam vagas para o Dublin Poker Festival",
+          "primera_frase": "Os brasileiros que pretendem disputar o evento têm a chance de economizar"
+        },
+        {
+          "n": 9,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/alvaro-beitia-y-daniel-lopez-lideran-los-ultimos-vuelos-disputados-del-main-event-del-clsop-poker-festival/",
+          "titular": "Álvaro Beitia y Daniel López lideran los últimos vuelos disputados del Main Event del CLSOP Poker Festival",
+          "primera_frase": "El Main Event del CLSOP Poker Festival entra en una etapa decisiva en las instalaciones del Santo Domingo Bay Convention Resort, donde, en alianza con Reef Poker, se desarrolla una nueva cita para la "
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/asia/apt-championship-2026-records-poker-asia",
+          "titular": "El poker asiático explota: 17 récords y US$32,5 millones en premios",
+          "primera_frase": ""
+        },
+        {
+          "n": 11,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/strategy/would-you-call-an-all-in-with-ten-high-for-80-000-52913.htm",
+          "titular": "Would You Call an All-In With Ten-High for $80,000?",
+          "primera_frase": "Nick Schulman called off for his tournament life against Adrian Mateos with ten-high"
+        },
+        {
+          "n": 12,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/11/ggpoker-triple-winner-inaugural-pro-online-poker/",
+          "titular": "GGPoker a Triple Winner at Inaugural PRO Online Poker Awards",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226814-monday-shuffle-november-30-2026",
+          "titular": "The Monday Shuffle: November 30, 2026",
+          "primera_frase": "It’s been another eventful week across the online poker industry."
+        },
+        {
+          "n": 14,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/ggpoker-wins-four-awards-third-straight-egr-operator-title/",
+          "titular": "GGPoker Wins EGR Poker Operator of the Year for Third Straight Year",
+          "primera_frase": "GGPoker has collected four industry awards in six days."
+        },
+        {
+          "n": 15,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/casinos-las-vegas-endurecen-sus-normas-combatir-trampas-54453.htm",
+          "titular": "Los casinos de Las Vegas endurecen sus normas para combatir las trampas en las mesas de póker",
+          "primera_frase": "El Wynn y otros casinos prohíben los móviles e incluso los protectores de cartas."
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/advent-calendar-redstar-poker-recompensas-68323.htm",
+          "titular": "Advent Calendar da RedStar Poker distribui recompensas diárias até o Natal; saiba mais",
+          "primera_frase": "Muitos prêmios serão distribuídos até o dia 25 de dezembro na plataforma"
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/gabriel-azar-conquisto-la-ciudad-de-los-angeles-en-palace-puebla",
+          "titular": "Gabriel Azar conquistó la Ciudad de los Ángeles en Palace Puebla",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/grosvenor-behemoth-2026-team-leaderboard-schedule-52874.htm",
+          "titular": "Grab Three Mates and Chase Extra Prizes at Grosvenor Poker's BEHEMOTH",
+          "primera_frase": "The Behemoth returns with a £250K Main Event and a new team competition."
+        },
+        {
+          "n": 19,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/11/polk-esfandiari-play-huge-pot-on-big-game-on-tour/",
+          "titular": "Polk & Esfandiari Play a Huge Pot on the Big Game on Tour",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-winners",
+          "titular": "PRO Online Poker Awards 2026: GGPoker Wins Three as PRO Names All 10 Winners",
+          "primera_frase": "PRO has named the winners of the 10 awards in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/winamax-reconocida-como-sala-poker-online-mas-innovadorado-54450.htm",
+          "titular": "Winamax, reconocida como la sala de póker online más innovadora de 2026",
+          "primera_frase": "La sala francesa se lleva el premio a la innovación de los Poker Industry PRO Awards."
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/wpt-world-championship-2026-largada-las-vegas-68321.htm",
+          "titular": "WPT World Championship 2026 dá a largada no Wynn Las Vegas; veja a programação",
+          "primera_frase": "As fichas começaram a rolar em Las Vegas e só pararão no dia 21 de dezembro"
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/cinco-pat-poker",
+          "titular": "Cinco patrones de tus rivales que pueden hacerte ganar más dinero en el poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/eibinger-makes-history-in-100k-main-event-with-eighth-triton-52919.htm",
+          "titular": "Eibinger Makes History in $100k Main Event with Eighth Triton Title",
+          "primera_frase": "Matthias Eibinger took down the $100K PLO Main Event at Triton Super High Roller Series"
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-operator-year-ggpoker",
+          "titular": "GGPoker Named Online Poker Operator of the Year in the PRO Online Poker Awards 2026",
+          "primera_frase": "GGPoker is the Online Poker Operator of the Year in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/11/sergio-castillo-triunfa-cep-peralada-julen-palacios-gana-cep-54449.htm",
+          "titular": "Sergio Castillo triunfa en el CEP Peralada y Julen Palacios se proclama campeón de España",
+          "primera_frase": "'CastiPoker' se embolsó 42.550 € en una última parada con récord de participación."
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/iago-botelho-bsop-championship-bsop-millions-68320.htm",
+          "titular": "Iago Botelho vence BSOP Championship e fatura R$ 3 milhões; veja os campeões",
+          "primera_frase": "O mineiro conquistou o maior prêmio de sua carreira no poker live"
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/liga-codigopoker-club-peru-brasil",
+          "titular": "Entre Perú y Brasil se repartieron la Liga del CodigoPoker Club de noviembre",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-tournament-series-wsop-online",
+          "titular": "WSOP Online on GGPoker Named Best Online Tournament Series in the PRO Online Poker Awards 2026",
+          "primera_frase": "The WSOP Online Bracelet Series on GGPoker has won the Best Online Tournament Series award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 30,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/11/dani-triana-y-raul-gordo-suman-mas-de-400-000-apt-taipei-54445.htm",
+          "titular": "Dani Triana y Raúl Gordo suman más de 400.000 $ en la mesa final del APT Championship de Taipéi",
+          "primera_frase": "Triana fue quinto por 292.520 $ y Raúl Gordo, octavo por 116.450 $."
+        },
+        {
+          "n": 31,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/triton-europa/ben-tollerene-triton-chipre-sexto-titulo",
+          "titular": "Ben Tollerene le puso el broche de oro a las Triton de Chipre",
+          "primera_frase": ""
+        },
+        {
+          "n": 32,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-flagship-tournament-ggmasters",
+          "titular": "GGMasters Named Best Flagship Tournament in the PRO Online Poker Awards 2026",
+          "primera_frase": "GGMasters has won the Best Flagship Tournament award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-circuit-san-remo-record-gil-rodriguez",
+          "titular": "Las WSOP Circuit hicieron historia en San Remo",
+          "primera_frase": ""
+        },
+        {
+          "n": 34,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-improved-software-coinpoker",
+          "titular": "CoinPoker Wins the Most Improved Software Award in the PRO Online Poker Awards 2026",
+          "primera_frase": "CoinPoker has won the Most Improved Software award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/triton-poker-series/laszlo-bujtas-gano-triton",
+          "titular": "El rey del Omaha recuperó su corona: Laszlo Bujtas ganó más de US$1 millón en Triton",
+          "primera_frase": ""
+        },
+        {
+          "n": 36,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-player-value-betrivers",
+          "titular": "BetRivers Poker Wins the Player Value Award in the PRO Online Poker Awards 2026",
+          "primera_frase": "BetRivers Poker has won the Player Value Award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 37,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/celulares-prohibidos-casinos-las-vegas",
+          "titular": "Varios casinos de Las Vegas prohíben los celulares en el poker room",
+          "primera_frase": ""
+        },
+        {
+          "n": 38,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-player-engagement-888",
+          "titular": "888 Wins the Player Engagement Award in the PRO Online Poker Awards 2026",
+          "primera_frase": "888 has been named the winner of the Player Engagement Award in the Poker Industry PRO Online Poker Awards 2026, beating four other nominees to take the title."
+        },
+        {
+          "n": 39,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-video-content-series-big-game",
+          "titular": "The Big Game on Tour Named Best Video Content Series in the PRO Online Poker Awards 2026",
+          "primera_frase": "PokerStars’ The Big Game on Tour has won the Best Video Content Series award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 40,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/11/pokerstars-fanduel-high-hands-bonus-52807.htm",
+          "titular": "Back By Popular Demand: FanDuel Poker Re-Runs Unlimited High Hands Cash Game Bonus",
+          "primera_frase": "FanDuel Poker players can earn up to $100 cash for Quads or better"
+        },
+        {
+          "n": 41,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-fair-play-pokerstars",
+          "titular": "PokerStars Wins the Fair Play Award in the PRO Online Poker Awards 2026",
+          "primera_frase": "PokerStars has won the Fair Play Award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 42,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/11/30/making-a-splash-new-trident-poker-series-to-launch-at-sea-via-three-day-singapore-poker-cruise/",
+          "titular": "Making a splash: New Trident Poker Series to launch at sea via three-day Singapore poker cruise",
+          "primera_frase": "If there are plenty of fish in the sea, the inaugural event of the new Trident Poker Series may well be the perfect place to hook them."
+        },
+        {
+          "n": 43,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/cap-gran-final-online",
+          "titular": "Ganate un lugar en la Gran Final del CAP con los clasificatorios online",
+          "primera_frase": ""
+        },
+        {
+          "n": 44,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/martin-hellmuth-wins-the-2026-gukpt-grand-final-52918.htm",
+          "titular": "Hellmuth Buzzing After Winning the 2026 GUKPT Grand Final",
+          "primera_frase": "Martin Hellmuth was crowned the 2026 GUKPT Grand Final champion."
+        },
+        {
+          "n": 45,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-best-b2b-poker-supplier-playtech",
+          "titular": "Playtech Named Best B2B Poker Supplier in the PRO Online Poker Awards 2026",
+          "primera_frase": "Playtech has won the Best B2B Poker Supplier of 2026 award at the Poker Industry PRO Online Poker Awards."
+        },
+        {
+          "n": 46,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/2-meses-wsop-punta-cana",
+          "titular": "¡Faltan dos meses para el WSOP Super Circuit Latam en Punta Cana!",
+          "primera_frase": ""
+        },
+        {
+          "n": 47,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/matthias-eibinger-romtriton",
+          "titular": "Matthias Eibinger rompe la historia de Triton y conquista un récord que nadie había conseguido",
+          "primera_frase": ""
+        },
+        {
+          "n": 48,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/la-trampa-del-makeup-en-el-poker",
+          "titular": "La trampa del makeup en el poker: cuando intentar recuperar lo perdido te hace perder aún más",
+          "primera_frase": ""
+        },
+        {
+          "n": 49,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-asia/joris-ruijs-de-15-aptc",
+          "titular": "Joris Ruijs, de 15 años de lucha a conquistar su primer millón de dólares en el poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 50,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/mini-championship-bsop-millions",
+          "titular": "La Armada quedó lejos en el Mini Championship del BSOP Millions",
+          "primera_frase": ""
+        },
+        {
+          "n": 51,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/michelle-morales-lidera-a-los-nueve-finalistas-del-main-en-jubilee-monterrey",
+          "titular": "Michelle Morales lidera a los nueve finalistas del Main en Jubilee Monterrey",
+          "primera_frase": ""
+        },
+        {
+          "n": 52,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/bsop-championship",
+          "titular": "Augusto Hagen y Valentín Piergentile se quedaron con las ganas en el BSOP Championship",
+          "primera_frase": ""
+        },
+        {
+          "n": 53,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/da-silva-bsop-millions",
+          "titular": "Gustavo Da Silva se quedó con el Uma Milha del BSOP Millions",
+          "primera_frase": ""
+        },
+        {
+          "n": 54,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/que-jugar-en-ignition-poker",
+          "titular": "Qué jugar en Ignition Poker según tu nivel: formatos, límites y mesas ideales",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-01T12:00:39Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/11/stake-becomes-official-online-casino-sportsbook/",
+          "titular": "Stake Becomes the Official Online Casino & Sportsbook Partner for WSOP Paradise 2026",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/matthias-eibinger-claims-second-triton-plo-49310/",
+          "titular": "Eibinger Wins $100K PLO Main Event at Triton North Cyprus, Collects $2,018,000",
+          "primera_frase": "Matthias Eibinger has claimed the $100,000 Pot-Limit Omaha Main Event at the Triton Super High Roller Series North Cyprus, taking home $2,018,000 from a prize pool that reached $7,600,000 across 76 en",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 3,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787103-laszlo-bujtas-closes-triton-series-with-1-1-million-triumph",
+          "titular": "Laszlo Bujtas Closes Triton Series With $1.1 Million Triumph",
+          "primera_frase": "Hungary's Laszlo Bujtas topped 49 entries in the 2026 Triton North Cyprus $75,000 six-max PLO event to win $1,075,000.",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 4,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/jennifer-tilly-y-phil-laak-suenan-con-chopear-el-wsop-paradise-super-main-event",
+          "titular": "Jennifer Tilly y Phil Laak sueñan con chopear el WSOP Paradise Super Main Event",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 5,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/vloggers-wsop-paradise",
+          "titular": "Negreanu, Foxen y Kabrhel encabezan la lista de vloggers estelares para la WSOP Paradise",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/triton-plo-main-event-won-by-austrian-legend-matthias-eibinger/",
+          "titular": "Triton PLO Main Event Won by Austrian Legend Matthias Eibinger",
+          "primera_frase": "As the Triton Poker Super High Roller Series draws to a close, one of the biggest events of the series has been won by the Austrian PLO powerhouse Matthias Eibinger.",
+          "con_extracto": true
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/eibinger-makes-history-in-100k-main-event-with-eighth-triton-52919.htm",
+          "titular": "Eibinger Makes History in $100k Main Event with Eighth Triton Title",
+          "primera_frase": "Matthias Eibinger took down the $100K PLO Main Event at Triton Super High Roller Series"
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/matthias-eibinger-romtriton",
+          "titular": "Matthias Eibinger rompe la historia de Triton y conquista un récord que nadie había conseguido",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/11/ggpoker-triple-winner-inaugural-pro-online-poker/",
+          "titular": "GGPoker a Triple Winner at Inaugural PRO Online Poker Awards",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/ggpoker-wins-four-awards-third-straight-egr-operator-title/",
+          "titular": "GGPoker Wins EGR Poker Operator of the Year for Third Straight Year",
+          "primera_frase": "GGPoker has collected four industry awards in six days."
+        },
+        {
+          "n": 11,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-winners",
+          "titular": "PRO Online Poker Awards 2026: GGPoker Wins Three as PRO Names All 10 Winners",
+          "primera_frase": "PRO has named the winners of the 10 awards in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-operator-year-ggpoker",
+          "titular": "GGPoker Named Online Poker Operator of the Year in the PRO Online Poker Awards 2026",
+          "primera_frase": "GGPoker is the Online Poker Operator of the Year in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-tournament-series-wsop-online",
+          "titular": "WSOP Online on GGPoker Named Best Online Tournament Series in the PRO Online Poker Awards 2026",
+          "primera_frase": "The WSOP Online Bracelet Series on GGPoker has won the Best Online Tournament Series award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-flagship-tournament-ggmasters",
+          "titular": "GGMasters Named Best Flagship Tournament in the PRO Online Poker Awards 2026",
+          "primera_frase": "GGMasters has won the Best Flagship Tournament award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-improved-software-coinpoker",
+          "titular": "CoinPoker Wins the Most Improved Software Award in the PRO Online Poker Awards 2026",
+          "primera_frase": "CoinPoker has won the Most Improved Software award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-player-value-betrivers",
+          "titular": "BetRivers Poker Wins the Player Value Award in the PRO Online Poker Awards 2026",
+          "primera_frase": "BetRivers Poker has won the Player Value Award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-player-engagement-888",
+          "titular": "888 Wins the Player Engagement Award in the PRO Online Poker Awards 2026",
+          "primera_frase": "888 has been named the winner of the Player Engagement Award in the Poker Industry PRO Online Poker Awards 2026, beating four other nominees to take the title."
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-video-content-series-big-game",
+          "titular": "The Big Game on Tour Named Best Video Content Series in the PRO Online Poker Awards 2026",
+          "primera_frase": "PokerStars’ The Big Game on Tour has won the Best Video Content Series award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 19,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-fair-play-pokerstars",
+          "titular": "PokerStars Wins the Fair Play Award in the PRO Online Poker Awards 2026",
+          "primera_frase": "PokerStars has won the Fair Play Award in the Poker Industry PRO Online Poker Awards 2026."
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-best-b2b-poker-supplier-playtech",
+          "titular": "Playtech Named Best B2B Poker Supplier in the PRO Online Poker Awards 2026",
+          "primera_frase": "Playtech has won the Best B2B Poker Supplier of 2026 award at the Poker Industry PRO Online Poker Awards."
+        },
+        {
+          "n": 21,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/11/polk-esfandiari-play-huge-pot-on-big-game-on-tour/",
+          "titular": "Polk & Esfandiari Play a Huge Pot on the Big Game on Tour",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/martin-hellmuth-wins-the-2026-gukpt-grand-final-52918.htm",
+          "titular": "Hellmuth Buzzing After Winning the 2026 GUKPT Grand Final",
+          "primera_frase": "Martin Hellmuth was crowned the 2026 GUKPT Grand Final champion.",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/11/30/making-a-splash-new-trident-poker-series-to-launch-at-sea-via-three-day-singapore-poker-cruise/",
+          "titular": "Making a splash: New Trident Poker Series to launch at sea via three-day Singapore poker cruise",
+          "primera_frase": "If there are plenty of fish in the sea, the inaugural event of the new Trident Poker Series may well be the perfect place to hook them.",
+          "con_extracto": true
+        },
+        {
+          "n": 24,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787031-iago-botelho-wins-bsop-millions-championship",
+          "titular": "Iago Botelho Wins BSOP Millions Championship",
+          "primera_frase": "Brazil's Iago Botelho topped 633 entries in the 2026 BSOP Millions $3,000 Championship to earn a career-best $540,000 payday.",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/iago-botelho-bsop-championship-bsop-millions-68320.htm",
+          "titular": "Iago Botelho vence BSOP Championship e fatura R$ 3 milhões; veja os campeões",
+          "primera_frase": "O mineiro conquistou o maior prêmio de sua carreira no poker live"
+        },
+        {
+          "n": 26,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/alvaro-beitia-y-daniel-lopez-lideran-los-ultimos-vuelos-disputados-del-main-event-del-clsop-poker-festival/",
+          "titular": "Álvaro Beitia y Daniel López lideran los últimos vuelos disputados del Main Event del CLSOP Poker Festival",
+          "primera_frase": "El Main Event del CLSOP Poker Festival entra en una etapa decisiva en las instalaciones del Santo Domingo Bay Convention Resort, donde, en alianza con Reef Poker, se desarrolla una nueva cita para la ",
+          "con_extracto": true
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/11/dani-triana-y-raul-gordo-suman-mas-de-400-000-apt-taipei-54445.htm",
+          "titular": "Dani Triana y Raúl Gordo suman más de 400.000 $ en la mesa final del APT Championship de Taipéi",
+          "primera_frase": "Triana fue quinto por 292.520 $ y Raúl Gordo, octavo por 116.450 $.",
+          "con_extracto": true
+        },
+        {
+          "n": 28,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/11/sergio-castillo-triunfa-cep-peralada-julen-palacios-gana-cep-54449.htm",
+          "titular": "Sergio Castillo triunfa en el CEP Peralada y Julen Palacios se proclama campeón de España",
+          "primera_frase": "'CastiPoker' se embolsó 42.550 € en una última parada con récord de participación.",
+          "con_extracto": true
+        },
+        {
+          "n": 29,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/casinos-las-vegas-endurecen-sus-normas-combatir-trampas-54453.htm",
+          "titular": "Los casinos de Las Vegas endurecen sus normas para combatir las trampas en las mesas de póker",
+          "primera_frase": "El Wynn y otros casinos prohíben los móviles e incluso los protectores de cartas.",
+          "con_extracto": true
+        },
+        {
+          "n": 30,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226825-clubwpt-gold-and-coinpoker-award-1-million",
+          "titular": "ClubWPT Gold and CoinPoker Award $1 Million to Winners of Their Biggest Tournaments",
+          "primera_frase": "Two fast-growing online poker platforms, ClubWPT Gold ( CWG ) and CoinPoker, each awarded $1 million to the winner of their biggest tournaments, with both events reaching their conclusion last night."
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/advent-calendar-redstar-poker-recompensas-68323.htm",
+          "titular": "Advent Calendar da RedStar Poker distribui recompensas diárias até o Natal; saiba mais",
+          "primera_frase": "Muitos prêmios serão distribuídos até o dia 25 de dezembro na plataforma",
+          "con_extracto": true
+        },
+        {
+          "n": 32,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/11/pokerstars-fanduel-high-hands-bonus-52807.htm",
+          "titular": "Back By Popular Demand: FanDuel Poker Re-Runs Unlimited High Hands Cash Game Bonus",
+          "primera_frase": "FanDuel Poker players can earn up to $100 cash for Quads or better",
+          "con_extracto": true
+        },
+        {
+          "n": 33,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/get-ready-for-the-final-leg-of-the-2026-partypoker-tour-52920.htm",
+          "titular": "Get Ready For the Final Leg of the 2026 PartyPoker Tour in London",
+          "primera_frase": "The 2026 PartyPoker Tour concludes in London this December.",
+          "con_extracto": true
+        },
+        {
+          "n": 34,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-ept-heads-prague-final-stop-2026/",
+          "titular": "PokerStars EPT Heads to Prague for the Final Stop of 2026",
+          "primera_frase": ""
+        },
+        {
+          "n": 35,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-partypoker-tour-se-despide-de-espana-en-murcia-con-150-00-54454.htm",
+          "titular": "El PartyPoker Tour se despide de España en Murcia con 150.000 € garantizados",
+          "primera_frase": "El Orenes Gran Casino Murcia acoge la cuarta y última parada española del circuito en 2026.",
+          "con_extracto": true
+        },
+        {
+          "n": 36,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/winamax-reconocida-como-sala-poker-online-mas-innovadorado-54450.htm",
+          "titular": "Winamax, reconocida como la sala de póker online más innovadora de 2026",
+          "primera_frase": "La sala francesa se lleva el premio a la innovación de los Poker Industry PRO Awards.",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}
