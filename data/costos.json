@@ -1301,6 +1301,18 @@
       "tokens_salida": 9777,
       "costo_usd": 0.063129,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-01",
+      "id": "2026-12-01T02:50:21Z",
+      "tipo": "brief",
+      "semana": "2026-W48",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 5025,
+      "tokens_salida": 1984,
+      "costo_usd": 0.014945,
+      "estado": "ok",
+      "intentos": 1
     }
   ]
 }
