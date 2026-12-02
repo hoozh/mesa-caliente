@@ -1,0 +1,632 @@
+{
+  "fecha": "2026-12-02",
+  "corridas": [
+    {
+      "id": "2026-12-02T12:00:34Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2026-ept-prague-live-blog-updates-52927.htm",
+          "titular": "EPT Prague Gets Underway with PokerStars Open Main Event",
+          "primera_frase": "The EPT Prague festival runs from December 2-13 at the Hilton Prague"
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/888-picks-player-engagement-award-2026-pro-online/",
+          "titular": "888 Picks Up the Player Engagement Award at the 2026 PRO Online Poker Awards",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/jose-gil-rodriguez-wins-wsop-circuit-49312/",
+          "titular": "Jose Gil Rodriguez Wins WSOP Circuit Sanremo Main Event for €200,000",
+          "primera_frase": "Jose Gil Rodriguez has claimed the WSOP Circuit Sanremo Main Event title in Italy, topping a field of 899 entries to earn €200,000."
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1788623-coinpoker-announces-15-million-cashmas-promotion-for-december",
+          "titular": "CoinPoker Announces $15 Million Cashmas Promotion For December",
+          "primera_frase": "CoinPoker’s December Cashmas distributes $15 million in rewards, while CoinMasters ends with a $100,000 final table and January freerolls."
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226857-ipoker-launches-record-15m-ipops-ii-series",
+          "titular": "iPoker Launches Record €15M iPOPS II Series With New Mystery Bounty Format",
+          "primera_frase": "Playtech’s online poker network iPoker, winner of the Best B2B Poker Supplier award at PRO’s inaugural awards, has brought back its iconic iPOPS series for a second edition this year, with the latest "
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jose-gil-conquista-el-main-event-del-wsop-circuit-sanremo-po-54464.htm",
+          "titular": "José Gil conquista el Main Event del WSOP Circuit Sanremo por 200.000 €",
+          "primera_frase": "El jugador español se hace con la victoria en el evento principal del festival italiano."
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ggpoker-46-milhoes-promocoes-dezembro-janeiro-68341.htm",
+          "titular": "GGPoker oferece mais de US$ 46 milhões em promoções para dezembro e janeiro; confira",
+          "primera_frase": "Serão muitas formas de buscar recompensas em dezembro e janeiro"
+        },
+        {
+          "n": 8,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/el-main-event-del-clsop-poker-festival-define-su-mesa-final/",
+          "titular": "El Main Event del CLSOP Poker Festival define su mesa final",
+          "primera_frase": "El Main Event del CLSOP Poker Festival, que se desarrolla en las instalaciones del Santo Domingo Bay Convention Resort, en alianza con Reef Poker, ya tine a sus nueve finalistas."
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/jason-mercier-apunalado-ept-san-remo",
+          "titular": "Ganó €869.000, lo apuñalaron y terminó en el hospital: Jason Mercier contó qué pasó aquella noche",
+          "primera_frase": ""
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/daniel-minnock-desaparecido-tras-viajar-a-nueva-orleans-para-jugar-a-poker",
+          "titular": "Daniel Minnock, desaparecido tras viajar a Nueva Orleans para jugar a poker",
+          "primera_frase": "Sucesos"
+        },
+        {
+          "n": 11,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/daniel-negreanu-chasing-wsop-player-of-year-52923.htm",
+          "titular": "New Dad Daniel Negreanu Ready for WSOP Player of the Year Push",
+          "primera_frase": "Can Negreanu win WSOP Player of the Year?"
+        },
+        {
+          "n": 12,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787949-daniel-dvoress-dominates-triton-player-of-the-year-race",
+          "titular": "Daniel Dvoress Dominates Triton Player Of The Year Race",
+          "primera_frase": "Canadian pro Daniel Dvoress won five titles across 13 final tables this season to capture the 2026 Triton Ivan Leow Player of the Year award."
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ipops-ii-redstar-poker-15-milhoes-68340.htm",
+          "titular": "iPOPS II chega à RedStar Poker com €15 milhões garantidos; saiba detalhes",
+          "primera_frase": "A série traz diversos níveis de buy-in e formatos para todos os gostos"
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/clubwpt-gold-rompe-el-record-del-torneo-mas-grande-del-poker-online/",
+          "titular": "ClubWPT Gold rompe el récord del torneo más grande del poker online",
+          "primera_frase": "La plataforma ClubWPT Gold rompió el récord del torneo más grande en la historia del poker online con 745.494 registros, superando ampliamente la marca que tenía GGPoker."
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/doug-polk-antonio-esfandiari-big-game",
+          "titular": "Doug Polk tiró A-K y evitó un pozo de US$400.000 ante Esfandiari",
+          "primera_frase": ""
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-revoluciona-sus-mesas-de-cash-games-con-cambios-importantes",
+          "titular": "Winamax revoluciona sus mesas de cash games con cambios importantes",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2026-betrivers-poker-gobbleknocker-series-results-52925.htm",
+          "titular": "“OGHoodrich” Wins Three Events in 2026 BetRivers Poker Gobbleknocker Series",
+          "primera_frase": "A combined 6,611 entrants competed with $265,378.65 in prize money being awarded."
+        },
+        {
+          "n": 18,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787703-deal-refused-in-pgt-kickoff-online-main-event",
+          "titular": "Deal Refused In PGT Kickoff Online Main Event",
+          "primera_frase": "'Maggu' makes history taking down $1 million in the added value PGT Kickoff Online Main Event on CoinPoker."
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ax-de-castro-campeao-brasileiro-poker-2026-68337.htm",
+          "titular": "Ax de Castro é o Campeão Brasileiro de Poker de 2026; veja quem venceu os rankings",
+          "primera_frase": "Os cinco rankings da temporada foram definidos no BSOP Millions"
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/casino-recibe-su-tercera-amenaz",
+          "titular": "Casino recibe su tercera amenaza de bomba en menos de un año",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jason-mercier-recuerda-como-lo-apunalaron-tras-ganar-el-ept-sanremo",
+          "titular": "Jason Mercier recuerda cómo lo apuñalaron tras ganar el EPT Sanremo",
+          "primera_frase": "Jason Mercier"
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/jose-gil-rodriguez-wins-wsopc-sanremo-main-event-52924.htm",
+          "titular": "Poker Player Gets Heads-Up Revenge to Win €200K and WSOPC Ring",
+          "primera_frase": "The final two players squared off a couple of weeks ago."
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/triton-poker-series/daniel-dvoress-arraso-triton",
+          "titular": "Daniel Dvoress arrasó en la Triton 2026 y destronó a Daniel Negreanu",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-gil-gana-el-main-event-del-wsopc-sanremo-y-se-embolsa-200.000-eu",
+          "titular": "José Gil gana el Main Event del WSOPC Sanremo y se embolsa 200.000 €",
+          "primera_frase": "WSOPC San Remo"
+        },
+        {
+          "n": 25,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/punta-cana-paquete-con-astropay",
+          "titular": "WSOP Super Circuit Latam 2027: cómo comprar tu paquete con AstroPay",
+          "primera_frase": ""
+        },
+        {
+          "n": 26,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/sergi-reixach-cuenta-cuando-se-mudo-a-londres-para-vivir-del-poker",
+          "titular": "Sergi Reixach cuenta cuando se mudó a Londres para vivir del poker",
+          "primera_frase": "Sergi Reixach"
+        },
+        {
+          "n": 27,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-apex-christmas",
+          "titular": "BCPoker duplica el Apex Christmas con US$30,000 garantizados y entradas desde $2",
+          "primera_frase": ""
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/clubwpt-gold-pulveriza-el-record-del-poker-online-con-745.494-entradas",
+          "titular": "ClubWPT Gold pulveriza el récord del poker online con 745.494 entradas",
+          "primera_frase": "ClubWPT Gold"
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/bryan-moreno-bajo-el-telon-como-campeon-en-jubilee-monterrey",
+          "titular": "Bryan Moreno bajó el telón como campeón en Jubilee Monterrey",
+          "primera_frase": ""
+        },
+        {
+          "n": 30,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-gana-el-premio-a-la-innovacion-de-poker-industry-pro",
+          "titular": "Winamax gana el premio a la innovación de Poker Industry PRO",
+          "primera_frase": "Winamax"
+        },
+        {
+          "n": 31,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/daniel-minnock-desaparecido-viaje-poker",
+          "titular": "Viajó solo a Nueva Orleans por un torneo de poker y su familia sigue sin encontrarlo",
+          "primera_frase": ""
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-eeuu/poker-para-todos-los-bolsillos-aria",
+          "titular": "Poker para todos los bolsillos: la otra cara de Las Vegas en diciembre",
+          "primera_frase": ""
+        },
+        {
+          "n": 33,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/11/pokerstars-fanduel-high-hands-bonus-52807.htm",
+          "titular": "Back By Popular Demand: FanDuel Poker Re-Runs Unlimited High Hands Cash Game Bonus",
+          "primera_frase": "FanDuel Poker players can earn up to $100 cash for Quads or better"
+        },
+        {
+          "n": 34,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226825-clubwpt-gold-and-coinpoker-award-1-million",
+          "titular": "ClubWPT Gold and CoinPoker Award $1 Million to Winners of Their Biggest Tournaments",
+          "primera_frase": "Two fast-growing online poker platforms, ClubWPT Gold ( CWG ) and CoinPoker, each awarded $1 million to the winner of their biggest tournaments, with both events reaching their conclusion last night."
+        },
+        {
+          "n": 35,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/triton-plo-main-event-won-by-austrian-legend-matthias-eibinger/",
+          "titular": "Triton PLO Main Event Won by Austrian Legend Matthias Eibinger",
+          "primera_frase": "As the Triton Poker Super High Roller Series draws to a close, one of the biggest events of the series has been won by the Austrian PLO powerhouse Matthias Eibinger."
+        },
+        {
+          "n": 36,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/winamax-reconocida-como-sala-poker-online-mas-innovadorado-54450.htm",
+          "titular": "Winamax, reconocida como la sala de póker online más innovadora de 2026",
+          "primera_frase": "La sala francesa se lleva el premio a la innovación de los Poker Industry PRO Awards."
+        },
+        {
+          "n": 37,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/satelites-wpt-global-dublin-poker-festival-68327.htm",
+          "titular": "Satélites a partir de US$ 0,88 no WPT Global premiam vagas para o Dublin Poker Festival",
+          "primera_frase": "Os brasileiros que pretendem disputar o evento têm a chance de economizar"
+        },
+        {
+          "n": 38,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/asia-quiere-conquistar-el-poker",
+          "titular": "Asia quiere conquistar el poker mundial: el ambicioso plan de la APT que mira hacia 2030",
+          "primera_frase": ""
+        },
+        {
+          "n": 39,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/matthias-eibinger-gana-su-tercer-main-event-de-triton-por-2.018.000-USD",
+          "titular": "Matthias Eibinger gana su tercer Main Event de Triton por 2.018.000 $",
+          "primera_frase": "Triton Poker Chipre"
+        },
+        {
+          "n": 40,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/strategy/would-you-call-an-all-in-with-ten-high-for-80-000-52913.htm",
+          "titular": "Would You Call an All-In With Ten-High for $80,000?",
+          "primera_frase": "Nick Schulman called off for his tournament life against Adrian Mateos with ten-high"
+        },
+        {
+          "n": 41,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226814-monday-shuffle-november-30-2026",
+          "titular": "The Monday Shuffle: November 30, 2026",
+          "primera_frase": "It’s been another eventful week across the online poker industry."
+        },
+        {
+          "n": 42,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/11/dani-triana-y-raul-gordo-suman-mas-de-400-000-apt-taipei-54445.htm",
+          "titular": "Dani Triana y Raúl Gordo suman más de 400.000 $ en la mesa final del APT Championship de Taipéi",
+          "primera_frase": "Triana fue quinto por 292.520 $ y Raúl Gordo, octavo por 116.450 $."
+        },
+        {
+          "n": 43,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/advent-calendar-redstar-poker-recompensas-68323.htm",
+          "titular": "Advent Calendar da RedStar Poker distribui recompensas diárias até o Natal; saiba mais",
+          "primera_frase": "Muitos prêmios serão distribuídos até o dia 25 de dezembro na plataforma"
+        },
+        {
+          "n": 44,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/gran-final-millonaria-2026",
+          "titular": "Seis días de competencia y US$1.5M GTD: así será la Gran Final Millonaria",
+          "primera_frase": ""
+        },
+        {
+          "n": 45,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-partypoker-tour-arranca-hoy-en-murcia-con-150.000-eu-garantizados",
+          "titular": "El PartyPoker Tour arranca hoy en Murcia con 150.000 € garantizados",
+          "primera_frase": "PartyPoker Tour Murcia"
+        },
+        {
+          "n": 46,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/grosvenor-behemoth-2026-team-leaderboard-schedule-52874.htm",
+          "titular": "Grab Three Mates and Chase Extra Prizes at Grosvenor Poker's BEHEMOTH",
+          "primera_frase": "The Behemoth returns with a £250K Main Event and a new team competition."
+        },
+        {
+          "n": 47,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/wpt-world-championship-2026-largada-las-vegas-68321.htm",
+          "titular": "WPT World Championship 2026 dá a largada no Wynn Las Vegas; veja a programação",
+          "primera_frase": "As fichas começaram a rolar em Las Vegas e só pararão no dia 21 de dezembro"
+        },
+        {
+          "n": 48,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/cash-games-vs-mtts-el-debate-continua-ser-el-mejor-en-torneos-no-es-ser-mejor-en-el-poker",
+          "titular": "Cash games vs. MTTs, el debate continúa: «Ser el mejor en torneos no es ser mejor en el poker»",
+          "primera_frase": ""
+        },
+        {
+          "n": 49,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-gana-el-sunday-super-high-roller-por-111.103-USD",
+          "titular": "Juan Pardo gana el Sunday Super High Roller por 111.103 $",
+          "primera_frase": "Pinchazos .com"
+        },
+        {
+          "n": 50,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/eibinger-makes-history-in-100k-main-event-with-eighth-triton-52919.htm",
+          "titular": "Eibinger Makes History in $100k Main Event with Eighth Triton Title",
+          "primera_frase": "Matthias Eibinger took down the $100K PLO Main Event at Triton Super High Roller Series"
+        },
+        {
+          "n": 51,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/quien-ganara-el-ranking-del-circuito-argentino-de-poker-2026",
+          "titular": "¿Quién ganará el ranking del Circuito Argentino de Poker 2026?",
+          "primera_frase": ""
+        },
+        {
+          "n": 52,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/lucia-navarro-afronta-una-burbuja-agonica-en-su-ultimo-torneo-de-las-wsop",
+          "titular": "Lucía Navarro afronta una burbuja agónica en su último torneo de las WSOP",
+          "primera_frase": "WSOP 2026"
+        },
+        {
+          "n": 53,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/triton-poker-series/nacho-barbero-hizo-un-balance-sobre-las-triton-y-la-mano-que-mas-le-dolio-podria-haber-ganado",
+          "titular": "Nacho Barbero hizo un balance sobre las Triton y la mano que más le dolió: «Podría haber ganado»",
+          "primera_frase": ""
+        },
+        {
+          "n": 54,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/castipoker-se-aduena-del-castillo-de-perelada-por-42.550-eu",
+          "titular": "'Castipoker' se adueña del castillo de Perelada por 42.550 €",
+          "primera_frase": "CEP Peralada 2026"
+        },
+        {
+          "n": 55,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias-generales/nicolas-cage-va-all-in",
+          "titular": "Nicolas Cage va all-in por Las Vegas: será un magnate de los casinos en una nueva serie",
+          "primera_frase": ""
+        },
+        {
+          "n": 56,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/cinco-pat-poker",
+          "titular": "Cinco patrones de tus rivales que pueden hacerte ganar más dinero en el poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 57,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/liga-codigopoker-club-peru-brasil",
+          "titular": "Entre Perú y Brasil se repartieron la Liga del CodigoPoker Club de noviembre",
+          "primera_frase": ""
+        },
+        {
+          "n": 58,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-se-pone-navideno-en-diciembre-500000-en-premios-90-torneos-diarios-y-un-freeroll-cada-media-hora",
+          "titular": "BCPoker se pone navideño en diciembre: $500,000 en premios, 90 torneos diarios y un freeroll cada media hora",
+          "primera_frase": ""
+        },
+        {
+          "n": 59,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/triton/triton-europa/ben-tollerene-triton-chipre-sexto-titulo",
+          "titular": "Ben Tollerene le puso el broche de oro a las Triton de Chipre",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-02T12:00:34Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787895-benjamin-tollerene-snags-sixth-triton-title-with-plo-turbo-bounty-triumph",
+          "titular": "Benjamin Tollerene Snags Sixth Triton Title With PLO Turbo Bounty Triumph",
+          "primera_frase": "Benjamin Tollerene won the 2026 Triton North Cyprus $30,000 PLO turbo bounty quattro event for $517,000 and his sixth trident trophy.",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/global-poker-awards-indicados-2026-68343.htm",
+          "titular": "Quem leva? Global Poker Awards reúne estrelas e \"vilões\"; veja indicados",
+          "primera_frase": "Os vencedores serão anunciados em 4 de dezembro, durante a WSOP Paradise",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/grinders-wsop-paradise-2026",
+          "titular": "Los grinders de todo el mundo ya están preparados para la WSOP Paradise 2026",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/shaun-deeb-naoya-kihara-y-alex-foxen-se-juegan-el-wsop-poy-en-bahamas",
+          "titular": "Shaun Deeb, Naoya Kihara y Alex Foxen se juegan el WSOP POY en Bahamas",
+          "primera_frase": "WSOP Paradise 2026",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2026-ept-prague-live-blog-updates-52927.htm",
+          "titular": "EPT Prague Gets Underway with PokerStars Open Main Event",
+          "primera_frase": "The EPT Prague festival runs from December 2-13 at the Hilton Prague"
+        },
+        {
+          "n": 6,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/888-picks-player-engagement-award-2026-pro-online/",
+          "titular": "888 Picks Up the Player Engagement Award at the 2026 PRO Online Poker Awards",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 7,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226857-ipoker-launches-record-15m-ipops-ii-series",
+          "titular": "iPoker Launches Record €15M iPOPS II Series With New Mystery Bounty Format",
+          "primera_frase": "Playtech’s online poker network iPoker, winner of the Best B2B Poker Supplier award at PRO’s inaugural awards, has brought back its iconic iPOPS series for a second edition this year, with the latest "
+        },
+        {
+          "n": 8,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787949-daniel-dvoress-dominates-triton-player-of-the-year-race",
+          "titular": "Daniel Dvoress Dominates Triton Player Of The Year Race",
+          "primera_frase": "Canadian pro Daniel Dvoress won five titles across 13 final tables this season to capture the 2026 Triton Ivan Leow Player of the Year award.",
+          "con_extracto": true
+        },
+        {
+          "n": 9,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/clubwpt-gold-rompe-el-record-del-torneo-mas-grande-del-poker-online/",
+          "titular": "ClubWPT Gold rompe el récord del torneo más grande del poker online",
+          "primera_frase": "La plataforma ClubWPT Gold rompió el récord del torneo más grande en la historia del poker online con 745.494 registros, superando ampliamente la marca que tenía GGPoker.",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226825-clubwpt-gold-and-coinpoker-award-1-million",
+          "titular": "ClubWPT Gold and CoinPoker Award $1 Million to Winners of Their Biggest Tournaments",
+          "primera_frase": "Two fast-growing online poker platforms, ClubWPT Gold ( CWG ) and CoinPoker, each awarded $1 million to the winner of their biggest tournaments, with both events reaching their conclusion last night."
+        },
+        {
+          "n": 11,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/triton-plo-main-event-won-by-austrian-legend-matthias-eibinger/",
+          "titular": "Triton PLO Main Event Won by Austrian Legend Matthias Eibinger",
+          "primera_frase": "As the Triton Poker Super High Roller Series draws to a close, one of the biggest events of the series has been won by the Austrian PLO powerhouse Matthias Eibinger.",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/matthias-eibinger-gana-su-tercer-main-event-de-triton-por-2.018.000-USD",
+          "titular": "Matthias Eibinger gana su tercer Main Event de Triton por 2.018.000 $",
+          "primera_frase": "Triton Poker Chipre"
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/eibinger-makes-history-in-100k-main-event-with-eighth-triton-52919.htm",
+          "titular": "Eibinger Makes History in $100k Main Event with Eighth Triton Title",
+          "primera_frase": "Matthias Eibinger took down the $100K PLO Main Event at Triton Super High Roller Series"
+        },
+        {
+          "n": 14,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/jose-gil-rodriguez-wins-wsop-circuit-49312/",
+          "titular": "Jose Gil Rodriguez Wins WSOP Circuit Sanremo Main Event for €200,000",
+          "primera_frase": "Jose Gil Rodriguez has claimed the WSOP Circuit Sanremo Main Event title in Italy, topping a field of 899 entries to earn €200,000.",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jose-gil-conquista-el-main-event-del-wsop-circuit-sanremo-po-54464.htm",
+          "titular": "José Gil conquista el Main Event del WSOP Circuit Sanremo por 200.000 €",
+          "primera_frase": "El jugador español se hace con la victoria en el evento principal del festival italiano."
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-gil-gana-el-main-event-del-wsopc-sanremo-y-se-embolsa-200.000-eu",
+          "titular": "José Gil gana el Main Event del WSOPC Sanremo y se embolsa 200.000 €",
+          "primera_frase": "WSOPC San Remo"
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/el-main-event-del-clsop-poker-festival-define-su-mesa-final/",
+          "titular": "El Main Event del CLSOP Poker Festival define su mesa final",
+          "primera_frase": "El Main Event del CLSOP Poker Festival, que se desarrolla en las instalaciones del Santo Domingo Bay Convention Resort, en alianza con Reef Poker, ya tine a sus nueve finalistas.",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ax-de-castro-campeao-brasileiro-poker-2026-68337.htm",
+          "titular": "Ax de Castro é o Campeão Brasileiro de Poker de 2026; veja quem venceu os rankings",
+          "primera_frase": "Os cinco rankings da temporada foram definidos no BSOP Millions",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/11/dani-triana-y-raul-gordo-suman-mas-de-400-000-apt-taipei-54445.htm",
+          "titular": "Dani Triana y Raúl Gordo suman más de 400.000 $ en la mesa final del APT Championship de Taipéi",
+          "primera_frase": "Triana fue quinto por 292.520 $ y Raúl Gordo, octavo por 116.450 $.",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-gana-el-premio-a-la-innovacion-de-poker-industry-pro",
+          "titular": "Winamax gana el premio a la innovación de Poker Industry PRO",
+          "primera_frase": "Winamax",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/winamax-reconocida-como-sala-poker-online-mas-innovadorado-54450.htm",
+          "titular": "Winamax, reconocida como la sala de póker online más innovadora de 2026",
+          "primera_frase": "La sala francesa se lleva el premio a la innovación de los Poker Industry PRO Awards."
+        },
+        {
+          "n": 22,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1788623-coinpoker-announces-15-million-cashmas-promotion-for-december",
+          "titular": "CoinPoker Announces $15 Million Cashmas Promotion For December",
+          "primera_frase": "CoinPoker’s December Cashmas distributes $15 million in rewards, while CoinMasters ends with a $100,000 final table and January freerolls.",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ggpoker-46-milhoes-promocoes-dezembro-janeiro-68341.htm",
+          "titular": "GGPoker oferece mais de US$ 46 milhões em promoções para dezembro e janeiro; confira",
+          "primera_frase": "Serão muitas formas de buscar recompensas em dezembro e janeiro",
+          "con_extracto": true
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ipops-ii-redstar-poker-15-milhoes-68340.htm",
+          "titular": "iPOPS II chega à RedStar Poker com €15 milhões garantidos; saiba detalhes",
+          "primera_frase": "A série traz diversos níveis de buy-in e formatos para todos os gostos",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/11/pokerstars-fanduel-high-hands-bonus-52807.htm",
+          "titular": "Back By Popular Demand: FanDuel Poker Re-Runs Unlimited High Hands Cash Game Bonus",
+          "primera_frase": "FanDuel Poker players can earn up to $100 cash for Quads or better",
+          "con_extracto": true
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/11/advent-calendar-redstar-poker-recompensas-68323.htm",
+          "titular": "Advent Calendar da RedStar Poker distribui recompensas diárias até o Natal; saiba mais",
+          "primera_frase": "Muitos prêmios serão distribuídos até o dia 25 de dezembro na plataforma",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

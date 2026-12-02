@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "ventana_dias": 30,
-  "hechos_revisados": 284,
+  "hechos_revisados": 286,
   "personalidades": [
     {
       "texto": "Vladimir Minko",
@@ -641,12 +641,17 @@
     {
       "texto": "BSOP Millions",
       "clave": "bsop millions",
-      "apariciones": 12,
-      "dias": 7,
+      "apariciones": 13,
+      "dias": 8,
       "fuentes": 4,
       "primera": "2026-11-19",
-      "ultima": "2026-11-26",
+      "ultima": "2026-12-02",
       "ejemplos": [
+        {
+          "id": "2026-12-02-8fe9470c",
+          "titulo": "Ax de Castro se proclama Campeón Brasileño de Poker 2026 tras BSOP Millions",
+          "fecha": "2026-12-02"
+        },
         {
           "id": "2026-11-26-a9b98a9b",
           "titulo": "Felipe Boianovsky [nacionalidad a confirmar] suma dos mesas finales valiosas en APT Championship Taipéi; João Victor Menezes gana Millionaire Maker en BSOP Millions",
@@ -656,11 +661,6 @@
           "id": "2026-11-24-7f8e6afd",
           "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
           "fecha": "2026-11-24"
-        },
-        {
-          "id": "2026-11-23-9e0cbb0b",
-          "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
-          "fecha": "2026-11-23"
         }
       ],
       "origen": "frase",
@@ -725,12 +725,17 @@
     {
       "texto": "CLSOP Poker Festival",
       "clave": "clsop poker festival",
-      "apariciones": 7,
-      "dias": 5,
+      "apariciones": 8,
+      "dias": 6,
       "fuentes": 1,
       "primera": "2026-11-26",
-      "ultima": "2026-12-01",
+      "ultima": "2026-12-02",
       "ejemplos": [
+        {
+          "id": "2026-12-02-e6990c50",
+          "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
+          "fecha": "2026-12-02"
+        },
         {
           "id": "2026-12-01-9f39a34a",
           "titulo": "CLSOP Poker Festival avanza: Álvaro Beitia y Daniel López lideran últimos vuelos del Main Event",
@@ -740,11 +745,6 @@
           "id": "2026-11-30-f1ef11ce",
           "titulo": "CLSOP Poker Festival avanza con Main Event que acumula $58.000 en cuatro vuelos",
           "fecha": "2026-11-30"
-        },
-        {
-          "id": "2026-11-28-0f196134",
-          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
-          "fecha": "2026-11-28"
         }
       ],
       "origen": "frase",
@@ -753,12 +753,17 @@
     {
       "texto": "EPT Prague 2026",
       "clave": "ept prague 2026",
-      "apariciones": 3,
-      "dias": 3,
+      "apariciones": 4,
+      "dias": 4,
       "fuentes": 3,
       "primera": "2026-11-19",
-      "ultima": "2026-11-28",
+      "ultima": "2026-12-02",
       "ejemplos": [
+        {
+          "id": "2026-12-02-dc388a61",
+          "titulo": "EPT Prague 2026 comienza el 2 de diciembre en el Hilton Praga",
+          "fecha": "2026-12-02"
+        },
         {
           "id": "2026-11-28-0d744ecc",
           "titulo": "EPT Prague 2026 cierra la temporada con Main Event de €5.300 y múltiples high rollers",
@@ -768,11 +773,6 @@
           "id": "2026-11-26-0edcfeb8",
           "titulo": "EPT Prague 2026 presenta nuevos formatos de mixed games: Sviten Special y S.O.R.B.E.T.",
           "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-19-73d9cd08",
-          "titulo": "EPT Prague 2026 anuncia cronograma de diciembre con Main Event €5.300",
-          "fecha": "2026-11-19"
         }
       ],
       "origen": "torneo",
@@ -917,6 +917,29 @@
       ],
       "origen": "torneo",
       "nuevo": false
+    },
+    {
+      "texto": "Industry PRO Awards 2026",
+      "clave": "industry pro awards 2026",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 3,
+      "primera": "2026-12-01",
+      "ultima": "2026-12-02",
+      "ejemplos": [
+        {
+          "id": "2026-12-02-90f3f19c",
+          "titulo": "888 gana el Player Engagement Award en los Poker Industry PRO Awards 2026",
+          "fecha": "2026-12-02"
+        },
+        {
+          "id": "2026-12-01-1780c4cc",
+          "titulo": "GGPoker gana tres premios en la primera edición de los Poker Industry PRO Awards 2026",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": true
     },
     {
       "texto": "Resorts World NYC",
@@ -1080,8 +1103,8 @@
       "nuevo": false
     },
     {
-      "texto": "WPT Seúl",
-      "clave": "wpt seul",
+      "texto": "YY Poker Club",
+      "clave": "yy poker club",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
@@ -1103,8 +1126,8 @@
       "nuevo": false
     },
     {
-      "texto": "YY Poker Club",
-      "clave": "yy poker club",
+      "texto": "WPT Seúl",
+      "clave": "wpt seul",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
@@ -1172,6 +1195,34 @@
       "nuevo": false
     },
     {
+      "texto": "República Dominicana",
+      "clave": "republica dominicana",
+      "apariciones": 3,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-27",
+      "ultima": "2026-12-02",
+      "ejemplos": [
+        {
+          "id": "2026-12-02-e6990c50",
+          "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
+          "fecha": "2026-12-02"
+        },
+        {
+          "id": "2026-11-27-da7d3339",
+          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
+          "fecha": "2026-11-27"
+        },
+        {
+          "id": "2026-11-27-3d0bcb1b",
+          "titulo": "Gonzalo López lidera High Roller del CLSOP Poker Festival con 272.600 fichas en República Dominicana",
+          "fecha": "2026-11-27"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
       "texto": "BSOP Summer 2027",
       "clave": "bsop summer 2027",
       "apariciones": 2,
@@ -1215,52 +1266,6 @@
         }
       ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Caesars New Orleans",
-      "clave": "caesars new orleans",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-15",
-      "ultima": "2026-11-25",
-      "ejemplos": [
-        {
-          "id": "2026-11-25-09c107b3",
-          "titulo": "Ryan Brown gana su segundo WSOP Circuit Main Event ring en Caesars New Orleans con US$ 110.938",
-          "fecha": "2026-11-25"
-        },
-        {
-          "id": "2026-11-15-20cf2773",
-          "titulo": "WSOP Circuit regresa a Caesars New Orleans con 18 eventos y Main Event de US$ 1.700",
-          "fecha": "2026-11-15"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "High Stakes Poker",
-      "clave": "high stakes poker",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-24",
-      "ultima": "2026-11-25",
-      "ejemplos": [
-        {
-          "id": "2026-11-25-3fb9c091",
-          "titulo": "Ryan Feldman remonta en High Stakes Poker tras perder US$ 900.000 en dos días",
-          "fecha": "2026-11-25"
-        },
-        {
-          "id": "2026-11-24-46b953b1",
-          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     }
   ]

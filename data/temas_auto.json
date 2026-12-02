@@ -490,7 +490,7 @@
         "ClubWPT"
       ],
       "alta": "2026-11-22",
-      "ultima_novedad": "2026-11-22",
+      "ultima_novedad": "2026-12-02",
       "fuentes": [
         "codigopoker.com",
         "pokernews.com",
@@ -514,7 +514,7 @@
         "Triton North Cyprus"
       ],
       "alta": "2026-11-22",
-      "ultima_novedad": "2026-12-01",
+      "ultima_novedad": "2026-12-02",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
@@ -538,7 +538,7 @@
         "pokernewsdaily.com",
         "pokernoticias.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: ClubWPT Gold",
@@ -546,7 +546,7 @@
         "ClubWPT Gold"
       ],
       "alta": "2026-11-24",
-      "ultima_novedad": "2026-11-22",
+      "ultima_novedad": "2026-12-02",
       "fuentes": [
         "codigopoker.com",
         "pokernews.com",
@@ -560,6 +560,34 @@
         "Player Value"
       ],
       "alta": "2026-12-01",
+      "ultima_novedad": "2026-12-01",
+      "fuentes": [
+        "pokerfuse.com",
+        "pokerindustrypro.com",
+        "tightpoker.com"
+      ],
+      "estado": "activo"
+    },
+    {
+      "nombre": "Tema: José Gil Rodriguez",
+      "palabras_clave": [
+        "José Gil Rodriguez"
+      ],
+      "alta": "2026-12-02",
+      "ultima_novedad": "2026-12-02",
+      "fuentes": [
+        "poker-red.com",
+        "pokernews.com",
+        "pokernewsdaily.com"
+      ],
+      "estado": "activo"
+    },
+    {
+      "nombre": "Tema: Best Flagship Tournament",
+      "palabras_clave": [
+        "Best Flagship Tournament"
+      ],
+      "alta": "2026-12-02",
       "ultima_novedad": "2026-12-01",
       "fuentes": [
         "pokerfuse.com",
