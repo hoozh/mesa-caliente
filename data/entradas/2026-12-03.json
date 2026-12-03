@@ -1,0 +1,535 @@
+{
+  "fecha": "2026-12-03",
+  "corridas": [
+    {
+      "id": "2026-12-03T12:00:40Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/play-in-a-2k-freeroll-every-sunday-in-december-at-888-52933.htm",
+          "titular": "Play in a $2K Freeroll Every Sunday in December at 888",
+          "primera_frase": "Complete simple challenges to earn $2,000 freeroll tickets."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/mindset-performance-and-self-sabotage-elliot-roe/",
+          "titular": "Mindset, Performance, and Self-Sabotage: Elliot Roe Joins the Tough Call Podcast",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "GamblingNews",
+          "url": "https://www.gamblingnews.com/news/texas-senator-wants-lottery-scrapped-and-draw-games-banned/",
+          "titular": "Texas Senator Wants Lottery Scrapped and Draw Games Banned",
+          "primera_frase": "Texas State Senator Bob Hall has filed three bills that could dramatically alter the state’s gambling landscape."
+        },
+        {
+          "n": 4,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/daniel-hughes-wins-rgps-dream-factory-49314/",
+          "titular": "Daniel Hughes Wins RunGood Poker Series Dream Factory $300 Winner’s Circle Event, Earns PokerGO Tour Championship Seat",
+          "primera_frase": "Daniel Hughes has taken down the RunGood Poker Series Dream Factory $300 Winner’s Circle event, claiming the top prize of $5,445 along with a seat in the PokerGO Tour Championship."
+        },
+        {
+          "n": 5,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1786998-former-global-poker-ceo-pleads-guilty-to-stealing-and-handbag-destruction",
+          "titular": "Former Global Poker CEO Pleads Guilty To Stealing And Handbag Destruction",
+          "primera_frase": "The CEO of Virtual Gaming Worlds, Global Poker operator, has pleaded guilty to damaging an ex-girlfriend's expensive handbag and jewelry."
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226883-austrias-online-gambling-reform-sets-december",
+          "titular": "Austria’s Online Gambling Reform Sets December Exit Deadline for Poker Operators",
+          "primera_frase": "Austria is moving to end its online gambling monopoly, with a proposed reform of the country’s Gambling Act clearing the parliamentary Finance Committee on November 24."
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/redstar-poker-costa-rica-poker-festival-2027-68347.htm",
+          "titular": "RedStar Poker oferece pacotes para o Costa Rica Poker Festival 2027; saiba mais",
+          "primera_frase": "O pacote pode ser conquistado a partir de apenas centavos na sala"
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/el-poker-como-es",
+          "titular": "El poker como escuela de vida: ¿se aprende más perdiendo que ganando?",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-brings-festive-season-with-more-than-1-million-52932.htm",
+          "titular": "PokerStars UK Brings Festive Cheer With More Than $1 Million in Rewards",
+          "primera_frase": "PokerStars in the UK is running a Festive Season campaign from December 1-31"
+        },
+        {
+          "n": 10,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/wsop-2027-what-expect-next-years-las-vegas/",
+          "titular": "WSOP 2027: What to Expect From Next Year's Las Vegas Festival",
+          "primera_frase": ""
+        },
+        {
+          "n": 11,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790428-peter-walsworth-wins-mspt-rock-n-roll-poker-open",
+          "titular": "Peter Walsworth Wins MSPT Rock ‘N’ Roll Poker Open",
+          "primera_frase": "Peter Walsworth topped 884 entries in the 2026 Rock ‘N’ Roll Poker Open Championship to win $422,300 and his second MSPT title."
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/bruno-kapploth-jackpot-250-mil-ggpoker-68345.htm",
+          "titular": "Como uma ida ao banheiro na madrugada rendeu US$ 250 mil a brasileiro na GGPoker",
+          "primera_frase": "Bruno Kapploth, o \"AAArribAAA\", encontrou o Mystery Bounty máximo"
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/empieza-gran-final-millonaria",
+          "titular": "Con el Open y el High Roller, empieza la Gran Final Millonaria en Punta del Este",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/betrivers-table-talk-podcast-presented-by-pokernews/betrivers-table-talk-podcast-episode-10-kevin-martin-52929.htm",
+          "titular": "Kevin Martin Takes Biggest Shot of His Life | BetRivers Table Talk #9",
+          "primera_frase": "Plus, Mystery Bounties on BetRivers Poker and Gobbleknocker results."
+        },
+        {
+          "n": 15,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/ggpoker-announces-return-new-zealand-early-2027/",
+          "titular": "GGPoker Announces Return to New Zealand in Early 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-chile/osop-va-por-todo-la-gran-final",
+          "titular": "¡Ovalle va por todo! La Gran Final del OSOP 2026 anuncia su calendario con CL$100 millones garantizados",
+          "primera_frase": ""
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/poker-donk-punches-ticket-to-the-pgt-championship-52928.htm",
+          "titular": "Poker 'Donk' Punches Ticket to the PGT Championship at RGPS Dream Factory",
+          "primera_frase": "Daniel \"Donk\" Hughes won his 11th RGPS ring, $5,445 and a PGT Championship seat."
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/ept/ept-praga-temporada-en-marcha",
+          "titular": "EPT Praga: la última fecha de la temporada ya está en marcha",
+          "primera_frase": ""
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/matt-berkey-torneo-poker-reloj-chip-chop",
+          "titular": "¿Y si el torneo de poker termina cuando suena el reloj? La idea de Matt Berkey",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-latam/mariano-auteri-mesa-final-clsop-boca-chica",
+          "titular": "Mariano Auteri, el argentino que desafía a seis dominicanos por el título del CLSOP",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/shaun-deeb-estalla-co-wsop",
+          "titular": "Shaun Deeb estalla contra la WSOP: «El sistema es injusto»",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/daniel-negreanu-chasing-wsop-player-of-year-52923.htm",
+          "titular": "New Dad Daniel Negreanu Ready for WSOP Player of the Year Push",
+          "primera_frase": "Can Negreanu win WSOP Player of the Year?"
+        },
+        {
+          "n": 23,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1788623-coinpoker-announces-15-million-cashmas-promotion-for-december",
+          "titular": "CoinPoker Announces $15 Million Cashmas Promotion For December",
+          "primera_frase": "CoinPoker’s December Cashmas distributes $15 million in rewards, while CoinMasters ends with a $100,000 final table and January freerolls."
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ggpoker-46-milhoes-promocoes-dezembro-janeiro-68341.htm",
+          "titular": "GGPoker oferece mais de US$ 46 milhões em promoções para dezembro e janeiro; confira",
+          "primera_frase": "Serão muitas formas de buscar recompensas em dezembro e janeiro"
+        },
+        {
+          "n": 25,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/el-casino-life-podria-integrar-un-proximo-circuito-nacional-para-2027-tiko-rivera",
+          "titular": "El Casino Life podría integrar un próximo circuito nacional para 2027: Tiko Rivera",
+          "primera_frase": ""
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2026-betrivers-poker-gobbleknocker-series-results-52925.htm",
+          "titular": "“OGHoodrich” Wins Three Events in 2026 BetRivers Poker Gobbleknocker Series",
+          "primera_frase": "A combined 6,611 entrants competed with $265,378.65 in prize money being awarded."
+        },
+        {
+          "n": 27,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787949-daniel-dvoress-dominates-triton-player-of-the-year-race",
+          "titular": "Daniel Dvoress Dominates Triton Player Of The Year Race",
+          "primera_frase": "Canadian pro Daniel Dvoress won five titles across 13 final tables this season to capture the 2026 Triton Ivan Leow Player of the Year award."
+        },
+        {
+          "n": 28,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ipops-ii-redstar-poker-15-milhoes-68340.htm",
+          "titular": "iPOPS II chega à RedStar Poker com €15 milhões garantidos; saiba detalhes",
+          "primera_frase": "A série traz diversos níveis de buy-in e formatos para todos os gostos"
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/papo-mc-cambio-triunfar",
+          "titular": "Papo MC revela el cambio clave que lo llevó a triunfar: «Es un error muy habitual»",
+          "primera_frase": ""
+        },
+        {
+          "n": 30,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787703-deal-refused-in-pgt-kickoff-online-main-event",
+          "titular": "Deal Refused In PGT Kickoff Online Main Event",
+          "primera_frase": "'Maggu' makes history taking down $1 million in the added value PGT Kickoff Online Main Event on CoinPoker."
+        },
+        {
+          "n": 31,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/predicciones-wsop-paradise",
+          "titular": "¿Subestiman al poker latino? Las predicciones de Norman Chad encienden el debate",
+          "primera_frase": ""
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/casino-recibe-su-tercera-amenaz",
+          "titular": "Casino recibe su tercera amenaza de bomba en menos de un año",
+          "primera_frase": ""
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/triton-poker-series/daniel-dvoress-arraso-triton",
+          "titular": "Daniel Dvoress arrasó en la Triton 2026 y destronó a Daniel Negreanu",
+          "primera_frase": ""
+        },
+        {
+          "n": 34,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/punta-cana-paquete-con-astropay",
+          "titular": "WSOP Super Circuit Latam 2027: cómo comprar tu paquete con AstroPay",
+          "primera_frase": ""
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-apex-christmas",
+          "titular": "BCPoker duplica el Apex Christmas con US$30,000 garantizados y entradas desde $2",
+          "primera_frase": ""
+        },
+        {
+          "n": 36,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/bryan-moreno-bajo-el-telon-como-campeon-en-jubilee-monterrey",
+          "titular": "Bryan Moreno bajó el telón como campeón en Jubilee Monterrey",
+          "primera_frase": ""
+        },
+        {
+          "n": 37,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/doug-polk-antonio-esfandiari-big-game",
+          "titular": "Doug Polk tiró A-K y evitó un pozo de US$400.000 ante Esfandiari",
+          "primera_frase": ""
+        },
+        {
+          "n": 38,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/daniel-minnock-desaparecido-viaje-poker",
+          "titular": "Viajó solo a Nueva Orleans por un torneo de poker y su familia sigue sin encontrarlo",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-03T12:00:40Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-paradise-livestream-schedule-52930.htm",
+          "titular": "How and When to Watch WSOP Paradise Series Live for Free",
+          "primera_frase": "Plenty of events will be livestreamed.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/can-shaun-deeb-make-wsop-poy-history-in-paradise-52926.htm",
+          "titular": "Can Shaun Deeb Make WSOP POY History in Paradise? He Wouldn’t Bet On It",
+          "primera_frase": "Shaun Deeb enters the WSOP Paradise atop the 2026 WSOP Player of the Year leaderboard.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "WSOP.com",
+          "url": "https://www.wsop.com/news/wsop-paradise-2026-kicks-off-today-at-baha-mar/",
+          "titular": "WSOP PARADISE 2026 KICKS OFF TODAY AT BAHA MAR",
+          "primera_frase": "WSOP Paradise 2026 kicks off today at Baha Mar with 20 bracelet events, $120M+ guaranteed, a $50M Super Main Event and a Player of the Year race to the wire.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/jose-gil-rodriguez-wins-wsopc-sanremo-main-event-200000/",
+          "titular": "Jose Gil Rodriguez Wins WSOPC Sanremo Main Event for €200,000",
+          "primera_frase": "Jose Gil Rodriguez got his rematch, and he only needed one shot at it.",
+          "tema": "Tema: José Gil Rodriguez"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/shaun-deeb-ante-la-oportunidad-de-hacer-historia-en-el-wsop-54468.htm",
+          "titular": "Shaun Deeb, ante la oportunidad de hacer historia en el WSOP Player of the Year",
+          "primera_frase": "Pese a llegar a Bahamas como líder, Deeb considera a Alex Foxen favorito al título.",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/wsop-paradise-2026-donde-cuando-seguir-gratis-retransmisione-54467.htm",
+          "titular": "WSOP Paradise 2026: dónde y cuándo seguir gratis las retransmisiones en directo",
+          "primera_frase": "YouTube y Kick serán las plataformas encargadas de retransmitir la acción desde Bahamas.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/armada-wsop-paradise",
+          "titular": "Quiénes son los latinos que ya pelean en la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/phil-ivey-cash-1-2-wpt-las-vegas",
+          "titular": "¿Se sentarían a jugar US$1/US$2 con Phil Ivey?",
+          "primera_frase": "",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-latinos-precio",
+          "titular": "Del barrio al paraíso: la fortuna que necesita un latino para jugar toda la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/daniel-negreanu-chasing-wsop-player-of-year-52923.htm",
+          "titular": "New Dad Daniel Negreanu Ready for WSOP Player of the Year Push",
+          "primera_frase": "Can Negreanu win WSOP Player of the Year?",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1787949-daniel-dvoress-dominates-triton-player-of-the-year-race",
+          "titular": "Daniel Dvoress Dominates Triton Player Of The Year Race",
+          "primera_frase": "Canadian pro Daniel Dvoress won five titles across 13 final tables this season to capture the 2026 Triton Ivan Leow Player of the Year award.",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/triton-poker-series/daniel-dvoress-arraso-triton",
+          "titular": "Daniel Dvoress arrasó en la Triton 2026 y destronó a Daniel Negreanu",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1786998-former-global-poker-ceo-pleads-guilty-to-stealing-and-handbag-destruction",
+          "titular": "Former Global Poker CEO Pleads Guilty To Stealing And Handbag Destruction",
+          "primera_frase": "The CEO of Virtual Gaming Worlds, Global Poker operator, has pleaded guilty to damaging an ex-girlfriend's expensive handbag and jewelry.",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226883-austrias-online-gambling-reform-sets-december",
+          "titular": "Austria’s Online Gambling Reform Sets December Exit Deadline for Poker Operators",
+          "primera_frase": "Austria is moving to end its online gambling monopoly, with a proposed reform of the country’s Gambling Act clearing the parliamentary Finance Committee on November 24."
+        },
+        {
+          "n": 15,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/ggpoker-announces-return-new-zealand-early-2027/",
+          "titular": "GGPoker Announces Return to New Zealand in Early 2027",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/wsop-2027-what-expect-next-years-las-vegas/",
+          "titular": "WSOP 2027: What to Expect From Next Year's Las Vegas Festival",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 17,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/mindset-performance-and-self-sabotage-elliot-roe/",
+          "titular": "Mindset, Performance, and Self-Sabotage: Elliot Roe Joins the Tough Call Podcast",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/matt-berkey-torneo-poker-reloj-chip-chop",
+          "titular": "¿Y si el torneo de poker termina cuando suena el reloj? La idea de Matt Berkey",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/doug-polk-antonio-esfandiari-big-game",
+          "titular": "Doug Polk tiró A-K y evitó un pozo de US$400.000 ante Esfandiari",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/predicciones-wsop-paradise",
+          "titular": "¿Subestiman al poker latino? Las predicciones de Norman Chad encienden el debate",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/bruno-kapploth-jackpot-250-mil-ggpoker-68345.htm",
+          "titular": "Como uma ida ao banheiro na madrugada rendeu US$ 250 mil a brasileiro na GGPoker",
+          "primera_frase": "Bruno Kapploth, o \"AAArribAAA\", encontrou o Mystery Bounty máximo",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-latam/mariano-auteri-mesa-final-clsop-boca-chica",
+          "titular": "Mariano Auteri, el argentino que desafía a seis dominicanos por el título del CLSOP",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/redstar-poker-costa-rica-poker-festival-2027-68347.htm",
+          "titular": "RedStar Poker oferece pacotes para o Costa Rica Poker Festival 2027; saiba mais",
+          "primera_frase": "O pacote pode ser conquistado a partir de apenas centavos na sala",
+          "con_extracto": true
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ggpoker-46-milhoes-promocoes-dezembro-janeiro-68341.htm",
+          "titular": "GGPoker oferece mais de US$ 46 milhões em promoções para dezembro e janeiro; confira",
+          "primera_frase": "Serão muitas formas de buscar recompensas em dezembro e janeiro",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/ipops-ii-redstar-poker-15-milhoes-68340.htm",
+          "titular": "iPOPS II chega à RedStar Poker com €15 milhões garantidos; saiba detalhes",
+          "primera_frase": "A série traz diversos níveis de buy-in e formatos para todos os gostos"
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/el-casino-life-podria-integrar-un-proximo-circuito-nacional-para-2027-tiko-rivera",
+          "titular": "El Casino Life podría integrar un próximo circuito nacional para 2027: Tiko Rivera",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 27,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/punta-cana-paquete-con-astropay",
+          "titular": "WSOP Super Circuit Latam 2027: cómo comprar tu paquete con AstroPay",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/ept/ept-praga-temporada-en-marcha",
+          "titular": "EPT Praga: la última fecha de la temporada ya está en marcha",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 29,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1788623-coinpoker-announces-15-million-cashmas-promotion-for-december",
+          "titular": "CoinPoker Announces $15 Million Cashmas Promotion For December",
+          "primera_frase": "CoinPoker’s December Cashmas distributes $15 million in rewards, while CoinMasters ends with a $100,000 final table and January freerolls.",
+          "con_extracto": true
+        },
+        {
+          "n": 30,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-brings-festive-season-with-more-than-1-million-52932.htm",
+          "titular": "PokerStars UK Brings Festive Cheer With More Than $1 Million in Rewards",
+          "primera_frase": "PokerStars in the UK is running a Festive Season campaign from December 1-31",
+          "con_extracto": true
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/play-in-a-2k-freeroll-every-sunday-in-december-at-888-52933.htm",
+          "titular": "Play in a $2K Freeroll Every Sunday in December at 888",
+          "primera_frase": "Complete simple challenges to earn $2,000 freeroll tickets."
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-apex-christmas",
+          "titular": "BCPoker duplica el Apex Christmas con US$30,000 garantizados y entradas desde $2",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

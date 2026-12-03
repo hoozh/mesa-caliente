@@ -214,11 +214,12 @@
     {
       "nombre": "Tema: Lucas Jumalon",
       "palabras_clave": [
+        "Alex Foxen",
         "Daniel Negreanu",
         "Lucas Jumalon"
       ],
       "alta": "2026-10-28",
-      "ultima_novedad": "2026-12-01",
+      "ultima_novedad": "2026-12-03",
       "fuentes": [
         "codigopoker.com",
         "poker-red.com",
@@ -229,7 +230,7 @@
         "pokernoticias.com",
         "wsop.com"
       ],
-      "estado": "inactivo"
+      "estado": "activo"
     },
     {
       "nombre": "Tema: Turning Stone",
@@ -588,6 +589,20 @@
         "Best Flagship Tournament"
       ],
       "alta": "2026-12-02",
+      "ultima_novedad": "2026-12-01",
+      "fuentes": [
+        "pokerfuse.com",
+        "pokerindustrypro.com",
+        "tightpoker.com"
+      ],
+      "estado": "activo"
+    },
+    {
+      "nombre": "Tema: Fair Play",
+      "palabras_clave": [
+        "Fair Play"
+      ],
+      "alta": "2026-12-03",
       "ultima_novedad": "2026-12-01",
       "fuentes": [
         "pokerfuse.com",

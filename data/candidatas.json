@@ -165,48 +165,6 @@
   ],
   "menciones": [
     {
-      "dominio": "pokernews.com",
-      "articulo": "https://www.pokernewsdaily.com/gal-yifrach-pleads-guilty-federal-gambling-49279/",
-      "enlace": "https://www.pokernews.com/news/2026/11/gal-yifrach-pleads-guilty-to-illegal-gambling-52827.htm",
-      "fecha": "2026-11-19"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1777460-mystery-man-artsiom-lasouski-wins-triton-cyprus-40000-bounty-event",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-11-19"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1777462-houston-poker-room-raided-over-alleged-illegal-gambling",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-11-19"
-    },
-    {
-      "dominio": "click2houston.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1777462-houston-poker-room-raided-over-alleged-illegal-gambling",
-      "enlace": "https://www.click2houston.com/news/local/2026/11/13/katy-poker-room-busted-for-illegal-gambling-four-arrested-as-da-warns-of-wider-criminal-connections/",
-      "fecha": "2026-11-19"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1777514-ignition-casino-launches-poker-comedy-series-featuring-jared-bleznick-lexy-gavin-mather-and-more",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-11-19"
-    },
-    {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/wilson-gutierrez-el-colombiano-que-abrio-el-sobre-de-r1-millon-en-el-bsop-millions-2026/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-19"
-    },
-    {
-      "dominio": "bsop.com.br",
-      "articulo": "https://codigopoker.com/brazilian-series-of-poker/kovalski-bicampeon-serrano-5-bsop-millions",
-      "enlace": "https://bsop.com.br/bsop-millions/",
-      "fecha": "2026-11-19"
-    },
-    {
       "dominio": "pokercoaching.com",
       "articulo": "https://www.cardplayer.com/poker-news/1777326-resorts-world-set-to-open-nycs-first-casino-poker-room",
       "enlace": "https://cardplayer.pokercoaching.com/courses",
@@ -793,6 +751,72 @@
       "articulo": "https://www.poker-red.com/noticias/shaun-deeb-naoya-kihara-y-alex-foxen-se-juegan-el-wsop-poy-en-bahamas",
       "enlace": "https://www.wsop.com/2026-poy/?utm_source=chatgpt.com",
       "fecha": "2026-12-02"
+    },
+    {
+      "dominio": "tritonpoker.plus",
+      "articulo": "https://codigopoker.com/triton-poker-series/daniel-dvoress-arraso-triton",
+      "enlace": "https://tritonpoker.plus/player/4fc3d87c-5bb0-41e6-9f1e-0496b97ca455/shrs",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1786998-former-global-poker-ceo-pleads-guilty-to-stealing-and-handbag-destruction",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "forbes.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1786998-former-global-poker-ceo-pleads-guilty-to-stealing-and-handbag-destruction",
+      "enlace": "https://www.forbes.com/sites/willyakowicz/2026/02/10/laurence-escalante-became-a-billionaire-from-his-vgw-online-casino-arrest/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "brisbanetimes.com.au",
+      "articulo": "https://www.cardplayer.com/poker-news/1786998-former-global-poker-ceo-pleads-guilty-to-stealing-and-handbag-destruction",
+      "enlace": "https://www.brisbanetimes.com.au/national/western-australia/laurence-escalante-pleads-guilty-to-stealing-ex-girlfriend-s-jewellery-but-will-take-drug-charges-to-trial-20261127-p61hwm.html",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "unsplash.com",
+      "articulo": "https://pokerfuse.com/latest-news/2026/12/ggpoker-announces-return-new-zealand-early-2027/",
+      "enlace": "https://unsplash.com/photos/1rQs3661lq4",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "wsop.com",
+      "articulo": "https://pokerfuse.com/latest-news/2026/12/wsop-2027-what-expect-next-years-las-vegas/",
+      "enlace": "https://wsop.com/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "clsop.com",
+      "articulo": "https://codigopoker.com/torneos-latam/mariano-auteri-mesa-final-clsop-boca-chica",
+      "enlace": "https://clsop.com/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "intercom.help",
+      "articulo": "https://codigopoker.com/noticias/torneos/punta-cana/punta-cana-paquete-con-astropay",
+      "enlace": "https://intercom.help/astropay-hc/es/articles/15074392-usar-tu-astrocard-para-compras-online",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "astropay.com",
+      "articulo": "https://codigopoker.com/noticias/torneos/punta-cana/punta-cana-paquete-con-astropay",
+      "enlace": "https://www.astropay.com/es",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "ggpoker.com",
+      "articulo": "https://codigopoker.com/noticias/torneos/punta-cana/punta-cana-paquete-con-astropay",
+      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
+      "fecha": "2026-12-03"
+    },
+    {
+      "dominio": "betfair.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/pokerstars-brings-festive-season-with-more-than-1-million-52932.htm",
+      "enlace": "https://poker.betfair.com/",
+      "fecha": "2026-12-03"
     }
   ]
 }

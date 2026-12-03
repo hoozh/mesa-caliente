@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "ventana_dias": 30,
-  "hechos_revisados": 286,
+  "hechos_revisados": 290,
   "personalidades": [
     {
       "texto": "Vladimir Minko",
@@ -139,6 +139,36 @@
           "id": "2026-11-06-28db849b",
           "titulo": "Joe McKeehen gana el último evento de la serie PGT Sprint en Las Vegas",
           "fecha": "2026-11-06"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Daniel Dvoress",
+      "clave": "daniel dvoress",
+      "apariciones": 3,
+      "dias": 3,
+      "fuentes": 2,
+      "primera": "2026-11-18",
+      "ultima": "2026-12-03",
+      "paises": [
+        "Canadá"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-12-03-5bf153f7",
+          "titulo": "Daniel Dvoress gana el premio Ivan Leow Player of the Year de Triton 2026 con dominio",
+          "fecha": "2026-12-03"
+        },
+        {
+          "id": "2026-11-26-ac880b9a",
+          "titulo": "Kristen Foxen lidera el $150K NLH 10th Anniversary Special Triton tras remontada",
+          "fecha": "2026-11-26"
+        },
+        {
+          "id": "2026-11-18-15aff767",
+          "titulo": "Rafael Aslanli gana el Triton North Cyprus $30.000 High Roller por US$ 1.149.000",
+          "fecha": "2026-11-18"
         }
       ],
       "nuevo": false
@@ -451,6 +481,54 @@
       "nuevo": false
     },
     {
+      "texto": "Aristides Reyes",
+      "clave": "aristides reyes",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-02",
+      "ultima": "2026-12-03",
+      "paises": [
+        "República Dominicana"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-12-03-c0a431de",
+          "titulo": "Mariano Auteri, argentino, desafía a seis dominicanos en mesa final del CLSOP Main Event",
+          "fecha": "2026-12-03"
+        },
+        {
+          "id": "2026-12-02-e6990c50",
+          "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "nuevo": true
+    },
+    {
+      "texto": "Jhoen Hernández",
+      "clave": "jhoen hernandez",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-02",
+      "ultima": "2026-12-03",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-03-c0a431de",
+          "titulo": "Mariano Auteri, argentino, desafía a seis dominicanos en mesa final del CLSOP Main Event",
+          "fecha": "2026-12-03"
+        },
+        {
+          "id": "2026-12-02-e6990c50",
+          "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "nuevo": true
+    },
+    {
       "texto": "Pablo Reynoso",
       "clave": "pablo reynoso",
       "apariciones": 2,
@@ -492,29 +570,6 @@
           "id": "2026-11-13-9b81f9be",
           "titulo": "Jason Koon lidera el ranking de trofeos Triton con 12 victorias",
           "fecha": "2026-11-13"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Daniel Dvoress",
-      "clave": "daniel dvoress",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-18",
-      "ultima": "2026-11-26",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-26-ac880b9a",
-          "titulo": "Kristen Foxen lidera el $150K NLH 10th Anniversary Special Triton tras remontada",
-          "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-18-15aff767",
-          "titulo": "Rafael Aslanli gana el Triton North Cyprus $30.000 High Roller por US$ 1.149.000",
-          "fecha": "2026-11-18"
         }
       ],
       "nuevo": false
@@ -584,54 +639,6 @@
           "id": "2026-11-23-9e0cbb0b",
           "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
           "fecha": "2026-11-23"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Gaspar Fernández",
-      "clave": "gaspar fernandez",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-10",
-      "ultima": "2026-11-22",
-      "paises": [
-        "Argentina"
-      ],
-      "ejemplos": [
-        {
-          "id": "2026-11-22-4ed80255",
-          "titulo": "Sergio Cobo comanda a 100 sobrevivientes del Main Event del BSOP Millions",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-10-aa1b4e2e",
-          "titulo": "Gaspar Fernández lidera el Mystery Bounty WSOP Circuit Panamá con 709.000 fichas",
-          "fecha": "2026-11-10"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Jared Bleznick",
-      "clave": "jared bleznick",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-15",
-      "ultima": "2026-11-20",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-20-330c872b",
-          "titulo": "GucciNIKE gana US$ 600.000 en PLO5 contra Jared Bleznick en CoinPoker",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-15-f04a19cb",
-          "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
-          "fecha": "2026-11-15"
         }
       ],
       "nuevo": false
@@ -939,7 +946,7 @@
         }
       ],
       "origen": "frase",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Resorts World NYC",
@@ -982,6 +989,29 @@
           "id": "2026-11-10-563f550b",
           "titulo": "Umut Ozturk gana su tercer MSPT Main Event de 2026",
           "fecha": "2026-11-10"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "Tough Call",
+      "clave": "tough call",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-08",
+      "ultima": "2026-12-03",
+      "ejemplos": [
+        {
+          "id": "2026-12-03-57dbb546",
+          "titulo": "Elliot Roe, coach de mentalidad y desempeño, se une al podcast Tough Call de PokerStars",
+          "fecha": "2026-12-03"
+        },
+        {
+          "id": "2026-11-08-2c905420",
+          "titulo": "The Tough Call: podcast de PokerStars aborda confianza mediática y desinformación",
+          "fecha": "2026-11-08"
         }
       ],
       "origen": "frase",
@@ -1240,29 +1270,6 @@
           "id": "2026-11-11-c84ef840",
           "titulo": "BSOP Millions 2026 entrega R$ 2 millones extra en entradas a BSOP Summer 2027",
           "fecha": "2026-11-11"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Alex Arias La Varianza",
-      "clave": "alex arias la varianza",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-27",
-      "ultima": "2026-11-28",
-      "ejemplos": [
-        {
-          "id": "2026-11-28-0f196134",
-          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-27-da7d3339",
-          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
-          "fecha": "2026-11-27"
         }
       ],
       "origen": "frase",
