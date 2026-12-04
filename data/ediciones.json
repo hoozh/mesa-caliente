@@ -21,6 +21,25 @@
         "eventos"
       ],
       "etiqueta": "WORLD SERIES"
+    },
+    "2026-12-03-16d9337e": {
+      "original": {
+        "titulo": "GGPoker distribuye más de US$46 millones en promociones de diciembre-enero; RedStar lanza iPOPS II con €15 millones",
+        "resumen": "GGPoker anunció más de US$46 millones en promociones para diciembre y enero: End of Year Giveaway con US$26 millones (el mayor de su historia) más New Year Giveaway de US$20,27 millones. RedStar [nacionalidad a confirmar] Poker lanza iPOPS II con €15 millones garantizados.",
+        "imagen": "https://pnimg.net/w/articles/0/6b0/f21a5d25d3.jpg"
+      },
+      "historial": [
+        {
+          "fecha": "2026-12-04 08:09 UTC",
+          "motivo": "",
+          "campos": [
+            "secciones"
+          ]
+        }
+      ],
+      "secciones": [
+        "salas-de-poker"
+      ]
     }
   },
   "nota": "Ediciones manuales del administrador por id de tarjeta (el mismo id del registro). Cada una guarda el original y el historial de correcciones: SEI lo usa para aprender."
