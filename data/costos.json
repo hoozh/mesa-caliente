@@ -1410,6 +1410,28 @@
       "tokens_salida": 193,
       "costo_usd": 0.002422,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-04",
+      "id": "2026-12-04T12:00:29Z",
+      "tipo": "seleccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 6561,
+      "tokens_salida": 428,
+      "costo_usd": 0.008701,
+      "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-04",
+      "id": "2026-12-04T12:00:29Z",
+      "tipo": "redaccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 11298,
+      "tokens_salida": 6171,
+      "costo_usd": 0.042153,
+      "estado": "ok",
+      "documentos_sei": "incompletos",
+      "aviso": "Faltan documentos de SEI para la redacción: guia-traduccion-poker.md, reglas-comunes-sei.md, estandar-editorial-notas.md, redaccion-natural-anti-ia.md."
     }
   ]
 }

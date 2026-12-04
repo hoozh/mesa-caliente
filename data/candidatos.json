@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "ventana_dias": 30,
-  "hechos_revisados": 290,
+  "hechos_revisados": 288,
   "personalidades": [
     {
       "texto": "Vladimir Minko",
@@ -27,62 +27,6 @@
           "id": "2026-11-06-acb32eb7",
           "titulo": "Juan Pardo pierde heads-up GGMillion$ contra Vladimir Minko; suma US$ 311.806",
           "fecha": "2026-11-06"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Juan Pardo",
-      "clave": "juan pardo",
-      "apariciones": 5,
-      "dias": 4,
-      "fuentes": 4,
-      "primera": "2026-11-04",
-      "ultima": "2026-11-24",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-24-d0c30cb7",
-          "titulo": "Sergio Aido y Juan Pardo cobran en el Triton $60.000 7-Handed de Chipre; Pieter Aerts gana y logra su tercer título Triton en 34 eventos",
-          "fecha": "2026-11-24"
-        },
-        {
-          "id": "2026-11-20-71d1c81d",
-          "titulo": "Juan Pardo [nacionalidad a confirmar], cuarto en el Triton North Cyprus $50.000 eight-max por US$ 602.000",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-06-c9599031",
-          "titulo": "Vladimir Minko gana segundo título GGMillion$ High Roller, venciendo a Juan Pardo heads-up por US$ 440K",
-          "fecha": "2026-11-06"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Neymar Jr.",
-      "clave": "neymar jr",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 5,
-      "primera": "2026-11-17",
-      "ultima": "2026-11-23",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-23-f42f63fc",
-          "titulo": "Neymar Jr. gana el BSOP Millions R$ 15.000 1-Day High Roller",
-          "fecha": "2026-11-23"
-        },
-        {
-          "id": "2026-11-22-b8d45191",
-          "titulo": "Neymar Jr. gana su primer título en el BSOP Millions, 1-Day High Roller por R$ 380.000",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-17-cd61c1fc",
-          "titulo": "Neymar Jr [nacionalidad a confirmar]. lleva a compañeros del Santos al BSOP Millions 2026; Rodinei se coloca en dinero",
-          "fecha": "2026-11-17"
         }
       ],
       "nuevo": false
@@ -503,7 +447,7 @@
           "fecha": "2026-12-02"
         }
       ],
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Jhoen Hernández",
@@ -526,7 +470,7 @@
           "fecha": "2026-12-02"
         }
       ],
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Pablo Reynoso",
@@ -547,29 +491,6 @@
           "id": "2026-11-08-bfe58dd6",
           "titulo": "Julián Ventura [nacionalidad a confirmar] lidera Día 1A del Main Event WSOP Circuit Rosario",
           "fecha": "2026-11-08"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Bryn Kenney",
-      "clave": "bryn kenney",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-13",
-      "ultima": "2026-11-26",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-26-b40d89b8",
-          "titulo": "Matthias Eibinger llama un overbet masivo de Bryn Kenney en el Triton Invitational $200K",
-          "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-13-9b81f9be",
-          "titulo": "Jason Koon lidera el ranking de trofeos Triton con 12 victorias",
-          "fecha": "2026-11-13"
         }
       ],
       "nuevo": false
@@ -639,6 +560,77 @@
           "id": "2026-11-23-9e0cbb0b",
           "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
           "fecha": "2026-11-23"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Gaspar Fernández",
+      "clave": "gaspar fernandez",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-10",
+      "ultima": "2026-11-22",
+      "paises": [
+        "Argentina"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-11-22-4ed80255",
+          "titulo": "Sergio Cobo comanda a 100 sobrevivientes del Main Event del BSOP Millions",
+          "fecha": "2026-11-22"
+        },
+        {
+          "id": "2026-11-10-aa1b4e2e",
+          "titulo": "Gaspar Fernández lidera el Mystery Bounty WSOP Circuit Panamá con 709.000 fichas",
+          "fecha": "2026-11-10"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Jared Bleznick",
+      "clave": "jared bleznick",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-15",
+      "ultima": "2026-11-20",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-20-330c872b",
+          "titulo": "GucciNIKE gana US$ 600.000 en PLO5 contra Jared Bleznick en CoinPoker",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-15-f04a19cb",
+          "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
+          "fecha": "2026-11-15"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Fabiano Kovalski",
+      "clave": "fabiano kovalski",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-19",
+      "ultima": "2026-11-20",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-20-27c5906e",
+          "titulo": "Darci Fantin [nacionalidad a confirmar] lidera Día 2 del 100K Super High Roller en BSOP Millions",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-19-573be004",
+          "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
+          "fecha": "2026-11-19"
         }
       ],
       "nuevo": false
@@ -780,34 +772,6 @@
           "id": "2026-11-26-0edcfeb8",
           "titulo": "EPT Prague 2026 presenta nuevos formatos de mixed games: Sviten Special y S.O.R.B.E.T.",
           "fecha": "2026-11-26"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "WSOP Paradise 2026",
-      "clave": "wsop paradise 2026",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-11-03",
-      "ultima": "2026-11-27",
-      "ejemplos": [
-        {
-          "id": "2026-11-27-c796f869",
-          "titulo": "Alex Foxen y Kristen Foxen se alían con Solana como rostros oficiales para WSOP Paradise",
-          "fecha": "2026-11-27"
-        },
-        {
-          "id": "2026-11-26-e741540e",
-          "titulo": "WSOP anuncia a Stake como socio oficial de WSOP Paradise 2026",
-          "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-03-c8c59298",
-          "titulo": "WSOP Paradise 2026 acepta buy-ins en Solana para evitar comisiones y filas",
-          "fecha": "2026-11-03"
         }
       ],
       "origen": "torneo",
@@ -1038,6 +1002,29 @@
         }
       ],
       "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "WSOP Paradise 2026",
+      "clave": "wsop paradise 2026",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-26",
+      "ultima": "2026-11-27",
+      "ejemplos": [
+        {
+          "id": "2026-11-27-c796f869",
+          "titulo": "Alex Foxen y Kristen Foxen se alían con Solana como rostros oficiales para WSOP Paradise",
+          "fecha": "2026-11-27"
+        },
+        {
+          "id": "2026-11-26-e741540e",
+          "titulo": "WSOP anuncia a Stake como socio oficial de WSOP Paradise 2026",
+          "fecha": "2026-11-26"
+        }
+      ],
+      "origen": "torneo",
       "nuevo": false
     },
     {

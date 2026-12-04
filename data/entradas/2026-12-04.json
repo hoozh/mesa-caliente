@@ -1,0 +1,695 @@
+{
+  "fecha": "2026-12-04",
+  "corridas": [
+    {
+      "id": "2026-12-04T12:00:29Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/joni-liimatta-wins-the-festival-tallinn-main-event-title-52945.htm",
+          "titular": "Joni Liimatta Takes The Festival Tallinn Main Event Title Back to Finland",
+          "primera_frase": "The Festival Tallinn was the final stop on the 2026 tour."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/festive-season-brings-over-1000000-rewards/",
+          "titular": "Festive Season Brings Over $1,000,000 in Rewards to PokerStars",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790333-wynn-las-vegas-bans-cell-phones-and-card-protectors-at-poker-tables",
+          "titular": "Wynn Las Vegas Bans Cell Phones And Card Protectors At Poker Tables",
+          "primera_frase": "Wynn Las Vegas and Station Casinos no longer allow cell phones, card protectors, hats, and most personal items on poker tables or rails."
+        },
+        {
+          "n": 4,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226913-pokerstars-sets-february-start-scoop-2027",
+          "titular": "PokerStars Sets February Start for SCOOP 2027 as Festival Moves Further Forward",
+          "primera_frase": "PokerStars has announced the dates for its 2027 Spring Championship of Online Poker ( SCOOP ), with the flagship tournament festival scheduled to run from February 21 to March 17."
+        },
+        {
+          "n": 5,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/wynn-station-casinos-ban-phones-card-protectors-poker-tables/",
+          "titular": "Wynn and Station Casinos Ban Phones and Card Protectors From Poker Tables",
+          "primera_frase": "Wynn Las Vegas and Station Casinos have cleared their poker tables."
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jorge-ufano-consigue-la-primera-pica-espanola-del-ept-praga-54477.htm",
+          "titular": "Jorge Ufano consigue la primera pica española del EPT Praga 2026",
+          "primera_frase": "Inaugura el casillero español de victorias en la capital checa."
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/festive-season-pokerstars-1-milhao-68353.htm",
+          "titular": "Festive Season do PokerStars oferece mais de US$ 1 milhão em recompensas; confira",
+          "primera_frase": "A iniciativa acontece de 1 a 31 de dezembro e traz muitas recompensas"
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/pebel-protect-poker-staking-impagos",
+          "titular": "¿Qué pasa si compras acción en poker y el jugador no te paga?",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/los-botes-pequenos-importan-mas-de-lo-que-crees",
+          "titular": "Los botes pequeños importan más de lo que crees",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-player-loses-bad-beat-with-aces-52943.htm",
+          "titular": "Player Misclicks and Hits Runner-Runner to Bust Pocket Aces at WSOP",
+          "primera_frase": "Rough way to bust from a WSOP event."
+        },
+        {
+          "n": 11,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790331-who-is-the-best-poker-player-without-a-wsop-bracelet",
+          "titular": "Who Is The Best Poker Player Without A WSOP Bracelet?",
+          "primera_frase": "Christoph Vogelsang ($49.4M), Steve O’Dwyer ($49.1M), and Punnat Punsri ($42.9M) lead the list of poker’s highest-earning players without a bracelet."
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226884-winamax-scraps-traditional-cash-game-lobby",
+          "titular": "Winamax Scraps Traditional Cash Game Lobby for Automated Seating",
+          "primera_frase": "French online poker giant Winamax, winner of PRO’s Poker Innovation award , has made a major overhaul to its cash game offerings, introducing a blind lobby that removes table selection and automatical"
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/fernando-olimpio-vence-wpt-global-twitch-68352.htm",
+          "titular": "Com JJ na mão final, Fernando Olímpio vence torneio do WPT Global ao vivo na Twitch",
+          "primera_frase": "O streamer do WPT Global venceu o US$ 55 Bounty Brawl Main Event"
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/tiburones-sin-brazalete-wsop",
+          "titular": "Tiburones sin corona: ¿quién es el mejor jugador de poker sin un brazalete de la WSOP?",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-pone-rumbo-a-tulum-y-encara-la-recta-final-del-trilogy",
+          "titular": "Winamax pone rumbo a Tulum y encara la recta final del Trilogy",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/david-lappin-calls-for-arrests-shutdowns-of-unregulated-poke-13518.htm",
+          "titular": "David Lappin Calls for ARRESTS & SHUTDOWNS of Unregulated Poker Sites | PokerNews Podcast #1019",
+          "primera_frase": "This week on the PokerNews Podcast, David Lappin joins the show to discuss The Chip Race, EPT Prague, his favourite EPT moments, the Poker Hall of Fame, The Global Poker Awards and regulated vs unregu"
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/poker-cabeza-er1",
+          "titular": "Cuando el peor rival está en tu cabeza: el peligro del autosabotaje en el poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jorge-ufano-consigue-la-primera-pica-para-espana-en-el-ept-praga",
+          "titular": "Jorge Ufano consigue la primera pica para España en el EPT Praga",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1019-david-lappin-calls-arrests-shutdowns-52940.htm",
+          "titular": "David Lappin Calls for ARRESTS & SHUTDOWNS of Unregulated Poker Sites | PokerNews Podcast #1019",
+          "primera_frase": "Which European players should be in the Poker Hall of Fame?"
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/poker-en-navidad",
+          "titular": "Poker en Navidad: el calendario para jugar online todo diciembre con torneos desde US$1",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/kike-lago-arranca-el-cgwc-metido-en-el-top-10-de-la-general",
+          "titular": "Kike Lago arranca el CGWC metido en el top 10 de la general",
+          "primera_frase": "Cash Game World Championship"
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/celebrity-bounty-poker-tournament-cheyanne-ivey-52938.htm",
+          "titular": "Ready to Win Cash & Knock Out Celebrities at Tonight's Las Vegas Charity Poker Tournament?",
+          "primera_frase": "Justin Schwartz, Jeff Madsen, and Cheyanne Ivey are all slated to attend."
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/borges-gran-final-millonaria-open",
+          "titular": "Agustín Borges comenzó la Gran Final Millonaria con su victoria en el Open",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-manos-que-pierdes-por-no-querer-pelearlas",
+          "titular": "Las manos que pierdes por no querer pelearlas",
+          "primera_frase": "04/12/26 09:09"
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/kings-resort-december-2026-poker-schedule-52936.htm",
+          "titular": "King's Resort Gets Into the Christmas Spirit With €1.8M in December GTD's",
+          "primera_frase": "King's Resort brings €1.8M in guarantees across three December poker festivals in Rozvadov."
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/nuevo-vallarta-tour-calendario-y-convenios-hoteleros-para-su-festival-mxn15m-gtd",
+          "titular": "Nuevo Vallarta Tour: calendario y convenios hoteleros para su festival MXN$15M GTD",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/estudiar-mas-horas-no-siempre-significa-estudiar-mejor",
+          "titular": "Estudiar más horas no siempre significa estudiar mejor",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 28,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/brian-winter-dream-seat-invitational-rgps-52934.htm",
+          "titular": "Brian Winter Wins RGPS Dream Seat Invitational",
+          "primera_frase": "Former RunGood Player of the Year Brian Winter punches his ticket to the PGT Championship."
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/nueva-funcion-de-gto-wizard-despierta-preocupacion-en-profesionales",
+          "titular": "Nueva función de GTO Wizard despierta preocupación en profesionales",
+          "primera_frase": ""
+        },
+        {
+          "n": 30,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/smalllake-revisa-el-camino-de-aprendiz-hasta-la-ft-de-un-torneo-pko",
+          "titular": "'SmallLake' revisa el camino de 'Aprendiz' hasta la FT de un torneo PKO",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-brings-festive-cheer-with-more-than-1-million-in-52935.htm",
+          "titular": "PokerStars Brings Festive Cheer With More Than $1 Million in Rewards",
+          "primera_frase": "PokerStars is running a Festive Season campaign from December 1-31"
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-latam/mariano-auteri-quinto-main-event-clsop",
+          "titular": "Mariano Auteri terminó quinto en el CLSOP de República Dominicana",
+          "primera_frase": ""
+        },
+        {
+          "n": 33,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/matt-berkey-propone-torneos-con-hora-de-cierre-y-premios-segun-las-fichas",
+          "titular": "Matt Berkey propone torneos con hora de cierre y premios según las fichas",
+          "primera_frase": "MTT"
+        },
+        {
+          "n": 34,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-uk-brings-festive-season-with-more-than-1-million-52932.htm",
+          "titular": "PokerStars Brings Festive Cheer to UK Players With More Than $1 Million in Rewards",
+          "primera_frase": "PokerStars in the UK is running a Festive Season campaign from December 1-31"
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/jellyfish-cooler-hustler-casino-live",
+          "titular": "Una escalera al river no le alcanzó y perdió un pozo de más de US$100K en el Hustler",
+          "primera_frase": ""
+        },
+        {
+          "n": 36,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/shaun-deeb-cuestiona-el-wsop-poy-y-ve-a-foxen-favorito-pese-a-llegar-lider",
+          "titular": "Shaun Deeb cuestiona el WSOP POY y ve a Foxen favorito pese a llegar líder",
+          "primera_frase": "WSOP POY"
+        },
+        {
+          "n": 37,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/fundador-de-global-poker-culpable-de-robo",
+          "titular": "El multimillonario fundador de Global Poker se declara culpable de robo",
+          "primera_frase": ""
+        },
+        {
+          "n": 38,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/nacho-barbero-cuenta-como-perdio-el-95--por-ciento--de-su-dinero-en-tres-dias",
+          "titular": "Nacho Barbero cuenta cómo perdió el 95 % de su dinero en tres días",
+          "primera_frase": "Nacho Barbero"
+        },
+        {
+          "n": 39,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/play-in-a-2k-freeroll-every-sunday-in-december-at-888-52933.htm",
+          "titular": "Play in a $2K Freeroll Every Sunday in December at 888",
+          "primera_frase": "Complete simple challenges to earn $2,000 freeroll tickets."
+        },
+        {
+          "n": 40,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/ggpoker-announces-return-new-zealand-early-2027/",
+          "titular": "GGPoker Announces Return to New Zealand in Early 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 41,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/daniel-hughes-wins-rgps-dream-factory-49314/",
+          "titular": "Daniel Hughes Wins RunGood Poker Series Dream Factory $300 Winner’s Circle Event, Earns PokerGO Tour Championship Seat",
+          "primera_frase": "Daniel Hughes has taken down the RunGood Poker Series Dream Factory $300 Winner’s Circle event, claiming the top prize of $5,445 along with a seat in the PokerGO Tour Championship."
+        },
+        {
+          "n": 42,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1786998-former-global-poker-ceo-pleads-guilty-to-stealing-and-handbag-destruction",
+          "titular": "Former Global Poker CEO Pleads Guilty To Stealing And Handbag Destruction",
+          "primera_frase": "The CEO of Virtual Gaming Worlds, Global Poker operator, has pleaded guilty to damaging an ex-girlfriend's expensive handbag and jewelry."
+        },
+        {
+          "n": 43,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226883-austrias-online-gambling-reform-sets-december",
+          "titular": "Austria’s Online Gambling Reform Sets December Exit Deadline for Poker Operators",
+          "primera_frase": "Austria is moving to end its online gambling monopoly, with a proposed reform of the country’s Gambling Act clearing the parliamentary Finance Committee on November 24."
+        },
+        {
+          "n": 44,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/02/ggpoker-pauses-new-zealand-operations-plans-early-2027-relaunch-with-licensed-partner/",
+          "titular": "GGPoker pauses New Zealand operations, plans early 2027 relaunch with licensed partner",
+          "primera_frase": "The world’s largest online poker room, GGPoker, has temporarily exited the New Zealand market following the introduction of the country’s newly regulated framework for online casinos."
+        },
+        {
+          "n": 45,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/redstar-poker-costa-rica-poker-festival-2027-68347.htm",
+          "titular": "RedStar Poker oferece pacotes para o Costa Rica Poker Festival 2027; saiba mais",
+          "primera_frase": "O pacote pode ser conquistado a partir de apenas centavos na sala"
+        },
+        {
+          "n": 46,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/videos/la-mano-mas-freak-que-veras-en-kevin-hart",
+          "titular": "¡La mano más freak del año! Kevin Hart casi pierde US$5 millones con las cartas descubiertas",
+          "primera_frase": ""
+        },
+        {
+          "n": 47,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-celebra-los-900-millones-de-expressos-con-801-lingotes",
+          "titular": "Winamax celebra los 900 millones de Expressos con 801 lingotes",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 48,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/betrivers-table-talk-podcast-presented-by-pokernews/betrivers-table-talk-podcast-episode-10-kevin-martin-52929.htm",
+          "titular": "Kevin Martin Takes Biggest Shot of His Life | BetRivers Table Talk #9",
+          "primera_frase": "Plus, Mystery Bounties on BetRivers Poker and Gobbleknocker results."
+        },
+        {
+          "n": 49,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790428-peter-walsworth-wins-mspt-rock-n-roll-poker-open",
+          "titular": "Peter Walsworth Wins MSPT Rock ‘N’ Roll Poker Open",
+          "primera_frase": "Peter Walsworth topped 884 entries in the 2026 Rock ‘N’ Roll Poker Open Championship to win $422,300 and his second MSPT title."
+        },
+        {
+          "n": 50,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/argentina/nacho-barbero-conto-como-fue-el-pasaje-del-magic-al-poker-no-habia-plata",
+          "titular": "Nacho Barbero contó cómo fue el pasaje del Magic al poker: «No había plata»",
+          "primera_frase": ""
+        },
+        {
+          "n": 51,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/cuando-el-poker-deja-de-ser-un-hobby",
+          "titular": "Cuando el poker deja de ser un hobby",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 52,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/poker-donk-punches-ticket-to-the-pgt-championship-52928.htm",
+          "titular": "Poker 'Donk' Punches Ticket to the PGT Championship at RGPS Dream Factory",
+          "primera_frase": "Daniel \"Donk\" Hughes won his 11th RGPS ring, $5,445 and a PGT Championship seat."
+        },
+        {
+          "n": 53,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/bsop-2026-rankings-final",
+          "titular": "BSOP 2026: Ax de Castro ganó el ranking general y Carlos Serrano arañó el de High Rollers",
+          "primera_frase": ""
+        },
+        {
+          "n": 54,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-cash-project-estrena-su-particular-calendario-de-adviento",
+          "titular": "¡El Cash Project estrena su particular Calendario de Adviento!",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 55,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/empieza-gran-final-millonaria",
+          "titular": "Con el Open y el High Roller, empieza la Gran Final Millonaria en Punta del Este",
+          "primera_frase": ""
+        },
+        {
+          "n": 56,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/analizamos-el-delayed-turn-de-los-recreacionales",
+          "titular": "¡Analizamos el delayed turn de los recreacionales!",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 57,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/el-poker-como-es",
+          "titular": "El poker como escuela de vida: ¿se aprende más perdiendo que ganando?",
+          "primera_frase": ""
+        },
+        {
+          "n": 58,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/la-magia-de-gerard-carbo-sus-mejores-momentos-en-el-ept-barcelona-2026",
+          "titular": "¡La magia de Gerard Carbó! Sus mejores momentos en el EPT Barcelona 2026",
+          "primera_frase": "EPT Barcelona 2026"
+        },
+        {
+          "n": 59,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-chile/osop-va-por-todo-la-gran-final",
+          "titular": "¡Ovalle va por todo! La Gran Final del OSOP 2026 anuncia su calendario con CL$100 millones garantizados",
+          "primera_frase": ""
+        },
+        {
+          "n": 60,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/daniel-minnock-desaparecido-tras-viajar-a-nueva-orleans-para-jugar-a-poker",
+          "titular": "Daniel Minnock, desaparecido tras viajar a Nueva Orleans para jugar a poker",
+          "primera_frase": "Sucesos"
+        },
+        {
+          "n": 61,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/shaun-deeb-estalla-co-wsop",
+          "titular": "Shaun Deeb estalla contra la WSOP: «El sistema es injusto»",
+          "primera_frase": ""
+        },
+        {
+          "n": 62,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-revoluciona-sus-mesas-de-cash-games-con-cambios-importantes",
+          "titular": "Winamax revoluciona sus mesas de cash games con cambios importantes",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 63,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jason-mercier-recuerda-como-lo-apunalaron-tras-ganar-el-ept-sanremo",
+          "titular": "Jason Mercier recuerda cómo lo apuñalaron tras ganar el EPT Sanremo",
+          "primera_frase": "Jason Mercier"
+        },
+        {
+          "n": 64,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/sergi-reixach-cuenta-cuando-se-mudo-a-londres-para-vivir-del-poker",
+          "titular": "Sergi Reixach cuenta cuando se mudó a Londres para vivir del poker",
+          "primera_frase": "Sergi Reixach"
+        },
+        {
+          "n": 65,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/clubwpt-gold-pulveriza-el-record-del-poker-online-con-745.494-entradas",
+          "titular": "ClubWPT Gold pulveriza el récord del poker online con 745.494 entradas",
+          "primera_frase": "ClubWPT Gold"
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-04T12:00:29Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/hellmuths-home-game-season-2-episode-7-recap-52921.htm",
+          "titular": "Phil Hellmuth Tells Opponent “Thanks for the Money” in Home Game Clash",
+          "primera_frase": "Others in the home game included Charlie Hook, Dan \"Jungleman\" Cates, and Stanley Tang.",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/betrivers-poker-picks-poker-industry-pro-player/",
+          "titular": "BetRivers Poker Picks Up Poker Industry PRO Player Value Award",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Tema: Player Value"
+        },
+        {
+          "n": 3,
+          "fuente": "WSOP.com",
+          "url": "https://www.wsop.com/news/wsop-paradise-2026-underway-at-baha-mar/",
+          "titular": "WSOP PARADISE 2026 UNDERWAY AT BAHA MAR",
+          "primera_frase": "WSOP Paradise 2026 kicks off today at Baha Mar with 20 bracelet events, $120M+ guaranteed, a $50M Super Main Event and a Player of the Year race to the wire.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/yuri-martins-heads-up-cinema-wsop-paradise-68349.htm",
+          "titular": "Yuri Martins revela qual seria seu heads-up \"de cinema\" na WSOP Paradise: \"Meu ídolo\"",
+          "primera_frase": "O brasileiro respondeu diversas perguntas nas redes sociais da WSOP",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/wsop-paradise-2026-horarios-y-donde-seguir-el-streaming-gratuito",
+          "titular": "WSOP Paradise 2026: horarios y dónde seguir el streaming gratuito",
+          "primera_frase": "WSOP Paradise 2026",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/kristen-foxen-revive-el-farol-que-le-costo-el-main-event-de-las-wsop",
+          "titular": "Kristen Foxen revive el farol que le costó el Main Event de las WSOP",
+          "primera_frase": "Kristen Foxen",
+          "con_extracto": true,
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 7,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790333-wynn-las-vegas-bans-cell-phones-and-card-protectors-at-poker-tables",
+          "titular": "Wynn Las Vegas Bans Cell Phones And Card Protectors At Poker Tables",
+          "primera_frase": "Wynn Las Vegas and Station Casinos no longer allow cell phones, card protectors, hats, and most personal items on poker tables or rails.",
+          "con_extracto": true
+        },
+        {
+          "n": 8,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/wynn-station-casinos-ban-phones-card-protectors-poker-tables/",
+          "titular": "Wynn and Station Casinos Ban Phones and Card Protectors From Poker Tables",
+          "primera_frase": "Wynn Las Vegas and Station Casinos have cleared their poker tables."
+        },
+        {
+          "n": 9,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226913-pokerstars-sets-february-start-scoop-2027",
+          "titular": "PokerStars Sets February Start for SCOOP 2027 as Festival Moves Further Forward",
+          "primera_frase": "PokerStars has announced the dates for its 2027 Spring Championship of Online Poker ( SCOOP ), with the flagship tournament festival scheduled to run from February 21 to March 17."
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226884-winamax-scraps-traditional-cash-game-lobby",
+          "titular": "Winamax Scraps Traditional Cash Game Lobby for Automated Seating",
+          "primera_frase": "French online poker giant Winamax, winner of PRO’s Poker Innovation award , has made a major overhaul to its cash game offerings, introducing a blind lobby that removes table selection and automatical"
+        },
+        {
+          "n": 11,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/david-lappin-calls-for-arrests-shutdowns-of-unregulated-poke-13518.htm",
+          "titular": "David Lappin Calls for ARRESTS & SHUTDOWNS of Unregulated Poker Sites | PokerNews Podcast #1019",
+          "primera_frase": "This week on the PokerNews Podcast, David Lappin joins the show to discuss The Chip Race, EPT Prague, his favourite EPT moments, the Poker Hall of Fame, The Global Poker Awards and regulated vs unregu",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1019-david-lappin-calls-arrests-shutdowns-52940.htm",
+          "titular": "David Lappin Calls for ARRESTS & SHUTDOWNS of Unregulated Poker Sites | PokerNews Podcast #1019",
+          "primera_frase": "Which European players should be in the Poker Hall of Fame?"
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/kings-resort-december-2026-poker-schedule-52936.htm",
+          "titular": "King's Resort Gets Into the Christmas Spirit With €1.8M in December GTD's",
+          "primera_frase": "King's Resort brings €1.8M in guarantees across three December poker festivals in Rozvadov.",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/festive-season-brings-over-1000000-rewards/",
+          "titular": "Festive Season Brings Over $1,000,000 in Rewards to PokerStars",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/festive-season-pokerstars-1-milhao-68353.htm",
+          "titular": "Festive Season do PokerStars oferece mais de US$ 1 milhão em recompensas; confira",
+          "primera_frase": "A iniciativa acontece de 1 a 31 de dezembro e traz muitas recompensas"
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-brings-festive-cheer-with-more-than-1-million-in-52935.htm",
+          "titular": "PokerStars Brings Festive Cheer With More Than $1 Million in Rewards",
+          "primera_frase": "PokerStars is running a Festive Season campaign from December 1-31"
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-uk-brings-festive-season-with-more-than-1-million-52932.htm",
+          "titular": "PokerStars Brings Festive Cheer to UK Players With More Than $1 Million in Rewards",
+          "primera_frase": "PokerStars in the UK is running a Festive Season campaign from December 1-31"
+        },
+        {
+          "n": 18,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1786998-former-global-poker-ceo-pleads-guilty-to-stealing-and-handbag-destruction",
+          "titular": "Former Global Poker CEO Pleads Guilty To Stealing And Handbag Destruction",
+          "primera_frase": "The CEO of Virtual Gaming Worlds, Global Poker operator, has pleaded guilty to damaging an ex-girlfriend's expensive handbag and jewelry.",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/fundador-de-global-poker-culpable-de-robo",
+          "titular": "El multimillonario fundador de Global Poker se declara culpable de robo",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226883-austrias-online-gambling-reform-sets-december",
+          "titular": "Austria’s Online Gambling Reform Sets December Exit Deadline for Poker Operators",
+          "primera_frase": "Austria is moving to end its online gambling monopoly, with a proposed reform of the country’s Gambling Act clearing the parliamentary Finance Committee on November 24."
+        },
+        {
+          "n": 21,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/ggpoker-announces-return-new-zealand-early-2027/",
+          "titular": "GGPoker Announces Return to New Zealand in Early 2027",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/02/ggpoker-pauses-new-zealand-operations-plans-early-2027-relaunch-with-licensed-partner/",
+          "titular": "GGPoker pauses New Zealand operations, plans early 2027 relaunch with licensed partner",
+          "primera_frase": "The world’s largest online poker room, GGPoker, has temporarily exited the New Zealand market following the introduction of the country’s newly regulated framework for online casinos."
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/play-in-a-2k-freeroll-every-sunday-in-december-at-888-52933.htm",
+          "titular": "Play in a $2K Freeroll Every Sunday in December at 888",
+          "primera_frase": "Complete simple challenges to earn $2,000 freeroll tickets.",
+          "con_extracto": true
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/videos/la-mano-mas-freak-que-veras-en-kevin-hart",
+          "titular": "¡La mano más freak del año! Kevin Hart casi pierde US$5 millones con las cartas descubiertas",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jorge-ufano-consigue-la-primera-pica-espanola-del-ept-praga-54477.htm",
+          "titular": "Jorge Ufano consigue la primera pica española del EPT Praga 2026",
+          "primera_frase": "Inaugura el casillero español de victorias en la capital checa.",
+          "con_extracto": true
+        },
+        {
+          "n": 26,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jorge-ufano-consigue-la-primera-pica-para-espana-en-el-ept-praga",
+          "titular": "Jorge Ufano consigue la primera pica para España en el EPT Praga",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 27,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-revoluciona-sus-mesas-de-cash-games-con-cambios-importantes",
+          "titular": "Winamax revoluciona sus mesas de cash games con cambios importantes",
+          "primera_frase": "Winamax España",
+          "con_extracto": true
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-celebra-los-900-millones-de-expressos-con-801-lingotes",
+          "titular": "Winamax celebra los 900 millones de Expressos con 801 lingotes",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 29,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/redstar-poker-costa-rica-poker-festival-2027-68347.htm",
+          "titular": "RedStar Poker oferece pacotes para o Costa Rica Poker Festival 2027; saiba mais",
+          "primera_frase": "O pacote pode ser conquistado a partir de apenas centavos na sala",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}
