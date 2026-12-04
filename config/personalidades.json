@@ -210,6 +210,15 @@
       "alias": [],
       "historica": false,
       "resumen": ""
+    },
+    {
+      "id": "neymar-jr",
+      "nombre": "Neymar Jr.",
+      "alias": [
+        "neymar"
+      ],
+      "historica": true,
+      "resumen": "Neymar Jr. es un jugador de fútbol profesional, embajador de PokerStars y jugador de poker competitivo que participó en el BSOP Millions 2026. Ganó el 1-Day High Roller de R$ 15.000 en noviembre de 2026, obteniendo R$ 380.000, su primer título en el circuito BSOP tras años de competencia y un resultado previo en mesa final en 2018."
     }
   ]
 }
