@@ -21,7 +21,7 @@ import os
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import calidad, control, modelo, recoleccion, registro, revision, sei
+from . import calidad, control, dolares, modelo, recoleccion, registro, revision, sei
 from .dias import agregar_corrida, cargar_dias
 from .util import RAIZ, escribir_json, leer_json, limpiar_texto
 
@@ -163,6 +163,8 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
     if imagenes:
         tarjeta["imagen"], tarjeta["imagenes"] = imagenes[0]["url"], imagenes
     revision.marcar([tarjeta])
+    hoy_dol = ahora.date()
+    dolares.corregir_y_anotar(raiz, hoy_dol.isoformat(), f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", [tarjeta])
     tarjeta["revisar"] = list(dict.fromkeys((tarjeta.get("revisar") or []) + ["tarjeta creada desde el registro"]))
 
     hoy = ahora.date()

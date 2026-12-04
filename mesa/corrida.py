@@ -19,6 +19,7 @@ from pathlib import Path
 
 from . import candidatas as cand
 from . import candidatos as candidatos_mod
+from . import dolares
 from . import temas as temas_mod
 from . import torneos
 from . import modelo, pagina, recoleccion, revision, sei
@@ -635,6 +636,9 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                 if resultado.get("salida_cortada"):
                     corrida["salida_cortada"] = resultado["salida_cortada"]  # aviso en el pie de la página
                 corrida["tarjetas"] = resultado["tarjetas"]
+                n_dol = dolares.corregir_y_anotar(raiz, hoy.isoformat(), corrida["id"], resultado["tarjetas"] + resultado["escena_latam"])
+                if n_dol:
+                    corrida["controles"].append({"motivo": f"formato de dólares corregido en {n_dol} tarjeta(s) (US$/USD → $)"})
                 corrida["controles"] += revision.marcar(resultado["tarjetas"] + resultado["escena_latam"])
                 if resultado.get("archivo"):
                     archivar_resultados(raiz, hoy, corrida["id"], resultado["archivo"])

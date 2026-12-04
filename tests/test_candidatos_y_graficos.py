@@ -136,11 +136,9 @@ def test_los_candidatos_traen_las_columnas_pedidas(tmp_path):
     assert r["primera"] == "2026-11-20" and r["ultima"] == "2026-11-22"
 
 
-def test_administrador_gemini_ficha_y_controles_en_vivo():
+def test_administrador_ficha_y_controles_en_vivo():
     html = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
-    for texto in ("Empezó a notarse", "Menciones", "resultados/candidatos_privados.json", "cd-his", "cd-ali", "cd-res", "resumenGemini",
-                  "x-goog-api-key", "google_search", "mc-gemini-clave", "Sugerir con Gemini", "Del archivo privado"):
+    for texto in ("Empezó a notarse", "Menciones", "resultados/candidatos_privados.json", "cd-his", "cd-ali", "cd-res", "Del archivo privado"):
         assert texto in html, texto
     for id_control in ("gc-dias", "gc-agr", "data-serie", "g-dias", "g-dim", "g-desg", "g-top"):
         assert id_control in html, id_control
-    assert "/v1beta/interactions" in html and ":generateContent" in html  # segunda vía si la primera no responde

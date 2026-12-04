@@ -1,0 +1,93 @@
+name: Resumen de perfil
+
+# Se dispara desde el administrador («Sugerir resumen»). Una sola llamada a Claude Haiku con lo que Mesa Caliente
+# ya tiene sobre la persona (registro, noticias publicadas, archivo privado de resultados); sin búsqueda web.
+# La sugerencia va al repositorio privado (o a data/perfiles_sugeridos/ si no está) y el administrador la carga en
+# el campo editable. Nada se publica hasta que Hoozh guarda la ficha.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Id de la personalidad (config/personalidades.json)"
+        required: true
+      nombre:
+        description: "Nombre, si todavía no está en la lista (candidatos)"
+        required: false
+        default: ""
+      pedido:
+        description: "Marca del pedido (la pone el administrador para reconocer la respuesta)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mesa-caliente-perfil
+  cancel-in-progress: false
+
+jobs:
+  perfil:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      TIENE_PRIVADO: ${{ secrets.MESA_PRIVADO_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Descargar el repositorio privado
+        if: env.TIENE_PRIVADO == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: hoozh/mesa-caliente-privado
+          token: ${{ secrets.MESA_PRIVADO_TOKEN }}
+          path: privado
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Sugerir el resumen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MESA_MODELO: ${{ vars.MESA_MODELO }}
+          MESA_DIR_PRIVADO: ${{ env.TIENE_PRIVADO == 'true' && format('{0}/privado', github.workspace) || '' }}
+          PID: ${{ inputs.id }}
+          NOMBRE: ${{ inputs.nombre }}
+          PEDIDO: ${{ inputs.pedido }}
+        run: python -m mesa.perfil --id "$PID" --nombre "$NOMBRE" --pedido "$PEDIDO"
+
+      - name: Guardar la sugerencia en el repositorio privado
+        if: env.TIENE_PRIVADO == 'true'
+        working-directory: privado
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add personalidades/sugerencias
+          git diff --cached --quiet && exit 0
+          git commit -m "Resumen sugerido de perfil ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1
+
+      - name: Guardar el costo (y la sugerencia, si no hay repositorio privado) en main
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/costos.json
+          [ -d data/perfiles_sugeridos ] && git add data/perfiles_sugeridos
+          git diff --cached --quiet && exit 0
+          git commit -m "Resumen de perfil: costo ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1
