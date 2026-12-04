@@ -165,25 +165,34 @@ td.titulo { min-width: 220px; }
   document.getElementById('side').addEventListener('click', e => { const b = e.target.closest('button[data-v]'); if (b) ir(b.dataset.v); });
   document.getElementById('b-menu').onclick = () => document.getElementById('side').classList.toggle('abierto');
 
-  // ---------------------------------------------------------------- Gemini: resumen breve con búsqueda (consulta desde el navegador, con la clave de Hoozh)
-  const GEMINI_MODELO = 'gemini-3.8-flash';
-  const gemini = () => { try { return { clave: localStorage.getItem('mc-gemini-clave') || '', modelo: localStorage.getItem('mc-gemini-modelo') || GEMINI_MODELO }; } catch (e) { return { clave: '', modelo: GEMINI_MODELO }; } };
-  const textosGemini = o => { // el texto de la respuesta, sea cual sea la forma (candidates/parts o salidas de la API Interactions)
-    const partes = (((o || {}).candidates || [])[0] || {}).content; if (partes && partes.parts) return partes.parts.map(p => p.text || '').join('').trim();
-    const hallados = []; const rec = x => { if (Array.isArray(x)) x.forEach(rec); else if (x && typeof x === 'object') { if (typeof x.text === 'string' && x.type !== 'thought') hallados.push(x.text); Object.values(x).forEach(rec); } };
-    rec(o); return (hallados[hallados.length - 1] || '').trim(); };
-  async function resumenGemini(nombre) {
-    const { clave, modelo } = gemini(); if (!clave) throw new Error('Falta la clave de Gemini: cárguela en «Conexión».');
-    const pedido = `Busca información pública y verificable sobre «${nombre}» en el mundo del póker. Escribe en español neutro un resumen de una o dos oraciones (máximo 280 caracteres) que diga quién es y por qué es conocido en el póker. Usa solo datos que encuentres en las fuentes; no inventes nada ni agregues premios, países o fechas que no confirmes. Si no encuentras información fiable sobre una persona del póker con ese nombre, responde exactamente: SIN DATOS. Devuelve solo el texto del resumen, sin comillas ni formato.`;
-    const llamar = (url, cuerpo) => fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': clave }, body: JSON.stringify(cuerpo) });
-    let r = await llamar('https://generativelanguage.googleapis.com/v1beta/interactions', { model: modelo, input: pedido, tools: [{ type: 'google_search' }] });
-    if (!r.ok) r = await llamar(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent`, { contents: [{ parts: [{ text: pedido }] }], tools: [{ google_search: {} }] });
-    if (!r.ok) { let m = ''; try { m = ((await r.json()).error || {}).message || ''; } catch (e) {} throw new Error(`Gemini respondió con un error (${r.status}). ${m}`.trim()); }
-    let t = textosGemini(await r.json()).replace(/^["«“]+|["»”]+$/g, '').replace(/[*_#`]/g, '').replace(/\s+/g, ' ').trim();
-    if (!t || /^SIN DATOS/i.test(t)) throw new Error('Gemini no encontró datos fiables sobre esa persona.');
-    if (t.length > 300) { const corte = t.slice(0, 300), punto = corte.lastIndexOf('. '); t = punto > 120 ? corte.slice(0, punto + 1) : corte.replace(/\s\S*$/, '') + '…'; }
-    return t;
+  // ---------------------------------------------------------------- Resumen sugerido de una personalidad (Claude Haiku en GitHub Actions)
+  // Dispara el flujo «Resumen de perfil» y espera su respuesta. El modelo corre en Actions con la clave del repositorio:
+  // el navegador no guarda ninguna clave de modelo. Solo usa lo que Mesa Caliente ya tiene (sin búsqueda web).
+  async function sugerirResumen(id, nombre, estado) {
+    const pedido = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    const r = await gh('/actions/workflows/perfil.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { id, nombre, pedido } }) });
+    if (!r.ok) throw new Error('No se pudo pedir el resumen (' + r.status + '). ¿La clave tiene permiso de Actions?');
+    const inicio = Date.now();
+    while (Date.now() - inicio < 5 * 60 * 1000) {
+      await new Promise(ok => setTimeout(ok, 8000));
+      if (estado) estado.textContent = `Escribiendo el resumen en GitHub Actions… (${Math.round((Date.now() - inicio) / 1000)} s; suele tardar menos de un minuto)`;
+      for (const [ruta, priv] of [['personalidades/sugerencias/' + id + '.json', true], ['data/perfiles_sugeridos/' + id + '.json', false]]) {
+        try { const x = (await leerJSON(ruta, null, priv)).datos; if (x && x.pedido === pedido) return x; } catch (e) { /* sin acceso a ese repositorio: se prueba el otro */ }
+      }
+    }
+    throw new Error('El resumen tarda más de lo normal. Revise el flujo «Resumen de perfil» en la pestaña Actions de GitHub.');
   }
+  // Pone la sugerencia en el campo editable y explica el resultado.
+  async function botonResumen(id, nombre, campo, estado, boton) {
+    if (!nombre) { estado.textContent = 'Escriba el nombre primero.'; return; }
+    boton.disabled = true; estado.className = 'ayuda mt-1'; estado.textContent = 'Pidiendo el resumen…';
+    try { const x = await sugerirResumen(id, nombre, estado);
+      if (x.suficiente) { campo.value = x.resumen; const av = (x.avisos || []).join(' ');
+        estado.className = av ? 'estado-error mt-1' : 'ayuda mt-1';
+        estado.textContent = `Sugerido con ${x.menciones} menciones de Mesa Caliente (${(x.fuentes || []).join(' y ')}). Revíselo antes de guardar: el resumen se publica.` + (av ? ' ' + av : ''); }
+      else { estado.className = 'estado-error mt-1'; estado.textContent = x.motivo || 'No hay datos suficientes para un resumen.'; } }
+    catch (e) { estado.className = 'estado-error mt-1'; estado.textContent = e.message; } finally { boton.disabled = false; } }
+  const AYUDA_RESUMEN = 'Opcional. «Sugerir resumen» le pide a Claude Haiku (en GitHub Actions, unos centavos) 2 o 3 oraciones con lo que Mesa Caliente ya tiene sobre la persona: noticias, registro y archivo privado. Sin búsqueda web: si no hay datos suficientes, lo dice.';
 
   // ---------------------------------------------------------------- Conexión
   VISTAS.conexion = async () => {
@@ -201,15 +210,7 @@ td.titulo { min-width: 220px; }
         <input class="form-control" id="c-token" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(TOKEN)}"></div>
         <div class="col-md-4 d-flex gap-2"><button class="btn btn-mc" id="c-guardar" type="button">Conectar</button><button class="btn btn-outline-secondary" id="c-borrar" type="button">Olvidar clave</button></div></div>
       <p class="mt-3 mb-0" id="c-estado"></p>
-    </div></div>
-    <div class="bloque"><div class="bh"><h2>Gemini (opcional)</h2></div><div class="bc">
-      <p class="ayuda">Sirve para sugerir un resumen breve de una personalidad con una búsqueda rápida (en «Candidatos del día»). La consulta sale desde este navegador a Google con su clave de Gemini: no pasa por el repositorio ni por el modelo del barrido, y el nombre del modelo se puede cambiar si Google lo renombra. La clave queda solo en este navegador. El texto sugerido siempre se puede corregir antes de guardarlo.</p>
-      <div class="row g-2 align-items-end"><div class="col-md-5"><label class="form-label" for="c-gem">Clave de Gemini</label><input class="form-control" id="c-gem" type="password" autocomplete="off" placeholder="AIza…" value="${esc(gemini().clave)}"></div>
-        <div class="col-md-4"><label class="form-label" for="c-gemmod">Modelo</label><input class="form-control" id="c-gemmod" value="${esc(gemini().modelo)}"></div>
-        <div class="col-md-3 d-flex gap-2"><button class="btn btn-mc" id="c-gemguardar" type="button">Guardar</button><button class="btn btn-outline-secondary" id="c-gemborrar" type="button">Olvidar</button></div></div>
     </div></div>`;
-    document.getElementById('c-gemguardar').onclick = () => { try { localStorage.setItem('mc-gemini-clave', document.getElementById('c-gem').value.trim()); localStorage.setItem('mc-gemini-modelo', document.getElementById('c-gemmod').value.trim() || GEMINI_MODELO); } catch (e) {} aviso('Guardado en este navegador.'); };
-    document.getElementById('c-gemborrar').onclick = () => { try { localStorage.removeItem('mc-gemini-clave'); } catch (e) {} document.getElementById('c-gem').value = ''; aviso('Clave de Gemini olvidada.'); };
     document.getElementById('c-guardar').onclick = async () => {
       TOKEN = document.getElementById('c-token').value.trim();
       try { localStorage.setItem('mc-admin-token', TOKEN); } catch (e) {}
@@ -423,7 +424,8 @@ td.titulo { min-width: 220px; }
           <div class="mb-3"><label class="form-label" for="p-nom">Nombre</label><input class="form-control" id="p-nom"></div>
           <div class="mb-3"><label class="form-label" for="p-ali">Alias (separados por coma)</label><input class="form-control" id="p-ali"></div>
           <label class="form-check mb-3"><input class="form-check-input" type="checkbox" id="p-his"> <span class="form-check-label">Figura histórica (sus resultados merecen tarjeta)</span></label>
-          <div class="mb-3"><label class="form-label" for="p-res">Resumen público (una o dos líneas)</label><textarea class="form-control" id="p-res" rows="2"></textarea></div>
+          <div class="mb-3"><div class="d-flex align-items-end gap-2 mb-1"><label class="form-label mb-0" for="p-res">Resumen público (2 o 3 oraciones)</label><button class="btn btn-sm btn-outline-dark ms-auto" id="p-sug" type="button">Sugerir resumen</button></div>
+            <textarea class="form-control" id="p-res" rows="3"></textarea><div class="ayuda mt-1" id="p-sug-estado"></div></div>
           <div><label class="form-label" for="p-per">Perfil completo <span class="badge text-bg-dark">Privado</span></label><textarea class="form-control" id="p-per" rows="12" placeholder="Datos con su fuente y fecha. Se guarda en el repositorio privado."></textarea></div>
         </div><div class="col-lg-6">
           <h6 class="text-uppercase fw-bold small">Resultados archivados <span class="badge text-bg-dark">Privado</span></h6><div id="p-arch" class="small mb-4"></div>
@@ -440,6 +442,8 @@ td.titulo { min-width: 220px; }
         document.getElementById('p-his').checked = !!p.historica; document.getElementById('p-res').value = p.resumen || '';
         const per = document.getElementById('p-per'); per.value = ''; per.disabled = i >= 0;
         document.getElementById('p-borrar').hidden = i < 0;
+        const sugE = document.getElementById('p-sug-estado'); sugE.className = 'ayuda mt-1'; sugE.textContent = AYUDA_RESUMEN;
+        document.getElementById('p-sug').onclick = () => { const nom = document.getElementById('p-nom').value.trim(); botonResumen(p.id || slug(nom), nom, document.getElementById('p-res'), sugE, document.getElementById('p-sug')); };
         document.getElementById('p-arch').innerHTML = document.getElementById('p-pub').innerHTML = i >= 0 ? '<p class="ayuda">Cargando…</p>' : '<p class="ayuda">Se busca al guardar la persona.</p>';
         perfil = { texto: null, sha: null }; modal.show();
         if (i < 0) return;
@@ -602,7 +606,7 @@ td.titulo { min-width: 220px; }
       <td class="text-end"><b>${r.menciones}</b></td><td class="text-nowrap">${esc(fechaLarga(r.primera))}</td><td class="text-nowrap">${esc(fechaLarga(r.ultima))}</td><td class="text-end">${r.dias}</td><td class="text-end">${r.fuentes}</td>
       <td class="text-nowrap"><div class="btn-group btn-group-sm" title="Crear tarjeta con el resultado más reciente">${['small', 'medium', 'large'].map(t => `<button class="btn btn-outline-dark" data-tarjeta="${i}" data-tam="${t}" type="button">${t[0].toUpperCase()}</button>`).join('')}</div></td></tr>`;
     vista.innerHTML = `<div class="bloque"><div class="bh"><h2>Candidatos del día</h2><span class="ayuda">Armados el ${esc(fechaLarga(C.fecha))} con ${C.hechos_revisados} noticias de los últimos ${C.ventana_dias} días${priv ? ` y ${priv.lineas_revisadas} resultados del archivo privado` : ''}</span></div><div class="bc">
-        <p class="ayuda">Cada barrido mira el registro de noticias y el archivo privado de resultados y propone nombres que aparecen seguido y todavía no están en sus listas. No usa el modelo y no cuesta nada. <b>Agregar</b> una personalidad abre su ficha (puede marcarla como histórica, sumar alias y pedir un resumen a Gemini); una palabra clave queda como tema vigilado. <b>Descartar</b> hace que no se vuelva a proponer.${priv ? '' : ' El archivo privado todavía no aportó candidatos (se arman en el próximo barrido, con el repositorio privado conectado).'}</p>
+        <p class="ayuda">Cada barrido mira el registro de noticias y el archivo privado de resultados y propone nombres que aparecen seguido y todavía no están en sus listas. No usa el modelo y no cuesta nada. <b>Agregar</b> una personalidad abre su ficha (puede marcarla como histórica, sumar alias y pedir un resumen sugerido con lo que Mesa Caliente ya tiene); una palabra clave queda como tema vigilado. <b>Descartar</b> hace que no se vuelva a proponer.${priv ? '' : ' El archivo privado todavía no aportó candidatos (se arman en el próximo barrido, con el repositorio privado conectado).'}</p>
         <div class="row g-4"><div class="col-12"><h6 class="text-uppercase fw-bold small">Personalidades</h6>${tabla(C.personalidades, 'personalidades', 'Sin candidatos por ahora.')}</div>
         <div class="col-12"><h6 class="text-uppercase fw-bold small">Palabras clave</h6>${tabla(C.palabras_clave, 'palabras_clave', 'Sin candidatos por ahora.')}</div>
         ${priv ? `<div class="col-12"><h6 class="text-uppercase fw-bold small">Del archivo privado: ¿merecen una tarjeta? <span class="badge text-bg-dark">Privado</span></h6>
@@ -613,16 +617,14 @@ td.titulo { min-width: 220px; }
         <div class="modal-body"><div class="mb-3"><label class="form-label" for="cd-nom">Nombre</label><input class="form-control" id="cd-nom"></div>
           <div class="mb-3"><label class="form-label" for="cd-ali">Alias (separados por coma)</label><input class="form-control" id="cd-ali" placeholder="Por ejemplo: Apodo, Nombre en otro idioma"></div>
           <label class="form-check mb-3"><input class="form-check-input" type="checkbox" id="cd-his"> <span class="form-check-label">Figura histórica (sus resultados merecen tarjeta)</span></label>
-          <div><div class="d-flex align-items-end gap-2 mb-1"><label class="form-label mb-0" for="cd-res">Resumen público (una o dos líneas)</label><button class="btn btn-sm btn-outline-dark ms-auto" id="cd-gem" type="button">Sugerir con Gemini</button></div>
-          <textarea class="form-control" id="cd-res" rows="3"></textarea><div class="ayuda mt-1" id="cd-gem-estado">Opcional. Si lo sugiere Gemini, revíselo antes de guardar: el resumen se publica.</div></div></div>
+          <div><div class="d-flex align-items-end gap-2 mb-1"><label class="form-label mb-0" for="cd-res">Resumen público (una o dos líneas)</label><button class="btn btn-sm btn-outline-dark ms-auto" id="cd-gem" type="button">Sugerir resumen</button></div>
+          <textarea class="form-control" id="cd-res" rows="3"></textarea><div class="ayuda mt-1" id="cd-gem-estado">${esc(AYUDA_RESUMEN)}</div></div></div>
         <div class="modal-footer"><button class="btn btn-outline-secondary" data-bs-dismiss="modal" type="button">Cancelar</button><button class="btn btn-mc" id="cd-guardar" type="button">Agregar a Personalidades</button></div></div></div></div>`;
     const hoyIso = new Date().toISOString().slice(0, 10), modal = new bootstrap.Modal(document.getElementById('m-cand'));
     let actual = null;
     const sacar = (tipo, i) => { const tr = vista.querySelector(`[data-fila="${tipo}:${i}"]`); if (tr) tr.remove(); };
-    document.getElementById('cd-gem').onclick = async () => { const est = document.getElementById('cd-gem-estado'), b = document.getElementById('cd-gem'), nom = document.getElementById('cd-nom').value.trim();
-      if (!nom) return; b.disabled = true; est.textContent = 'Buscando con Gemini…';
-      try { document.getElementById('cd-res').value = await resumenGemini(nom); est.textContent = 'Sugerido por Gemini con una búsqueda rápida: revíselo y corríjalo antes de guardar.'; }
-      catch (e) { est.textContent = e.message; est.className = 'estado-error mt-1'; } finally { b.disabled = false; } };
+    document.getElementById('cd-gem').onclick = () => { const nom = document.getElementById('cd-nom').value.trim();
+      botonResumen(slugId(nom), nom, document.getElementById('cd-res'), document.getElementById('cd-gem-estado'), document.getElementById('cd-gem')); };
     document.getElementById('cd-guardar').onclick = async () => { const nom = document.getElementById('cd-nom').value.trim(); if (!nom || !actual) return;
       try { let id = slugId(nom); if (pe.datos.personalidades.some(p => p.id === id)) id += '-2';
         pe.datos.personalidades.push({ id, nombre: nom, alias: document.getElementById('cd-ali').value.split(',').map(x => x.trim()).filter(Boolean), historica: document.getElementById('cd-his').checked, resumen: document.getElementById('cd-res').value.trim() });
@@ -633,7 +635,7 @@ td.titulo { min-width: 220px; }
       const a = e.target.closest('[data-agregar]'), d = e.target.closest('[data-descartar]'); if (!a && !d) return;
       const [tipo, idx] = (a || d).dataset[a ? 'agregar' : 'descartar'].split(':'), r = C[tipo][+idx];
       if (a && tipo === 'personalidades') { actual = { i: idx }; document.getElementById('cd-nom').value = r.texto; document.getElementById('cd-ali').value = ''; document.getElementById('cd-his').checked = false; document.getElementById('cd-res').value = '';
-        const est = document.getElementById('cd-gem-estado'); est.className = 'ayuda mt-1'; est.textContent = gemini().clave ? 'Opcional. «Sugerir con Gemini» busca un resumen; revíselo antes de guardar, porque se publica.' : 'Opcional. Para sugerir un resumen con Gemini, cargue su clave en «Conexión».'; modal.show(); return; }
+        const est = document.getElementById('cd-gem-estado'); est.className = 'ayuda mt-1'; est.textContent = AYUDA_RESUMEN; modal.show(); return; }
       (a || d).disabled = true;
       try {
         if (a) { tc.datos.temas.push({ nombre: r.texto, palabras_clave: [r.texto], alta: hoyIso, estado: 'activo' });
