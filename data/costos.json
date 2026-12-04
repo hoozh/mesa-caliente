@@ -1400,6 +1400,16 @@
       "tokens_salida": 165,
       "costo_usd": 0.002015,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-04",
+      "id": "perfil-bryn-kenney-0729",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 1457,
+      "tokens_salida": 193,
+      "costo_usd": 0.002422,
+      "estado": "ok"
     }
   ]
 }
