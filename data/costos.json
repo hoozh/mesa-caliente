@@ -1380,6 +1380,16 @@
       "truncado": true,
       "tokens_cache_escritura": 111446,
       "documentos_sei": "completos"
+    },
+    {
+      "fecha": "2026-12-04",
+      "id": "perfil-neymar-jr-0726",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 1165,
+      "tokens_salida": 148,
+      "costo_usd": 0.001905,
+      "estado": "ok"
     }
   ]
 }
