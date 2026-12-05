@@ -1,15 +1,15 @@
 {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-05",
   "ventana_dias": 30,
-  "hechos_revisados": 288,
+  "hechos_revisados": 284,
   "personalidades": [
     {
       "texto": "Vladimir Minko",
       "clave": "vladimir minko",
-      "apariciones": 5,
-      "dias": 4,
-      "fuentes": 6,
-      "primera": "2026-11-04",
+      "apariciones": 4,
+      "dias": 3,
+      "fuentes": 4,
+      "primera": "2026-11-05",
       "ultima": "2026-11-27",
       "paises": [],
       "ejemplos": [
@@ -425,6 +425,29 @@
       "nuevo": false
     },
     {
+      "texto": "Punnat Punsri",
+      "clave": "punnat punsri",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-03",
+      "ultima": "2026-12-05",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-05-2a129ee3",
+          "titulo": "Christoph Vogelsang lidera ranking de mayores ganancias sin brazalete WSOP con $49.4M",
+          "fecha": "2026-12-05"
+        },
+        {
+          "id": "2026-12-03-5bf153f7",
+          "titulo": "Daniel Dvoress gana el premio Ivan Leow Player of the Year de Triton 2026 con dominio",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "nuevo": false
+    },
+    {
       "texto": "Aristides Reyes",
       "clave": "aristides reyes",
       "apariciones": 2,
@@ -608,29 +631,6 @@
           "id": "2026-11-15-f04a19cb",
           "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
           "fecha": "2026-11-15"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Fabiano Kovalski",
-      "clave": "fabiano kovalski",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-19",
-      "ultima": "2026-11-20",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-20-27c5906e",
-          "titulo": "Darci Fantin [nacionalidad a confirmar] lidera Día 2 del 100K Super High Roller en BSOP Millions",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-19-573be004",
-          "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
-          "fecha": "2026-11-19"
         }
       ],
       "nuevo": false
@@ -959,6 +959,29 @@
       "nuevo": false
     },
     {
+      "texto": "WSOP Player",
+      "clave": "wsop player",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-03",
+      "ultima": "2026-12-05",
+      "ejemplos": [
+        {
+          "id": "2026-12-05-ff592d00",
+          "titulo": "Shaun Deeb cuestiona WSOP Player of the Year y da ventaja a Foxen en WSOP Paradise",
+          "fecha": "2026-12-05"
+        },
+        {
+          "id": "2026-12-03-12382873",
+          "titulo": "Daniel Negreanu busca hacer historia en WSOP Player of the Year tras su octavo brazalete",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
       "texto": "Tough Call",
       "clave": "tough call",
       "apariciones": 2,
@@ -1022,29 +1045,6 @@
           "id": "2026-11-26-e741540e",
           "titulo": "WSOP anuncia a Stake como socio oficial de WSOP Paradise 2026",
           "fecha": "2026-11-26"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "WSOP Circuit Main Event",
-      "clave": "wsop circuit main event",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-04",
-      "ultima": "2026-11-25",
-      "ejemplos": [
-        {
-          "id": "2026-11-25-09c107b3",
-          "titulo": "Ryan Brown gana su segundo WSOP Circuit Main Event ring en Caesars New Orleans con US$ 110.938",
-          "fecha": "2026-11-25"
-        },
-        {
-          "id": "2026-11-04-267590dc",
-          "titulo": "Hamid Izadi e Izadi defiende título en WSOP Circuit Southern Indiana; Scott Stewart gana Lake Tahoe",
-          "fecha": "2026-11-04"
         }
       ],
       "origen": "torneo",
@@ -1189,29 +1189,6 @@
       "nuevo": false
     },
     {
-      "texto": "PGT Sprint",
-      "clave": "pgt sprint",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-04",
-      "ultima": "2026-11-06",
-      "ejemplos": [
-        {
-          "id": "2026-11-06-28db849b",
-          "titulo": "Joe McKeehen gana el último evento de la serie PGT Sprint en Las Vegas",
-          "fecha": "2026-11-06"
-        },
-        {
-          "id": "2026-11-04-bace1731",
-          "titulo": "Sam Soverel gana su 18º título PGT Sprint, extendiendo récord de la serie",
-          "fecha": "2026-11-04"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
       "texto": "República Dominicana",
       "clave": "republica dominicana",
       "apariciones": 3,
@@ -1257,6 +1234,29 @@
           "id": "2026-11-11-c84ef840",
           "titulo": "BSOP Millions 2026 entrega R$ 2 millones extra en entradas a BSOP Summer 2027",
           "fecha": "2026-11-11"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "Alex Arias La Varianza",
+      "clave": "alex arias la varianza",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-27",
+      "ultima": "2026-11-28",
+      "ejemplos": [
+        {
+          "id": "2026-11-28-0f196134",
+          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
+          "fecha": "2026-11-28"
+        },
+        {
+          "id": "2026-11-27-da7d3339",
+          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
+          "fecha": "2026-11-27"
         }
       ],
       "origen": "frase",

@@ -1432,6 +1432,28 @@
       "estado": "ok",
       "documentos_sei": "incompletos",
       "aviso": "Faltan documentos de SEI para la redacción: guia-traduccion-poker.md, reglas-comunes-sei.md, estandar-editorial-notas.md, redaccion-natural-anti-ia.md."
+    },
+    {
+      "fecha": "2026-12-05",
+      "id": "2026-12-05T12:00:32Z",
+      "tipo": "seleccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 6092,
+      "tokens_salida": 1167,
+      "costo_usd": 0.011927,
+      "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-05",
+      "id": "2026-12-05T12:00:32Z",
+      "tipo": "redaccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 13210,
+      "tokens_salida": 8425,
+      "costo_usd": 0.055335,
+      "estado": "ok",
+      "documentos_sei": "incompletos",
+      "aviso": "Faltan documentos de SEI para la redacción: guia-traduccion-poker.md, reglas-comunes-sei.md, estandar-editorial-notas.md, redaccion-natural-anti-ia.md."
     }
   ]
 }

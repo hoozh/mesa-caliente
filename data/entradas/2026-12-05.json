@@ -1,0 +1,625 @@
+{
+  "fecha": "2026-12-05",
+  "corridas": [
+    {
+      "id": "2026-12-05T12:00:32Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/mike-watson-wins-second-wsop-bracelet-paradise-high-roller-52962.htm",
+          "titular": "All-Canadian Final Three Sees Mike Watson Finally Breaks WSOP Heads-Up Hoodoo",
+          "primera_frase": "Watson defeated Daniel Dvoress heads-up to win the $26K High Roller, taking $679,350"
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-wins-twice-inaugural-pro-online-poker/",
+          "titular": "PokerStars Wins Twice in the Inaugural PRO Online Poker Awards",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/joni-liimatta-wins-festival-tallinn-main-49316/",
+          "titular": "Joni Liimatta Wins The Festival Tallinn Main Event for €51,001",
+          "primera_frase": "Joni Liimatta claimed the €555 No-Limit Hold’em Main Event title at The Festival Tallinn, earning €51,001 to close out the 10-day poker series held in Tallinn, Estonia."
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1795504-acr-poker-2-5-million-25th-anniversary-grand-finale-continues",
+          "titular": "ACR Poker $2.5 Million 25th Anniversary Grand Finale Continues",
+          "primera_frase": "ACR Poker's $2.5 million anniversary Grand Finale features 155 starting flights, 800 GTD satellite seats, and a $4.20 Survivor Flip option."
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226917-stake-signs-wsop-bracelet-winner-martin-kabrhel",
+          "titular": "Stake Signs Six-Time WSOP Bracelet Winner Martin Kabrhel as Global Poker Ambassador",
+          "primera_frase": "Following its appointment as the WSOP’s exclusive online casino and sportsbook partner, crypto platform Stake has signed Martin Kabrhel as its global poker ambassador."
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/corrente-100-mil-wpt-world-championship-68367.htm",
+          "titular": "Corrente de US$ 100 mil feita pelo \"Rei do Bling\" é prêmio no WPT World Championship",
+          "primera_frase": "Não vai faltar estilo para quem vencer o prestigiado torneio"
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/francisco-barbero-gran-final-millonaria",
+          "titular": "Francisco Barbero fue el amo y señor del High Roller en la Gran Final Millonaria",
+          "primera_frase": ""
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/csop-puck-luck-poker-night-52955.htm",
+          "titular": "Play Poker with Former NFL Players in Las Vegas Charity Event",
+          "primera_frase": "Several former pro athletes will be playing in an upcoming CSOP event."
+        },
+        {
+          "n": 9,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1794148-100000-diamond-chain-up-for-grabs-in-wpt-world-championship",
+          "titular": "$100,000 Diamond Chain Up For Grabs In WPT World Championship",
+          "primera_frase": "Celebrity jeweler Johnny Dang created a custom $100,000 diamond chain for the 2026 WPT World Championship at Wynn Las Vegas winner."
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/esquema-russo-poker-las-vegas-68362.htm",
+          "titular": "\"Esquema Russo\" deixa salões de poker de Las Vegas em alerta; entenda o caso",
+          "primera_frase": "A vida dos trapeceiros está ficando mais difícil nos cassinos da cidade"
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/bsop-summer-satelites",
+          "titular": "Con solo US$33 puedes ganar un lugar en el BSOP Summer 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/jamie-gold-hard-rock-partnership-52957.htm",
+          "titular": "Jamie Gold Becomes Hard Rock Hotel Ambassador for WSOP Super Circuit in Punta Cana",
+          "primera_frase": "The 2006 WSOP champ is heading to Punta Cana."
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/wsop-latam-last-longer",
+          "titular": "Un parche que vale US$5.000: el last longer de GGPoker para el WSOP Super Circuit en Punta Cana",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/jeff-platt-discusses-wsop-and-solana-52880.htm",
+          "titular": "Jeff Platt Discusses Importance of WSOP and Solana Partnership",
+          "primera_frase": "The relationship between the WSOP and Solana has been vitally important for players"
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/casino-barcelona/julen-palacios-fue-el-campeon-de-espana-de-poker-y-la-temporada-2027-comenzara-en-barcelona",
+          "titular": "Julen Palacios fue el Campeón de España de Poker y la temporada 2027 comenzará en Barcelona",
+          "primera_frase": ""
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-world-championship-100k-diamond-chain-johnny-dang-52953.htm",
+          "titular": "WPT World Champion Set to Receive $100K Chain From Drake's Jeweler",
+          "primera_frase": "Is this the best poker trophy ever made?"
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-europa/kings-resort-repartira-e18m-en-premios-a-lo-largo-de-todo-diciembre",
+          "titular": "King’s Resort repartirá €1,8M en premios a lo largo de todo diciembre",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/warren-buffett-was-a-poker-player-52942.htm",
+          "titular": "Warren Buffett Didn't Like to Fold When He Played Poker",
+          "primera_frase": "You probably didn't realize Buffett had a rich poker history."
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/casino-palace-tendra-posada-navidena-tres-torneos-con-causa-y-mxn1m-gtd",
+          "titular": "Casino Palace tendrá Posada Navideña: tres torneos con causa y MXN$1M GTD",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/peter-walsworth-mspt-3-500-rrpo-championship-52954.htm",
+          "titular": "Peter Walsworth Parlays Seat Into $422K in MSPT $3,500 RRPO Championship",
+          "primera_frase": "Just one stop remains in Season 17 of the MSPT."
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/strategy/gto-wizard-would-you-fold-ace-queen-at-a-10k-final-table-52952.htm",
+          "titular": "GTO Wizard: Would You Fold Ace-Queen In This Spot at a $10K Final Table?",
+          "primera_frase": "Simon Mattsson made this fold with ace-queen."
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/casino/news/2026/12/top-5-christmas-themed-slots-52951.htm",
+          "titular": "Top 5 Christmas-Themed Slots to Give a Go This Festive Season",
+          "primera_frase": "Check out our pick of the top five slots to play this Christmas Time"
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/joni-liimatta-wins-the-festival-tallinn-main-event-title-52945.htm",
+          "titular": "Joni Liimatta Takes The Festival Tallinn Main Event Title Back to Finland",
+          "primera_frase": "The Festival Tallinn was the final stop on the 2026 tour."
+        },
+        {
+          "n": 24,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790333-wynn-las-vegas-bans-cell-phones-and-card-protectors-at-poker-tables",
+          "titular": "Wynn Las Vegas Bans Cell Phones And Card Protectors At Poker Tables",
+          "primera_frase": "Wynn Las Vegas and Station Casinos no longer allow cell phones, card protectors, hats, and most personal items on poker tables or rails."
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226884-winamax-scraps-traditional-cash-game-lobby",
+          "titular": "Winamax Scraps Traditional Cash Game Lobby for Automated Seating",
+          "primera_frase": "French online poker giant Winamax, winner of PRO’s Poker Innovation award , has made a major overhaul to its cash game offerings, introducing a blind lobby that removes table selection and automatical"
+        },
+        {
+          "n": 26,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/wynn-station-casinos-ban-phones-card-protectors-poker-tables/",
+          "titular": "Wynn and Station Casinos Ban Phones and Card Protectors From Poker Tables",
+          "primera_frase": "Wynn Las Vegas and Station Casinos have cleared their poker tables."
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jorge-ufano-consigue-la-primera-pica-espanola-del-ept-praga-54477.htm",
+          "titular": "Jorge Ufano consigue la primera pica española del EPT Praga 2026",
+          "primera_frase": "Inaugura el casillero español de victorias en la capital checa."
+        },
+        {
+          "n": 28,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/fernando-olimpio-vence-wpt-global-twitch-68352.htm",
+          "titular": "Com JJ na mão final, Fernando Olímpio vence torneio do WPT Global ao vivo na Twitch",
+          "primera_frase": "O streamer do WPT Global venceu o US$ 55 Bounty Brawl Main Event"
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/poker-cabeza-er1",
+          "titular": "Cuando el peor rival está en tu cabeza: el peligro del autosabotaje en el poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 30,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/los-botes-pequenos-importan-mas-de-lo-que-crees",
+          "titular": "Los botes pequeños importan más de lo que crees",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-player-loses-bad-beat-with-aces-52943.htm",
+          "titular": "Player Misclicks and Hits Runner-Runner to Bust Pocket Aces at WSOP",
+          "primera_frase": "Rough way to bust from a WSOP event."
+        },
+        {
+          "n": 32,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790331-who-is-the-best-poker-player-without-a-wsop-bracelet",
+          "titular": "Who Is The Best Poker Player Without A WSOP Bracelet?",
+          "primera_frase": "Christoph Vogelsang ($49.4M), Steve O’Dwyer ($49.1M), and Punnat Punsri ($42.9M) lead the list of poker’s highest-earning players without a bracelet."
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/poker-en-navidad",
+          "titular": "Poker en Navidad: el calendario para jugar online todo diciembre con torneos desde US$1",
+          "primera_frase": ""
+        },
+        {
+          "n": 34,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-pone-rumbo-a-tulum-y-encara-la-recta-final-del-trilogy",
+          "titular": "Winamax pone rumbo a Tulum y encara la recta final del Trilogy",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 35,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/celebrity-bounty-poker-tournament-cheyanne-ivey-52938.htm",
+          "titular": "Ready to Win Cash & Knock Out Celebrities at Tonight's Las Vegas Charity Poker Tournament?",
+          "primera_frase": "Justin Schwartz, Jeff Madsen, and Cheyanne Ivey are all slated to attend."
+        },
+        {
+          "n": 36,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/borges-gran-final-millonaria-open",
+          "titular": "Agustín Borges comenzó la Gran Final Millonaria con su victoria en el Open",
+          "primera_frase": ""
+        },
+        {
+          "n": 37,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jorge-ufano-consigue-la-primera-pica-para-espana-en-el-ept-praga",
+          "titular": "Jorge Ufano consigue la primera pica para España en el EPT Praga",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 38,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/kings-resort-december-2026-poker-schedule-52936.htm",
+          "titular": "King's Resort Gets Into the Christmas Spirit With €1.8M in December GTD's",
+          "primera_frase": "King's Resort brings €1.8M in guarantees across three December poker festivals in Rozvadov."
+        },
+        {
+          "n": 39,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/pebel-protect-poker-staking-impagos",
+          "titular": "¿Qué pasa si compras acción en poker y el jugador no te paga?",
+          "primera_frase": ""
+        },
+        {
+          "n": 40,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/kike-lago-arranca-el-cgwc-metido-en-el-top-10-de-la-general",
+          "titular": "Kike Lago arranca el CGWC metido en el top 10 de la general",
+          "primera_frase": "Cash Game World Championship"
+        },
+        {
+          "n": 41,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/brian-winter-dream-seat-invitational-rgps-52934.htm",
+          "titular": "Brian Winter Wins RGPS Dream Seat Invitational",
+          "primera_frase": "Former RunGood Player of the Year Brian Winter punches his ticket to the PGT Championship."
+        },
+        {
+          "n": 42,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/nuevo-vallarta-tour-calendario-y-convenios-hoteleros-para-su-festival-mxn15m-gtd",
+          "titular": "Nuevo Vallarta Tour: calendario y convenios hoteleros para su festival MXN$15M GTD",
+          "primera_frase": ""
+        },
+        {
+          "n": 43,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-manos-que-pierdes-por-no-querer-pelearlas",
+          "titular": "Las manos que pierdes por no querer pelearlas",
+          "primera_frase": "04/12/26 09:09"
+        },
+        {
+          "n": 44,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/tiburones-sin-brazalete-wsop",
+          "titular": "Tiburones sin corona: ¿quién es el mejor jugador de poker sin un brazalete de la WSOP?",
+          "primera_frase": ""
+        },
+        {
+          "n": 45,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/estudiar-mas-horas-no-siempre-significa-estudiar-mejor",
+          "titular": "Estudiar más horas no siempre significa estudiar mejor",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 46,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/nueva-funcion-de-gto-wizard-despierta-preocupacion-en-profesionales",
+          "titular": "Nueva función de GTO Wizard despierta preocupación en profesionales",
+          "primera_frase": ""
+        },
+        {
+          "n": 47,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/smalllake-revisa-el-camino-de-aprendiz-hasta-la-ft-de-un-torneo-pko",
+          "titular": "'SmallLake' revisa el camino de 'Aprendiz' hasta la FT de un torneo PKO",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 48,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-latam/mariano-auteri-quinto-main-event-clsop",
+          "titular": "Mariano Auteri terminó quinto en el CLSOP de República Dominicana",
+          "primera_frase": ""
+        },
+        {
+          "n": 49,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/matt-berkey-propone-torneos-con-hora-de-cierre-y-premios-segun-las-fichas",
+          "titular": "Matt Berkey propone torneos con hora de cierre y premios según las fichas",
+          "primera_frase": "MTT"
+        },
+        {
+          "n": 50,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/jellyfish-cooler-hustler-casino-live",
+          "titular": "Una escalera al river no le alcanzó y perdió un pozo de más de US$100K en el Hustler",
+          "primera_frase": ""
+        },
+        {
+          "n": 51,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/shaun-deeb-cuestiona-el-wsop-poy-y-ve-a-foxen-favorito-pese-a-llegar-lider",
+          "titular": "Shaun Deeb cuestiona el WSOP POY y ve a Foxen favorito pese a llegar líder",
+          "primera_frase": "WSOP POY"
+        },
+        {
+          "n": 52,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/fundador-de-global-poker-culpable-de-robo",
+          "titular": "El multimillonario fundador de Global Poker se declara culpable de robo",
+          "primera_frase": ""
+        },
+        {
+          "n": 53,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/nacho-barbero-cuenta-como-perdio-el-95--por-ciento--de-su-dinero-en-tres-dias",
+          "titular": "Nacho Barbero cuenta cómo perdió el 95 % de su dinero en tres días",
+          "primera_frase": "Nacho Barbero"
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-05T12:00:32Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/poker-pro-busts-his-little-brother-in-50k-high-roller-52959.htm",
+          "titular": "Poker Pro Busts His Little Brother in WSOP Paradise $50K High Roller",
+          "primera_frase": "Texas Mike had three words for his brother after busting him.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/first-cashes-for-daniel-negreanu-phil-hellmuth-wsop-paradise-52958.htm",
+          "titular": "First Cashes for Daniel Negreanu & Phil Hellmuth at WSOP Paradise",
+          "primera_frase": "Negreanu and Hellmuth have already ran deep in the Bahamas",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "WSOP.com",
+          "url": "https://www.wsop.com/news/poker-after-dark-returns-to-wsop-paradise-with-new-big-sweat-edition/",
+          "titular": "POKER AFTER DARK RETURNS TO WSOP PARADISE WITH NEW “BIG SWEAT” EDITION",
+          "primera_frase": "Poker After Dark returns live at WSOP Paradise Dec.",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1793830-50000-splash-pot-hits-during-cash-game-world-championship",
+          "titular": "$50,000 Splash Pot Hits During Cash Game World Championship",
+          "primera_frase": "We have all the action from another big week of high-stakes poker, including the start of the Cash Game World Championship.",
+          "tema": "High Stakes"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/mao-surreal-misclick-runner-runner-wsop-paradise-68361.htm",
+          "titular": "Mão surreal tem misclick, runner runner e AA quebrado na WSOP Paradise; assista",
+          "primera_frase": "Tem forma mais cruel de ser eliminado de um evento da WSOP?",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gabriel-andrade-wsop-paradise",
+          "titular": "Gabriel Andrade pasó por caja en el Evento #2 de la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/phil-hellmuth-se-divirtio-en-su-ultimo-home-game-antes-de-bahamas",
+          "titular": "Phil Hellmuth se divirtió en su último Home Game antes de Bahamas",
+          "primera_frase": "",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/los-latinos-continuan-avanzando-en-el-evento-1-de-la-wsop-paradise",
+          "titular": "Los latinos continúan avanzando en el Evento #1 de la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/daniel-negreanu-lidera-y-va-por-su-9-brazalete-en-la-wsop-paradise",
+          "titular": "Daniel Negreanu lidera y va por su 9° brazalete en la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/mike-watson-wins-second-wsop-bracelet-paradise-high-roller-52962.htm",
+          "titular": "All-Canadian Final Three Sees Mike Watson Finally Breaks WSOP Heads-Up Hoodoo",
+          "primera_frase": "Watson defeated Daniel Dvoress heads-up to win the $26K High Roller, taking $679,350",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-wins-twice-inaugural-pro-online-poker/",
+          "titular": "PokerStars Wins Twice in the Inaugural PRO Online Poker Awards",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/joni-liimatta-wins-festival-tallinn-main-49316/",
+          "titular": "Joni Liimatta Wins The Festival Tallinn Main Event for €51,001",
+          "primera_frase": "Joni Liimatta claimed the €555 No-Limit Hold’em Main Event title at The Festival Tallinn, earning €51,001 to close out the 10-day poker series held in Tallinn, Estonia.",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/joni-liimatta-wins-the-festival-tallinn-main-event-title-52945.htm",
+          "titular": "Joni Liimatta Takes The Festival Tallinn Main Event Title Back to Finland",
+          "primera_frase": "The Festival Tallinn was the final stop on the 2026 tour."
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226917-stake-signs-wsop-bracelet-winner-martin-kabrhel",
+          "titular": "Stake Signs Six-Time WSOP Bracelet Winner Martin Kabrhel as Global Poker Ambassador",
+          "primera_frase": "Following its appointment as the WSOP’s exclusive online casino and sportsbook partner, crypto platform Stake has signed Martin Kabrhel as its global poker ambassador."
+        },
+        {
+          "n": 15,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1794148-100000-diamond-chain-up-for-grabs-in-wpt-world-championship",
+          "titular": "$100,000 Diamond Chain Up For Grabs In WPT World Championship",
+          "primera_frase": "Celebrity jeweler Johnny Dang created a custom $100,000 diamond chain for the 2026 WPT World Championship at Wynn Las Vegas winner.",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-world-championship-100k-diamond-chain-johnny-dang-52953.htm",
+          "titular": "WPT World Champion Set to Receive $100K Chain From Drake's Jeweler",
+          "primera_frase": "Is this the best poker trophy ever made?"
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/jamie-gold-hard-rock-partnership-52957.htm",
+          "titular": "Jamie Gold Becomes Hard Rock Hotel Ambassador for WSOP Super Circuit in Punta Cana",
+          "primera_frase": "The 2006 WSOP champ is heading to Punta Cana.",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/jeff-platt-discusses-wsop-and-solana-52880.htm",
+          "titular": "Jeff Platt Discusses Importance of WSOP and Solana Partnership",
+          "primera_frase": "The relationship between the WSOP and Solana has been vitally important for players",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790333-wynn-las-vegas-bans-cell-phones-and-card-protectors-at-poker-tables",
+          "titular": "Wynn Las Vegas Bans Cell Phones And Card Protectors At Poker Tables",
+          "primera_frase": "Wynn Las Vegas and Station Casinos no longer allow cell phones, card protectors, hats, and most personal items on poker tables or rails.",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/wynn-station-casinos-ban-phones-card-protectors-poker-tables/",
+          "titular": "Wynn and Station Casinos Ban Phones and Card Protectors From Poker Tables",
+          "primera_frase": "Wynn Las Vegas and Station Casinos have cleared their poker tables."
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226884-winamax-scraps-traditional-cash-game-lobby",
+          "titular": "Winamax Scraps Traditional Cash Game Lobby for Automated Seating",
+          "primera_frase": "French online poker giant Winamax, winner of PRO’s Poker Innovation award , has made a major overhaul to its cash game offerings, introducing a blind lobby that removes table selection and automatical"
+        },
+        {
+          "n": 22,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1790331-who-is-the-best-poker-player-without-a-wsop-bracelet",
+          "titular": "Who Is The Best Poker Player Without A WSOP Bracelet?",
+          "primera_frase": "Christoph Vogelsang ($49.4M), Steve O’Dwyer ($49.1M), and Punnat Punsri ($42.9M) lead the list of poker’s highest-earning players without a bracelet.",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/kings-resort-december-2026-poker-schedule-52936.htm",
+          "titular": "King's Resort Gets Into the Christmas Spirit With €1.8M in December GTD's",
+          "primera_frase": "King's Resort brings €1.8M in guarantees across three December poker festivals in Rozvadov.",
+          "con_extracto": true
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/shaun-deeb-cuestiona-el-wsop-poy-y-ve-a-foxen-favorito-pese-a-llegar-lider",
+          "titular": "Shaun Deeb cuestiona el WSOP POY y ve a Foxen favorito pese a llegar líder",
+          "primera_frase": "WSOP POY",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/corrente-100-mil-wpt-world-championship-68367.htm",
+          "titular": "Corrente de US$ 100 mil feita pelo \"Rei do Bling\" é prêmio no WPT World Championship",
+          "primera_frase": "Não vai faltar estilo para quem vencer o prestigiado torneio",
+          "con_extracto": true
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/francisco-barbero-gran-final-millonaria",
+          "titular": "Francisco Barbero fue el amo y señor del High Roller en la Gran Final Millonaria",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jorge-ufano-consigue-la-primera-pica-espanola-del-ept-praga-54477.htm",
+          "titular": "Jorge Ufano consigue la primera pica española del EPT Praga 2026",
+          "primera_frase": "Inaugura el casillero español de victorias en la capital checa.",
+          "con_extracto": true
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jorge-ufano-consigue-la-primera-pica-para-espana-en-el-ept-praga",
+          "titular": "Jorge Ufano consigue la primera pica para España en el EPT Praga",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/casino-barcelona/julen-palacios-fue-el-campeon-de-espana-de-poker-y-la-temporada-2027-comenzara-en-barcelona",
+          "titular": "Julen Palacios fue el Campeón de España de Poker y la temporada 2027 comenzará en Barcelona",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 30,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1795504-acr-poker-2-5-million-25th-anniversary-grand-finale-continues",
+          "titular": "ACR Poker $2.5 Million 25th Anniversary Grand Finale Continues",
+          "primera_frase": "ACR Poker's $2.5 million anniversary Grand Finale features 155 starting flights, 800 GTD satellite seats, and a $4.20 Survivor Flip option.",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}
