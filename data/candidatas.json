@@ -165,18 +165,6 @@
   ],
   "menciones": [
     {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/triton-invitational-x-alcanza-los-us214-millones-en-premios-y-reune-a-la-elite-mundial-del-poker/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-22"
-    },
-    {
-      "dominio": "bsop.com.br",
-      "articulo": "https://codigopoker.com/brazilian-series-of-poker/bsop-millions-argentinos-grand-high-roller",
-      "enlace": "https://bsop.com.br/bsop-millions/",
-      "fecha": "2026-11-22"
-    },
-    {
       "dominio": "pokernews.com",
       "articulo": "https://www.pokernewsdaily.com/neymar-jr-wins-bsop-millions-r15000-49291/",
       "enlace": "https://www.pokernews.com/news/2026/11/soccer-superstar-neymar-neymar-bsop-high-roller-title-52856.htm",
@@ -793,6 +781,24 @@
       "articulo": "https://www.wsop.com/news/poker-after-dark-returns-to-wsop-paradise-with-new-big-sweat-edition/",
       "enlace": "https://www.playwsop.com/",
       "fecha": "2026-12-05"
+    },
+    {
+      "dominio": "globalpokerindex.com",
+      "articulo": "https://codigopoker.com/noticias/negreanu-kabrhel-global-poker-awards",
+      "enlace": "https://www.globalpokerindex.com/awards/",
+      "fecha": "2026-12-06"
+    },
+    {
+      "dominio": "ggpoker.com",
+      "articulo": "https://codigopoker.com/noticias/torneos/punta-cana/wsop-latam-last-longer",
+      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
+      "fecha": "2026-12-06"
+    },
+    {
+      "dominio": "winamax.es",
+      "articulo": "https://www.poker-red.com/noticias/winamax-pone-rumbo-a-tulum-y-encara-la-recta-final-del-trilogy",
+      "enlace": "https://www.winamax.es/torneos_todos-los-torneos_sunday-surprise",
+      "fecha": "2026-12-06"
     }
   ]
 }

@@ -1,36 +1,8 @@
 {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "ventana_dias": 30,
-  "hechos_revisados": 284,
+  "hechos_revisados": 276,
   "personalidades": [
-    {
-      "texto": "Vladimir Minko",
-      "clave": "vladimir minko",
-      "apariciones": 4,
-      "dias": 3,
-      "fuentes": 4,
-      "primera": "2026-11-05",
-      "ultima": "2026-11-27",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-27-d925c8be",
-          "titulo": "Iuri Ribeiro cobra US$ 695.597 como cuarto en GGMillion$ Festival de GGPoker; mayor premio online de su carrera",
-          "fecha": "2026-11-27"
-        },
-        {
-          "id": "2026-11-06-c9599031",
-          "titulo": "Vladimir Minko gana segundo título GGMillion$ High Roller, venciendo a Juan Pardo heads-up por US$ 440K",
-          "fecha": "2026-11-06"
-        },
-        {
-          "id": "2026-11-06-acb32eb7",
-          "titulo": "Juan Pardo pierde heads-up GGMillion$ contra Vladimir Minko; suma US$ 311.806",
-          "fecha": "2026-11-06"
-        }
-      ],
-      "nuevo": false
-    },
     {
       "texto": "Carlos Serrano",
       "clave": "carlos serrano",
@@ -173,6 +145,34 @@
           "id": "2026-11-12-b77edb4d",
           "titulo": "Santiago Montes conquista su primer anillo WSOP Circuit en Panamá",
           "fecha": "2026-11-12"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Vladimir Minko",
+      "clave": "vladimir minko",
+      "apariciones": 3,
+      "dias": 2,
+      "fuentes": 3,
+      "primera": "2026-11-06",
+      "ultima": "2026-11-27",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-27-d925c8be",
+          "titulo": "Iuri Ribeiro cobra US$ 695.597 como cuarto en GGMillion$ Festival de GGPoker; mayor premio online de su carrera",
+          "fecha": "2026-11-27"
+        },
+        {
+          "id": "2026-11-06-c9599031",
+          "titulo": "Vladimir Minko gana segundo título GGMillion$ High Roller, venciendo a Juan Pardo heads-up por US$ 440K",
+          "fecha": "2026-11-06"
+        },
+        {
+          "id": "2026-11-06-acb32eb7",
+          "titulo": "Juan Pardo pierde heads-up GGMillion$ contra Vladimir Minko; suma US$ 311.806",
+          "fecha": "2026-11-06"
         }
       ],
       "nuevo": false
@@ -1120,52 +1120,6 @@
       "nuevo": false
     },
     {
-      "texto": "YY Poker Club",
-      "clave": "yy poker club",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-05",
-      "ultima": "2026-11-09",
-      "ejemplos": [
-        {
-          "id": "2026-11-09-e73988e8",
-          "titulo": "WPT Seúl en YY Poker Club cierra con 1.033 entradas y pozo de aproximadamente US$ 1,17 millones",
-          "fecha": "2026-11-09"
-        },
-        {
-          "id": "2026-11-05-8be96463",
-          "titulo": "WPT Seúl destaca nueva sala YY Poker Club en INSPIRE Resort con diseño de lujo",
-          "fecha": "2026-11-05"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "WPT Seúl",
-      "clave": "wpt seul",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-05",
-      "ultima": "2026-11-09",
-      "ejemplos": [
-        {
-          "id": "2026-11-09-e73988e8",
-          "titulo": "WPT Seúl en YY Poker Club cierra con 1.033 entradas y pozo de aproximadamente US$ 1,17 millones",
-          "fecha": "2026-11-09"
-        },
-        {
-          "id": "2026-11-05-8be96463",
-          "titulo": "WPT Seúl destaca nueva sala YY Poker Club en INSPIRE Resort con diseño de lujo",
-          "fecha": "2026-11-05"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "$5.000 WPT Venetian Las Vegas Fall Championship",
       "clave": "$5 000 wpt venetian las vegas fall championship",
       "apariciones": 2,
@@ -1260,6 +1214,52 @@
         }
       ],
       "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "Caesars New Orleans",
+      "clave": "caesars new orleans",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-15",
+      "ultima": "2026-11-25",
+      "ejemplos": [
+        {
+          "id": "2026-11-25-09c107b3",
+          "titulo": "Ryan Brown gana su segundo WSOP Circuit Main Event ring en Caesars New Orleans con US$ 110.938",
+          "fecha": "2026-11-25"
+        },
+        {
+          "id": "2026-11-15-20cf2773",
+          "titulo": "WSOP Circuit regresa a Caesars New Orleans con 18 eventos y Main Event de US$ 1.700",
+          "fecha": "2026-11-15"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "High Stakes Poker",
+      "clave": "high stakes poker",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-24",
+      "ultima": "2026-11-25",
+      "ejemplos": [
+        {
+          "id": "2026-11-25-3fb9c091",
+          "titulo": "Ryan Feldman remonta en High Stakes Poker tras perder US$ 900.000 en dos días",
+          "fecha": "2026-11-25"
+        },
+        {
+          "id": "2026-11-24-46b953b1",
+          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
+          "fecha": "2026-11-24"
+        }
+      ],
+      "origen": "torneo",
       "nuevo": false
     }
   ]
