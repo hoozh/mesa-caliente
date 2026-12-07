@@ -219,7 +219,7 @@
         "Lucas Jumalon"
       ],
       "alta": "2026-10-28",
-      "ultima_novedad": "2026-12-05",
+      "ultima_novedad": "2026-12-07",
       "fuentes": [
         "codigopoker.com",
         "poker-red.com",
@@ -515,7 +515,7 @@
         "Triton North Cyprus"
       ],
       "alta": "2026-11-22",
-      "ultima_novedad": "2026-12-05",
+      "ultima_novedad": "2026-12-07",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
@@ -609,6 +609,21 @@
         "pokerfuse.com",
         "pokerindustrypro.com",
         "tightpoker.com"
+      ],
+      "estado": "activo"
+    },
+    {
+      "nombre": "Tema: Martin Kabrhel",
+      "palabras_clave": [
+        "Martin Kabrhel"
+      ],
+      "alta": "2026-12-07",
+      "ultima_novedad": "2026-12-07",
+      "fuentes": [
+        "codigopoker.com",
+        "pokerindustrypro.com",
+        "pokernews.com",
+        "pokernewsdaily.com"
       ],
       "estado": "activo"
     }

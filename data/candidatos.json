@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "ventana_dias": 30,
-  "hechos_revisados": 276,
+  "hechos_revisados": 272,
   "personalidades": [
     {
       "texto": "Carlos Serrano",
@@ -32,29 +32,24 @@
       "nuevo": false
     },
     {
-      "texto": "Joe McKeehen",
-      "clave": "joe mckeehen",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-11-06",
-      "ultima": "2026-11-19",
+      "texto": "Martin Kabrhel",
+      "clave": "martin kabrhel",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 4,
+      "primera": "2026-12-05",
+      "ultima": "2026-12-07",
       "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-19-99537d20",
-          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open con 482 entradas por US$ 210.500",
-          "fecha": "2026-11-19"
+          "id": "2026-12-07-941fd980",
+          "titulo": "Martin Kabrhel rechazado en la categoría de invitados del $250K WSOP Pro-Am",
+          "fecha": "2026-12-07"
         },
         {
-          "id": "2026-11-18-0fd89f2e",
-          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open Championship por US$ 210.500",
-          "fecha": "2026-11-18"
-        },
-        {
-          "id": "2026-11-06-28db849b",
-          "titulo": "Joe McKeehen gana el último evento de la serie PGT Sprint en Las Vegas",
-          "fecha": "2026-11-06"
+          "id": "2026-12-05-c99b5af7",
+          "titulo": "Martin Kabrhel, ganador de seis brazaletes WSOP, se une a Stake como embajador global de poker",
+          "fecha": "2026-12-05"
         }
       ],
       "nuevo": false
@@ -150,34 +145,6 @@
       "nuevo": false
     },
     {
-      "texto": "Vladimir Minko",
-      "clave": "vladimir minko",
-      "apariciones": 3,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-06",
-      "ultima": "2026-11-27",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-27-d925c8be",
-          "titulo": "Iuri Ribeiro cobra US$ 695.597 como cuarto en GGMillion$ Festival de GGPoker; mayor premio online de su carrera",
-          "fecha": "2026-11-27"
-        },
-        {
-          "id": "2026-11-06-c9599031",
-          "titulo": "Vladimir Minko gana segundo título GGMillion$ High Roller, venciendo a Juan Pardo heads-up por US$ 440K",
-          "fecha": "2026-11-06"
-        },
-        {
-          "id": "2026-11-06-acb32eb7",
-          "titulo": "Juan Pardo pierde heads-up GGMillion$ contra Vladimir Minko; suma US$ 311.806",
-          "fecha": "2026-11-06"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Eric Wasserson",
       "clave": "eric wasserson",
       "apariciones": 3,
@@ -252,6 +219,29 @@
           "id": "2026-11-20-9dd0852f",
           "titulo": "Jonathan Jaffe gana el Triton North Cyprus $50.000 eight-max por US$ 1.627.000",
           "fecha": "2026-11-20"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Joe McKeehen",
+      "clave": "joe mckeehen",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 3,
+      "primera": "2026-11-18",
+      "ultima": "2026-11-19",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-19-99537d20",
+          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open con 482 entradas por US$ 210.500",
+          "fecha": "2026-11-19"
+        },
+        {
+          "id": "2026-11-18-0fd89f2e",
+          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open Championship por US$ 210.500",
+          "fecha": "2026-11-18"
         }
       ],
       "nuevo": false
@@ -778,6 +768,34 @@
       "nuevo": false
     },
     {
+      "texto": "Industry PRO Awards 2026",
+      "clave": "industry pro awards 2026",
+      "apariciones": 3,
+      "dias": 3,
+      "fuentes": 3,
+      "primera": "2026-12-01",
+      "ultima": "2026-12-07",
+      "ejemplos": [
+        {
+          "id": "2026-12-07-052b6b59",
+          "titulo": "Playtech gana Best B2B Poker Supplier en Poker Industry PRO Awards 2026",
+          "fecha": "2026-12-07"
+        },
+        {
+          "id": "2026-12-02-90f3f19c",
+          "titulo": "888 gana el Player Engagement Award en los Poker Industry PRO Awards 2026",
+          "fecha": "2026-12-02"
+        },
+        {
+          "id": "2026-12-01-1780c4cc",
+          "titulo": "GGPoker gana tres premios en la primera edición de los Poker Industry PRO Awards 2026",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
       "texto": "GGMillion$ Festival",
       "clave": "ggmillion$ festival",
       "apariciones": 3,
@@ -887,29 +905,6 @@
         }
       ],
       "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "Industry PRO Awards 2026",
-      "clave": "industry pro awards 2026",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-12-01",
-      "ultima": "2026-12-02",
-      "ejemplos": [
-        {
-          "id": "2026-12-02-90f3f19c",
-          "titulo": "888 gana el Player Engagement Award en los Poker Industry PRO Awards 2026",
-          "fecha": "2026-12-02"
-        },
-        {
-          "id": "2026-12-01-1780c4cc",
-          "titulo": "GGPoker gana tres premios en la primera edición de los Poker Industry PRO Awards 2026",
-          "fecha": "2026-12-01"
-        }
-      ],
-      "origen": "frase",
       "nuevo": false
     },
     {
@@ -1120,29 +1115,6 @@
       "nuevo": false
     },
     {
-      "texto": "$5.000 WPT Venetian Las Vegas Fall Championship",
-      "clave": "$5 000 wpt venetian las vegas fall championship",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-06",
-      "ultima": "2026-11-07",
-      "ejemplos": [
-        {
-          "id": "2026-11-07-6ca554b4",
-          "titulo": "Cherish Andrews lidera el Día 1a del $5.000 WPT Venetian Las Vegas Fall Championship",
-          "fecha": "2026-11-07"
-        },
-        {
-          "id": "2026-11-06-cec85381",
-          "titulo": "WPT Venetian Las Vegas usa slide dealing por primera vez en evento WPT de EE.UU.",
-          "fecha": "2026-11-06"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
       "texto": "República Dominicana",
       "clave": "republica dominicana",
       "apariciones": 3,
@@ -1260,6 +1232,29 @@
         }
       ],
       "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "Kerryjane Craigie",
+      "clave": "kerryjane craigie",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-11",
+      "ultima": "2026-11-23",
+      "ejemplos": [
+        {
+          "id": "2026-11-23-3cb29873",
+          "titulo": "Kerryjane Craigie lanza comunidad de aprendizaje exclusiva para mujeres con Octopi Poker",
+          "fecha": "2026-11-23"
+        },
+        {
+          "id": "2026-11-11-cc4001fc",
+          "titulo": "Kerryjane Craigie reporta crecimiento récord en poker femenino en Europa",
+          "fecha": "2026-11-11"
+        }
+      ],
+      "origen": "frase",
       "nuevo": false
     }
   ]

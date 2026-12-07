@@ -1,0 +1,409 @@
+{
+  "fecha": "2026-12-07",
+  "corridas": [
+    {
+      "id": "2026-12-07T12:00:31Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokestars-tough-call-podcast-episode-6-52968.htm",
+          "titular": "Elliot Roe Talks Mindset on This Week's PokerStars \"The Tough Call\" Podcast",
+          "primera_frase": "Elliot Roe gives some great advice."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/playtech-company-behind-ipoker-wins-best-b2b/",
+          "titular": "Playtech, Company Behind iPoker, Wins the Best B2B Poker Supplier PRO Award",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/martin-kabrhel-denied-entry-invitee-side-49320/",
+          "titular": "Martin Kabrhel Denied Entry to Invitee Side of WSOP $250,000 Pro-Am in the Bahamas",
+          "primera_frase": "Martin Kabrhel was not admitted to the invitee section of the World Series of Poker $250,000 Pro-Am taking place in the Bahamas, according to PokerNews."
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1795649-jackpoker-offers-500000-in-winter-windfall-giveaways",
+          "titular": "JackPoker Offers $500,000 In Winter Windfall Giveaways",
+          "primera_frase": "JackPoker’s Winter Windfall runs Dec. 7-20, offering two $250,000 draws with $25,000 Instant Cash and rewards for cash game players."
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226961-washington-dc-council-kills-online-casino-and",
+          "titular": "Washington D.C. Council Kills Online Casino and Poker Bill",
+          "primera_frase": "The D.C. Council has ended its attempt to legalize online casino games and online poker in Washington, D.C., for this Council period."
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/miguel-franco-lidera-la-lucha-por-los-485-080-del-pokerstars-54497.htm",
+          "titular": "Miguel Franco lidera la lucha por los 485.080 € del PokerStars Open de Praga",
+          "primera_frase": "El español afronta la jornada definitiva del torneo desde lo más alto de la clasificación."
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/eduardo-silva-se-quedo-con-el-evento-mas-caro-de-la-gran-final-millonaria",
+          "titular": "Eduardo Silva se quedó con el evento más caro de la Gran Final Millonaria",
+          "primera_frase": ""
+        },
+        {
+          "n": 8,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ya-disponible-en-ivoox-el-programa-404-con-santi-garcia-y-alvar-margets",
+          "titular": "Ya disponible en iVoox el programa 404 con Santi García y Àlvar Margets",
+          "primera_frase": "MarcaPóker"
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-prime-championship-attendance-52967.htm",
+          "titular": "Will WPT Prime Championship Hit 10,000 Entrants?",
+          "primera_frase": "It just missed 10k entries last year."
+        },
+        {
+          "n": 10,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/santas-coming-ggpoker-46-million-holiday/",
+          "titular": "Santa’s Coming to GGPoker - $46 Million in Holiday Giveaways & Massive Tournament Action",
+          "primera_frase": ""
+        },
+        {
+          "n": 11,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226960-pokerstars-on-fanduel-leads-us-online-poker",
+          "titular": "PokerStars on FanDuel Leads US Online Poker Market",
+          "primera_frase": "PokerStars Exclusively on FanDuel leads the real-money US poker market for the first time since the summer, the latest data from PRO DB shows."
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/pidio-matrimonio-wsop",
+          "titular": "¡El all-in de su vida! Ganó US$66K y le pidió matrimonio en pleno torneo de la WSOP",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/imran-pirmohamed-campeon-en-murcia-por-21.500-eu",
+          "titular": "Imran Pirmohamed, campeón en Murcia por 21.500 €",
+          "primera_frase": "PartyPoker Tour Murcia"
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/martin-kabrhel-wsoppb",
+          "titular": "¿Demasiado bueno para ser amateur? La WSOP le cerró la puerta del Pro-Am a Martin Kabrhel",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias-generales/poker-after-dark-regresa",
+          "titular": "¡Vuelve una leyenda! Poker After Dark regresa hoy y podrás verlo gratis",
+          "primera_frase": ""
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2026-ept-prague-live-blog-updates-52927.htm",
+          "titular": "Miguel Lorenzo Leads Final Ten in PokerStars Open Main Event",
+          "primera_frase": "The EPT Prague festival runs from December 2-13 at the Hilton Prague"
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ignition/especiales-de-domingo",
+          "titular": "¿Están preparados para una nueva edición de los Especiales de domingo de Ignition Poker?",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/imran-pirmohamed-encabeza-los-12-jugadores-que-iran-a-por-los-24.000-eu",
+          "titular": "Imran Pirmohamed encabeza los 12 jugadores que irán a por los 24.000 €",
+          "primera_frase": "PartyPoker Tour Murcia"
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/martin-kabrhel-denied-entry-to-250k-buy-in-wsop-tournament-52965.htm",
+          "titular": "Martin Kabrhel Denied Entry to $250K Buy-In WSOP Tournament",
+          "primera_frase": "Kabrhel hit out at the WSOP after being denied entry to the $250K invitee field."
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/negreanu-kabrhel-global-poker-awards",
+          "titular": "Global Poker Awards: doblete de Negreanu y un insólito premio para Kabrhel",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/nacho-sanchez-se-proclama-campeon-de-la-11.a-temporada-de-noche-de-poker",
+          "titular": "Nacho Sánchez se proclama campeón de la 11.ª temporada de Noche de Poker",
+          "primera_frase": "Noche de Poker"
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/cosmin-ionut-nica-wins-wsop-circuit-paradise-52963.htm",
+          "titular": "Community on Cosmin-Ionut Nica's Mind After Winning First-Ever WSOP Bracelet Event",
+          "primera_frase": "We have a winner in the Bahamas."
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/uruguay/enjoy-punta-del-este/luis-losada-gano-senior-50-punta-del-este",
+          "titular": "Luis Losada remontó con cinco ciegas y ganó el Senior +50 en Punta del Este",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/bsop-summer-satelites",
+          "titular": "Con solo US$33 puedes ganar un lugar en el BSOP Summer 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 25,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/wsop-latam-last-longer",
+          "titular": "Un parche que vale US$5.000: el last longer de GGPoker para el WSOP Super Circuit en Punta Cana",
+          "primera_frase": ""
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/casino-barcelona/julen-palacios-fue-el-campeon-de-espana-de-poker-y-la-temporada-2027-comenzara-en-barcelona",
+          "titular": "Julen Palacios fue el Campeón de España de Poker y la temporada 2027 comenzará en Barcelona",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-europa/kings-resort-repartira-e18m-en-premios-a-lo-largo-de-todo-diciembre",
+          "titular": "King’s Resort repartirá €1,8M en premios a lo largo de todo diciembre",
+          "primera_frase": ""
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/casino-palace-tendra-posada-navidena-tres-torneos-con-causa-y-mxn1m-gtd",
+          "titular": "Casino Palace tendrá Posada Navideña: tres torneos con causa y MXN$1M GTD",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-07T12:00:31Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/alex-foxen-bags-wsop-250k-day-2-chip-lead-52969.htm",
+          "titular": "Alex Foxen Enters WSOP $250K at Last Minute and Bags the Chip Lead",
+          "primera_frase": "Foxen could become a big WSOP POY favorite tommorrow.",
+          "con_extracto": true,
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/taye-farrant-wsop-paradise-freeroll-qualifier-52956.htm",
+          "titular": "23-Year-Old With No Tournament Cashes Freerolls Into WSOP Paradise Main Event",
+          "primera_frase": "Meet Taye Farrant, the 23-year-old who turned a freeroll into a $30,000 WSOP package.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "WSOP.com",
+          "url": "https://www.wsop.com/news/wsop-paradise-2026-bracelets-bounties-and-a-tight-poy-race/",
+          "titular": "WSOP PARADISE 2026: BRACELETS, BOUNTIES AND A TIGHT POY RACE",
+          "primera_frase": "Read up on everything that has taken place thus far at WSOP Paradise 2026, including our latest WSOP bracelet winners and who is leading the POY race.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/alex-foxen-leads-wsop-paradise-250k-pro-am",
+          "titular": "Alex Foxen leads final 11 in $250K WSOP Pro-Am with $4.5M up top",
+          "primera_frase": "Alex Foxen will start the final day of the $250,000 WSOP Pro-Am at WSOP Paradise as chip leader after bagging 8,725,000 on Sunday, despite only buying in at the end…",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 5,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1795611-cosmin-ionut-nica-wins-bracelet-and-draws-500000-mystery-bounty",
+          "titular": "Cosmin-Ionut Nica Wins Bracelet And Draws $500,000 Mystery Bounty",
+          "primera_frase": "Romanian takes down 2026 WSOP Paradise Circuit Championship mystery bounty event, taking both the bracelet and the largest bounty of $500,000.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/07/bryn-kenney-michael-addamo-among-those-tipped-to-join-australian-poker-tours-january-poker-festival-at-crown-melbourne/",
+          "titular": "Bryn Kenney, Michael Addamo among those tipped to join Australian Poker Tour’s January poker festival at Crown Melbourne",
+          "primera_frase": "Two of the poker world’s most feared high-stakes pros – Bryn Kenney and Australia’s very own Michael Addamo – are among those expected to take part in a new month-long poker festival to be hosted [...",
+          "tema": "High Stakes"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/martin-kabrhel-indignado-tras-ser-rechazado-torneo-250k-54498.htm",
+          "titular": "Martin Kabrhel, indignado tras ser rechazado en el torneo de 250.000 $ de las WSOP Paradise",
+          "primera_frase": "El checo considera ridícula la decisión de no admitirle entre los jugadores invitados.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/watson-clemen-deng-y-cosmin-ionut-nica-primeros-campeones-54496.htm",
+          "titular": "Mike Watson, Clemen Deng y Cosmin-Ionut Nica, primeros campeones de las WSOP Paradise 2026",
+          "primera_frase": "El festival de Bahamas ya ha entregado sus primeros brazaletes y premios millonarios.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/daniel-negreanu-paradise",
+          "titular": "Daniel Negreanu nos lleva al interior del torneo más caro de la WSOP Paradise: US$750K en juego",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/martin-kabrhel-denied-entry-invitee-side-49320/",
+          "titular": "Martin Kabrhel Denied Entry to Invitee Side of WSOP $250,000 Pro-Am in the Bahamas",
+          "primera_frase": "Martin Kabrhel was not admitted to the invitee section of the World Series of Poker $250,000 Pro-Am taking place in the Bahamas, according to PokerNews.",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/martin-kabrhel-wsoppb",
+          "titular": "¿Demasiado bueno para ser amateur? La WSOP le cerró la puerta del Pro-Am a Martin Kabrhel",
+          "primera_frase": ""
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/martin-kabrhel-denied-entry-to-250k-buy-in-wsop-tournament-52965.htm",
+          "titular": "Martin Kabrhel Denied Entry to $250K Buy-In WSOP Tournament",
+          "primera_frase": "Kabrhel hit out at the WSOP after being denied entry to the $250K invitee field."
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226961-washington-dc-council-kills-online-casino-and",
+          "titular": "Washington D.C. Council Kills Online Casino and Poker Bill",
+          "primera_frase": "The D.C. Council has ended its attempt to legalize online casino games and online poker in Washington, D.C., for this Council period."
+        },
+        {
+          "n": 14,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/playtech-company-behind-ipoker-wins-best-b2b/",
+          "titular": "Playtech, Company Behind iPoker, Wins the Best B2B Poker Supplier PRO Award",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/santas-coming-ggpoker-46-million-holiday/",
+          "titular": "Santa’s Coming to GGPoker - $46 Million in Holiday Giveaways & Massive Tournament Action",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/226960-pokerstars-on-fanduel-leads-us-online-poker",
+          "titular": "PokerStars on FanDuel Leads US Online Poker Market",
+          "primera_frase": "PokerStars Exclusively on FanDuel leads the real-money US poker market for the first time since the summer, the latest data from PRO DB shows."
+        },
+        {
+          "n": 17,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1795649-jackpoker-offers-500000-in-winter-windfall-giveaways",
+          "titular": "JackPoker Offers $500,000 In Winter Windfall Giveaways",
+          "primera_frase": "JackPoker’s Winter Windfall runs Dec. 7-20, offering two $250,000 draws with $25,000 Instant Cash and rewards for cash game players.",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/miguel-franco-lidera-la-lucha-por-los-485-080-del-pokerstars-54497.htm",
+          "titular": "Miguel Franco lidera la lucha por los 485.080 € del PokerStars Open de Praga",
+          "primera_frase": "El español afronta la jornada definitiva del torneo desde lo más alto de la clasificación.",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2026-ept-prague-live-blog-updates-52927.htm",
+          "titular": "Miguel Lorenzo Leads Final Ten in PokerStars Open Main Event",
+          "primera_frase": "The EPT Prague festival runs from December 2-13 at the Hilton Prague"
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/negreanu-kabrhel-global-poker-awards",
+          "titular": "Global Poker Awards: doblete de Negreanu y un insólito premio para Kabrhel",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/eduardo-silva-se-quedo-con-el-evento-mas-caro-de-la-gran-final-millonaria",
+          "titular": "Eduardo Silva se quedó con el evento más caro de la Gran Final Millonaria",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/uruguay/enjoy-punta-del-este/luis-losada-gano-senior-50-punta-del-este",
+          "titular": "Luis Losada remontó con cinco ciegas y ganó el Senior +50 en Punta del Este",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/casino-barcelona/julen-palacios-fue-el-campeon-de-espana-de-poker-y-la-temporada-2027-comenzara-en-barcelona",
+          "titular": "Julen Palacios fue el Campeón de España de Poker y la temporada 2027 comenzará en Barcelona",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/imran-pirmohamed-campeon-en-murcia-por-21.500-eu",
+          "titular": "Imran Pirmohamed, campeón en Murcia por 21.500 €",
+          "primera_frase": "PartyPoker Tour Murcia",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/imran-pirmohamed-encabeza-los-12-jugadores-que-iran-a-por-los-24.000-eu",
+          "titular": "Imran Pirmohamed encabeza los 12 jugadores que irán a por los 24.000 €",
+          "primera_frase": "PartyPoker Tour Murcia"
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

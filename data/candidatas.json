@@ -165,24 +165,6 @@
   ],
   "menciones": [
     {
-      "dominio": "pokernews.com",
-      "articulo": "https://www.pokernewsdaily.com/neymar-jr-wins-bsop-millions-r15000-49291/",
-      "enlace": "https://www.pokernews.com/news/2026/11/soccer-superstar-neymar-neymar-bsop-high-roller-title-52856.htm",
-      "fecha": "2026-11-23"
-    },
-    {
-      "dominio": "pokerindustrypro.com",
-      "articulo": "https://pokerfuse.com/latest-news/2026/11/pokerstars-set-leave-new-zealand-countrys-online/",
-      "enlace": "https://pokerindustrypro.com/news/article/226571-ggpoker-pokerstars-and-888-confirm-new-zealand",
-      "fecha": "2026-11-23"
-    },
-    {
-      "dominio": "octopipoker.ai",
-      "articulo": "https://www.pokernews.com/news/2026/11/octopi-poker-launch-women-s-poker-learning-community-52768.htm",
-      "enlace": "https://octopipoker.ai",
-      "fecha": "2026-11-23"
-    },
-    {
       "dominio": "gametheoryoptimal.com",
       "articulo": "https://pokerfuse.com/latest-news/2026/11/pokerstars-ggpoker-grab-8-nominations-each/",
       "enlace": "https://gametheoryoptimal.com/press/poker-industry-pro-announces-its-first-online/",
@@ -799,6 +781,24 @@
       "articulo": "https://www.poker-red.com/noticias/winamax-pone-rumbo-a-tulum-y-encara-la-recta-final-del-trilogy",
       "enlace": "https://www.winamax.es/torneos_todos-los-torneos_sunday-surprise",
       "fecha": "2026-12-06"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.pokernewsdaily.com/martin-kabrhel-denied-entry-invitee-side-49320/",
+      "enlace": "https://www.pokernews.com/news/2026/12/martin-kabrhel-denied-entry-to-250k-buy-in-wsop-tournament-52965.htm",
+      "fecha": "2026-12-07"
+    },
+    {
+      "dominio": "pokerindustrypro.com",
+      "articulo": "https://pokerfuse.com/latest-news/2026/12/playtech-company-behind-ipoker-wins-best-b2b/",
+      "enlace": "https://pokerindustrypro.com/news/article/223295-entain-completes-italy-migration-giocodigitale",
+      "fecha": "2026-12-07"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1795649-jackpoker-offers-500000-in-winter-windfall-giveaways",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-07"
     }
   ]
 }

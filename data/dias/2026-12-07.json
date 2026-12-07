@@ -1,0 +1,996 @@
+{
+  "fecha": "2026-12-07",
+  "titulo": "7 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-07T12:00:31Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "6-7 dic 2026",
+          "titulo": "Martin Kabrhel rechazado en la categoría de invitados del $250K WSOP Pro-Am",
+          "resumen": "El checo con seis brazaletes WSOP fue denegado en la sección de invitados del torneo de mayor buy-in en WSOP Paradise. El formato Pro-Am requiere aprobación de la WSOP para acceder a la categoría de amigos, una decisión que ha generado críticas sobre los cambios en la estructura invitacional del evento.",
+          "fuentes": [
+            {
+              "nombre": "PokerNewsDaily",
+              "fecha": "2026-12-06",
+              "url": "https://www.pokernewsdaily.com/martin-kabrhel-denied-entry-invitee-side-49320/",
+              "hora": "14:04"
+            },
+            {
+              "nombre": "Código Poker",
+              "fecha": "2026-12-07",
+              "url": "https://codigopoker.com/noticias/torneos/wsop/martin-kabrhel-wsoppb"
+            },
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-06",
+              "url": "https://www.pokernews.com/news/2026/12/martin-kabrhel-denied-entry-to-250k-buy-in-wsop-tournament-52965.htm",
+              "hora": "05:20"
+            }
+          ],
+          "cuerpo": "Martin Kabrhel, poseedor de seis brazaletes WSOP y casi $20 millones en ganancias en torneos en vivo, fue rechazado por la WSOP tanto en el lado profesional como en el de invitados del $250,000 WSOP Pro-Am disputado en WSOP Paradise en las Bahamas. El lado pro del evento no permitía late registration ni reentries, solo para jugadores que entraron desde el inicio; Kabrhel posteriormente publicó en X su inconformidad por la negación de acceso al lado de invitados.\n\nSegún PokerNews, el formato Pro-Am permite a los profesionales entrar sin necesidad de invitación, pero los solicitantes del lado de invitados requieren aprobación de la WSOP. Los dos lados corren separados hasta que se alcanza la etapa de premios, momento en el cual se combinan los campos. Kabrhel consideró ridícula la decisión de no admitirle entre los jugadores invitados.\n\nLa estructura ha atraído crítica adicional; Shaun Deeb expresó sus objeciones al cambio respecto al formato invitacional tradicional.",
+          "imagen": "https://www.pokernewsdaily.com/wp-content/uploads/2026/12/martin-kabrhel-denied-entry-invitee-side.png",
+          "imagenes": [
+            {
+              "url": "https://www.pokernewsdaily.com/wp-content/uploads/2026/12/martin-kabrhel-denied-entry-invitee-side.png",
+              "fuente": "PokerNewsDaily",
+              "enlace": "https://www.pokernewsdaily.com/martin-kabrhel-denied-entry-invitee-side-49320/"
+            }
+          ]
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "6 dic 2026",
+          "titulo": "Playtech gana Best B2B Poker Supplier en Poker Industry PRO Awards 2026",
+          "resumen": "Playtech, compañía detrás de iPoker, fue reconocida como el mejor proveedor de póker B2B en los premios inaugural de Poker Industry PRO Awards. El galardón destaca sus logros en 2026, incluyendo su asociación con FanDuel para el mercado estadounidense regulado.",
+          "fuentes": [
+            {
+              "nombre": "Pokerfuse",
+              "fecha": "2026-12-06",
+              "url": "https://pokerfuse.com/latest-news/2026/12/playtech-company-behind-ipoker-wins-best-b2b/",
+              "hora": "22:56"
+            }
+          ],
+          "cuerpo": "Playtech fue nombrada Best B2B Poker Supplier en los Poker Industry PRO Awards 2026, según Pokerfuse. El reconocimiento destaca los esfuerzos de Playtech en servir a sus operadores asociados, considerando factores como nuevos socios y entradas a mercados durante el año, productos y tecnología entregados a socios existentes, así como retención de socios.\n\nUno de los mayores logros de Playtech en 2026 fue su asociación con FanDuel, que permitió a la compañía suministrar su plataforma de póker online al mercado estadounidense regulado por primera vez. iPoker, la red de póker online de larga trayectoria de Playtech, comenzó el año con más de 80 skins activos, posicionándose como la red de póker tanto por cantidad de marcas como por tráfico en mesas de dinero.",
+          "imagen": "https://pokerfuse.com/share/pf/26954/be1a2b38204c.jpg",
+          "imagenes": [
+            {
+              "url": "https://pokerfuse.com/share/pf/26954/be1a2b38204c.jpg",
+              "fuente": "Pokerfuse",
+              "enlace": "https://pokerfuse.com/latest-news/2026/12/playtech-company-behind-ipoker-wins-best-b2b/"
+            }
+          ]
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "7 dic 2026",
+          "titulo": "Julen Palacios se proclama Campeón de España de Poker 2026",
+          "resumen": "Julen Palacios ganó el Campeonato de España de Poker (CEP) por PokerStars en Casino Perelada, cerrando una edición con récords de participación. La temporada 2027 comenzará en Barcelona.",
+          "fuentes": [
+            {
+              "nombre": "Código Poker",
+              "fecha": "2026-12-07",
+              "url": "https://codigopoker.com/casino-barcelona/julen-palacios-fue-el-campeon-de-espana-de-poker-y-la-temporada-2027-comenzara-en-barcelona"
+            }
+          ],
+          "cuerpo": "Julen Palacios se proclamó Campeón de España de Poker 2026 en Casino Perelada, coronándose así tras el Campeonato de España de Poker por PokerStars (CEP), según Código Poker. El torneo cerró la 20º edición del circuito decano del póker español con una temporada marcada por récords de participación.\n\nEl CEP completó seis etapas en Barcelona (en dos ocasiones), Murcia, Madrid, Málaga y Perelada, acumulando 6.518 entradas en los Main Events, superando por 1.079 inscripciones los registros de la edición anterior, un crecimiento de aproximadamente 20 por ciento. Palacios llegaba a Perelada como líder de la clasificación general con 3.430 puntos, seguido de Mehdi Rebai con 3.035 y Jesús Hervás con 2.815, aunque Daniel Hernández, integrante del Team Pro CEP y ganador del Main Event del CEP Málaga, se convirtió en su principal rival por el título. La temporada 2027 comenzará en Barcelona.",
+          "region": "europa",
+          "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/04110509/Julen-Palacios-campeon-de-Espana-de-Poker-2026-750x500.jpeg",
+          "imagenes": [
+            {
+              "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/04110509/Julen-Palacios-campeon-de-Espana-de-Poker-2026-750x500.jpeg",
+              "fuente": "Código Poker",
+              "enlace": "https://codigopoker.com/casino-barcelona/julen-palacios-fue-el-campeon-de-espana-de-poker-y-la-temporada-2027-comenzara-en-barcelona"
+            }
+          ]
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "7 dic 2026",
+            "titulo": "Eduardo Silva gana Super High Roller de Gran Final Millonaria con $130,270",
+            "resumen": "El brasileño Eduardo Silva se coronó campeón del Super High Roller en el Enjoy Punta del Este, derrotando a su compatriota Iago Peixoto en heads-up. El evento de dos días registró 79 entradas y superó el garantizado de $250,000.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-07",
+                "url": "https://codigopoker.com/noticias/eduardo-silva-se-quedo-con-el-evento-mas-caro-de-la-gran-final-millonaria"
+              }
+            ],
+            "cuerpo": "Eduardo Silva, brasileño, ganó el Super High Roller de la Gran Final Millonaria en Enjoy Punta del Este tras superar el heads-up a su compatriota Iago Peixoto, según Código Poker. Silva se embolsó $130,270 por el primer premio. El evento tuvo dos días de duración, registró 79 entradas y entregó un pozo total de $383,150, superando el garantizado de $250,000.\n\nIago Peixoto, quien terminó como runner-up, recibió $74,715 y sumó así su segunda mesa final en la Gran Final Millonaria; previamente había terminado en cuarto puesto en el High Roller. Gabriel Valls, uruguayo, completó el podio en tercer lugar con $46,745. También completaron el recuento Pablo Nazar, Vlad Lache, Jean Franco Sierra, Antonio Romero (segunda mesa final en la serie) y Alex Komaromi.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2025/12/09214254/eduardo-silva_GFM-DIA-1-EPT-DIC-25-s-750x421.jpg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2025/12/09214254/eduardo-silva_GFM-DIA-1-EPT-DIC-25-s-750x421.jpg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/eduardo-silva-se-quedo-con-el-evento-mas-caro-de-la-gran-final-millonaria"
+              }
+            ]
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "7 dic 2026",
+            "titulo": "Luis Losada gana Senior Event +50 de Gran Final Millonaria remontando con cinco ciegas",
+            "resumen": "El argentino Luis Losada se proclamó campeón del Senior Event +50 de la Gran Final Millonaria en Enjoy Punta del Este tras una remontada desde el stack más corto. Losada derrotó a Israel Vanini en heads-up y se llevó $31,725.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-07",
+                "url": "https://codigopoker.com/noticias/torneos/uruguay/enjoy-punta-del-este/luis-losada-gano-senior-50-punta-del-este"
+              }
+            ],
+            "cuerpo": "Luis Losada, argentino, ganó el Senior Event +50 de la Gran Final Millonaria en Enjoy Punta del Este tras una notable remontada desde cinco ciegas grandes, según Código Poker. Losada, quien pasó buena parte del tramo decisivo con pocas fichas, derrotó a su amigo Israel Vanini en heads-up y se llevó un premio de $31,725.\n\nDesde las tres mesas hasta alcanzar los cuatro jugadores finales, Losada estuvo corto de fichas, remando constantemente su stack. Cuando llegó a la mesa final con cinco ciegas grandes, continuó doblándose hasta ganar puntos. Losada disfrutó del heads-up contra Vanini, amigo suyo, describiendo la experiencia como entretenida.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/05/13162048/Players_EPT_PuntaDelEste_MAINEVENTDay3_DAY3_13Mayo2026_-11-750x422.jpg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/05/13162048/Players_EPT_PuntaDelEste_MAINEVENTDay3_DAY3_13Mayo2026_-11-750x422.jpg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/uruguay/enjoy-punta-del-este/luis-losada-gano-senior-50-punta-del-este"
+              }
+            ]
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 15232,
+        "tokens_cache_escritura": 0,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 5862,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.044542
+      },
+      "recoleccion": {
+        "corte": "2026-12-06T09:00:29Z",
+        "motivo_corte": "última corrida exitosa (2026-12-06 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 120,
+            "por_orden": 91,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 1,
+            "por_tematica": 14
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 4
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "WSOP.com": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 9,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "GamblingNews": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 10,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 9,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 1,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 4,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 4,
+              "enviados": 2
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 9,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 17,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 3
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 27,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 5
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 22,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 250,
+        "titulares_nuevos": 24,
+        "titulares_enviados": 24,
+        "pendientes_enviados": 13,
+        "articulos_abiertos": 14,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 16,
+        "fuentes_con_fallo": 1,
+        "fuentes_en_pausa": 4,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 4,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 2,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 4
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "orden",
+            "leidos": 10,
+            "por_fecha": 0,
+            "por_orden": 9,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 0,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": true,
+            "prioritarios": 0,
+            "por_tematica": 10,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 9,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 2,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 2,
+            "por_fecha": 1,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 6,
+            "por_fecha": 4,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 4,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 9,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 3,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 17,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 2,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 32,
+            "nuevos": 5,
+            "modo": "orden",
+            "leidos": 32,
+            "por_fecha": 0,
+            "por_orden": 27,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 5
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 2,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 22,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "fallo",
+            "motivo": "error del servidor (HTTP 522)"
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 4
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "WSOP.com",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 9,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 10,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 9,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 1,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 4,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 4,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 9,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 17,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 27,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 5
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 22,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "Washington D.C. interrumpe intento de legalizar casino online y póker",
+          "motivo": "sin dato concreto (nombre, monto o evento)",
+          "fuentes": [
+            "Poker Industry PRO"
+          ]
+        },
+        {
+          "titulo": "Playtech gana Best B2B Poker Supplier en Poker Industry PRO Awards 2026",
+          "motivo": "superlativo quitado: «histórica»",
+          "fuentes": [
+            "Pokerfuse"
+          ]
+        },
+        {
+          "titulo": "Miguel Franco lidera el PokerStars Open de Praga con €485.080 en juego",
+          "motivo": "superlativo quitado: «espectacular»",
+          "fuentes": [
+            "PokerNews en español",
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Daniel Negreanu gana dos premios en Global Poker Awards; Martin Kabrhel estrena categoría de Best Villain",
+          "motivo": "nombre no presente en las fuentes: Most Entertaining Player",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Julen Palacios se proclama Campeón de España de Poker 2026",
+          "motivo": "superlativo quitado: «histórica»",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Miguel Franco lidera el PokerStars Open de Praga con €485.080 en juego",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "titulo": "Imran Pirmohamed gana PartyPoker Tour Murcia con €21.500",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "tema": "Tema: Lucas Jumalon",
+          "url": "https://www.pokernews.com/news/2026/12/alex-foxen-bags-wsop-250k-day-2-chip-lead-52969.htm",
+          "motivo": "oración quitada (cifra «8,725,000», cifra «6», cifra «5»): «Alex Foxen lidera al final del Día 2 con 8,725,000 en fichas»"
+        },
+        {
+          "tema": "Tema: Lucas Jumalon",
+          "url": "https://www.pokernews.com/news/2026/12/alex-foxen-bags-wsop-250k-day-2-chip-lead-52969.htm",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "motivo": "formato de dólares corregido en 2 tarjeta(s) (US$/USD → $)"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «JackPoker»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «JackPoker»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «JackPoker»"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 6,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4272,
+        "tokens_salida": 591,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.007227
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 9,
+        "enviadas": 28,
+        "archivo": 12,
+        "rescatada": false,
+        "costo_usd": 0.007227,
+        "salas": 3
+      },
+      "documentos_sei": {
+        "estado": "incompletos",
+        "usados": [],
+        "faltan": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "caracteres": 0,
+        "aviso": "Faltan documentos de SEI para la redacción: guia-traduccion-poker.md, reglas-comunes-sei.md, estandar-editorial-notas.md, redaccion-natural-anti-ia.md."
+      },
+      "temas": [
+        {
+          "tema": "WSOP Paradise",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "Confirmación: Alex Foxen es chip leader con 8,725,000; $4.5M en juego para el ganador.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-07",
+              "url": "https://www.pokerlistings.com/news/alex-foxen-leads-wsop-paradise-250k-pro-am",
+              "hora": "04:56",
+              "fuente": "PokerListings"
+            },
+            {
+              "aporta": "Cosmin-Ionut Nica, rumano, gana brazalete en WSOP Paradise Circuit Championship Mystery Bounty; recibe la mayor bounty de $500,000.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-06",
+              "url": "https://www.cardplayer.com/poker-news/1795611-cosmin-ionut-nica-wins-bracelet-and-draws-500000-mystery-bounty",
+              "hora": "15:54",
+              "fuente": "CardPlayer"
+            },
+            {
+              "aporta": "Martin Kabrhel indignado tras rechazo; considera ridícula la decisión.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-07",
+              "url": "https://es.pokernews.com/noticias/2026/12/martin-kabrhel-indignado-tras-ser-rechazado-torneo-250k-54498.htm",
+              "hora": "07:09",
+              "fuente": "PokerNews en español"
+            },
+            {
+              "aporta": "Primeros campeones de WSOP Paradise 2026: Mike Watson, Clemen Deng y Cosmin-Ionut Nica.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-07",
+              "url": "https://es.pokernews.com/noticias/2026/12/watson-clemen-deng-y-cosmin-ionut-nica-primeros-campeones-54496.htm",
+              "hora": "05:25",
+              "fuente": "PokerNews en español"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 10960,
+        "tokens_salida": 5271,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.037315
+      },
+      "registro": {
+        "hechos": 6,
+        "cambios_salas": 4,
+        "paises_confirmados": 0
+      }
+    }
+  ]
+}
