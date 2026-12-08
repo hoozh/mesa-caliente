@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "ventana_dias": 30,
-  "hechos_revisados": 272,
+  "hechos_revisados": 270,
   "personalidades": [
     {
       "texto": "Carlos Serrano",
@@ -385,31 +385,47 @@
       "nuevo": false
     },
     {
-      "texto": "Jorge Guzmán Flórez",
-      "clave": "jorge guzman florez",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 1,
-      "primera": "2026-11-07",
-      "ultima": "2026-11-13",
-      "paises": [
-        "Colombia"
-      ],
+      "texto": "Antonio Esfandiari",
+      "clave": "antonio esfandiari",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-08",
+      "ultima": "2026-12-08",
+      "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-13-a44a6efa",
-          "titulo": "Jacson Rodríguez gana su primer anillo WSOP Circuit Panamá en PLO 4 Championship",
-          "fecha": "2026-11-13"
+          "id": "2026-12-08-8df07296",
+          "titulo": "Scott Gaughan asegura récord de ganancia en The Big Game on Tour con $79,800",
+          "fecha": "2026-12-08"
         },
         {
-          "id": "2026-11-12-74c4db06",
-          "titulo": "Daniel Villalta gana su primer anillo WSOP Circuit en Panamá",
-          "fecha": "2026-11-12"
+          "id": "2026-11-08-64ecf1a0",
+          "titulo": "Doug Polk y Tony Hinchcliffe encabezan PokerStars Big Game on Tour",
+          "fecha": "2026-11-08"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Scott Gaughan",
+      "clave": "scott gaughan",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-08",
+      "ultima": "2026-12-08",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-08-8df07296",
+          "titulo": "Scott Gaughan asegura récord de ganancia en The Big Game on Tour con $79,800",
+          "fecha": "2026-12-08"
         },
         {
-          "id": "2026-11-07-55d76ef1",
-          "titulo": "47 jugadores avanzan en Mini Main Event WSOP Circuit Panamá tras cuatro vuelos",
-          "fecha": "2026-11-07"
+          "id": "2026-11-08-64ecf1a0",
+          "titulo": "Doug Polk y Tony Hinchcliffe encabezan PokerStars Big Game on Tour",
+          "fecha": "2026-11-08"
         }
       ],
       "nuevo": false
@@ -598,29 +614,6 @@
           "id": "2026-11-10-aa1b4e2e",
           "titulo": "Gaspar Fernández lidera el Mystery Bounty WSOP Circuit Panamá con 709.000 fichas",
           "fecha": "2026-11-10"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Jared Bleznick",
-      "clave": "jared bleznick",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-15",
-      "ultima": "2026-11-20",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-20-330c872b",
-          "titulo": "GucciNIKE gana US$ 600.000 en PLO5 contra Jared Bleznick en CoinPoker",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-15-f04a19cb",
-          "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
-          "fecha": "2026-11-15"
         }
       ],
       "nuevo": false
@@ -1115,6 +1108,29 @@
       "nuevo": false
     },
     {
+      "texto": "Big Game",
+      "clave": "big game",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-01",
+      "ultima": "2026-12-08",
+      "ejemplos": [
+        {
+          "id": "2026-12-08-8df07296",
+          "titulo": "Scott Gaughan asegura récord de ganancia en The Big Game on Tour con $79,800",
+          "fecha": "2026-12-08"
+        },
+        {
+          "id": "2026-12-01-7e4172b2",
+          "titulo": "Doug Polk y Antonio Esfandiari juegan el bote de la temporada en The Big Game on Tour",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
       "texto": "República Dominicana",
       "clave": "republica dominicana",
       "apariciones": 3,
@@ -1232,29 +1248,6 @@
         }
       ],
       "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "Kerryjane Craigie",
-      "clave": "kerryjane craigie",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-11",
-      "ultima": "2026-11-23",
-      "ejemplos": [
-        {
-          "id": "2026-11-23-3cb29873",
-          "titulo": "Kerryjane Craigie lanza comunidad de aprendizaje exclusiva para mujeres con Octopi Poker",
-          "fecha": "2026-11-23"
-        },
-        {
-          "id": "2026-11-11-cc4001fc",
-          "titulo": "Kerryjane Craigie reporta crecimiento récord en poker femenino en Europa",
-          "fecha": "2026-11-11"
-        }
-      ],
-      "origen": "frase",
       "nuevo": false
     }
   ]
