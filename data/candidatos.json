@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "ventana_dias": 30,
   "hechos_revisados": 270,
   "personalidades": [
@@ -27,6 +27,34 @@
           "id": "2026-11-16-22f4ac05",
           "titulo": "Gabriel Nóbrega [nacionalidad a confirmar] gana dos torneos en el BSOP Millions 2026",
           "fecha": "2026-11-16"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Renan Bruschi",
+      "clave": "renan bruschi",
+      "apariciones": 3,
+      "dias": 3,
+      "fuentes": 2,
+      "primera": "2026-11-23",
+      "ultima": "2026-12-09",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-09-5c49eee3",
+          "titulo": "Belarmino de Souza lidera brasileños al Día 2 del GGMillion$ Championship en WSOP Paradise",
+          "fecha": "2026-12-09"
+        },
+        {
+          "id": "2026-11-24-7f8e6afd",
+          "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
+          "fecha": "2026-11-24"
+        },
+        {
+          "id": "2026-11-23-9e0cbb0b",
+          "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
+          "fecha": "2026-11-23"
         }
       ],
       "nuevo": false
@@ -385,52 +413,6 @@
       "nuevo": false
     },
     {
-      "texto": "Antonio Esfandiari",
-      "clave": "antonio esfandiari",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-08",
-      "ultima": "2026-12-08",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-08-8df07296",
-          "titulo": "Scott Gaughan asegura récord de ganancia en The Big Game on Tour con $79,800",
-          "fecha": "2026-12-08"
-        },
-        {
-          "id": "2026-11-08-64ecf1a0",
-          "titulo": "Doug Polk y Tony Hinchcliffe encabezan PokerStars Big Game on Tour",
-          "fecha": "2026-11-08"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Scott Gaughan",
-      "clave": "scott gaughan",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-08",
-      "ultima": "2026-12-08",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-08-8df07296",
-          "titulo": "Scott Gaughan asegura récord de ganancia en The Big Game on Tour con $79,800",
-          "fecha": "2026-12-08"
-        },
-        {
-          "id": "2026-11-08-64ecf1a0",
-          "titulo": "Doug Polk y Tony Hinchcliffe encabezan PokerStars Big Game on Tour",
-          "fecha": "2026-11-08"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Punnat Punsri",
       "clave": "punnat punsri",
       "apariciones": 2,
@@ -502,29 +484,6 @@
       "nuevo": false
     },
     {
-      "texto": "Pablo Reynoso",
-      "clave": "pablo reynoso",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-08",
-      "ultima": "2026-11-26",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-26-9a9ee53a",
-          "titulo": "Pablo Reynoso [nacionalidad a confirmar] gana el título de Jugador del Año en la Liga Patagónica de Poker",
-          "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-08-bfe58dd6",
-          "titulo": "Julián Ventura [nacionalidad a confirmar] lidera Día 1A del Main Event WSOP Circuit Rosario",
-          "fecha": "2026-11-08"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Bryan Taylor",
       "clave": "bryan taylor",
       "apariciones": 2,
@@ -571,29 +530,6 @@
       "nuevo": false
     },
     {
-      "texto": "Renan Bruschi",
-      "clave": "renan bruschi",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-23",
-      "ultima": "2026-11-24",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-24-7f8e6afd",
-          "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
-          "fecha": "2026-11-24"
-        },
-        {
-          "id": "2026-11-23-9e0cbb0b",
-          "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
-          "fecha": "2026-11-23"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Gaspar Fernández",
       "clave": "gaspar fernandez",
       "apariciones": 2,
@@ -614,6 +550,75 @@
           "id": "2026-11-10-aa1b4e2e",
           "titulo": "Gaspar Fernández lidera el Mystery Bounty WSOP Circuit Panamá con 709.000 fichas",
           "fecha": "2026-11-10"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Jared Bleznick",
+      "clave": "jared bleznick",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-15",
+      "ultima": "2026-11-20",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-20-330c872b",
+          "titulo": "GucciNIKE gana US$ 600.000 en PLO5 contra Jared Bleznick en CoinPoker",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-15-f04a19cb",
+          "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
+          "fecha": "2026-11-15"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Fabiano Kovalski",
+      "clave": "fabiano kovalski",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-19",
+      "ultima": "2026-11-20",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-20-27c5906e",
+          "titulo": "Darci Fantin [nacionalidad a confirmar] lidera Día 2 del 100K Super High Roller en BSOP Millions",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-19-573be004",
+          "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
+          "fecha": "2026-11-19"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Gal Yifrach",
+      "clave": "gal yifrach",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-18",
+      "ultima": "2026-11-19",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-19-fe0a9fcf",
+          "titulo": "Gal Yifrach gana el PokerStars NAPT Main Event por US$ 543.025",
+          "fecha": "2026-11-19"
+        },
+        {
+          "id": "2026-11-18-bd9e434e",
+          "titulo": "Gal Yifrach se declara culpable de juego ilegal y enfrenta deportación de EE.UU.",
+          "fecha": "2026-11-18"
         }
       ],
       "nuevo": false
@@ -970,29 +975,6 @@
       "nuevo": false
     },
     {
-      "texto": "Tough Call",
-      "clave": "tough call",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-08",
-      "ultima": "2026-12-03",
-      "ejemplos": [
-        {
-          "id": "2026-12-03-57dbb546",
-          "titulo": "Elliot Roe, coach de mentalidad y desempeño, se une al podcast Tough Call de PokerStars",
-          "fecha": "2026-12-03"
-        },
-        {
-          "id": "2026-11-08-2c905420",
-          "titulo": "The Tough Call: podcast de PokerStars aborda confianza mediática y desinformación",
-          "fecha": "2026-11-08"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "APT Championship 2026",
       "clave": "apt championship 2026",
       "apariciones": 2,
@@ -1248,6 +1230,29 @@
         }
       ],
       "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "Kerryjane Craigie",
+      "clave": "kerryjane craigie",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-11",
+      "ultima": "2026-11-23",
+      "ejemplos": [
+        {
+          "id": "2026-11-23-3cb29873",
+          "titulo": "Kerryjane Craigie lanza comunidad de aprendizaje exclusiva para mujeres con Octopi Poker",
+          "fecha": "2026-11-23"
+        },
+        {
+          "id": "2026-11-11-cc4001fc",
+          "titulo": "Kerryjane Craigie reporta crecimiento récord en poker femenino en Europa",
+          "fecha": "2026-11-11"
+        }
+      ],
+      "origen": "frase",
       "nuevo": false
     }
   ]

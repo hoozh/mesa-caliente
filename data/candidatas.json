@@ -166,66 +166,6 @@
   "menciones": [
     {
       "dominio": "copagusa.com",
-      "articulo": "https://www.wsop.com/news/ryan-brown-wins-caesars-new-orleans-wsop-circuit-main-event/",
-      "enlace": "https://www.copagusa.com/",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "thehendonmob.com",
-      "articulo": "https://www.pokernews.com/news/2026/11/26-year-old-poker-prodigy-takes-2026-earnings-to-10m-52889.htm",
-      "enlace": "https://pokerdb.thehendonmob.com/player.php?a=s&n=989789",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "raig.org",
-      "articulo": "https://www.pokernews.com/news/2026/11/pokerstars-ept-prague-to-debut-some-exciting-new-formats-52885.htm",
-      "enlace": "https://www.raig.org/",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "gamblingtherapy.org",
-      "articulo": "https://www.pokernews.com/news/2026/11/pokerstars-ept-prague-to-debut-some-exciting-new-formats-52885.htm",
-      "enlace": "https://www.gamblingtherapy.org/en",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "responsiblegambling.org",
-      "articulo": "https://www.pokernews.com/news/2026/11/pokerstars-ept-prague-to-debut-some-exciting-new-formats-52885.htm",
-      "enlace": "https://www.responsiblegambling.org/",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "spadepoker.com",
-      "articulo": "https://www.pokernews.com/news/2026/11/the-slide-takes-over-how-poker-s-dealing-method-is-changing-52863.htm",
-      "enlace": "https://www.spadepoker.com/en/news/fraudsters-robbed-poker-players-of-hundreds-of-thousands-of-euros-arrested-by-french-police",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "pokerfuse.com",
-      "articulo": "https://www.pokernews.com/news/2026/11/the-slide-takes-over-how-poker-s-dealing-method-is-changing-52863.htm",
-      "enlace": "https://pokerfuse.com/features/interviews/222084-slide-dealing-no-smart-glasses-stricter-seating",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "casinos.com",
-      "articulo": "https://www.pokernews.com/news/2026/11/the-slide-takes-over-how-poker-s-dealing-method-is-changing-52863.htm",
-      "enlace": "https://www.casinos.com/us/news/slide-hustle-south-point-poker-experiments-with-new-ish-dealer-method-to-prevent-cheating",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "nolandalla.com",
-      "articulo": "https://www.pokernews.com/news/2026/11/beloved-barge-player-mark-old-bear-hughes-passes-away-52876.htm",
-      "enlace": "https://www.nolandalla.com/dinner-dickie-brennans-bear/",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "bsop.com.br",
-      "articulo": "https://codigopoker.com/brazilian-series-of-poker/carlos-serrano-cuarto-50k-pko-bsop",
-      "enlace": "https://bsop.com.br/bsop-millions/",
-      "fecha": "2026-11-25"
-    },
-    {
-      "dominio": "copagusa.com",
       "articulo": "https://www.wsop.com/news/wsop-partners-with-stake-for-wsop-paradise-2026/",
       "enlace": "https://www.copagusa.com/",
       "fecha": "2026-11-26"
@@ -781,6 +721,48 @@
       "articulo": "https://www.cardplayer.com/poker-news/1796363-coinpoker-brings-full-poker-room-experience-to-desktop-browsers",
       "enlace": "https://cardplayer.pokercoaching.com/courses",
       "fecha": "2026-12-08"
+    },
+    {
+      "dominio": "globalpoker.com",
+      "articulo": "https://www.pokerlistings.com/news/global-poker-exits-utah-state-gambling-crackdown",
+      "enlace": "https://media.globalpoker.com/vgwholdings89e8-vgw-prod-817c/media/261201-POL-POK-TCs-31-0.pdf",
+      "fecha": "2026-12-09"
+    },
+    {
+      "dominio": "utah.gov",
+      "articulo": "https://www.pokerlistings.com/news/global-poker-exits-utah-state-gambling-crackdown",
+      "enlace": "https://attorneygeneral.utah.gov/utah-sues-stake/",
+      "fecha": "2026-12-09"
+    },
+    {
+      "dominio": "courtlistener.com",
+      "articulo": "https://www.pokerlistings.com/news/global-poker-exits-utah-state-gambling-crackdown",
+      "enlace": "https://storage.courtlistener.com/recap/gov.uscourts.utd.168095/gov.uscourts.utd.168095.32.0.pdf",
+      "fecha": "2026-12-09"
+    },
+    {
+      "dominio": "gtowizard.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/gto-wizard-unveils-completely-free-spot-of-the-week-feature-52944.htm",
+      "enlace": "https://gtowizard.com/week/",
+      "fecha": "2026-12-09"
+    },
+    {
+      "dominio": "santepubliquemontreal.ca",
+      "articulo": "https://www.pokerlistings.com/news/quebec-online-poker-igaming-new-government",
+      "enlace": "https://santepubliquemontreal.ca/actualite/jeux-de-hasard-et-dargent-montreal-des-pratiques-qui-se-transforment",
+      "fecha": "2026-12-09"
+    },
+    {
+      "dominio": "abigaming.ca",
+      "articulo": "https://www.pokerlistings.com/news/quebec-online-poker-igaming-new-government",
+      "enlace": "https://www.abigaming.ca/news/albertans-choosing-safe-regulated-igaming/",
+      "fecha": "2026-12-09"
+    },
+    {
+      "dominio": "entaingroup.com",
+      "articulo": "https://www.pokerlistings.com/news/quebec-online-poker-igaming-new-government",
+      "enlace": "https://www.entaingroup.com/news-insights/latest-news/2026/world-cup-fever-to-major-league-soccer-momentum/",
+      "fecha": "2026-12-09"
     }
   ]
 }

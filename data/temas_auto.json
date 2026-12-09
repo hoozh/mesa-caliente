@@ -515,7 +515,7 @@
         "Triton North Cyprus"
       ],
       "alta": "2026-11-22",
-      "ultima_novedad": "2026-12-08",
+      "ultima_novedad": "2026-12-09",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
@@ -568,7 +568,7 @@
         "pokerindustrypro.com",
         "tightpoker.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: José Gil Rodriguez",
@@ -596,7 +596,7 @@
         "pokerindustrypro.com",
         "tightpoker.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: Fair Play",
@@ -610,7 +610,7 @@
         "pokerindustrypro.com",
         "tightpoker.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: Martin Kabrhel",
@@ -624,6 +624,20 @@
         "pokerindustrypro.com",
         "pokernews.com",
         "pokernewsdaily.com"
+      ],
+      "estado": "activo"
+    },
+    {
+      "nombre": "Tema: Biao Ding",
+      "palabras_clave": [
+        "Biao Ding"
+      ],
+      "alta": "2026-12-09",
+      "ultima_novedad": "2026-12-09",
+      "fuentes": [
+        "cardplayer.com",
+        "codigopoker.com",
+        "pokernews.com"
       ],
       "estado": "activo"
     }
