@@ -726,14 +726,15 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
     except Exception:
         traceback.print_exc()
 
-    try:  # base de datos de SEI: fichas normalizadas, fuentes y auditoría (sin modelo, sin costo)
+    if generar_pagina:
+        pagina.generar(raiz, hoy, ahora)
+    # Base de datos de SEI: fichas normalizadas, fuentes y auditoría (sin modelo, sin costo). Va después de la
+    # página porque lee los textos del día de docs/datos/tarjetas.json, que escribe la página.
+    try:
         ruta_arch = ruta_archivo_resultados(raiz)
         base_mod.generar(raiz, hoy, ruta_arch if "privado" in str(ruta_arch) else None)
     except Exception:
         traceback.print_exc()
-
-    if generar_pagina:
-        pagina.generar(raiz, hoy, ahora)
     return corrida
 
 
