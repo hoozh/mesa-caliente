@@ -386,3 +386,34 @@ def test_historial_carga_verifica_y_no_duplica(raiz_temporal):
     assert leer_json(raiz_temporal / "data" / "costos.json")["corridas"][-1]["tipo"] == "historial"
     # Segunda vez: nada que cargar.
     assert historial_registro.pendientes(raiz_temporal) == []
+
+
+# ---------------------------------------------------------------- aviso de estándares de SEI (10 dic 2026)
+
+def _costos_sei(raiz, estados):
+    aviso = "Faltan documentos de SEI para la redacción: guia-traduccion-poker.md, reglas-comunes-sei.md."
+    (raiz / "data").mkdir(exist_ok=True)
+    (raiz / "data" / "costos.json").write_text(json.dumps({"corridas": [
+        {"fecha": f, "tipo": "redaccion", "documentos_sei": e, **({"aviso": aviso} if e == "incompletos" else {})} for f, e in estados]}), encoding="utf-8")
+
+
+def test_el_brief_avisa_cuando_falla_la_descarga_de_un_estandar(raiz_temporal):
+    _registro(raiz_temporal)
+    # Semana W43 (19 al 25 oct) y el lunes 26 en que corre el brief; el 18 queda fuera.
+    _costos_sei(raiz_temporal, [("2026-10-18", "incompletos"), ("2026-10-20", "completos"), ("2026-10-23", "incompletos"), ("2026-10-26", "incompletos")])
+    brief = semanal.generar_brief(raiz_temporal, AHORA.date(), AHORA, Modelo(RESPUESTA))
+    assert len(brief["avisos"]) == 1
+    a = brief["avisos"][0]
+    assert "2 días, del 23/10 al 26/10" in a and "guia-traduccion-poker.md, reglas-comunes-sei.md" in a and "SEI_LECTURA_TOKEN" in a
+    md = semanal.escribir(raiz_temporal, brief)["md"].read_text(encoding="utf-8")
+    assert "Aviso:" in md and md.index("Aviso:") < md.index("## Temas de la semana")  # arriba de todo en el correo
+
+
+def test_sin_fallas_no_hay_aviso_y_el_aviso_sale_aunque_no_haya_hechos(raiz_temporal):
+    _registro(raiz_temporal)
+    _costos_sei(raiz_temporal, [("2026-10-20", "completos"), ("2026-10-21", "completos")])
+    brief = semanal.generar_brief(raiz_temporal, AHORA.date(), AHORA, Modelo(RESPUESTA))
+    assert brief["avisos"] == [] and "Aviso:" not in semanal.escribir(raiz_temporal, brief)["md"].read_text(encoding="utf-8")
+    _costos_sei(raiz_temporal, [("2026-10-06", "sin_secreto")])
+    vacio = semanal.generar_brief(raiz_temporal, date(2026, 10, 12), AHORA, Modelo(RESPUESTA), semana="2026-W41")
+    assert "falta el secreto SEI_LECTURA_TOKEN" in vacio["avisos"][0]

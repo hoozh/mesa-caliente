@@ -18,6 +18,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import candidatas as cand
+from . import base as base_mod
 from . import candidatos as candidatos_mod
 from . import dolares
 from . import temas as temas_mod
@@ -399,6 +400,9 @@ def archivar_resultados(raiz: Path, hoy: date, corrida_id: str, entradas: list[d
             print("Aviso: no está el repositorio privado (secreto MESA_PRIVADO_TOKEN); "
                   "el archivo de resultados se guarda en el repositorio público.")
         ruta.parent.mkdir(parents=True, exist_ok=True)
+        # Sin repetidos (10 dic 2026): una nota cuyo enlace ya está en el archivo no se vuelve a guardar.
+        ya = {x.get("url") for a in registro_mod.leer_jsonl(ruta) for x in a.get("fuentes", []) if x.get("url")}
+        guardadas = 0
         with ruta.open("a", encoding="utf-8") as f:
             for e in entradas:
                 if "notas" in e:  # desde la selección: solo titulares
@@ -413,8 +417,13 @@ def archivar_resultados(raiz: Path, hoy: date, corrida_id: str, entradas: list[d
                              "titulo": e["titulo"], "resumen": e.get("resumen", ""),
                              "fuentes": [{"nombre": x.get("nombre"), "url": x.get("url"), "fecha": x.get("fecha")}
                                          for x in e.get("fuentes", [])]}
+                linea["fuentes"] = [x for x in linea["fuentes"] if x.get("url") not in ya]
+                if not linea["fuentes"]:
+                    continue
+                ya.update(x.get("url") for x in linea["fuentes"])
                 f.write(json.dumps(linea, ensure_ascii=False) + "\n")
-        return len(entradas)
+                guardadas += 1
+        return guardadas
     except Exception:
         traceback.print_exc()
         return 0
@@ -719,6 +728,13 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
 
     if generar_pagina:
         pagina.generar(raiz, hoy, ahora)
+    # Base de datos de SEI: fichas normalizadas, fuentes y auditoría (sin modelo, sin costo). Va después de la
+    # página porque lee los textos del día de docs/datos/tarjetas.json, que escribe la página.
+    try:
+        ruta_arch = ruta_archivo_resultados(raiz)
+        base_mod.generar(raiz, hoy, ruta_arch if "privado" in str(ruta_arch) else None)
+    except Exception:
+        traceback.print_exc()
     return corrida
 
 

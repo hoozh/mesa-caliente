@@ -66,6 +66,7 @@ td.titulo { min-width: 220px; }
     <div class="grupo">Bases de datos</div>
     <button data-v="personalidades">Personalidades</button>
     <button data-v="bases">Consultar registros</button>
+    <button data-v="estadisticas">Estadísticas</button>
     <button data-v="archivos">Archivos de SEI</button>
     <a href="../historial.html" target="_blank" rel="noopener" style="display:block;padding:9px 20px;color:var(--mc-side-ink);text-decoration:none;font-weight:500">Historial por día ↗</a>
     <div class="grupo">Proyecto</div>
@@ -149,7 +150,7 @@ td.titulo { min-width: 220px; }
   }
   const vista = document.getElementById('vista');
   const VISTAS = {};
-  const TITULOS = { noticias: 'Noticias', claves: 'Palabras clave prioritarias', busquedas: 'Búsquedas activas', barrido: 'Correr el barrido', costos: 'Costos', candidatos: 'Candidatos del día',
+  const TITULOS = { noticias: 'Noticias', claves: 'Palabras clave prioritarias', busquedas: 'Búsquedas activas', barrido: 'Correr el barrido', costos: 'Costos', estadisticas: 'Estadísticas', candidatos: 'Candidatos del día',
     personalidades: 'Personalidades', bases: 'Consultar registros', archivos: 'Archivos de SEI', conexion: 'Conexión',
     sitio: 'Menú y secciones', instagram: 'Instagram', propuestas: 'Propuestas', videos: 'Videos', marcas: 'Marcas', biblioteca: 'Biblioteca' };
   const slugId = t => norm(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -265,10 +266,12 @@ td.titulo { min-width: 220px; }
         const sec = esc(t.region === 'europa' ? 'Europa' : SECC[t.seccion] || t.seccion);
         return `<tr><td class="text-nowrap d-none d-md-table-cell">${esc(fechaLarga(t.dia))}</td><td class="d-none d-md-table-cell"><span class="badge text-bg-light border badge-sec">${sec}</span></td>
           <td class="titulo"><a href="../n/${esc(t.id)}.html" target="_blank" rel="noopener">${esc(e.titulo || t.titulo)}</a><div class="d-md-none ayuda mt-1">${esc(fechaLarga(t.dia))} · ${sec} ${estado}</div></td><td class="d-none d-md-table-cell">${estado}</td>
-          <td><button class="btn btn-sm btn-outline-dark" data-id="${esc(t.id)}" type="button">Editar</button></td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros.</td></tr>';
+          <td class="text-nowrap"><button class="btn btn-sm btn-outline-dark" data-id="${esc(t.id)}" type="button">Editar</button> <button class="btn btn-sm btn-mc" data-prep="${esc(t.id)}" type="button" title="Arma el paquete para NOTAS y MULTI">Preparar</button></td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros.</td></tr>';
     };
     ['n-dia', 'n-sec', 'n-secc', 'n-q', 'n-est'].forEach(id => document.getElementById(id).addEventListener('input', pintar));
     pintar();
+    filas.addEventListener('click', e => { const b = e.target.closest('[data-prep]'); if (!b) return;
+      const t = T.find(x => x.id === b.dataset.prep); prepararPaquete(t, E.tarjetas[t.id] || {}).catch(er => aviso(er.message, 'danger')); });
     const modal = new bootstrap.Modal(document.getElementById('m-ed'));
     let actual = null;
     filas.addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (!b) return;
@@ -514,6 +517,107 @@ td.titulo { min-width: 220px; }
   const contar = (filas, clave) => { const m = {}; filas.forEach(x => [].concat(clave(x) || []).forEach(k => { if (k !== undefined && k !== null) m[k] = (m[k] || 0) + 1; })); return Object.entries(m).sort((a, b) => b[1] - a[1]); };
   const ultimosDias = (filas, dia, cuantos = 30) => { const c = Object.fromEntries(contar(filas, dia)); const ds = Object.keys(c).sort().slice(-cuantos); return { dias: ds, valores: ds.map(d => c[d]) }; };
   const caja = (titulo, html) => `<div class="col-lg-6"><div class="border rounded p-3 h-100 bg-white"><h6 class="text-uppercase fw-bold small mb-2">${esc(titulo)}</h6>${html}</div></div>`;
+
+  // ---------------------------------------------------------------- Preparar: paquete de una tarjeta para NOTAS y MULTI (sin modelo)
+  // Junta lo que la base ya tiene de la noticia (data/base/noticias.json) con el texto vigente de la tarjeta. No escribe
+  // contenido nuevo: los hechos son las oraciones publicadas, con las fuentes de la tarjeta.
+  const TIPOS_NOTA = { A: 'Industria, polémica o software', B: 'Anuncio de evento', C: 'Resultado individual', D: 'Resumen de festival', E: 'Obituario', F: 'Entrevista', G: 'Repaso de redes', H: 'Análisis de manos', I: 'Noticias de salas' };
+  const CLASIF = { confirmado: 'CONFIRMADO: nota normal', discusion: 'EN DISCUSIÓN: tipo A con la sección «Qué queda por confirmar»', rumor: 'RUMOR: no se redacta salvo pedido' };
+  const oraciones = t => String(t || '').replace(/\s+/g, ' ').split(/(?<=[.!?…])\s+(?=[A-ZÁÉÍÓÚÑ¿¡"“$\d])/).map(x => x.trim()).filter(x => x.length > 15);
+  function armarPaquete(t, e, b, fuentesBase) {
+    const titulo = e.titulo || t.titulo, bajada = e.resumen || t.resumen || '', cuerpo = e.cuerpo || t.cuerpo || '';
+    const fuentes = ((b && b.fuentes) || (t.fuentes || []).map(f => ({ nombre: f.nombre, url: f.url, clase: '', estado: '' }))).map(f => ({ ...f, confiabilidad: ((fuentesBase || []).find(x => x.nombre === f.nombre) || {}).confiabilidad || 'sin datos' }));
+    const nombres = [...new Set(fuentes.map(f => f.nombre))];
+    const vistos = new Set(), hechos = [];
+    for (const o of [...oraciones(bajada), ...oraciones(cuerpo)]) { const k = norm(o); if (vistos.has(k)) continue; vistos.add(k);
+      const citadas = nombres.filter(n => norm(o).includes(norm(n))); hechos.push({ texto: o, fuentes: citadas.length ? citadas : nombres, fuente_citada: !!citadas.length }); }
+    const letra = (b && b.tipo_nota) || 'A', cifras = (b && b.cifras) || [];
+    const usd = cifras.filter(c => c.moneda === '$'), dinero = usd.length ? usd : cifras.filter(c => c.moneda), digitos = x => String(x).replace(/\D/g, '');
+    const principal = dinero.find(c => c.campo === 'titulo') || dinero.find(c => c.campo === 'resumen') || dinero.slice().sort((a, b) => b.valor - a.valor)[0] || cifras[0] || null;
+    const falta = [...((b && b.faltan) || (b ? [] : ['la noticia todavía no está en la base (se suma en el próximo barrido)'])), ...((t.revisar || []).map(x => 'revisar: ' + x))];
+    const formato = t.tipo === 'resultado' ? 'resultado' : t.tipo === 'industria_polemica' ? 'polemica' : principal ? 'dato-destacado' : 'noticia-rapida';
+    const fp = nombres[0] || '', conDato = principal && hechos.find(h => h.texto.includes(principal.texto) || (digitos(principal.texto).length > 2 && digitos(h.texto).includes(digitos(principal.texto))));
+    const resto = hechos.filter(h => h !== conDato && norm(h.texto) !== norm(bajada)).slice(0, 2);
+    const pieza = { id: 'mc-' + t.id, noticia: t.id, formato, estetica: 'portal', salidas: ['posteo', 'carrusel', 'story', 'reel'], voz: { activa: false }, musica: null,
+      escenas: [{ tipo: 'portada', seccion: TIPOS_NOTA[letra].split(',')[0], titulo, texto: oraciones(bajada)[0] || '', fuente: fp },
+        ...(principal ? [{ tipo: 'dato', dato: principal.texto, texto: conDato ? conDato.texto : '', fuente: (conDato ? conDato.fuentes[0] : fp) }] : []),
+        ...resto.map(h => ({ tipo: 'texto', texto: h.texto, fuente: h.fuentes[0] || fp })),
+        { tipo: 'cierre', titulo: 'Más noticias de poker', texto: 'Sigan la cuenta para más noticias del mundo del poker.' }] };
+    const lista = (a, f) => a.length ? a.map(f).join(', ') : '(ninguno en el registro)';
+    const pedido = [`Nota de noticias desde Mesa Caliente (tarjeta ${t.id}, ${fechaLarga(t.dia)}).`,
+      `Tipo de nota: ${letra}. ${TIPOS_NOTA[letra]} (estándar de notas §1.6 y §1.7)${b && /revisar/.test(b.tipo_nota_origen) ? ' — sugerido por el titular: confirmar' : ''}.`,
+      `Clasificación: ${CLASIF[t.clasificacion] || t.clasificacion || 'sin clasificar'}.`, '', `Titular de la tarjeta: ${titulo}`, bajada ? `Bajada: ${bajada}` : '', '',
+      'Hechos (solo estos, tal como se publicaron; lo que no esté aquí o en las fuentes va como [a confirmar]):', ...hechos.map((h, i) => `${i + 1}. ${h.texto} [${h.fuentes.join('; ')}]`), '',
+      `Cifras: ${lista(cifras, c => c.texto)}`, `Salas: ${lista((b && b.salas) || [], x => x)}`, `Jugadores: ${lista((b && b.jugadores) || [], j => j.nombre + (j.pais ? ' (' + j.pais + ')' : ''))}`,
+      `Torneo o serie: ${(b && b.torneo) || '(sin dato)'}`, `País del evento: ${(b && b.pais_evento) || '(sin dato)'}`, '',
+      'Fuentes:', ...fuentes.map(f => `- ${f.nombre}: ${f.url} (${[f.clase, 'confiabilidad ' + f.confiabilidad, f.estado && f.estado !== 'activa' ? 'fuente ' + f.estado.replace('_', ' ') : ''].filter(Boolean).join(', ')})`), '',
+      falta.length ? 'Falta o queda por confirmar: ' + falta.join('; ') + '.' : 'Sin faltantes detectados.'].filter(x => x !== null).join('\n');
+    return { id: t.id, preparado: new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC', origen: 'Mesa Caliente',
+      noticia: { id: t.id, fecha: t.dia, titulo, bajada, texto: cuerpo, clasificacion: t.clasificacion || '', seccion: t.seccion, tipo: t.tipo, enlace: 'https://hoozh.github.io/mesa-caliente/n/' + t.id + '.html', corregida_por_hoozh: !!(e.historial || []).length },
+      tipo_nota: { letra, nombre: TIPOS_NOTA[letra], origen: (b && b.tipo_nota_origen) || 'tipo de la tarjeta' }, salas: (b && b.salas) || [], jugadores: (b && b.jugadores) || [], torneo: (b && b.torneo) || '', pais_evento: (b && b.pais_evento) || '', paises: (b && b.paises) || [],
+      cifras, hechos, fuentes, falta, duplicado_de: (b && b.duplicado_de) || '', pedido_notas: pedido, pieza };
+  }
+  async function prepararPaquete(t, e) {
+    const [bn, bf] = await Promise.all([leerJSON('data/base/noticias.json', { noticias: [] }), leerJSON('data/base/fuentes.json', { fuentes: [] })]);
+    const P = armarPaquete(t, e, bn.datos.noticias.find(x => x.id === t.id) || null, bf.datos.fuentes);
+    let m = document.getElementById('m-prep'); if (m) m.remove();
+    document.body.insertAdjacentHTML('beforeend', `<div class="modal fade" id="m-prep" tabindex="-1"><div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Paquete de la noticia</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body"><p class="ayuda">Tipo ${P.tipo_nota.letra} (${esc(P.tipo_nota.nombre)}; ${esc(P.tipo_nota.origen)}) · ${P.hechos.length} hechos · ${P.fuentes.length} fuente${P.fuentes.length === 1 ? '' : 's'} · ${P.cifras.length} cifra${P.cifras.length === 1 ? '' : 's'}${P.duplicado_de ? ' · <b>repite la noticia ' + esc(P.duplicado_de) + '</b>' : ''}. Se arma sin modelo, con lo que la tarjeta y el registro ya tienen: no agrega datos.${P.falta.length ? ' <b>Falta:</b> ' + esc(P.falta.join('; ')) + '.' : ''}</p>
+        <label class="form-label fw-bold" for="pq-pedido">Pedido para NOTAS</label><textarea class="form-control font-monospace mb-3" id="pq-pedido" rows="14" style="font-size:12.5px"></textarea>
+        <label class="form-label fw-bold" for="pq-pieza">pieza.json para MULTI (borrador: los textos salen de la tarjeta; acórtelos si hace falta)</label><textarea class="form-control font-monospace" id="pq-pieza" rows="12" style="font-size:12.5px"></textarea></div>
+      <div class="modal-footer"><span class="ayuda me-auto" id="pq-estado"></span><button class="btn btn-outline-dark" id="pq-c1" type="button">Copiar pedido</button><button class="btn btn-outline-dark" id="pq-c2" type="button">Copiar pieza.json</button><button class="btn btn-mc" id="pq-guardar" type="button">Guardar en el repositorio privado</button></div></div></div></div>`);
+    m = document.getElementById('m-prep'); document.getElementById('pq-pedido').value = P.pedido_notas; document.getElementById('pq-pieza').value = JSON.stringify(P.pieza, null, 2);
+    const copiar = async id => { const el = document.getElementById(id); try { await navigator.clipboard.writeText(el.value); aviso('Copiado.'); } catch (er) { el.focus(); el.select(); aviso('No se pudo copiar: quedó seleccionado para copiarlo a mano.', 'warning'); } };
+    document.getElementById('pq-c1').onclick = () => copiar('pq-pedido'); document.getElementById('pq-c2').onclick = () => copiar('pq-pieza');
+    document.getElementById('pq-guardar').onclick = async () => { const est = document.getElementById('pq-estado');
+      try { P.pedido_notas = document.getElementById('pq-pedido').value; P.pieza = JSON.parse(document.getElementById('pq-pieza').value);
+        const ruta = 'paquetes/' + t.id + '.json', previo = await leer(ruta, true); await guardar(ruta, json(P), previo.sha, 'Paquete preparado: ' + P.noticia.titulo.slice(0, 60), true);
+        est.textContent = 'Guardado en mesa-caliente-privado: ' + ruta; aviso('Paquete guardado.'); } catch (er) { est.textContent = er.message; aviso(er.message, 'danger'); } };
+    new bootstrap.Modal(m).show();
+  }
+
+  // ---------------------------------------------------------------- Estadísticas (data/base/, armada por el barrido sin modelo)
+  VISTAS.estadisticas = async () => {
+    const [bn, bf, ba] = await Promise.all([leerJSON('data/base/noticias.json', null), leerJSON('data/base/fuentes.json', { fuentes: [] }), leerJSON('data/base/auditoria.json', {})]);
+    if (!bn.datos) { vista.innerHTML = '<div class="bloque"><div class="bc"><p class="ayuda mb-0">La base todavía no se generó: se arma en el próximo barrido.</p></div></div>'; return; }
+    const N = bn.datos.noticias, A = ba.datos || {}, F = bf.datos.fuentes || [];
+    const DIMS = { sala: ['Sala', x => x.salas], jugador: ['Jugador', x => x.jugadores.map(j => j.nombre)], pais: ['País', x => x.paises], fuente: ['Fuente', x => [...new Set(x.fuentes.map(f => f.nombre))]],
+      tipo_nota: ['Tipo de nota', x => x.tipo_nota + '. ' + TIPOS_NOTA[x.tipo_nota]], tipo: ['Tipo de noticia', x => x.tipo], seccion: ['Sección', x => x.seccion], torneo: ['Torneo o serie', x => x.torneo || null], clasificacion: ['Clasificación', x => x.clasificacion] };
+    const TIEMPO = { semana: ['Semana', semana], dia: ['Día', f => f], mes: ['Mes', mes] };
+    const op = o => Object.entries(o).map(([v, [t]]) => `<option value="${v}">${t}</option>`).join('');
+    const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '–', unicas = (A.noticias || 0) - (A.duplicadas || 0);
+    const NIVEL = { alta: 'text-bg-success', media: 'text-bg-secondary', baja: 'text-bg-danger', 'sin datos': 'text-bg-light border' };
+    vista.innerHTML = `<div class="bloque"><div class="bh"><h2>Estado de la base</h2><span class="ayuda">Generada el ${esc(bn.datos.generado || '')} · del ${esc(fechaLarga(A.desde || N[N.length - 1].fecha))} al ${esc(fechaLarga(A.hasta || N[0].fecha))}</span></div><div class="bc">
+        <div class="row g-3 text-center">${[[A.noticias, 'noticias'], [A.duplicadas, 'duplicadas (marcadas, no borradas)'], [pct(A.completas, unicas), 'con todos los campos de su tipo'], [pct(unicas - (A.sin_texto || 0), unicas), 'con texto de la noticia'], [pct(unicas - (A.con_una_sola_fuente || 0), unicas), 'con dos fuentes o más'], [pct(A.jugadores_con_pais, A.jugadores), 'jugadores con país'], [(A.fuentes_caidas || []).length, 'fuentes caídas o en pausa']].map(([n, t]) => `<div class="col-6 col-md"><div class="border rounded p-2 h-100 bg-white"><div class="fs-4 fw-bold">${n ?? '–'}</div><div class="ayuda">${t}</div></div></div>`).join('')}</div>
+        <p class="ayuda mt-3 mb-0"><b>Lo que más falta:</b> ${Object.entries(A.faltan || {}).map(([k, v]) => `${esc(k)} (${v})`).join(' · ') || 'nada'}. ${(A.fuentes_caidas || []).length ? '<b>Fuentes caídas:</b> ' + A.fuentes_caidas.map(f => `${esc(f.nombre)} (${f.ultimo_ok ? 'última respuesta el ' + esc(fechaLarga(f.ultimo_ok)) : 'nunca respondió'})`).join(' · ') + '.' : ''}</p></div></div>
+      <div class="bloque"><div class="bh"><h2>Estadísticas</h2>
+        <select class="form-select form-select-sm w-auto" id="es-dias" aria-label="Período">${[[30, 'Últimos 30 días'], [60, 'Últimos 60 días'], [90, 'Últimos 90 días'], [0, 'Todo']].map(([n, t]) => `<option value="${n}"${n === 0 ? ' selected' : ''}>${t}</option>`).join('')}</select>
+        <label class="small mb-0">Contar por <select class="form-select form-select-sm d-inline-block w-auto" id="es-dim">${op(TIEMPO)}${op(DIMS)}</select></label>
+        <label class="small mb-0">Desglosar por <select class="form-select form-select-sm d-inline-block w-auto" id="es-desg"><option value="">Sin desglose</option>${op(DIMS)}</select></label>
+        <input class="form-control form-control-sm w-auto" id="es-q" type="search" placeholder="Filtrar: sala, jugador, fuente…" aria-label="Filtrar">
+        <label class="form-check form-check-inline mb-0 small"><input class="form-check-input" type="checkbox" id="es-dup"> Contar duplicadas</label>
+        <span class="ayuda ms-auto">Sin modelo: cambian al instante.</span></div><div class="bc"><div class="row g-3" id="es-graficos"></div></div></div>
+      <div class="bloque"><div class="bh"><h2>Confiabilidad por fuente</h2></div><div class="bc"><p class="ayuda">${esc(bf.datos.regla || '')}</p>
+        <div class="tabla-wrap"><table class="table table-sm align-middle mb-0"><thead><tr><th>Fuente</th><th>Clase</th><th>Confiabilidad</th><th class="text-end">Noticias</th><th class="text-end">Corroboradas</th><th class="text-end">En discusión o rumor</th><th class="text-end">Corregidas</th><th>Última noticia</th><th>Estado en el barrido</th></tr></thead><tbody>${F.map(f => `<tr><td><b>${esc(f.nombre)}</b><div class="ayuda">${esc(f.dominio || '')}</div></td><td>${esc(f.clase || '–')}</td><td><span class="badge ${NIVEL[f.confiabilidad] || ''}">${esc(f.confiabilidad)}</span></td>
+          <td class="text-end">${f.noticias}</td><td class="text-end">${f.noticias ? f.pct_corroboradas + '%' : '–'}</td><td class="text-end">${f.noticias ? f.pct_en_discusion + '%' : '–'}</td><td class="text-end">${f.noticias ? f.pct_corregidas + '%' : '–'}</td><td class="text-nowrap">${f.ultima_noticia ? esc(fechaLarga(f.ultima_noticia)) : '–'}</td>
+          <td>${f.caida ? `<span class="text-danger fw-bold">${esc((f.estado || '').replace('_', ' '))}</span>${f.dias_sin_responder != null ? ` · ${f.dias_sin_responder} días sin responder` : ''}` : esc((f.estado || '').replace('_', ' '))}</td></tr>`).join('')}</tbody></table></div></div></div>`;
+    const pintar = () => { const lim = desdeHace(+document.getElementById('es-dias').value), q = norm(document.getElementById('es-q').value), dup = document.getElementById('es-dup').checked;
+      const dim = document.getElementById('es-dim').value, desg = document.getElementById('es-desg').value;
+      const r = N.filter(x => (dup || !x.duplicado_de) && (!lim || x.fecha >= lim) && (!q || norm([x.titulo, x.torneo, ...x.salas, ...x.jugadores.map(j => j.nombre), ...x.paises, ...x.fuentes.map(f => f.nombre)].join(' ')).includes(q)));
+      let libre;
+      if (TIEMPO[dim]) { const cubo = TIEMPO[dim][1], claves = [...new Set(r.map(x => cubo(x.fecha)))].sort(), pref = { semana: 'Semana del ', mes: 'Mes de ' }[dim] || '';
+        let series = [{ nombre: 'Noticias', test: () => true }];
+        if (desg) { const f = DIMS[desg][1], todas = contar(r, f), cats = todas.slice(0, 4).map(c => c[0]), de = x => [].concat(f(x) || []);
+          series = [...cats.map(c => ({ nombre: c, test: x => de(x).includes(c) })), ...(todas.length > 4 ? [{ nombre: 'Otros', test: x => !de(x).some(c => cats.includes(c)) }] : [])]; }
+        libre = graficoDias(claves, series.map(se => ({ nombre: se.nombre, valores: claves.map(c => r.filter(x => cubo(x.fecha) === c && se.test(x)).length) })), { formato: n => String(Math.round(n)), prefijo: pref }); }
+      else libre = graficoCategorias(contar(r, DIMS[dim][1]), { max: 20 });
+      const titulo = `${r.length} noticias por ${(TIEMPO[dim] || DIMS[dim])[0].toLowerCase()}${desg && TIEMPO[dim] ? ', desglosadas por ' + DIMS[desg][0].toLowerCase() : ''}`;
+      document.getElementById('es-graficos').innerHTML = `<div class="col-12"><div class="border rounded p-3 bg-white"><h6 class="text-uppercase fw-bold small mb-2">${esc(titulo)}</h6>${libre}</div></div>` +
+        ['sala', 'jugador', 'pais', 'fuente', 'tipo_nota', 'torneo'].filter(v => v !== dim).map(v => caja(DIMS[v][0] + ' (más frecuentes)', graficoCategorias(contar(r, DIMS[v][1]), { max: 10 }))).join(''); };
+    ['es-dias', 'es-dim', 'es-desg', 'es-dup'].forEach(id => document.getElementById(id).onchange = pintar); document.getElementById('es-q').oninput = pintar;
+    pintar();
+  };
 
   // ---------------------------------------------------------------- Costos (solo lee data/costos.json; no usa el modelo)
   const TIPOS_COSTO = { barrido: ['', 'seleccion', 'redaccion', 'principal', 'recuperacion'], tarjeta: ['tarjeta_registro'], video: ['video'],

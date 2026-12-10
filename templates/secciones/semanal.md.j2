@@ -2,6 +2,10 @@
 # Brief semanal {{ b.semana }}
 
 Semana del {{ fecha_corta(b.desde) }} al {{ fecha_corta(b.hasta) }} · {{ b.hechos }} hecho{{ '' if b.hechos == 1 else 's' }} y {{ b.cambios_registrados }} cambio{{ '' if b.cambios_registrados == 1 else 's' }} en salas en el registro.
+{% for a in b.avisos or [] %}
+
+> **⚠ Aviso:** {{ a }}
+{% endfor %}
 {% if b.nota %}
 
 > {{ b.nota }}
