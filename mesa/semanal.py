@@ -330,6 +330,30 @@ def verificar(datos: dict, refs: dict, hechos: list[dict], ideas: list[dict]) ->
 
 # ---------------------------------------------------------------- brief
 
+def avisos_documentos_sei(raiz: Path, desde: date, hoy: date) -> list[str]:
+    """Aviso para el brief (pedido de Hoozh, 10 dic 2026): días, desde el inicio de la semana hasta hoy, en que el
+    barrido redactó sin todos los documentos de SEI (docs/estandares). Sale de data/costos.json, sin modelo."""
+    import re
+    dias: dict[str, str] = {}
+    for x in (leer_json(Path(raiz) / "data" / "costos.json", {}) or {}).get("corridas", []):
+        f = x.get("fecha") or ""
+        if x.get("tipo") == "redaccion" and desde.isoformat() <= f <= hoy.isoformat() and x.get("documentos_sei") not in (None, "completos"):
+            dias[f] = x.get("aviso") or ""
+    if not dias:
+        return []
+    faltan = sorted({n for a in dias.values() for n in re.findall(r"[\w-]+\.md", a)})
+    orden = sorted(dias)
+    cuando = _fecha_corta(orden[0]) if len(orden) == 1 else f"{len(orden)} días, del {_fecha_corta(orden[0])} al {_fecha_corta(orden[-1])}"
+    detalle = ("no se descargó: " + ", ".join(faltan)) if faltan else "falta el secreto SEI_LECTURA_TOKEN"
+    return [f"El barrido redactó sin los estándares de SEI ({cuando}): {detalle}. Revise la clave SEI_LECTURA_TOKEN "
+            "(puede haber vencido) y que los archivos sigan en docs/estandares de SEO-Articles."]
+
+
+def _fecha_corta(iso: str) -> str:
+    d = date.fromisoformat(iso)
+    return f"{d.day}/{d.month}"
+
+
 def generar_brief(raiz: Path, hoy: date, ahora: datetime, llamar=modelo.llamar_anthropic,
                   semana: str | None = None) -> dict:
     raiz = Path(raiz)
@@ -349,6 +373,7 @@ def generar_brief(raiz: Path, hoy: date, ahora: datetime, llamar=modelo.llamar_a
                    "fuentes": [{"nombre": f.get("nombre"), "url": f.get("url")}
                                for h in i["hechos"] for f in (h.get("fuentes") or [])[:1]]} for i in ideas],
         "nota": None, "controles": [], "uso": None,
+        "avisos": avisos_documentos_sei(raiz, desde, hoy),
     }
     if not hechos and not cambios:
         brief["nota"] = "El registro no tiene hechos ni cambios en salas para esta semana: no se consultó al modelo."
