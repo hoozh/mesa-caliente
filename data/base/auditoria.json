@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10 04:15 UTC",
+  "generado": "2026-12-10 06:01 UTC",
   "fecha": "2026-12-10",
   "desde": "2026-09-21",
   "hasta": "2026-12-09",
@@ -101,12 +101,5 @@
   "fuentes_fuera_de_la_lista": [
     "Búsqueda: proyecto de ley de ludopatía en argentina"
   ],
-  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
-  "archivo_privado": {
-    "lineas": 205,
-    "notas": 234,
-    "repetidas": 103,
-    "sin_titular": 0,
-    "ya_publicadas": 7
-  }
+  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto."
 }
