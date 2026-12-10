@@ -184,3 +184,45 @@ def test_vista_costos_en_el_administrador():
     html = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
     assert 'data-v="costos"' in html and "VISTAS.costos" in html and "data/costos.json" in html
     assert "max_costo_usd_por_dia" in html and "Tarjetas manuales" in html and "Mediciones con y sin documentos de SEI" in html
+
+
+# ---------------------------------------------------------------- aviso del mismo día (10 dic 2026)
+
+from mesa import aviso_sei  # noqa: E402
+
+
+def _costos(tmp_path, entradas):
+    (tmp_path / "data").mkdir(exist_ok=True)
+    (tmp_path / "data" / "costos.json").write_text(json.dumps({"corridas": entradas}), encoding="utf-8")
+
+
+def test_aviso_solo_por_las_entradas_de_esta_corrida(tmp_path):
+    vieja = {"fecha": "2026-12-09", "id": "a", "tipo": "redaccion", "documentos_sei": "incompletos",
+             "aviso": "Faltan documentos de SEI para la redacción: guia-traduccion-poker.md."}
+    _costos(tmp_path, [vieja])
+    assert aviso_sei.cantidad(tmp_path) == 1
+    assert aviso_sei.aviso(tmp_path, desde=1) == ""  # una corrida omitida no repite el aviso del día anterior
+    nueva = {"fecha": "2026-12-10", "id": "b", "tipo": "redaccion", "documentos_sei": "incompletos",
+             "aviso": "Faltan documentos de SEI para la redacción: reglas-comunes-sei.md, estandar-editorial-notas.md."}
+    _costos(tmp_path, [vieja, {"fecha": "2026-12-10", "tipo": "seleccion"}, nueva])
+    texto = aviso_sei.aviso(tmp_path, desde=1)
+    assert "10 dic" not in texto and "2026-12-10" in texto and "reglas-comunes-sei.md, estandar-editorial-notas.md" in texto
+    assert "guia-traduccion-poker.md" not in texto and "SEI_LECTURA_TOKEN" in texto
+
+
+def test_sin_falla_no_hay_aviso_y_sin_secreto_lo_dice(tmp_path):
+    _costos(tmp_path, [{"fecha": "2026-12-10", "id": "b", "tipo": "redaccion", "documentos_sei": "completos"}])
+    assert aviso_sei.aviso(tmp_path, desde=0) == ""
+    _costos(tmp_path, [{"fecha": "2026-12-10", "id": "b", "tipo": "redaccion", "documentos_sei": "sin_secreto", "aviso": "Falta el secreto"}])
+    assert "falta el secreto SEI_LECTURA_TOKEN" in aviso_sei.aviso(tmp_path, desde=0)
+
+
+def test_el_flujo_abre_un_solo_issue_o_comenta_el_abierto():
+    flujo = yaml.safe_load((RAIZ / ".github" / "workflows" / "barrido-diario.yml").read_text(encoding="utf-8"))
+    assert flujo["permissions"]["issues"] == "write"
+    pasos = [p.get("name") for p in flujo["jobs"]["barrido"]["steps"]]
+    assert pasos.index("Contar los costos antes de la corrida") < pasos.index("Correr el barrido") < pasos.index("Avisar si faltaron los estándares de SEI") < pasos.index("Guardar datos y página en main")
+    paso = flujo["jobs"]["barrido"]["steps"][pasos.index("Avisar si faltaron los estándares de SEI")]
+    run = paso["run"]
+    assert "--state open" in run and "gh issue comment" in run and "gh issue create" in run and "COSTOS_ANTES" in run
+    assert "secrets.GITHUB_TOKEN" in paso["env"]["GH_TOKEN"] and "SEI_LECTURA_TOKEN }}" not in run  # la clave de SEI nunca llega a este paso
