@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # aviso del mismo día si no se descargan los estándares de SEI
 
 concurrency:
   group: mesa-caliente-barrido
@@ -76,6 +77,9 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 
+      - name: Contar los costos antes de la corrida
+        run: echo "COSTOS_ANTES=$(python -m mesa.aviso_sei --contar)" >> "$GITHUB_ENV"
+
       - name: Correr el barrido
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -110,6 +114,27 @@ jobs:
             python -m mesa.corrida --origen externo --omitir-si-hubo-exito-hoy
           else
             python -m mesa.corrida --origen manual
+          fi
+
+      # Si esta corrida redactó sin los cuatro estándares de SEI, se avisa el mismo día con un issue (llega por
+      # correo). Un solo issue abierto: si ya hay uno con el mismo título, se le agrega un comentario.
+      - name: Avisar si faltaron los estándares de SEI
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          texto="$(python -m mesa.aviso_sei --desde "${COSTOS_ANTES:-0}")"
+          if [ -z "$texto" ]; then
+            echo "Los estándares de SEI se descargaron (o la corrida no redactó)."
+            exit 0
+          fi
+          titulo="$(python -c 'from mesa.aviso_sei import TITULO_ISSUE; print(TITULO_ISSUE)')"
+          echo "::warning::$titulo"
+          numero="$(gh issue list --state open --search "\"${titulo}\" in:title" --json number,title --jq ".[] | select(.title == \"${titulo}\") | .number" | head -n 1)"
+          if [ -n "$numero" ]; then
+            gh issue comment "$numero" --body "$texto"
+          else
+            gh issue create --title "$titulo" --body "$texto"
           fi
 
       - name: Guardar datos y página en main
