@@ -1,4 +1,4 @@
-"""Formato de dólares (pedido de Hoozh, 4 dic 2026; reglas comunes §2).
+"""Formato de dólares (pedido de Hoozh, 4 dic 2026; reglas comunes §4).
 
 Control sin modelo que corre después de la redacción (barrido y «Crear tarjeta»): "US$ N" y "USD N" (también
 "N USD") pasan a "$N".

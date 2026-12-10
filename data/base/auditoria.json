@@ -1,0 +1,112 @@
+{
+  "generado": "2026-12-10 04:15 UTC",
+  "fecha": "2026-12-10",
+  "desde": "2026-09-21",
+  "hasta": "2026-12-09",
+  "noticias": 757,
+  "temas_fuera_de_la_base": 67,
+  "duplicadas": 7,
+  "completas": 39,
+  "sin_fecha": 0,
+  "sin_fuente": 0,
+  "con_una_sola_fuente": 601,
+  "sin_texto": 648,
+  "fuente_es_portada": 6,
+  "faltan": {
+    "texto de la noticia": 648,
+    "país del evento": 441,
+    "torneo o serie": 293,
+    "premio": 99,
+    "confirmar el tipo de nota": 93,
+    "jugadores": 15,
+    "enlace propio (la fuente es una portada)": 6
+  },
+  "jugadores": 843,
+  "jugadores_con_pais": 50,
+  "por_seccion": {
+    "general": 548,
+    "latam": 197,
+    "europa": 5
+  },
+  "por_tipo_nota": {
+    "A": 194,
+    "B": 169,
+    "C": 340,
+    "D": 30,
+    "E": 8,
+    "F": 1,
+    "H": 2,
+    "I": 6
+  },
+  "tipo_nota_a_revisar": 93,
+  "por_pais_evento": {
+    "(sin país)": 631,
+    "Panamá": 26,
+    "Brasil": 15,
+    "Bahamas": 11,
+    "Estados Unidos": 7,
+    "España": 6,
+    "Chipre": 6,
+    "Australia": 5,
+    "Nueva Zelanda": 5,
+    "Corea del Sur": 4,
+    "Malta": 4,
+    "Taiwán": 4,
+    "República Dominicana": 4,
+    "Marruecos": 3,
+    "Reino Unido": 2,
+    "Canadá": 2,
+    "Francia": 2,
+    "Argentina": 2,
+    "Italia": 2,
+    "Aruba": 1,
+    "Noruega": 1,
+    "Tanzania": 1,
+    "West Virginia": 1,
+    "Colombia": 1,
+    "Bélgica": 1
+  },
+  "fuentes_caidas": [
+    {
+      "nombre": "Poker Noticias",
+      "estado": "en_pausa",
+      "ultimo_ok": "2026-12-02",
+      "noticias": 84
+    },
+    {
+      "nombre": "Poker.org",
+      "estado": "en_pausa",
+      "ultimo_ok": "2026-11-02",
+      "noticias": 60
+    },
+    {
+      "nombre": "Reddit r/poker",
+      "estado": "en_pausa",
+      "ultimo_ok": "2026-11-17",
+      "noticias": 6
+    },
+    {
+      "nombre": "Two Plus Two",
+      "estado": "en_pausa",
+      "ultimo_ok": "",
+      "noticias": 6
+    },
+    {
+      "nombre": "Circuito Argentino de Poker",
+      "estado": "en_pausa",
+      "ultimo_ok": "2026-12-06",
+      "noticias": 1
+    }
+  ],
+  "fuentes_fuera_de_la_lista": [
+    "Búsqueda: proyecto de ley de ludopatía en argentina"
+  ],
+  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
+  "archivo_privado": {
+    "lineas": 205,
+    "notas": 234,
+    "repetidas": 103,
+    "sin_titular": 0,
+    "ya_publicadas": 7
+  }
+}
