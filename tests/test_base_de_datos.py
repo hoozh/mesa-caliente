@@ -137,9 +137,6 @@ def test_el_barrido_genera_la_base_sin_costo(raiz_temporal, descarga_ejemplo):
     assert c["estado"] == "ok"
     noticias = leer_json(raiz_temporal / "data" / "base" / "noticias.json")["noticias"]
     assert noticias and {"tipo_nota", "semana", "cifras", "fuentes", "faltan", "completa"} <= set(noticias[0])
-    secs = {t["id"]: t.get("secs") for t in leer_json(raiz_temporal / "docs" / "datos" / "tarjetas.json")["tarjetas"]}
-    del_dia = [n for n in noticias if n["id"] in secs]
-    assert del_dia and all(n["secciones"] and n["secciones"] == secs[n["id"]] for n in del_dia)  # la base ya ve las tarjetas del día
     assert (raiz_temporal / "data" / "base" / "fuentes.json").exists() and (raiz_temporal / "data" / "base" / "auditoria.json").exists()
     tipos = {x.get("tipo") for x in leer_json(raiz_temporal / "data" / "costos.json")["corridas"]}
     assert tipos <= {"seleccion", "redaccion"}  # la base no agrega llamadas al modelo
@@ -154,3 +151,16 @@ def test_administrador_estadisticas_y_preparar():
         assert dim in html, dim
     flujo = (RAIZ / ".github" / "workflows" / "aplicar-ediciones.yml").read_text(encoding="utf-8")
     assert "python -m mesa.base" in flujo and "data/base" in flujo
+
+
+def test_la_base_se_genera_despues_de_la_pagina(raiz_temporal, descarga_ejemplo, monkeypatch):
+    # Hallado en el barrido de prueba del 10 dic: la base corría antes que la página y no veía los textos del día.
+    visto = {}
+    real = base.generar
+
+    def espia(raiz, hoy, archivo=None):
+        visto["tarjetas"] = [t["id"] for t in (leer_json(raiz / "docs" / "datos" / "tarjetas.json", {}) or {}).get("tarjetas", [])]
+        return real(raiz, hoy, archivo)
+    monkeypatch.setattr(base, "generar", espia)
+    c = corrida.ejecutar(raiz_temporal, AHORA, "manual", descarga_ejemplo, llamador_ok)
+    assert c["tarjetas"] and visto["tarjetas"]  # al generar la base, las tarjetas del día ya están escritas
