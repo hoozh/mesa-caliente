@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WSOP Paradise · Mesa Caliente</title>
+<meta name="description" content="El festival de WSOP Paradise en Bahamas enfrenta uno de los mayores overlays de la historia del poker con $2,3 millones de déficit en el GGMillion$, mientras Da">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../noticia.css">
+<script>try { var tema = localStorage.getItem('mc-tema'); if (tema) document.documentElement.setAttribute('data-theme', tema); } catch (e) {}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap top">
+    <a class="logo" href="../index.html"><span class="chip" aria-hidden="true"></span><b>Mesa Caliente</b></a>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="b-tema" type="button" aria-label="Cambiar entre tema claro y oscuro">◐</button>
+  </div>
+</header>
+
+<main class="wrap nota">
+  <p class="sec">Tema caliente</p>
+  <h1>WSOP Paradise</h1>
+  <p class="fecha">10 de diciembre de 2026</p>
+
+
+  <div class="cuerpo">
+<p>El festival de WSOP Paradise en Bahamas enfrenta uno de los mayores overlays de la historia del poker con $2,3 millones de déficit en el GGMillion$, mientras Daniel Negreanu acumula pérdidas por $1,245,050 tras sufrir una bad beat histórica en el $100k PLO.</p>  </div>
+
+  <h2>Novedades</h2>
+  <ul class="novedades">
+    <li>El GGMillion$ de WSOP Paradise registró $2,3 millones de overlay, uno de los mayores en la historia del poker live. <a href="https://pokerindustrypro.com/news/article/227002-23m-ggmillion-overlay-becomes-largest-wsop" target="_blank" rel="noopener">Poker Industry PRO ↗</a></li>
+    <li>Tres brasileños avanzan al Día 3 del GGMillion$: Belarmino de Souza lidera con 2,055,000 fichas en 34° lugar; Victor Correa con 1,900,000 fichas en 36°; Renan Bruschi con 1,120,000 fichas en 42°. Ken Tong de Hong Kong lidera con 13,450,000 fichas. <a href="https://br.pokernews.com/noticias/2026/12/belarmino-de-souza-dia-3-ggmillions-wsop-paradise-68404.htm" target="_blank" rel="noopener">PokerNews Brasil ↗</a></li>
+    <li>Martin Kabrhel se asocia con Stake como embajador oficial de poker; Kabrhel ganó seis brazaletes WSOP y acumuló más de $19 millones en ganancias de torneos. <a href="https://pokerfuse.com/latest-news/2026/12/martin-kabrhel-and-stake-partner-wsop-paradise/" target="_blank" rel="noopener">Pokerfuse ↗</a></li>
+    <li>Alexandra Botez participa en un evento invite-only vinculado a la blockchain Solana durante WSOP Paradise. <a href="https://www.pokernewsdaily.com/alexandra-botez-among-eight-players-set-49328/" target="_blank" rel="noopener">PokerNewsDaily ↗</a></li>
+  </ul>
+
+  <p class="volver"><a href="../index.html">← Volver a Mesa Caliente</a></p>
+</main>
+<script>
+document.getElementById('b-tema').onclick = function () {
+  var r = document.documentElement, actual = r.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var nuevo = actual === 'dark' ? 'light' : 'dark'; r.setAttribute('data-theme', nuevo);
+  try { localStorage.setItem('mc-tema', nuevo); } catch (e) {}
+};
+</script>
+</body>
+</html>

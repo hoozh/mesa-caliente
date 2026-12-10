@@ -1,46 +1,46 @@
 {
-  "generado": "2026-12-10 06:01 UTC",
+  "generado": "2026-12-10 12:02 UTC",
   "fecha": "2026-12-10",
   "desde": "2026-09-21",
-  "hasta": "2026-12-09",
-  "noticias": 757,
-  "temas_fuera_de_la_base": 67,
+  "hasta": "2026-12-10",
+  "noticias": 765,
+  "temas_fuera_de_la_base": 69,
   "duplicadas": 7,
-  "completas": 39,
+  "completas": 40,
   "sin_fecha": 0,
   "sin_fuente": 0,
-  "con_una_sola_fuente": 601,
-  "sin_texto": 648,
+  "con_una_sola_fuente": 607,
+  "sin_texto": 651,
   "fuente_es_portada": 6,
   "faltan": {
-    "texto de la noticia": 648,
-    "país del evento": 441,
-    "torneo o serie": 293,
-    "premio": 99,
-    "confirmar el tipo de nota": 93,
+    "texto de la noticia": 651,
+    "país del evento": 445,
+    "torneo o serie": 295,
+    "premio": 101,
+    "confirmar el tipo de nota": 96,
     "jugadores": 15,
     "enlace propio (la fuente es una portada)": 6
   },
-  "jugadores": 843,
-  "jugadores_con_pais": 50,
+  "jugadores": 854,
+  "jugadores_con_pais": 51,
   "por_seccion": {
-    "general": 548,
-    "latam": 197,
+    "general": 553,
+    "latam": 200,
     "europa": 5
   },
   "por_tipo_nota": {
-    "A": 194,
-    "B": 169,
-    "C": 340,
+    "A": 198,
+    "B": 170,
+    "C": 343,
     "D": 30,
     "E": 8,
     "F": 1,
     "H": 2,
     "I": 6
   },
-  "tipo_nota_a_revisar": 93,
+  "tipo_nota_a_revisar": 96,
   "por_pais_evento": {
-    "(sin país)": 631,
+    "(sin país)": 639,
     "Panamá": 26,
     "Brasil": 15,
     "Bahamas": 11,
@@ -101,5 +101,12 @@
   "fuentes_fuera_de_la_lista": [
     "Búsqueda: proyecto de ley de ludopatía en argentina"
   ],
-  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto."
+  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
+  "archivo_privado": {
+    "lineas": 213,
+    "notas": 242,
+    "repetidas": 103,
+    "sin_titular": 0,
+    "ya_publicadas": 8
+  }
 }

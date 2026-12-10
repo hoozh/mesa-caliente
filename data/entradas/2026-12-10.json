@@ -1,0 +1,546 @@
+{
+  "fecha": "2026-12-10",
+  "corridas": [
+    {
+      "id": "2026-12-10T12:00:41Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2026-betrivers-poker-snowfall-series-52982.htm",
+          "titular": "2026 BetRivers Snowfall Series Set to Run December 20-January 3; Over $525K in GTDs",
+          "primera_frase": "The BSS features 103 events and $527,850 in total guarantees."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/mark-goffman-talks-difficult-choices-sunk-cost/",
+          "titular": "Mark Goffman Talks Difficult Choices & Sunk Cost Fallacy on the Latest Tough Call Podcast",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1798051-thomas-blanton-wins-wsop-circuit-title-with-quads",
+          "titular": "Thomas Blanton Wins WSOP Circuit Title With Quads",
+          "primera_frase": "Thomas Blanton flopped quad queens on the final hand to top 1,316 entries in the WSOPC Harrah’s Cherokee main event."
+        },
+        {
+          "n": 4,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227020-pokerlab-replaces-igt-canada-poker-networks",
+          "titular": "PokerLab Replaces IGT as Canada Poker Network's Software Provider",
+          "primera_frase": "The Canada Poker Network ( CPN ), which shares player pools across three Canadian provinces, has moved to a new poker platform, replacing IGT’s aging software."
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/leo-rizzo-dia-3-main-event-ept-praga-68412.htm",
+          "titular": "Léo Rizzo premia e coloca Brasil no Dia 3 do Main Event do EPT Praga; confira",
+          "primera_frase": "O recreativo segue representando o país no torneio e entrou ITM"
+        },
+        {
+          "n": 6,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/gonzalo-jacoubian-gran-final-millonaria",
+          "titular": "Gonzalo Jacoubian se quedó con la Gran Final Millonaria del Enjoy Punta del Este",
+          "primera_frase": ""
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/aussie-millions-2027-returns-crown-melbourne-april-8-24-52980.htm",
+          "titular": "Aussie Millions Confirms 2027 Return After Triumphant Comeback",
+          "primera_frase": "The 'Aussie Aussie Aussie' Millions is back in 2027..."
+        },
+        {
+          "n": 8,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/december-festival-brings-holiday-freerolls-and/",
+          "titular": "December Festival Brings Holiday Freerolls and Heaps of Prizes to 888",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/main-event-ept-praga-2026-segundo-maior-68409.htm",
+          "titular": "Main Event do EPT Praga 2026 é o segundo maior da história da etapa; veja os países",
+          "primera_frase": "Apenas a edição de 2024 recebeu mais inscrições na capital checa"
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-estados-unidos/wpt-prime-vegas-pozo-9-millones-latinos",
+          "titular": "El WPT de US$1.100 que armó un pozo de casi 9 millones",
+          "primera_frase": ""
+        },
+        {
+          "n": 11,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/hellmuths-home-game-season-2-episode-8-recap-52977.htm",
+          "titular": "Xuan Liu vs. Dan \"Jungleman\" Cates on Hellmuth's Home Game: “That Was a Sigh Call”",
+          "primera_frase": "Others in the home game included Charlie Hook, Kelly Lucas, and DJ Washburn."
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ggpoker-wsop-arturo-vidal",
+          "titular": "GGPoker ya tiene representante en el próximo WSOP Super Circuit LATAM: Arturo Vidal",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-big-game-season-finale-52971.htm",
+          "titular": "Doug Polk Can Erase Six-Figure Deficit Instantly if He Catches Celeb's Punt",
+          "primera_frase": "Tony Hinchcliffe bailed Polk out from a losing session."
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/acr-poker-el-quattro",
+          "titular": "ACR Poker garantiza US$120.000 cada semana y recompensas de $10.000 con El Quattro",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/aussie-millions-2027-fechas-satelites",
+          "titular": "El Aussie Millions tomó fuerza y ya tiene fecha para 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/ept/ept-europa/ept-praga-main-event-dia-1b-sin-latinos",
+          "titular": "EPT Praga: el Día 1B del Main Event no dejó latinos clasificados",
+          "primera_frase": ""
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/marcin-puczylowski-wins-wsop-paradise-big-bet-mix-52976.htm",
+          "titular": "Rare WSOP Appearance Leads to First Bracelet for Marcin Puczylowski",
+          "primera_frase": "The final table also included Chino Rheem and Bryce Yockey."
+        },
+        {
+          "n": 18,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/if-alberta-ontario-combine-player-pools/",
+          "titular": "If Alberta & Ontario Combine Player Pools, PokerStars on FanDuel Could Become Number One",
+          "primera_frase": ""
+        },
+        {
+          "n": 19,
+          "fuente": "WSOP.com",
+          "url": "https://www.wsop.com/news/chase-blanton-captures-cherokee-wsop-circuit-main-event/",
+          "titular": "CHASE BLANTON CAPTURES CHEROKEE WSOP CIRCUIT MAIN EVENT",
+          "primera_frase": "Chase Blanton wins the Harrah's Cherokee WSOP Circuit Main Event for $303,438 and his second ring."
+        },
+        {
+          "n": 20,
+          "fuente": "blog.gtowizard.com",
+          "url": "https://blog.gtowizard.com/how-to-exploit-a-bb-who-only-3-bets-value/",
+          "titular": "How to Exploit a BB Who Only 3-Bets Value",
+          "primera_frase": "Some players only 3-bet their strongest hands from the BB."
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/09/apl-releases-full-schedule-for-new-2027-apl-million-edition-at-the-star-sydney/",
+          "titular": "APL releases full schedule for new 2027 APL Million edition at The Star Sydney",
+          "primera_frase": "The Australian Poker League (APL) has released the full tournament schedule for its new APL Million series at The Star Sydney next year, with 36 events slated to take place at from 24 February to [..."
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/gerard-rubiralta-emilio-vidarte-lideran-17-espanoles-ept-pra-54520.htm",
+          "titular": "Gerard Rubiralta y Emilio Vidarte lideran a los 17 españoles que avanzan al Día 2 del EPT Praga",
+          "primera_frase": "El Main Event suma 1.246 entradas con el registro todavía abierto y dos españoles en el Top 6."
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/cash-drops-de-stake-poker",
+          "titular": "Te sientas en las mesas de cash y en cualquier momento caen los Cash Drops de Stake Poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-third-largest-poker-overlay-ever-52974.htm",
+          "titular": "WSOP Event Posts One of the Largest Overlays in Poker History",
+          "primera_frase": "WSOP takes a huge loss."
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/miguel-franco-firma-un-5-puesto-por-128-350-pokerstars-open-54514.htm",
+          "titular": "Miguel Franco firma un 5º puesto por 128.350 € en el PokerStars Open de Praga",
+          "primera_frase": "El francés Nolan Madene, de solo 21 años, se hizo con la victoria y 485.080 €."
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/edgar-moreno-se-corono-en-el-wynn-gano-el-nlh-turbo-del-wpt-world-championship",
+          "titular": "Edgar Moreno se coronó en el Wynn: ganó el NLH Turbo del WPT World Championship",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/lauri-saaskilahti-interview-wsop-paradise-52973.htm",
+          "titular": "Lauri Saaskilahti: WSOP $250K Was \"Child's Play\" Compared to Main Event",
+          "primera_frase": "The Main Event runner-up is on a roll at Paradise..."
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/nick-palma-shaun-deeb-100k",
+          "titular": "Nick Palma desafió a Shaun Deeb a pelear con los ojos cerrados por US$100K",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/overlays-de-la-historia-de-poker",
+          "titular": "Cuando la casa pierde millones: los mayores overlays de la historia del poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/el-subcampeon-del-mundo-gano",
+          "titular": "El subcampeón del mundo ganó US$7,5M y asegura que un US$250K es «un juego de niños»",
+          "primera_frase": ""
+        },
+        {
+          "n": 31,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/videos/hoy-se-estrena-deepstack-el-millonario",
+          "titular": "Hoy se estrena DeepStack: el millonario proyecto que promete revolucionar el espectáculo del poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/que-jugar-en-bcpoker-principiante",
+          "titular": "Que jugar en BCPoker de acuerdo a cada nivel: si eres principiante o profesional",
+          "primera_frase": ""
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/ft-gran-final-millonaria",
+          "titular": "Gran Final Millonaria: ya están los finalistas del torneo emblema del Enjoy Punta del Este",
+          "primera_frase": ""
+        },
+        {
+          "n": 34,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/brazilian-series-of-poker/satelites-bsop-summer-2027",
+          "titular": "Guía de clasificación al BSOP Summer 2027: empieza desde casa con los primeros satélites online",
+          "primera_frase": ""
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-overlay-millones-ggmillions",
+          "titular": "La WSOP sufrió uno de los mayores overlays de la historia del poker",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-10T12:00:41Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/daniel-negreanu-calls-his-shot-52987.htm",
+          "titular": "Daniel Negreanu Calls the Exact Card That Eliminates Him on One-Outer From a $100k",
+          "primera_frase": "Negreanu called his shot in the wrong way.",
+          "con_extracto": true,
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/one-of-the-biggest-poker-overlays-in-history-pokernews-podca-13519.htm",
+          "titular": "One of the BIGGEST Poker Overlays in HISTORY! | PokerNews Podcast #1020",
+          "primera_frase": "This week on the PokerNews Podcast, Chad is at WSOP Paradise, where he catches up with Alan Kessler and Alex Foxen!",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1020-alex-foxen-allen-kessler-wsop-paradis-52981.htm",
+          "titular": "Massive Overlay at WSOP Paradise; Alex Foxen Talks Taking POY Lead | PokerNews Podcast #1,020",
+          "primera_frase": "Plus, an interview with Allen Kessler for an impromptu \"Chainsaw Report\" in Paradise!",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/martin-kabrhel-and-stake-partner-wsop-paradise/",
+          "titular": "Martin Kabrhel and Stake Partner Up at WSOP Paradise",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/alexandra-botez-among-eight-players-set-49328/",
+          "titular": "Alexandra Botez Among Eight Players Set for Invite-Only Solana Showdown at WSOP Paradise in The Bahamas",
+          "primera_frase": "An invite-only poker event tied to the Solana blockchain is scheduled to take place during WSOP Paradise in The Bahamas, with chess streamer and recreational player Alexandra Botez among those confirm",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227002-23m-ggmillion-overlay-becomes-largest-wsop",
+          "titular": "$2.3M GGMillion$ Overlay Becomes Largest in WSOP History",
+          "primera_frase": "WSOP has been hit with a $2.3 million overlay in the $10,000 GGMillion$ NLH Championship at the ongoing WSOP Paradise 2026 festival in the Bahamas, making it one of the largest shortfalls in live poke",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/daniel-negreanu-prejuizo-wsop-paradise-68407.htm",
+          "titular": "Após river surreal, Daniel Negreanu tem US$ 1,2 milhão de prejuízo na WSOP Paradise",
+          "primera_frase": "O canadense deu mais quatro entradas de US$ 100 mil cada",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wsop-maiores-overlays-historia-poker-68405.htm",
+          "titular": "WSOP Paradise registra um dos maiores overlays da história do poker live; veja",
+          "primera_frase": "O torneio não atingiu o garantido de US$ 20 milhões nas Bahamas",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/belarmino-de-souza-dia-3-ggmillions-wsop-paradise-68404.htm",
+          "titular": "Belarmino de Souza encabeça trio brasileiro ao Dia 3 do GGMillion$ na WSOP Paradise",
+          "primera_frase": "Victor Correa e Renan Bruschi também seguem na briga",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-yuri-martins-10k-8-game-mixed",
+          "titular": "WSOP Paradise: Yuri Martins lideró el Día 1 del $10K 8-Game Mixed",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/videla-wsop-paradise",
+          "titular": "Juan Videla va por la gloria en el MONSTER STACK de la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/ggmillion-wsop-paradise",
+          "titular": "WSOP Paradise: sin latinos, Ignacio Morón lidera la mesa final del GGMillion$",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/harut-volvio-a-ser-cuestionado-por-tankear-de-mas-en-hustler-casino-live",
+          "titular": "Harut volvió a ser cuestionado por tankear de más en Hustler Casino Live",
+          "primera_frase": "",
+          "tema": "Hustler Casino Live"
+        },
+        {
+          "n": 14,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1798051-thomas-blanton-wins-wsop-circuit-title-with-quads",
+          "titular": "Thomas Blanton Wins WSOP Circuit Title With Quads",
+          "primera_frase": "Thomas Blanton flopped quad queens on the final hand to top 1,316 entries in the WSOPC Harrah’s Cherokee main event.",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "WSOP.com",
+          "url": "https://www.wsop.com/news/chase-blanton-captures-cherokee-wsop-circuit-main-event/",
+          "titular": "CHASE BLANTON CAPTURES CHEROKEE WSOP CIRCUIT MAIN EVENT",
+          "primera_frase": "Chase Blanton wins the Harrah's Cherokee WSOP Circuit Main Event for $303,438 and his second ring."
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/hellmuths-home-game-season-2-episode-8-recap-52977.htm",
+          "titular": "Xuan Liu vs. Dan \"Jungleman\" Cates on Hellmuth's Home Game: “That Was a Sigh Call”",
+          "primera_frase": "Others in the home game included Charlie Hook, Kelly Lucas, and DJ Washburn.",
+          "con_extracto": true
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-big-game-season-finale-52971.htm",
+          "titular": "Doug Polk Can Erase Six-Figure Deficit Instantly if He Catches Celeb's Punt",
+          "primera_frase": "Tony Hinchcliffe bailed Polk out from a losing session.",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/aussie-millions-2027-returns-crown-melbourne-april-8-24-52980.htm",
+          "titular": "Aussie Millions Confirms 2027 Return After Triumphant Comeback",
+          "primera_frase": "The 'Aussie Aussie Aussie' Millions is back in 2027...",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/aussie-millions-2027-fechas-satelites",
+          "titular": "El Aussie Millions tomó fuerza y ya tiene fecha para 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/lauri-saaskilahti-interview-wsop-paradise-52973.htm",
+          "titular": "Lauri Saaskilahti: WSOP $250K Was \"Child's Play\" Compared to Main Event",
+          "primera_frase": "The Main Event runner-up is on a roll at Paradise...",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-third-largest-poker-overlay-ever-52974.htm",
+          "titular": "WSOP Event Posts One of the Largest Overlays in Poker History",
+          "primera_frase": "WSOP takes a huge loss.",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/overlays-de-la-historia-de-poker",
+          "titular": "Cuando la casa pierde millones: los mayores overlays de la historia del poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-overlay-millones-ggmillions",
+          "titular": "La WSOP sufrió uno de los mayores overlays de la historia del poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/marcin-puczylowski-wins-wsop-paradise-big-bet-mix-52976.htm",
+          "titular": "Rare WSOP Appearance Leads to First Bracelet for Marcin Puczylowski",
+          "primera_frase": "The final table also included Chino Rheem and Bryce Yockey.",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/mark-goffman-talks-difficult-choices-sunk-cost/",
+          "titular": "Mark Goffman Talks Difficult Choices & Sunk Cost Fallacy on the Latest Tough Call Podcast",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/videos/hoy-se-estrena-deepstack-el-millonario",
+          "titular": "Hoy se estrena DeepStack: el millonario proyecto que promete revolucionar el espectáculo del poker",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/leo-rizzo-dia-3-main-event-ept-praga-68412.htm",
+          "titular": "Léo Rizzo premia e coloca Brasil no Dia 3 do Main Event do EPT Praga; confira",
+          "primera_frase": "O recreativo segue representando o país no torneio e entrou ITM",
+          "con_extracto": true
+        },
+        {
+          "n": 28,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/main-event-ept-praga-2026-segundo-maior-68409.htm",
+          "titular": "Main Event do EPT Praga 2026 é o segundo maior da história da etapa; veja os países",
+          "primera_frase": "Apenas a edição de 2024 recebeu mais inscrições na capital checa"
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/gonzalo-jacoubian-gran-final-millonaria",
+          "titular": "Gonzalo Jacoubian se quedó con la Gran Final Millonaria del Enjoy Punta del Este",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/edgar-moreno-se-corono-en-el-wynn-gano-el-nlh-turbo-del-wpt-world-championship",
+          "titular": "Edgar Moreno se coronó en el Wynn: ganó el NLH Turbo del WPT World Championship",
+          "primera_frase": ""
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/gerard-rubiralta-emilio-vidarte-lideran-17-espanoles-ept-pra-54520.htm",
+          "titular": "Gerard Rubiralta y Emilio Vidarte lideran a los 17 españoles que avanzan al Día 2 del EPT Praga",
+          "primera_frase": "El Main Event suma 1.246 entradas con el registro todavía abierto y dos españoles en el Top 6.",
+          "con_extracto": true
+        },
+        {
+          "n": 32,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/miguel-franco-firma-un-5-puesto-por-128-350-pokerstars-open-54514.htm",
+          "titular": "Miguel Franco firma un 5º puesto por 128.350 € en el PokerStars Open de Praga",
+          "primera_frase": "El francés Nolan Madene, de solo 21 años, se hizo con la victoria y 485.080 €."
+        },
+        {
+          "n": 33,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227020-pokerlab-replaces-igt-canada-poker-networks",
+          "titular": "PokerLab Replaces IGT as Canada Poker Network's Software Provider",
+          "primera_frase": "The Canada Poker Network ( CPN ), which shares player pools across three Canadian provinces, has moved to a new poker platform, replacing IGT’s aging software."
+        },
+        {
+          "n": 34,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ggpoker-wsop-arturo-vidal",
+          "titular": "GGPoker ya tiene representante en el próximo WSOP Super Circuit LATAM: Arturo Vidal",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/acr-poker-el-quattro",
+          "titular": "ACR Poker garantiza US$120.000 cada semana y recompensas de $10.000 con El Quattro",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 36,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/cash-drops-de-stake-poker",
+          "titular": "Te sientas en las mesas de cash y en cualquier momento caen los Cash Drops de Stake Poker",
+          "primera_frase": "",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

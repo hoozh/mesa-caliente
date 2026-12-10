@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "ventana_dias": 30,
-  "hechos_revisados": 270,
+  "hechos_revisados": 268,
   "personalidades": [
     {
       "texto": "Carlos Serrano",
@@ -413,6 +413,29 @@
       "nuevo": false
     },
     {
+      "texto": "Scott Gaughan",
+      "clave": "scott gaughan",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-08",
+      "ultima": "2026-12-10",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-10-b4f4d035",
+          "titulo": "Doug Polk casi pierde $130k antes de que Tony Hinchcliffe lo rescate en PokerStars Big Game",
+          "fecha": "2026-12-10"
+        },
+        {
+          "id": "2026-12-08-8df07296",
+          "titulo": "Scott Gaughan asegura récord de ganancia en The Big Game on Tour con $79,800",
+          "fecha": "2026-12-08"
+        }
+      ],
+      "nuevo": false
+    },
+    {
       "texto": "Punnat Punsri",
       "clave": "punnat punsri",
       "apariciones": 2,
@@ -596,29 +619,6 @@
           "id": "2026-11-19-573be004",
           "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
           "fecha": "2026-11-19"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Gal Yifrach",
-      "clave": "gal yifrach",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-18",
-      "ultima": "2026-11-19",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-19-fe0a9fcf",
-          "titulo": "Gal Yifrach gana el PokerStars NAPT Main Event por US$ 543.025",
-          "fecha": "2026-11-19"
-        },
-        {
-          "id": "2026-11-18-bd9e434e",
-          "titulo": "Gal Yifrach se declara culpable de juego ilegal y enfrenta deportación de EE.UU.",
-          "fecha": "2026-11-18"
         }
       ],
       "nuevo": false
@@ -1090,6 +1090,29 @@
       "nuevo": false
     },
     {
+      "texto": "Enjoy Punta",
+      "clave": "enjoy punta",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-09",
+      "ultima": "2026-12-10",
+      "ejemplos": [
+        {
+          "id": "2026-12-10-9beb8731",
+          "titulo": "Gonzalo Jacoubian, con 22 años, se corona campeón de Gran Final Millonaria del Enjoy Punta del Este",
+          "fecha": "2026-12-10"
+        },
+        {
+          "id": "2026-12-09-f3f0ec04",
+          "titulo": "Sergio Kun Agüero participa en Gran Final Millonaria de Enjoy Punta del Este",
+          "fecha": "2026-12-09"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": true
+    },
+    {
       "texto": "Big Game",
       "clave": "big game",
       "apariciones": 2,
@@ -1230,29 +1253,6 @@
         }
       ],
       "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "Kerryjane Craigie",
-      "clave": "kerryjane craigie",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-11",
-      "ultima": "2026-11-23",
-      "ejemplos": [
-        {
-          "id": "2026-11-23-3cb29873",
-          "titulo": "Kerryjane Craigie lanza comunidad de aprendizaje exclusiva para mujeres con Octopi Poker",
-          "fecha": "2026-11-23"
-        },
-        {
-          "id": "2026-11-11-cc4001fc",
-          "titulo": "Kerryjane Craigie reporta crecimiento récord en poker femenino en Europa",
-          "fecha": "2026-11-11"
-        }
-      ],
-      "origen": "frase",
       "nuevo": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10 06:01 UTC",
+  "generado": "2026-12-10 12:02 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,509 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-10-b4f4d035",
+      "fecha": "2026-12-10",
+      "semana": "2026-W50",
+      "titulo": "Doug Polk casi pierde $130k antes de que Tony Hinchcliffe lo rescate en PokerStars Big Game",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Doug Polk",
+          "pais": "",
+          "personalidad": "doug-polk"
+        },
+        {
+          "nombre": "Tony Hinchcliffe",
+          "pais": ""
+        },
+        {
+          "nombre": "Scott Gaughan",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "High Stakes"
+      ],
+      "cifras": [
+        {
+          "texto": "$130k",
+          "valor": 130000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$79,800",
+          "valor": 79800.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$100",
+          "valor": 100.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$200",
+          "valor": 200.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$50,000",
+          "valor": 50000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-big-game-season-finale-52971.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-10-9beb8731",
+      "fecha": "2026-12-10",
+      "semana": "2026-W50",
+      "titulo": "Gonzalo Jacoubian, con 22 años, se corona campeón de Gran Final Millonaria del Enjoy Punta del Este",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Gonzalo Jacoubian",
+          "pais": ""
+        },
+        {
+          "nombre": "Dyego Lemos",
+          "pais": "Brasil"
+        }
+      ],
+      "torneo": "Gran Final Millonaria",
+      "pais_evento": "",
+      "paises": [
+        "Brasil"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$250,000",
+          "valor": 250000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/gonzalo-jacoubian-gran-final-millonaria",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": false,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "texto de la noticia",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-10-937687ab",
+      "fecha": "2026-12-10",
+      "semana": "2026-W50",
+      "titulo": "Edgar Moreno [nacionalidad a confirmar] se corona en el NLH Turbo del WPT World Championship en Wynn",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Edgar Moreno",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/edgar-moreno-se-corono-en-el-wynn-gano-el-nlh-turbo-del-wpt-world-championship",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": false,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [
+        "habla de la fuente en vez de la noticia: «La fuente no precisa»"
+      ],
+      "faltan": [
+        "texto de la noticia",
+        "torneo o serie",
+        "país del evento",
+        "premio"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-10-887379df",
+      "fecha": "2026-12-10",
+      "semana": "2026-W50",
+      "titulo": "Xuan Liu y Jungleman Cates se enfrentan en Season 2 de Hellmuth's Home Game",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Xuan Liu",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Hellmuth",
+          "pais": "",
+          "personalidad": "phil-hellmuth"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "Tema: Triton North Cyprus"
+      ],
+      "cifras": [
+        {
+          "texto": "$25",
+          "valor": 25.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$50",
+          "valor": 50.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$1,600",
+          "valor": 1600.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$4,800",
+          "valor": 4800.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$3,000",
+          "valor": 3000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/hellmuths-home-game-season-2-episode-8-recap-52977.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-10-75007e3d",
+      "fecha": "2026-12-10",
+      "semana": "2026-W50",
+      "titulo": "Mark Goffman analiza decisiones difíciles en The Tough Call Podcast",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Mark Goffman",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/mark-goffman-talks-difficult-choices-sunk-cost/",
+          "dominio": "pokerfuse.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Pokerfuse",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-10-3a1c0d2e",
+      "fecha": "2026-12-10",
+      "semana": "2026-W50",
+      "titulo": "Aussie Millions regresa en 2027 con 17 días de torneos después de exitoso comeback",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "Aussie Millions 2027",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$23 millones",
+          "valor": 23000000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/aussie-millions-2027-returns-crown-melbourne-april-8-24-52980.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/aussie-millions-2027-fechas-satelites",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-10-0be068c8",
+      "fecha": "2026-12-10",
+      "semana": "2026-W50",
+      "titulo": "DeepStack: Elton Tsang estrena proyecto revolucionario de poker con producción cinematográfica",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Elton Tsang",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "High Stakes"
+      ],
+      "cifras": [
+        {
+          "texto": "€11.111.111",
+          "valor": 11111111.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/videos/hoy-se-estrena-deepstack-el-millonario",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-10-033dbb9c",
+      "fecha": "2026-12-10",
+      "semana": "2026-W50",
+      "titulo": "Léo Rizzo entra en premios del Main Event del EPT Praga; second field",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Léo Rizzo",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "1.316 entradas",
+          "valor": 1316.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/leo-rizzo-dia-3-main-event-ept-praga-68412.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/main-event-ept-praga-2026-segundo-maior-68409.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerNews Brasil",
+      "con_texto": false,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "texto de la noticia",
+        "torneo o serie",
+        "país del evento",
+        "premio"
+      ],
+      "completa": false
+    },
     {
       "id": "2026-12-09-f3f0ec04",
       "fecha": "2026-12-09",
@@ -34413,10 +34916,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34469,10 +34969,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "Winamax"
       ],
@@ -34514,9 +35011,7 @@
       "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34561,9 +35056,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "",
@@ -34601,10 +35094,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -34647,9 +35137,7 @@
       "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34694,10 +35182,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "",
