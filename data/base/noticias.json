@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10 12:02 UTC",
+  "generado": "2026-12-11 12:02 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,326 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-11-efe0f551",
+      "fecha": "2026-12-11",
+      "semana": "2026-W50",
+      "titulo": "PokerLab reemplaza a IGT como proveedor de software de Canada Poker Network",
+      "tipo": "software",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227020-pokerlab-replaces-igt-canada-poker-networks",
+          "dominio": "pokerindustrypro.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Industry PRO",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-11-e4520b66",
+      "fecha": "2026-12-11",
+      "semana": "2026-W50",
+      "titulo": "EPT Praga 2026 Main Event atrae segunda mayor cantidad de inscripciones en su historia",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "WSOP Paradise"
+      ],
+      "cifras": [
+        {
+          "texto": "1.316 inscripciones",
+          "valor": 1316.0,
+          "unidad": "inscripciones",
+          "campo": "resumen"
+        },
+        {
+          "texto": "937 jugadores",
+          "valor": 937.0,
+          "unidad": "jugadores",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/2026-ept-prague-main-event-becomes-second-largest/",
+          "dominio": "pokerfuse.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227046-ept-prague-draws-second-largest-main-event-field",
+          "dominio": "pokerindustrypro.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "Pokerfuse",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-11-d7ee974a",
+      "fecha": "2026-12-11",
+      "semana": "2026-W50",
+      "titulo": "Gaspi Fernández expone el lado oculto del poker profesional: millones, drogas y trampas",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Gaspi Fernández",
+          "pais": "Argentina"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Argentina"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$1,3",
+          "valor": 1.3,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$1,4 millones",
+          "valor": 1400000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$1 millón",
+          "valor": 1000000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/entrevistas/gaspi-fernandez-destapa-el-lado-b",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-11-d7bf7333",
+      "fecha": "2026-12-11",
+      "semana": "2026-W50",
+      "titulo": "Joe Stapleton regresa como anfitrión de Countdown en WSOP Paradise",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "WSOP Paradise"
+      ],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-paradise-2026-joe-stapleton-on-countdown-s-return-52960.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-11-7ab2a98e",
+      "fecha": "2026-12-11",
+      "semana": "2026-W50",
+      "titulo": "Arturo Vidal se une a GGTeam como embajador de GGPoker",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "polemicas"
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Arturo Vidal",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/ggpoker-wsop-arturo-vidal",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-11-368eb8b3",
+      "fecha": "2026-12-11",
+      "semana": "2026-W50",
+      "titulo": "Federico Sturzenegger gana Senior Event +45 de Gran Final Millonaria en Punta del Este",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Federico Sturzenegger",
+          "pais": ""
+        },
+        {
+          "nombre": "Osvaldo Naves",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$37,960",
+          "valor": 37960.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$23,900",
+          "valor": 23900.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/uruguay/enjoy-punta-del-este/sturzenegger-senior-gran-final-millonaria",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
     {
       "id": "2026-12-10-b4f4d035",
       "fecha": "2026-12-10",
@@ -34742,10 +35062,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -34760,12 +35077,6 @@
           "valor": 5000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "1.000 jugadores",
-          "valor": 1000.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -34800,10 +35111,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34821,12 +35129,6 @@
           "valor": 1125000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "28 participantes",
-          "valor": 28.0,
-          "unidad": "participantes",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -34860,10 +35162,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34875,14 +35174,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "18 jugadores",
-          "valor": 18.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Red",

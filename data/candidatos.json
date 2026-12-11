@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "ventana_dias": 30,
-  "hechos_revisados": 268,
+  "hechos_revisados": 265,
   "personalidades": [
     {
       "texto": "Carlos Serrano",
@@ -275,29 +275,6 @@
       "nuevo": false
     },
     {
-      "texto": "Umut Ozturk",
-      "clave": "umut ozturk",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-10",
-      "ultima": "2026-11-14",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-14-ae1dfd8e",
-          "titulo": "Umut Ozturk gana su tercer MSPT Main Event de 2026",
-          "fecha": "2026-11-14"
-        },
-        {
-          "id": "2026-11-10-563f550b",
-          "titulo": "Umut Ozturk gana su tercer MSPT Main Event de 2026",
-          "fecha": "2026-11-10"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Martin Zamani",
       "clave": "martin zamani",
       "apariciones": 2,
@@ -553,31 +530,6 @@
       "nuevo": false
     },
     {
-      "texto": "Gaspar Fernández",
-      "clave": "gaspar fernandez",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-10",
-      "ultima": "2026-11-22",
-      "paises": [
-        "Argentina"
-      ],
-      "ejemplos": [
-        {
-          "id": "2026-11-22-4ed80255",
-          "titulo": "Sergio Cobo comanda a 100 sobrevivientes del Main Event del BSOP Millions",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-10-aa1b4e2e",
-          "titulo": "Gaspar Fernández lidera el Mystery Bounty WSOP Circuit Panamá con 709.000 fichas",
-          "fecha": "2026-11-10"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Jared Bleznick",
       "clave": "jared bleznick",
       "apariciones": 2,
@@ -619,6 +571,52 @@
           "id": "2026-11-19-573be004",
           "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
           "fecha": "2026-11-19"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Gal Yifrach",
+      "clave": "gal yifrach",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-18",
+      "ultima": "2026-11-19",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-19-fe0a9fcf",
+          "titulo": "Gal Yifrach gana el PokerStars NAPT Main Event por US$ 543.025",
+          "fecha": "2026-11-19"
+        },
+        {
+          "id": "2026-11-18-bd9e434e",
+          "titulo": "Gal Yifrach se declara culpable de juego ilegal y enfrenta deportación de EE.UU.",
+          "fecha": "2026-11-18"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Federico Sturzenegger",
+      "clave": "federico sturzenegger",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-22",
+      "ultima": "2026-12-11",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-11-368eb8b3",
+          "titulo": "Federico Sturzenegger gana Senior Event +45 de Gran Final Millonaria en Punta del Este",
+          "fecha": "2026-12-11"
+        },
+        {
+          "id": "2026-11-22-4ed80255",
+          "titulo": "Sergio Cobo comanda a 100 sobrevivientes del Main Event del BSOP Millions",
+          "fecha": "2026-11-22"
         }
       ],
       "nuevo": false
@@ -929,29 +927,6 @@
       "nuevo": false
     },
     {
-      "texto": "MSPT Main Event",
-      "clave": "mspt main event",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-10",
-      "ultima": "2026-11-14",
-      "ejemplos": [
-        {
-          "id": "2026-11-14-ae1dfd8e",
-          "titulo": "Umut Ozturk gana su tercer MSPT Main Event de 2026",
-          "fecha": "2026-11-14"
-        },
-        {
-          "id": "2026-11-10-563f550b",
-          "titulo": "Umut Ozturk gana su tercer MSPT Main Event de 2026",
-          "fecha": "2026-11-10"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "WSOP Player",
       "clave": "wsop player",
       "apariciones": 2,
@@ -1067,23 +1042,23 @@
       "nuevo": false
     },
     {
-      "texto": "GGMillion$ Pot-Limit Omaha Bounty",
-      "clave": "ggmillion$ pot limit omaha bounty",
+      "texto": "Senior Event",
+      "clave": "senior event",
       "apariciones": 2,
       "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-10",
-      "ultima": "2026-11-11",
+      "fuentes": 1,
+      "primera": "2026-12-07",
+      "ultima": "2026-12-11",
       "ejemplos": [
         {
-          "id": "2026-11-11-9bc7fd33",
-          "titulo": "Tobias Schwecht gana el GGMillion$ Pot-Limit Omaha Bounty por US$ 301.133",
-          "fecha": "2026-11-11"
+          "id": "2026-12-11-368eb8b3",
+          "titulo": "Federico Sturzenegger gana Senior Event +45 de Gran Final Millonaria en Punta del Este",
+          "fecha": "2026-12-11"
         },
         {
-          "id": "2026-11-10-89aa1396",
-          "titulo": "Tobias Schwecht gana el GGMillion$ Pot-Limit Omaha Bounty por US$ 301.000",
-          "fecha": "2026-11-10"
+          "id": "2026-12-07-561a1977",
+          "titulo": "Luis Losada gana Senior Event +50 de Gran Final Millonaria remontando con cinco ciegas",
+          "fecha": "2026-12-07"
         }
       ],
       "origen": "frase",
@@ -1110,7 +1085,7 @@
         }
       ],
       "origen": "frase",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Big Game",
@@ -1253,6 +1228,29 @@
         }
       ],
       "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "Kerryjane Craigie",
+      "clave": "kerryjane craigie",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-11",
+      "ultima": "2026-11-23",
+      "ejemplos": [
+        {
+          "id": "2026-11-23-3cb29873",
+          "titulo": "Kerryjane Craigie lanza comunidad de aprendizaje exclusiva para mujeres con Octopi Poker",
+          "fecha": "2026-11-23"
+        },
+        {
+          "id": "2026-11-11-cc4001fc",
+          "titulo": "Kerryjane Craigie reporta crecimiento récord en poker femenino en Europa",
+          "fecha": "2026-11-11"
+        }
+      ],
+      "origen": "frase",
       "nuevo": false
     }
   ]
