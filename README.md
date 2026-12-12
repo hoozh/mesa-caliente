@@ -139,6 +139,15 @@ Esto reemplaza a la antigua "recuperación" (una segunda llamada que se hacía s
 - **Foto de la nota:** al abrir el artículo de cada hecho se guarda la imagen que el medio declara para compartir (`og:image`) en el campo `imagen` de la tarjeta, para el diseño nuevo.
 - **Respaldos de GitHub:** un respaldo programado que llega antes de las 12:00 UTC (pasada la medianoche) se omite, para que no le quite su lugar al barrido de la mañana que dispara cron-job.org.
 
+### Menú «Preparar» (rama `preparar-menu`, 12 dic 2026)
+
+«Preparar» abre un menú: cada opción se pide sola, corre en GitHub con su propio costo (fuera del tope del barrido) y deja el resultado en el repositorio privado. Nada se publica. Las opciones están en `config/preparar.json`; las que todavía no están hechas aparecen como «propuesta».
+
+- **Nota** (única activa): un modelo barato (Haiku 5.5) extrae los hechos de cada fuente; el mejor modelo (Opus 5.5) redacta con los documentos de voz de la instalación; el revisor (TOOL) corre sin modelo y, si marca errores, el redactor corrige solo eso (hasta dos rondas); el conversor de finales arma el `.docx`. Resultado en `notas/<id>/` del privado: `.docx`, texto, fuente de cada párrafo y revisión. Tope por nota: US$ 0,60.
+- Flujo: `.github/workflows/preparar.yml`. Necesita los secretos `ANTHROPIC_API_KEY`, `MESA_PRIVADO_TOKEN` y `SEI_LECTURA_TOKEN`, y la plantilla del conversor en `plantillas/plantilla_final.docx` del privado.
+- Para otra instalación: se cambian los documentos de voz, el revisor, el conversor, los modelos y los topes en `config/preparar.json` → `instalacion`; el código de `mesa/preparar/` no nombra a ningún sitio.
+- Sumar una opción: entrada en `config/preparar.json` y módulo `mesa/preparar/<id>.py` con `preparar(...)`; se agrega su id a las opciones del flujo.
+
 ### Meta diaria de 10 notas
 
 El objetivo es publicar 10 tarjetas por día, sumando todas las corridas del día (las tarjetas de la escena latina cuentan, y cada tema caliente cuenta una vez). La meta es solo una medida del pie: **la selección no la conoce** y elige todos los hechos relevantes que haya, sin apuntar a un número. Desde el 20 de octubre de 2026 ya no hay "segundo nivel" (relleno con torneos menores para completar la meta); las tarjetas viejas con esa etiqueta se siguen mostrando como estaban.

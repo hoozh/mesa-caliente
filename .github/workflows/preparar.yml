@@ -1,0 +1,131 @@
+name: Preparar (menú del administrador)
+
+# Se dispara desde el administrador («Preparar» → una opción → «Pedir»). Cada opción es independiente.
+# Hoy la única activa es «nota»: un modelo barato extrae los hechos de las fuentes, el mejor modelo redacta con los
+# documentos de voz de la instalación, el revisor corre sin modelo y el conversor arma el .docx.
+# Todo queda en el repositorio privado (paquetes/<id>.json → opciones.<opcion> y notas/<id>/). Nada se publica.
+# Privacidad: este repositorio es público y sus registros también: no se imprime ningún texto de la nota, de las
+# fuentes ni de los documentos. El costo va a data/costos.json (tipo «preparar_nota»), fuera del tope del barrido.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Id de la noticia (paquetes/<id>.json del repositorio privado)"
+        required: true
+      opcion:
+        description: "Opción del menú Preparar"
+        required: true
+        default: "nota"
+        type: choice
+        options: [nota]
+      pedido:
+        description: "Marca del pedido (la pone el administrador para reconocer la respuesta)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mesa-caliente-preparar
+  cancel-in-progress: false
+
+jobs:
+  preparar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      TIENE_PRIVADO: ${{ secrets.MESA_PRIVADO_TOKEN != '' }}
+      TIENE_SEI: ${{ secrets.SEI_LECTURA_TOKEN != '' }}
+    steps:
+      - name: Requisitos
+        if: env.TIENE_PRIVADO != 'true'
+        run: |
+          echo "::error::Falta el secreto MESA_PRIVADO_TOKEN: sin repositorio privado no hay dónde guardar el resultado."
+          exit 1
+
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Descargar el repositorio privado
+        uses: actions/checkout@v7
+        with:
+          repository: hoozh/mesa-caliente-privado
+          token: ${{ secrets.MESA_PRIVADO_TOKEN }}
+          path: privado
+
+      # Documentos de voz, revisor y conversor de la instalación (repositorio privado de SEI, clave de solo lectura).
+      # Van a sei/, que nunca se agrega a ningún commit.
+      - name: Descargar la instalación de SEI (documentos, revisor y conversor)
+        if: env.TIENE_SEI == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: hoozh/SEO-Articles
+          token: ${{ secrets.SEI_LECTURA_TOKEN }}
+          path: sei
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/estandares/
+            /Herramientas/tool/
+            /Herramientas/verificador/
+            /Herramientas/docx_finales/
+            /Entregas/BIBLIO/pares_traduccion/*/estilo.md
+
+      - name: Plantilla del conversor
+        if: env.TIENE_SEI == 'true'
+        run: |
+          if [ -f privado/plantillas/plantilla_final.docx ]; then
+            cp privado/plantillas/plantilla_final.docx sei/Herramientas/docx_finales/plantilla_final.docx
+          else
+            echo "::warning::Falta privado/plantillas/plantilla_final.docx: la nota sale sin .docx."
+          fi
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt python-docx lxml
+
+      - name: Preparar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MESA_DIR_PRIVADO: ${{ format('{0}/privado', github.workspace) }}
+          PREPARAR_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei', github.workspace) || '' }}
+          NID: ${{ inputs.id }}
+          OPCION: ${{ inputs.opcion }}
+        run: python -m "mesa.preparar.$OPCION" --id "$NID"
+
+      - name: Guardar el resultado en el repositorio privado
+        if: ${{ !cancelled() }}
+        working-directory: privado
+        env:
+          NID: ${{ inputs.id }}
+          OPCION: ${{ inputs.opcion }}
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add paquetes notas 2>/dev/null || git add paquetes
+          git diff --cached --quiet && exit 0
+          git commit -m "Preparar ($OPCION): $NID ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1
+
+      - name: Guardar el costo en main
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/costos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Preparar: costo ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1

@@ -266,7 +266,7 @@ td.titulo { min-width: 220px; }
         const sec = esc(t.region === 'europa' ? 'Europa' : SECC[t.seccion] || t.seccion);
         return `<tr><td class="text-nowrap d-none d-md-table-cell">${esc(fechaLarga(t.dia))}</td><td class="d-none d-md-table-cell"><span class="badge text-bg-light border badge-sec">${sec}</span></td>
           <td class="titulo"><a href="../n/${esc(t.id)}.html" target="_blank" rel="noopener">${esc(e.titulo || t.titulo)}</a><div class="d-md-none ayuda mt-1">${esc(fechaLarga(t.dia))} · ${sec} ${estado}</div></td><td class="d-none d-md-table-cell">${estado}</td>
-          <td class="text-nowrap"><button class="btn btn-sm btn-outline-dark" data-id="${esc(t.id)}" type="button">Editar</button> <button class="btn btn-sm btn-mc" data-prep="${esc(t.id)}" type="button" title="Arma el paquete para NOTAS y MULTI">Preparar</button></td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros.</td></tr>';
+          <td class="text-nowrap"><button class="btn btn-sm btn-outline-dark" data-id="${esc(t.id)}" type="button">Editar</button> <button class="btn btn-sm btn-mc" data-prep="${esc(t.id)}" type="button" title="Menú: elija qué preparar para esta noticia">Preparar</button></td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros.</td></tr>';
     };
     ['n-dia', 'n-sec', 'n-secc', 'n-q', 'n-est'].forEach(id => document.getElementById(id).addEventListener('input', pintar));
     pintar();
@@ -557,23 +557,66 @@ td.titulo { min-width: 220px; }
       tipo_nota: { letra, nombre: TIPOS_NOTA[letra], origen: (b && b.tipo_nota_origen) || 'tipo de la tarjeta' }, salas: (b && b.salas) || [], jugadores: (b && b.jugadores) || [], torneo: (b && b.torneo) || '', pais_evento: (b && b.pais_evento) || '', paises: (b && b.paises) || [],
       cifras, hechos, fuentes, falta, duplicado_de: (b && b.duplicado_de) || '', pedido_notas: pedido, pieza };
   }
+  // Menú «Preparar» (config/preparar.json): cada opción se pide sola y deja su estado en paquetes/<id>.json → opciones.
+  // Las opciones «propuesta» se muestran sin botón hasta que estén hechas. Nada se publica: el resultado queda en el privado.
+  const ESTADO_OPC = { pedida: ['text-bg-warning', 'pedida'], lista: ['text-bg-success', 'lista'], con_errores: ['text-bg-danger', 'con errores'], fallida: ['text-bg-dark', 'fallida'] };
+  const enlacePriv = ruta => `https://github.com/${REPO_PRIV}/blob/main/${ruta.split('/').map(encodeURIComponent).join('/')}`;
+  function filaOpcion(o, est) {
+    const b = est && ESTADO_OPC[est.estado], arch = (est && est.archivos) || {};
+    const detalle = est ? `<div class="ayuda mt-1">${esc(est.fecha || '')}${est.costo_usd ? ' · ' + usd(est.costo_usd) : ''}${est.revisor ? ` · revisor: ${est.revisor.errores} errores, ${est.revisor.avisos} avisos` : ''}${est.motivo ? ' · ' + esc(est.motivo) : ''}${(est.avisos || []).length ? '<br>' + est.avisos.map(esc).join('<br>') : ''}</div>
+      <div class="mt-1">${arch.docx ? `<button class="btn btn-sm btn-mc me-1" type="button" data-bajar="${esc(arch.docx)}">Descargar .docx</button>` : ''}${['fuentes', 'revision', 'texto'].filter(k => arch[k]).map(k => `<a class="btn btn-sm btn-outline-dark me-1" target="_blank" rel="noopener" href="${enlacePriv(arch[k])}">${{ fuentes: 'Fuente de cada párrafo', revision: 'Revisión', texto: 'Texto' }[k]}</a>`).join('')}</div>` : '';
+    const boton = o.estado === 'activa' ? `<button class="btn btn-sm ${est ? 'btn-outline-dark' : 'btn-mc'}" type="button" data-pedir="${esc(o.id)}"${est && est.estado === 'pedida' ? ' disabled' : ''}>${est ? 'Pedir de nuevo' : 'Pedir'}</button>` : '<span class="badge text-bg-light border">propuesta</span>';
+    return `<div class="border rounded p-2 mb-2 bg-white d-flex gap-2 align-items-start"><div class="flex-grow-1"><b>${esc(o.nombre)}</b>${b ? ` <span class="badge ${b[0]}">${b[1]}</span>` : ''}<div class="ayuda">${esc(o.descripcion || '')}</div>${detalle}</div><div class="text-nowrap">${boton}</div></div>`;
+  }
   async function prepararPaquete(t, e) {
-    const [bn, bf] = await Promise.all([leerJSON('data/base/noticias.json', { noticias: [] }), leerJSON('data/base/fuentes.json', { fuentes: [] })]);
+    const [bn, bf, cfg] = await Promise.all([leerJSON('data/base/noticias.json', { noticias: [] }), leerJSON('data/base/fuentes.json', { fuentes: [] }), leerJSON('config/preparar.json', { opciones: [] })]);
     const P = armarPaquete(t, e, bn.datos.noticias.find(x => x.id === t.id) || null, bf.datos.fuentes);
+    const ruta = 'paquetes/' + t.id + '.json';
+    let previo = { texto: null, sha: null }; try { previo = await leer(ruta, true); } catch (er) { /* sin acceso al privado: el menú avisa al pedir */ }
+    const guardado = previo.texto ? JSON.parse(previo.texto) : null;
+    P.opciones = (guardado && guardado.opciones) || {};
+    const OPC = cfg.datos.opciones || [];
     let m = document.getElementById('m-prep'); if (m) m.remove();
     document.body.insertAdjacentHTML('beforeend', `<div class="modal fade" id="m-prep" tabindex="-1"><div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
-      <div class="modal-header"><h5 class="modal-title">Paquete de la noticia</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-      <div class="modal-body"><p class="ayuda">Tipo ${P.tipo_nota.letra} (${esc(P.tipo_nota.nombre)}; ${esc(P.tipo_nota.origen)}) · ${P.hechos.length} hechos · ${P.fuentes.length} fuente${P.fuentes.length === 1 ? '' : 's'} · ${P.cifras.length} cifra${P.cifras.length === 1 ? '' : 's'}${P.duplicado_de ? ' · <b>repite la noticia ' + esc(P.duplicado_de) + '</b>' : ''}. Se arma sin modelo, con lo que la tarjeta y el registro ya tienen: no agrega datos.${P.falta.length ? ' <b>Falta:</b> ' + esc(P.falta.join('; ')) + '.' : ''}</p>
-        <label class="form-label fw-bold" for="pq-pedido">Pedido para NOTAS</label><textarea class="form-control font-monospace mb-3" id="pq-pedido" rows="14" style="font-size:12.5px"></textarea>
-        <label class="form-label fw-bold" for="pq-pieza">pieza.json para MULTI (borrador: los textos salen de la tarjeta; acórtelos si hace falta)</label><textarea class="form-control font-monospace" id="pq-pieza" rows="12" style="font-size:12.5px"></textarea></div>
-      <div class="modal-footer"><span class="ayuda me-auto" id="pq-estado"></span><button class="btn btn-outline-dark" id="pq-c1" type="button">Copiar pedido</button><button class="btn btn-outline-dark" id="pq-c2" type="button">Copiar pieza.json</button><button class="btn btn-mc" id="pq-guardar" type="button">Guardar en el repositorio privado</button></div></div></div></div>`);
+      <div class="modal-header"><h5 class="modal-title">Preparar: ${esc(P.noticia.titulo)}</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body"><p class="ayuda">Tipo ${P.tipo_nota.letra} (${esc(P.tipo_nota.nombre)}; ${esc(P.tipo_nota.origen)}) · ${P.hechos.length} hechos · ${P.fuentes.length} fuente${P.fuentes.length === 1 ? '' : 's'} · ${P.cifras.length} cifra${P.cifras.length === 1 ? '' : 's'}${P.duplicado_de ? ' · <b>repite la noticia ' + esc(P.duplicado_de) + '</b>' : ''}.${P.falta.length ? ' <b>Falta:</b> ' + esc(P.falta.join('; ')) + '.' : ''}</p>
+        <h6 class="text-uppercase fw-bold small">Qué preparar</h6><p class="ayuda">Cada opción se pide sola y corre en GitHub con su propio costo, fuera del tope del barrido. El resultado queda en el repositorio privado; nada se publica.</p>
+        <div id="pq-menu"></div>
+        <details class="mt-3"><summary class="fw-bold">Paquete base (sin modelo): pedido para NOTAS y pieza.json para MULTI</summary>
+        <label class="form-label fw-bold mt-2" for="pq-pedido">Pedido para NOTAS</label><textarea class="form-control font-monospace mb-3" id="pq-pedido" rows="14" style="font-size:12.5px"></textarea>
+        <label class="form-label fw-bold" for="pq-pieza">pieza.json para MULTI (borrador: los textos salen de la tarjeta; acórtelos si hace falta)</label><textarea class="form-control font-monospace" id="pq-pieza" rows="12" style="font-size:12.5px"></textarea>
+        <div class="mt-2"><button class="btn btn-sm btn-outline-dark" id="pq-c1" type="button">Copiar pedido</button> <button class="btn btn-sm btn-outline-dark" id="pq-c2" type="button">Copiar pieza.json</button></div></details></div>
+      <div class="modal-footer"><span class="ayuda me-auto" id="pq-estado"></span><button class="btn btn-mc" id="pq-guardar" type="button">Guardar el paquete</button></div></div></div></div>`);
     m = document.getElementById('m-prep'); document.getElementById('pq-pedido').value = P.pedido_notas; document.getElementById('pq-pieza').value = JSON.stringify(P.pieza, null, 2);
+    const est = document.getElementById('pq-estado');
+    const pintarMenu = () => { document.getElementById('pq-menu').innerHTML = OPC.map(o => filaOpcion(o, P.opciones[o.id])).join('') || '<p class="ayuda">Falta config/preparar.json.</p>'; };
     const copiar = async id => { const el = document.getElementById(id); try { await navigator.clipboard.writeText(el.value); aviso('Copiado.'); } catch (er) { el.focus(); el.select(); aviso('No se pudo copiar: quedó seleccionado para copiarlo a mano.', 'warning'); } };
     document.getElementById('pq-c1').onclick = () => copiar('pq-pedido'); document.getElementById('pq-c2').onclick = () => copiar('pq-pieza');
-    document.getElementById('pq-guardar').onclick = async () => { const est = document.getElementById('pq-estado');
-      try { P.pedido_notas = document.getElementById('pq-pedido').value; P.pieza = JSON.parse(document.getElementById('pq-pieza').value);
-        const ruta = 'paquetes/' + t.id + '.json', previo = await leer(ruta, true); await guardar(ruta, json(P), previo.sha, 'Paquete preparado: ' + P.noticia.titulo.slice(0, 60), true);
-        est.textContent = 'Guardado en mesa-caliente-privado: ' + ruta; aviso('Paquete guardado.'); } catch (er) { est.textContent = er.message; aviso(er.message, 'danger'); } };
+    const guardarPaq = async mensaje => { P.pedido_notas = document.getElementById('pq-pedido').value; P.pieza = JSON.parse(document.getElementById('pq-pieza').value);
+      const actual = await leer(ruta, true); const otro = actual.texto ? JSON.parse(actual.texto) : null;
+      P.opciones = { ...((otro && otro.opciones) || {}), ...P.opciones };
+      await guardar(ruta, json(P), actual.sha, mensaje, true); };
+    document.getElementById('pq-guardar').onclick = async () => { try { await guardarPaq('Paquete preparado: ' + P.noticia.titulo.slice(0, 60)); est.textContent = 'Guardado en mesa-caliente-privado: ' + ruta; aviso('Paquete guardado.'); } catch (er) { est.textContent = er.message; aviso(er.message, 'danger'); } };
+    document.getElementById('pq-menu').onclick = async ev => {
+      const baj = ev.target.closest('[data-bajar]');
+      if (baj) { try { const blob = await leerBlob(baj.dataset.bajar, true); if (!blob) throw new Error('El archivo ya no está en el repositorio privado.');
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = baj.dataset.bajar.split('/').pop(); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); } catch (er) { aviso(er.message, 'danger'); } return; }
+      const b = ev.target.closest('[data-pedir]'); if (!b) return; const oid = b.dataset.pedir, nombre = (OPC.find(o => o.id === oid) || {}).nombre || oid;
+      try { b.disabled = true; P.opciones[oid] = { estado: 'pedida', fecha: new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC' };
+        await guardarPaq(`Preparar (${oid}) pedido: ${P.noticia.titulo.slice(0, 50)}`); pintarMenu();
+        const inicio = Date.now();
+        const r = await gh('/actions/workflows/preparar.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { id: t.id, opcion: oid, pedido: String(inicio) } }) });
+        if (r.status !== 204) throw new Error('GitHub no aceptó el pedido (' + r.status + '). ¿Está fusionado el flujo «Preparar»?');
+        aviso(`«${nombre}» pedida: tarda unos minutos. Puede cerrar esta ventana; el estado queda en el paquete.`, 'info');
+        const reloj = setInterval(async () => {
+          const rr = await gh('/actions/workflows/preparar.yml/runs?per_page=1&t=' + Date.now()).catch(() => null); if (!rr || !rr.ok) return;
+          const run = ((await rr.json()).workflow_runs || [])[0]; if (!run || Date.parse(run.created_at) < inicio - 60000 || run.status !== 'completed') return;
+          clearInterval(reloj); const nuevo = await leer(ruta, true).catch(() => ({ texto: null }));
+          if (nuevo.texto) { P.opciones = JSON.parse(nuevo.texto).opciones || P.opciones; if (document.getElementById('pq-menu')) pintarMenu(); }
+          const e2 = P.opciones[oid] || {};
+          aviso(run.conclusion === 'success' && e2.estado !== 'fallida' ? `«${nombre}»: ${ESTADO_OPC[e2.estado] ? ESTADO_OPC[e2.estado][1] : 'terminó'}. Vuelva a abrir «Preparar» en la noticia para descargarla.` : `«${nombre}» no se pudo preparar. Detalle: ${run.html_url}`, run.conclusion === 'success' && e2.estado === 'lista' ? 'success' : 'warning'); }, 15000);
+      } catch (er) { b.disabled = false; aviso(er.message, 'danger'); } };
+    pintarMenu();
     new bootstrap.Modal(m).show();
   }
 
