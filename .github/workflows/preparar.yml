@@ -51,17 +51,18 @@ jobs:
       - name: Descargar el repositorio privado
         uses: actions/checkout@v7
         with:
-          repository: hoozh/mesa-caliente-privado
+          repository: ${{ vars.PREPARAR_REPO_PRIVADO || 'hoozh/mesa-caliente-privado' }}
           token: ${{ secrets.MESA_PRIVADO_TOKEN }}
           path: privado
 
       # Documentos de voz, revisor y conversor de la instalación (repositorio privado de SEI, clave de solo lectura).
+      # Otra instalación cambia los repositorios con las variables PREPARAR_REPO_SEI y PREPARAR_REPO_PRIVADO.
       # Van a sei/, que nunca se agrega a ningún commit.
       - name: Descargar la instalación de SEI (documentos, revisor y conversor)
         if: env.TIENE_SEI == 'true'
         uses: actions/checkout@v7
         with:
-          repository: hoozh/SEO-Articles
+          repository: ${{ vars.PREPARAR_REPO_SEI || 'hoozh/SEO-Articles' }}
           token: ${{ secrets.SEI_LECTURA_TOKEN }}
           path: sei
           sparse-checkout-cone-mode: false
