@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WSOP Paradise · Mesa Caliente</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../noticia.css">
+<script>try { var tema = localStorage.getItem('mc-tema'); if (tema) document.documentElement.setAttribute('data-theme', tema); } catch (e) {}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap top">
+    <a class="logo" href="../index.html"><span class="chip" aria-hidden="true"></span><b>Mesa Caliente</b></a>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="b-tema" type="button" aria-label="Cambiar entre tema claro y oscuro">◐</button>
+  </div>
+</header>
+
+<main class="wrap nota">
+  <p class="sec">Tema caliente</p>
+  <h1>WSOP Paradise</h1>
+  <p class="fecha">12 de diciembre de 2026</p>
+
+
+  <div class="cuerpo">
+  </div>
+
+  <h2>Novedades</h2>
+  <ul class="novedades">
+    <li>Confirmación en español: Nacho Morón conquista su primer brazalete <a href="https://es.pokernews.com/noticias/2026/12/nacho-moron-conquista-su-primer-brazalete-de-las-wsop-y-2-7-54539.htm" target="_blank" rel="noopener">PokerNews en español ↗</a></li>
+    <li>João Hayashi (Brasil) 5° lugar en Baha-Monster Stack por $125,000; Alisson Piekazewicz (Brasil) 7° por $68,000; Juan Videla Bologna (Argentina) vice-campeón por $355,000 <a href="https://br.pokernews.com/noticias/2026/12/jo-o-hayashi-seis-digitos-wsop-paradise-68429.htm" target="_blank" rel="noopener">PokerNews Brasil ↗</a></li>
+    <li>Super Main Event Flight A cierra con 1,110 entradas hacia garantía de $50 millones <a href="https://www.pokerlistings.com/news/wsop-paradise-super-main-event-flight-a" target="_blank" rel="noopener">PokerListings ↗</a></li>
+    <li>Daniel Negreanu y Martin Kabrhel tuvieron una confrontación en WSOP Paradise; filmado por Negreanu en su vlog diario <a href="https://www.pokernews.com/video/exclusive-daniel-negreanu-martin-kabrhel-confrontation-at-ws-13521.htm" target="_blank" rel="noopener">PokerNews ↗</a></li>
+  </ul>
+
+  <p class="volver"><a href="../index.html">← Volver a Mesa Caliente</a></p>
+</main>
+<script>
+document.getElementById('b-tema').onclick = function () {
+  var r = document.documentElement, actual = r.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var nuevo = actual === 'dark' ? 'light' : 'dark'; r.setAttribute('data-theme', nuevo);
+  try { localStorage.setItem('mc-tema', nuevo); } catch (e) {}
+};
+</script>
+</body>
+</html>

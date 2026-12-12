@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "ventana_dias": 30,
-  "hechos_revisados": 265,
+  "hechos_revisados": 261,
   "personalidades": [
     {
       "texto": "Carlos Serrano",
@@ -654,10 +654,10 @@
     {
       "texto": "BSOP Millions 2026",
       "clave": "bsop millions 2026",
-      "apariciones": 9,
-      "dias": 7,
+      "apariciones": 8,
+      "dias": 6,
       "fuentes": 3,
-      "primera": "2026-11-11",
+      "primera": "2026-11-14",
       "ultima": "2026-11-22",
       "ejemplos": [
         {
@@ -682,10 +682,10 @@
     {
       "texto": "WSOP Circuit",
       "clave": "wsop circuit",
-      "apariciones": 7,
-      "dias": 6,
-      "fuentes": 5,
-      "primera": "2026-11-11",
+      "apariciones": 6,
+      "dias": 5,
+      "fuentes": 4,
+      "primera": "2026-11-12",
       "ultima": "2026-11-20",
       "ejemplos": [
         {
@@ -1139,29 +1139,6 @@
       "nuevo": false
     },
     {
-      "texto": "BSOP Summer 2027",
-      "clave": "bsop summer 2027",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-11",
-      "ultima": "2026-11-30",
-      "ejemplos": [
-        {
-          "id": "2026-11-30-23f8e396",
-          "titulo": "BSOP Summer 2027 confirmó 53 eventos del 22 al 30 de enero en Costa do Sauípe",
-          "fecha": "2026-11-30"
-        },
-        {
-          "id": "2026-11-11-c84ef840",
-          "titulo": "BSOP Millions 2026 entrega R$ 2 millones extra en entradas a BSOP Summer 2027",
-          "fecha": "2026-11-11"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "Alex Arias La Varianza",
       "clave": "alex arias la varianza",
       "apariciones": 2,
@@ -1231,26 +1208,49 @@
       "nuevo": false
     },
     {
-      "texto": "Kerryjane Craigie",
-      "clave": "kerryjane craigie",
+      "texto": "Asian Poker Tour Championship",
+      "clave": "asian poker tour championship",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
-      "primera": "2026-11-11",
-      "ultima": "2026-11-23",
+      "primera": "2026-11-20",
+      "ultima": "2026-11-22",
       "ejemplos": [
         {
-          "id": "2026-11-23-3cb29873",
-          "titulo": "Kerryjane Craigie lanza comunidad de aprendizaje exclusiva para mujeres con Octopi Poker",
-          "fecha": "2026-11-23"
+          "id": "2026-11-22-b255bab5",
+          "titulo": "Linda Johnson comenta presencia femenina en campos del poker en Asian Poker Tour Championship",
+          "fecha": "2026-11-22"
         },
         {
-          "id": "2026-11-11-cc4001fc",
-          "titulo": "Kerryjane Craigie reporta crecimiento récord en poker femenino en Europa",
-          "fecha": "2026-11-11"
+          "id": "2026-11-20-da7ab810",
+          "titulo": "Alex Anton en Asian Poker Tour Championship en Taipéi tras breakout 2026",
+          "fecha": "2026-11-20"
         }
       ],
-      "origen": "frase",
+      "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "GGMillion$ High Rollers",
+      "clave": "ggmillion$ high rollers",
+      "apariciones": 2,
+      "dias": 1,
+      "fuentes": 3,
+      "primera": "2026-11-12",
+      "ultima": "2026-11-12",
+      "ejemplos": [
+        {
+          "id": "2026-11-12-5421dbd0",
+          "titulo": "Artem Osmirko gana su segundo GGMillion$ de 2026",
+          "fecha": "2026-11-12"
+        },
+        {
+          "id": "2026-11-12-cd875133",
+          "titulo": "Brasileños dominan GGMillion$ High Rollers: Padilha runner-up, Tavares cuarto",
+          "fecha": "2026-11-12"
+        }
+      ],
+      "origen": "torneo",
       "nuevo": false
     }
   ]

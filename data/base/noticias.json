@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11 12:02 UTC",
+  "generado": "2026-12-12 12:02 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,456 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-12-ff324811",
+      "fecha": "2026-12-12",
+      "semana": "2026-W50",
+      "titulo": "Shaun Deeb acepta apuesta de $100,000 contra Nick Palma: ¿hará $750,000 en póker en un año?",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Shaun Deeb",
+          "pais": "",
+          "personalidad": "shaun-deeb"
+        },
+        {
+          "nombre": "Nick Palma",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "WSOP Paradise",
+        "Tema: Lucas Jumalon"
+      ],
+      "cifras": [
+        {
+          "texto": "$100,000",
+          "valor": 100000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$750,000",
+          "valor": 750000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$1 millón",
+          "valor": 1000000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$1,8 millones",
+          "valor": 1800000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/shaun-deeb-makes-poker-prop-bet-52999.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-12-fa140463",
+      "fecha": "2026-12-12",
+      "semana": "2026-W50",
+      "titulo": "Ovalle Series of Poker 2026 inicia en menos de una semana con CL$100 millones garantizados",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/chile/menos-de-una-semana-ovalle-se-prepara-para-repartir-100-millones-con-codigopoker-presente",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-12-e7ce2745",
+      "fecha": "2026-12-12",
+      "semana": "2026-W50",
+      "titulo": "Juan Carlos Rivera lidera la Posada Navideña de Casino Palace en Ciudad de México",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "México",
+      "paises": [
+        "México"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "62 inscripciones",
+          "valor": 62.0,
+          "unidad": "inscripciones",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/juan-carlos-rivera-lidero-el-inicio-de-la-posada-navidena-en-palace-cdmx",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-12-b61181f8",
+      "fecha": "2026-12-12",
+      "semana": "2026-W50",
+      "titulo": "Jorge Alvarado asume el liderato del High Roller de Codere Poker Series con 594.000 fichas",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Jorge Alvarado",
+          "pais": ""
+        },
+        {
+          "nombre": "Juan Ignacio Repetto",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/codere-poker-series-jorge-alvarado",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento",
+        "premio"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-12-a83e8484",
+      "fecha": "2026-12-12",
+      "semana": "2026-W50",
+      "titulo": "Aussie Millions 2026 anuncia expansión a 25 eventos para edición 2027",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "Australia",
+      "paises": [
+        "Australia"
+      ],
+      "temas": [
+        "High Stakes"
+      ],
+      "cifras": [
+        {
+          "texto": "25 eventos",
+          "valor": 25.0,
+          "unidad": "eventos",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$1,500",
+          "valor": 1500.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$10,600",
+          "valor": 10600.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "18 eventos",
+          "valor": 18.0,
+          "unidad": "eventos",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/10/crown-releases-full-schedule-for-2027-aussie-millions-as-festival-expands-to-25-events/",
+          "dominio": "pokermedia.com.au",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Media Australia",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-12-50f0bf43",
+      "fecha": "2026-12-12",
+      "semana": "2026-W50",
+      "titulo": "Bruno Desimoni mantiene la esperanza de Brasil en el Día 3 del WPT Prime Championship",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Bruno Desimoni",
+          "pais": ""
+        }
+      ],
+      "torneo": "WPT Prime Championship",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$1,100",
+          "valor": 1100.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$8,580,620",
+          "valor": 8580620.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "8.846 inscripciones",
+          "valor": 8846.0,
+          "unidad": "inscripciones",
+          "campo": "resumen"
+        },
+        {
+          "texto": "89 jugadores",
+          "valor": 89.0,
+          "unidad": "jugadores",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$8,000",
+          "valor": 8000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$1,130,580",
+          "valor": 1130580.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$720,000",
+          "valor": 720000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$540,000",
+          "valor": 540000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/bruno-desimoni-dia-3-wpt-prime-championship-68415.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews Brasil",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-12-3e22efee",
+      "fecha": "2026-12-12",
+      "semana": "2026-W50",
+      "titulo": "Ben 'BenCB' Rolle compite en CoinPoker Cash Game World Championship a nivel élite",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [
+        "CoinPoker"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "High Stakes"
+      ],
+      "cifras": [
+        {
+          "texto": "$50",
+          "valor": 50.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$100",
+          "valor": 100.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$160,000",
+          "valor": 160000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1799619-ben-bencb-rolle-takes-on-the-cash-game-elite",
+          "dominio": "cardplayer.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "CardPlayer",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
     {
       "id": "2026-12-11-efe0f551",
       "fecha": "2026-12-11",
@@ -34729,9 +35179,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [
         "ACR"
       ],
@@ -34771,10 +35219,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "888"
       ],
@@ -34788,20 +35233,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "£119.270",
-          "valor": 119270.0,
-          "moneda": "£",
-          "campo": "resumen"
-        },
-        {
-          "texto": "£22.430",
-          "valor": 22430.0,
-          "moneda": "£",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -34819,7 +35251,8 @@
       "revisar": [],
       "faltan": [
         "texto de la noticia",
-        "país del evento"
+        "país del evento",
+        "premio"
       ],
       "completa": false
     },
@@ -34833,10 +35266,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34900,10 +35330,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34948,10 +35375,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "Stake Showdown",
@@ -35003,10 +35427,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {

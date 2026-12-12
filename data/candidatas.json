@@ -161,75 +161,18 @@
       "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
       "ejemplo": "https://www.copagusa.com/",
       "origen": "automatica"
+    },
+    {
+      "nombre": "crownmelbourne.com.au",
+      "dominio": "crownmelbourne.com.au",
+      "detectada": "2026-12-12",
+      "detectada_texto": "detectada el 12 de diciembre de 2026",
+      "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
+      "ejemplo": "https://www.crownmelbourne.com.au/getmedia/449f792f-963f-4c29-a371-453f10abc6ea/20102026_-2027-aussie-millions_oct26-apr27_satellite-calendar__1.pdf",
+      "origen": "automatica"
     }
   ],
   "menciones": [
-    {
-      "dominio": "pokernews.com",
-      "articulo": "https://www.pokernewsdaily.com/julien-sitbon-wins-2026-gukpt-grand-49300/",
-      "enlace": "https://www.pokernews.com/news/2026/11/julien-sitbon-wins-the-2026-gukpt-grand-final-high-roller-52909.htm",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1782961-chris-hunichen-wins-365k-as-acr-poker-oss-main-events-pay-out-4-66m",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "acrpoker.eu",
-      "articulo": "https://www.cardplayer.com/poker-news/1782961-chris-hunichen-wins-365k-as-acr-poker-oss-main-events-pay-out-4-66m",
-      "enlace": "https://www.acrpoker.eu/tournaments/online-super-series-poker-tournament/",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/andres-vasquez-conquista-su-primer-titulo-en-el-asian-poker-tour-y-se-lleva-us144-632/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1782734-owen-pr0digy-messere-takes-triton-heads-up-title",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/alex-arias-la-varianza-lidera-el-dia-1a-del-main-event-del-clsop-poker-festival-y-se-lleva-un-bono-de-us2-500/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1782693-jared-bleznick-wins-860k-in-heads-up-plo-session",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/gonzalo-lopez-conquista-el-high-roller-del-clsop-poker-festival/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/argentina-aprueba-la-ley-de-ludopatia-que-cambia-para-el-poker-y-los-juegos-de-azar-online/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "zonadeazar.com",
-      "articulo": "https://codigopoker.com/noticias/ley-de-ludopatia-argentina",
-      "enlace": "https://zonadeazar.com/ver-todo/%f0%9f%87%a6%f0%9f%87%b7-argentina-ley-de-ludopatia-que-prohibe-y-que-permite/",
-      "fecha": "2026-11-28"
-    },
-    {
-      "dominio": "stakecommunity.com",
-      "articulo": "https://pokerfuse.com/latest-news/2026/11/stakeus-exits-utah-and-arkansas-restricts/",
-      "enlace": "https://stakecommunity.com/topic/161479-stake-poker/",
-      "fecha": "2026-11-28"
-    },
     {
       "dominio": "ig.me",
       "articulo": "https://pokernoticias.com/carlos-holguin-lidera-el-dia-1b-del-main-event-del-clsop-y-se-lleva-un-bono-de-us2-000/",
@@ -763,6 +706,66 @@
       "articulo": "https://www.cardplayer.com/poker-news/1798771-australian-poker-tour-brings-high-stakes-action-back-to-melbourne",
       "enlace": "https://australianpokertour.com.au/Home",
       "fecha": "2026-12-11"
+    },
+    {
+      "dominio": "bloomberg.com",
+      "articulo": "https://www.pokerlistings.com/news/stake-us-stops-accepting-new-poker-players",
+      "enlace": "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1799619-ben-bencb-rolle-takes-on-the-cash-game-elite",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "crownmelbourne.com.au",
+      "articulo": "https://www.pokermedia.com.au/2026/12/10/crown-releases-full-schedule-for-2027-aussie-millions-as-festival-expands-to-25-events/",
+      "enlace": "https://www.crownmelbourne.com.au/getmedia/d378a9fa-c648-432f-a016-9e0f72460c04/crown-melbourne-casino-aussie-millions-apr-may_tournament-calendar.pdf",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "pokerindustrypro.com",
+      "articulo": "https://pokerfuse.com/latest-news/2026/12/ggpoker-brings-back-100m-winter-giveaway-series/",
+      "enlace": "https://pokerindustrypro.com/news/article/220304-ggpokers-new-winter-series-comes-5-million-add-on",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "ggpoker.com",
+      "articulo": "https://pokerfuse.com/latest-news/2026/12/ggpoker-brings-back-100m-winter-giveaway-series/",
+      "enlace": "https://ggpoker.com/blog/over-46m-in-giveaway-prizes-across-ggpokers-end-of-year-and-new-year-promotions/",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "libsyn.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
+      "enlace": "http://pokernews.libsyn.com",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "podbean.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
+      "enlace": "https://www.podbean.com/podcast-detail/n9qrv-418bb/PokerNews-Podcast",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "player.fm",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
+      "enlace": "https://player.fm/series/pokernews-podcast",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "stitcher.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
+      "enlace": "https://www.stitcher.com/podcast/ibus-media/pokernews-podcast",
+      "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "soundcloud.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
+      "enlace": "https://soundcloud.com/pokernewspodcast",
+      "fecha": "2026-12-12"
     }
   ]
 }
