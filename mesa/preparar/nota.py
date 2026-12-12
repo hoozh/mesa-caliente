@@ -3,10 +3,12 @@
 Pasos (cada uno con su modelo y su tope, desde config/preparar.json → instalacion.nota):
 1. Fuentes: descarga el texto de las fuentes del paquete (sin modelo). Si ninguna responde, usa los hechos del paquete.
 2. Extraer (modelo barato): hechos sueltos, cada uno con su fuente (F1, F2…), citas con autor y choques entre fuentes.
-3. Redactar (el mejor modelo): la nota en JSON por bloques; cada párrafo dice qué fuentes lo respaldan.
-4. Control propio (sin modelo): cada párrafo con fuente conocida; ninguna fuente inventada.
-5. Revisor de la instalación (sin modelo). Si marca errores, el redactor corrige solo eso (hasta max_rondas_revisor).
-6. Conversor a .docx de la instalación (formato de las finales) y anexo con la fuente de cada párrafo.
+3. Redactar (el mejor modelo): la nota en JSON por bloques, con las fuentes nombradas y enlazadas en el texto como pide
+   el estándar de la instalación, y lo no confirmado en «por_confirmar».
+4. Revisor de la instalación (sin modelo). Si marca errores, el redactor corrige solo eso (hasta max_rondas_revisor).
+5. Conversor a .docx de la instalación (formato de las finales).
+
+La nota queda «lista» con el revisor sin errores y el .docx.
 
 Privacidad: el texto de la nota, de las fuentes y de los documentos de voz nunca se imprime (los registros de
 Actions de un repositorio público son públicos). Todo va al repositorio privado. Al registro público de costos
@@ -29,7 +31,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable
 
-from ..util import escribir_json, escribir_texto, leer_json, limpiar_texto
+from ..util import escribir_json, escribir_texto, leer_json
 from . import configuracion
 
 RAIZ = Path(__file__).resolve().parents[2]
@@ -158,12 +160,11 @@ SISTEMA_EXTRAER = (
 FORMATO_NOTA = (
     'Responde solo con JSON: {"tipo_nota":"A","categoria":"…","h1":"…","lead":"…","bloques":[…],'
     '"etiquetas":["…"],"por_confirmar":["…"]}. Cada bloque es uno de: '
-    '{"tipo":"parrafo","texto":"…","fuentes":["F1"]}, {"tipo":"subtitulo","texto":"…"}, '
-    '{"tipo":"cita","texto":"…","fuentes":["F2"]}, {"tipo":"lista","items":["…"],"fuentes":["F1"]}, '
-    '{"tipo":"bloque","texto":"[BLOQUE …]"}. Cada párrafo, cita y lista lleva en «fuentes» los ids que respaldan '
-    "todos sus datos (solo ids de la lista de fuentes recibida). Los enlaces van en Markdown dentro del texto, con "
-    "el término como ancla. Lo que no está en los hechos ni en las fuentes no se escribe; si hace falta para la "
-    "nota, va en «por_confirmar» y, si el tipo lo pide, en su sección. No escribas fuentes que no estén en la lista."
+    '{"tipo":"parrafo","texto":"…"}, {"tipo":"subtitulo","texto":"…"}, {"tipo":"cita","texto":"…"}, '
+    '{"tipo":"lista","items":["…"]}, {"tipo":"bloque","texto":"[BLOQUE …]"}. Las fuentes se nombran y se enlazan en '
+    "el texto como pide el estándar de notas (solo las de la lista recibida); los enlaces van en Markdown, con el "
+    "término como ancla. Lo que no está en los hechos ni en las fuentes no se escribe; si hace falta para la nota, "
+    "va en «por_confirmar» y, si el tipo lo pide, en su sección."
 )
 
 
@@ -207,7 +208,7 @@ def mensaje_redactar(paquete: dict, fuentes: list[dict], extraccion: dict) -> st
         "Jugadores: " + (", ".join(j.get("nombre", "") + (f" ({j['pais']})" if j.get("pais") else "")
                                    for j in paquete.get("jugadores", [])) or "(sin dato)"),
         f"Torneo o serie: {paquete.get('torneo') or '(sin dato)'}", "",
-        "Fuentes (ids válidos para «fuentes»):",
+        "Fuentes (nómbrelas y enlácelas en el texto según el estándar):",
         *[f"- {f['id']}: {f['nombre']} — {f['url']}" for f in fuentes], "",
         "Hechos:", *[f"- [{h.get('fuente', '')}] {h.get('texto', '')}" + (f" (cita de {h['autor']})" if h.get("autor") else "")
                      for h in extraccion.get("hechos", [])],
@@ -227,21 +228,9 @@ def mensaje_corregir(nota: dict, problemas: list[str]) -> str:
 
 # ---------------------------------------------------------------- control propio y salida
 
-def control_fuentes(nota: dict, fuentes: list[dict]) -> list[str]:
-    """Cada párrafo, cita o lista con al menos una fuente, y solo fuentes de la lista."""
-    validas, problemas = {f["id"] for f in fuentes}, []
-    for i, b in enumerate(nota.get("bloques", []), 1):
-        if b.get("tipo") not in ("parrafo", "cita", "lista"):
-            continue
-        ids = b.get("fuentes") or []
-        malas = [x for x in ids if x not in validas]
-        if not ids:
-            problemas.append(f"El bloque {i} ({b.get('tipo')}) no dice qué fuente lo respalda.")
-        if malas:
-            problemas.append(f"El bloque {i} cita fuentes que no existen: {', '.join(malas)}.")
-    if not nota.get("h1") or not nota.get("lead"):
-        problemas.append("Falta el H1 o el Lead.")
-    return problemas
+def control_basico(nota: dict) -> list[str]:
+    """Lo mínimo que el revisor no ve en el JSON: H1 y Lead."""
+    return [] if nota.get("h1") and nota.get("lead") else ["Falta el H1 o el Lead."]
 
 
 def a_texto_fuente(nota: dict) -> str:
@@ -259,25 +248,6 @@ def a_texto_fuente(nota: dict) -> str:
     if nota.get("etiquetas"):
         l += [f"**Etiquetas:** {', '.join(nota['etiquetas'])}", ""]
     return "\n".join(l).rstrip() + "\n"
-
-
-def anexo_fuentes(nota: dict, fuentes: list[dict], nid: str) -> str:
-    por_id = {f["id"]: f for f in fuentes}
-    l = [f"# Fuente de cada párrafo — {nota.get('h1', '')}", "", f"Noticia {nid}. Uso interno: no se publica.", "", "## Fuentes", ""]
-    l += [f"- {f['id']}: [{f['nombre']}]({f['url']})" + (" — no respondió; se usaron los hechos de la tarjeta" if not f.get("texto") else "")
-          for f in fuentes]
-    l += ["", "## Párrafos", ""]
-    n = 0
-    for b in nota.get("bloques", []):
-        if b.get("tipo") not in ("parrafo", "cita", "lista"):
-            continue
-        n += 1
-        texto = b.get("texto") or " / ".join(b.get("items", []))
-        inicio = limpiar_texto(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", texto))[:90]
-        l.append(f"{n}. «{inicio}…» — " + "; ".join(f"{x} {por_id[x]['nombre']}" for x in b.get("fuentes", []) if x in por_id))
-    if nota.get("por_confirmar"):
-        l += ["", "## Por confirmar", "", *[f"- {x}" for x in nota["por_confirmar"]]]
-    return "\n".join(l) + "\n"
 
 
 def slug(texto: str, maximo: int = 60) -> str:
@@ -335,7 +305,7 @@ def _llamar(llamar: Llamador, cuenta: Cuenta, paso: str, sistema, mensaje: str, 
 
 def generar(paquete: dict, cfg: dict, precios: dict, dir_sei: Path | None, llamar: Llamador,
             descargar: Descargador = descargar_texto, carpeta_trabajo: Path | None = None) -> dict:
-    """Arma la nota. Devuelve {'estado', 'nota', 'texto_fuente', 'anexo', 'revision', 'docx', 'cuenta', 'avisos', ...}."""
+    """Arma la nota. Devuelve {'estado', 'nota', 'texto_fuente', 'revision', 'docx', 'cuenta', 'avisos', ...}."""
     nid = paquete.get("id") or paquete.get("noticia", {}).get("id", "")
     cuenta = Cuenta(float(cfg.get("max_costo_usd_por_nota", 0.6)), precios)
     avisos: list[str] = []
@@ -366,7 +336,7 @@ def generar(paquete: dict, cfg: dict, precios: dict, dir_sei: Path | None, llama
     revision, rondas = None, 0
     while True:
         letra = nota.get("tipo_nota") if nota.get("tipo_nota") in TIPOS_NOTA else letra
-        problemas = control_fuentes(nota, fuentes)
+        problemas = control_basico(nota)
         escribir_texto(ruta_md, a_texto_fuente(nota))
         revision = revisar_con_herramienta(ruta_md, letra, dir_sei, cfg)
         if revision:
@@ -390,7 +360,7 @@ def generar(paquete: dict, cfg: dict, precios: dict, dir_sei: Path | None, llama
         avisos.append(f"Sin .docx: {error_docx}.")
     estado = "lista" if not problemas and not error_docx else "con_errores"
     return {"estado": estado, "nota": nota, "tipo_nota": letra, "texto_fuente": texto, "ruta_md": ruta_md,
-            "docx": ruta_docx if not error_docx else None, "anexo": anexo_fuentes(nota, fuentes, nid),
+            "docx": ruta_docx if not error_docx else None, "por_confirmar": nota.get("por_confirmar", []),
             "revision": revision, "problemas": problemas, "rondas": rondas, "cuenta": cuenta, "avisos": avisos,
             "documentos": usados, "fuentes": [{k: f[k] for k in ("id", "nombre", "url")} | {"respondio": bool(f.get("texto"))} for f in fuentes]}
 
@@ -401,6 +371,8 @@ def informe_revision(r: dict) -> str:
          f"Costo: US$ {r['cuenta'].total:.4f}.", ""]
     if r.get("avisos"):
         l += ["## Avisos del proceso", "", *[f"- {a}" for a in r["avisos"]], ""]
+    if r["nota"].get("por_confirmar"):
+        l += ["## Por confirmar", "", *[f"- {x}" for x in r["nota"]["por_confirmar"]], ""]
     if r.get("problemas"):
         l += ["## Problemas que quedaron", "", *[f"- {p}" for p in r["problemas"]], ""]
     if rev:
@@ -433,21 +405,20 @@ def preparar(raiz: Path, privado: Path, nid: str, dir_sei: Path | None = None, l
         estado["motivo"] = r.get("motivo", "")
     else:
         base = r["ruta_md"].stem
-        escribir_texto(salida_dir / f"{base}_fuentes.md", r["anexo"])
         escribir_texto(salida_dir / f"{base}_revision.md", informe_revision(r))
         escribir_json(salida_dir / "resultado.json", {k: estado[k] for k in estado} | {
             "tipo_nota": r["tipo_nota"], "rondas": r["rondas"], "avisos": r["avisos"], "problemas": r["problemas"],
             "documentos": r["documentos"], "fuentes": r["fuentes"], "llamadas": r["cuenta"].llamadas,
             "nota": r["nota"]})
         rel = lambda p: p.relative_to(privado).as_posix()  # noqa: E731
-        estado["archivos"] = {"texto": rel(r["ruta_md"]), "fuentes": rel(salida_dir / f"{base}_fuentes.md"),
-                              "revision": rel(salida_dir / f"{base}_revision.md")}
+        estado["archivos"] = {"texto": rel(r["ruta_md"]), "revision": rel(salida_dir / f"{base}_revision.md")}
         if r.get("docx"):
             estado["archivos"]["docx"] = rel(r["docx"])
         rev = r.get("revision") or {}
         estado["revisor"] = {"errores": len(rev.get("errores", [])), "avisos": len(rev.get("avisos", [])),
                              "sugerencias": len(rev.get("sugerencias", []))} if rev else None
         estado["avisos"] = r["avisos"]
+        estado["por_confirmar"] = len(r["por_confirmar"])
     paquete.setdefault("opciones", {})["nota"] = estado
     escribir_json(ruta_paq, paquete)
 

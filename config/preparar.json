@@ -2,7 +2,7 @@
   "nota": "Menú «Preparar» del administrador. Cada opción es independiente: se pide sola, se guarda en paquetes/<id>.json del repositorio privado (campo «opciones») y nada se publica. Lo que depende de cada instalación (documentos de voz, revisor, conversor a .docx, modelos y topes) está en «instalacion»; el método (mesa/preparar/) no nombra a ningún sitio ni a ninguna persona.",
   "opciones": [
     {"id": "nota", "nombre": "Nota", "estado": "activa",
-     "descripcion": "Nota en .docx con el estándar de notas, revisada con el revisor de la instalación sin errores, y la fuente de cada párrafo."},
+     "descripcion": "Nota en .docx con el estándar de notas (fuentes nombradas y enlazadas en el texto, lo no confirmado marcado), revisada con el revisor de la instalación sin errores."},
     {"id": "ficha_seo", "nombre": "Ficha para artículo SEO", "estado": "propuesta",
      "descripcion": "Datos verificados de la noticia (cifras, fechas, salas, jugadores, torneo) con su fuente, listos para un artículo o un update."},
     {"id": "resumen_fuentes", "nombre": "Resumen de fuentes y estadísticas", "estado": "propuesta",

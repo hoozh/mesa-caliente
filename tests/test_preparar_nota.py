@@ -32,9 +32,9 @@ PAQUETE = {
 
 NOTA = {"tipo_nota": "A", "categoria": "Noticias", "h1": "La sala X baja el rake de cash al 4%",
         "lead": "La sala X redujo el rake de sus mesas de cash desde el 10 de diciembre.",
-        "bloques": [{"tipo": "parrafo", "texto": "La sala X bajó el rake de cash al 4% el 10 de diciembre, según informó [Medio Uno](https://medio-uno.example/rake).", "fuentes": ["F1"]},
+        "bloques": [{"tipo": "parrafo", "texto": "La sala X bajó el rake de cash al 4% el 10 de diciembre, según informó [Medio Uno](https://medio-uno.example/rake)."},
                     {"tipo": "subtitulo", "texto": "Qué queda por confirmar"},
-                    {"tipo": "parrafo", "texto": "La sala no dijo si el cambio alcanza a los torneos.", "fuentes": ["F2"]}],
+                    {"tipo": "parrafo", "texto": "La sala no dijo si el cambio alcanza a los torneos."}],
         "etiquetas": ["Sala X", "Rake"], "por_confirmar": ["Si alcanza a los torneos."]}
 
 
@@ -74,14 +74,9 @@ def test_fuentes_sin_repetir_y_con_id():
     assert [x["id"] for x in f] == ["F1", "F2"] and f[1]["nombre"] == "Medio Dos"
 
 
-def test_control_de_fuentes_por_parrafo():
-    f = nota.fuentes_del_paquete(PAQUETE, 5)
-    assert nota.control_fuentes(NOTA, f) == []
-    mala = json.loads(json.dumps(NOTA))
-    mala["bloques"][0]["fuentes"] = []
-    mala["bloques"][2]["fuentes"] = ["F9"]
-    p = nota.control_fuentes(mala, f)
-    assert len(p) == 2 and "F9" in p[1]
+def test_control_basico_sin_fuente_por_parrafo():
+    assert nota.control_basico(NOTA) == []  # los párrafos no llevan fuente propia: las fuentes van en el texto
+    assert nota.control_basico({"h1": "", "lead": "x"}) == ["Falta el H1 o el Lead."]
 
 
 def test_texto_fuente_con_el_orden_de_la_pagina():
@@ -107,8 +102,9 @@ def test_nota_completa_sin_instalacion(entorno):
     assert e["estado"] == "con_errores" and any("no tiene revisor" in a for a in e["avisos"])
     paq = json.loads((priv / "paquetes" / f"{PAQUETE['id']}.json").read_text(encoding="utf-8"))
     assert paq["opciones"]["nota"]["estado"] == "con_errores"
-    anexo = (priv / e["archivos"]["fuentes"]).read_text(encoding="utf-8")
-    assert "F1 Medio Uno" in anexo and "Medio Dos" in anexo and "no respondió" in anexo
+    assert set(e["archivos"]) == {"texto", "revision"} and e["por_confirmar"] == 1
+    revision = (priv / e["archivos"]["revision"]).read_text(encoding="utf-8")
+    assert "## Por confirmar" in revision and "torneos" in revision
     costos = json.loads((raiz / "data" / "costos.json").read_text(encoding="utf-8"))["corridas"]
     assert [c["tipo"] for c in costos] == ["preparar_nota", "preparar_nota"]
     assert all("nota" not in c and "texto" not in c for c in costos)  # el registro público no lleva texto
@@ -122,14 +118,13 @@ def test_sin_fuentes_que_respondan_no_llama_al_modelo_barato(entorno):
     assert any("Ninguna fuente respondió" in a for a in e["avisos"])
 
 
-def test_corrige_fuentes_faltantes_y_respeta_el_tope(entorno):
+def test_corrige_lo_que_falta_y_respeta_el_tope(entorno):
     raiz, priv = entorno
-    mala = json.loads(json.dumps(NOTA))
-    mala["bloques"][0]["fuentes"] = []
+    mala = dict(NOTA, lead="")
     m = ModeloFalso([mala, NOTA])
     r = nota.generar(PAQUETE, configuracion(raiz)["instalacion"]["nota"], configuracion(raiz)["precios_usd_por_millon"],
                      None, m, descarga({}), priv / "t")
-    assert r["rondas"] == 1 and not r["problemas"] and "no dice qué fuente" in m.pedidos[1]["mensaje"]
+    assert r["rondas"] == 1 and not r["problemas"] and "Falta el H1 o el Lead" in m.pedidos[1]["mensaje"]
     cfg = dict(configuracion(raiz)["instalacion"]["nota"], max_costo_usd_por_nota=0.1)
     m2 = ModeloFalso([mala])
     r2 = nota.generar(PAQUETE, cfg, configuracion(raiz)["precios_usd_por_millon"], None, m2, descarga({}), priv / "t2")
@@ -154,13 +149,15 @@ def test_con_revisor_y_conversor_reales(entorno):
     m = ModeloFalso([NOTA, NOTA, NOTA])
     e = nota.preparar(raiz, priv, PAQUETE["id"], Path(os.environ["PREPARAR_DIR_SEI"]), m, descarga({}), AHORA)
     assert e["revisor"] is not None and "docx" in e["archivos"]
+    assert e["estado"] == ("lista" if e["revisor"]["errores"] == 0 else "con_errores")  # lista = TOOL sin errores y .docx
 
 
 def test_administrador_menu_y_flujo():
     html = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
-    for texto in ("config/preparar.json", "data-pedir=", "preparar.yml/dispatches", "Descargar .docx", "Fuente de cada párrafo",
+    for texto in ("config/preparar.json", "data-pedir=", "preparar.yml/dispatches", "Descargar .docx",
                   "Paquete base (sin modelo)"):
         assert texto in html, texto
+    assert "Fuente de cada párrafo" not in html
     flujo = (RAIZ / ".github" / "workflows" / "preparar.yml").read_text(encoding="utf-8")
     assert "mesa.preparar.$OPCION" in flujo and "workflow_dispatch" in flujo
     assert "git add sei" not in flujo and "git add data/costos.json" in flujo  # la instalación nunca se guarda
