@@ -1,0 +1,961 @@
+{
+  "fecha": "2026-12-13",
+  "titulo": "13 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-13T12:00:37Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "12 dic 2026",
+          "titulo": "WPT establece récord: Super Gold Million alcanza 11.043 inscripciones",
+          "resumen": "El $400 Super Gold Million en Wynn Las Vegas estableció el récord del WPT con 11.043 inscripciones en un torneo de $3 millones garantizados. El anterior récord era de 10.512 en el 2023 WPT Prime Championship. El torneo de misterio bounty iniciará Day 2 con 826 jugadores con fichas.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-12",
+              "url": "https://www.pokernews.com/news/2026/12/largest-world-poker-tour-event-in-history-53002.htm",
+              "hora": "19:40"
+            }
+          ],
+          "cuerpo": "El $400 Super Gold Million de Wynn Las Vegas rompió el récord del WPT al alcanzar 11.043 entradas, según PokerNews. El torneo, que cuenta con una garantía de $3 millones y estructura de mystery bounty, superó el anterior récord de 10.512 inscripciones del 2023 WPT Prime Championship.\n\nUn total de 826 jugadores aseguraron fichas para continuar. Rohit Kwatra lidera con 2,185,000 fichas y regresará en Day 2, programado para el sábado a las 2 p.m. PT.\n\nEste récord se produce mientras el $1,100 WPT Prime Championship del mismo festival alcanzó 8.846 inscripciones, la quinta mayor en la historia del WPT, demostrando la magnitud del festival en Wynn.",
+          "imagen": "https://pnimg.net/w/articles/0/6b1/da3884a077.png",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b1/da3884a077.png",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/largest-world-poker-tour-event-in-history-53002.htm"
+            }
+          ]
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "13 dic 2026",
+          "titulo": "Daniel Negreanu confronta a Martin Kabrhel en WSOP Paradise por acoso y conducta prohibida",
+          "resumen": "Negreanu caminó hasta la mesa de Kabrhel para confrontarlo por mantener su teléfono celular en el borde de la mesa, algo prohibido en el torneo, acusándolo de insultar y acosar a otros jugadores.",
+          "fuentes": [
+            {
+              "nombre": "Código Poker",
+              "fecha": "2026-12-13",
+              "url": "https://codigopoker.com/noticias/torneos/wsop/negreanu-kabrhel-pelea-wsop"
+            }
+          ],
+          "cuerpo": "El incidente ocurrió una vez rota la burbuja de cobros del evento de 137 inscripciones.\n\nKabrhel había colocado su teléfono celular en el borde de su mesa, violando las reglas del torneo. Cuando Kabrhel le pidió a Negreanu que se calmara, el canadiense se dirigió directamente a su mesa para enfrentarlo cara a cara. \"Lo único que haces es hablar, insultar y acosar a todo el mundo, ¿y crees que a mí me van a penalizar?\", le dijo Negreanu.\n\nEl incidente dejó en evidencia una tensión genuina que terminó estallando en el salón, según reportes.",
+          "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/11123435/negreanu-vs-kabrhel-wsop-paradise-bahamas-2026.jpg",
+          "imagenes": [
+            {
+              "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/11123435/negreanu-vs-kabrhel-wsop-paradise-bahamas-2026.jpg",
+              "fuente": "Código Poker",
+              "enlace": "https://codigopoker.com/noticias/torneos/wsop/negreanu-kabrhel-pelea-wsop"
+            }
+          ]
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "11 dic 2026",
+          "titulo": "Stake.us deja de aceptar nuevos jugadores de póker estadounidenses",
+          "resumen": "Stake.us dejó de aceptar nuevos usuarios el 11 de diciembre debido a la contracción del mercado de casinos de moneda social. La plataforma indicó que se enfocará en otros productos tras retirarse de 25 estados de EE.UU. por restricciones regulatorias.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2026-12-11",
+              "url": "https://www.pokerlistings.com/news/stake-us-stops-accepting-new-poker-players",
+              "hora": "13:09"
+            }
+          ],
+          "cuerpo": "Stake.us cesó la aceptación de nuevos usuarios de póker el 11 de diciembre, según informó Bloomberg.\n\nStake se retiró recientemente de Oklahoma, Texas, Arkansas, Mississippi y Utah, con lo que el total de estados restringidos llegó a 25. Varios estados han prohibido explícitamente los casinos sweepstakes en los últimos dos años, incluyendo California, New Jersey y Nueva York. En otros estados, Stake enfrenta demandas de autoridades que alegan operación ilegal.\n\nMientras reduce operaciones en EE.UU., Stake expande internacionalmente con licencias adquiridas en Alberta, Dinamarca, México y Argentina. La empresa también tiene intención de solicitar una licencia en Nueva Zelanda tras una reforma regulatoria.",
+          "imagen": "https://www.pokerlistings.com/wp-content/uploads/2026/08/stakeus-all-in-or-fold-jackpot-image.png",
+          "imagenes": [
+            {
+              "url": "https://www.pokerlistings.com/wp-content/uploads/2026/08/stakeus-all-in-or-fold-jackpot-image.png",
+              "fuente": "PokerListings",
+              "enlace": "https://www.pokerlistings.com/news/stake-us-stops-accepting-new-poker-players"
+            }
+          ]
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "13 dic 2026",
+          "titulo": "Gerente de club de boliche en Australia organizó el robo de su propio torneo de póker",
+          "resumen": "Phillip Andrew Pereira, gerente del Hamilton North Bowling Club en Newcastle, Australia, fue implicado en la planificación de un robo de aproximadamente $146,000 australianos durante el Dealer Dealt Super Roller de diciembre de 2024, según investigaciones policiales reportadas por CardPlayer.",
+          "fuentes": [
+            {
+              "nombre": "Código Poker",
+              "fecha": "2026-12-13",
+              "url": "https://codigopoker.com/noticias/el-gerente-que-organizo-el-robo"
+            }
+          ],
+          "cuerpo": "Un robo a mano armada de aproximadamente $146,000 australianos durante el Dealer Dealt Super Roller de la Australian Poker League en el Hamilton North Bowling Club de Newcastle se reveló como una conspiración interna, según reportó CardPlayer. El torneo tenía un buy-in de AUD$550.\n\nPhillip Andrew Pereira, gerente del establecimiento, había dado una entrevista televisiva para relatar el robo, omitiendo un detalle crucial: su propia participación en la planificación del delito. Las investigaciones policiales confirmaron que Pereira fue parte de la conspiración, transformándose de víctima aparente en victimario.\n\nEl caso ejemplifica una trama digna de película policial, donde grandes cantidades de efectivo, personajes extravagantes y engaños superan la ficción, según análisis de CodigoPoker.",
+          "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/10135032/Atraco-de-poker-en-el-club-de-bolos.png",
+          "imagenes": [
+            {
+              "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/10135032/Atraco-de-poker-en-el-club-de-bolos.png",
+              "fuente": "Código Poker",
+              "enlace": "https://codigopoker.com/noticias/el-gerente-que-organizo-el-robo"
+            }
+          ]
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "13 dic 2026",
+            "titulo": "Juan Manuel Hermo [nacionalidad a confirmar] gana el High Roller de Codere Poker Series en Montevideo",
+            "resumen": "Juan Manuel Hermo se coronó campeón del High Roller de las Codere Poker Series en Casino Carrasco de Montevideo. El torneo reunió 147 acreditaciones con un pozo final de $163,200 repartido entre 11 puestos premiados.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-13",
+                "url": "https://codigopoker.com/torneos-uruguay/juan-hermo-codere-poker-series"
+              }
+            ],
+            "cuerpo": "Juan Manuel Hermo ganó el High Roller de las Codere Poker Series en Casino Carrasco de Montevideo, Uruguay, después de tres días de competencia, según Código Poker. El torneo registró 147 acreditaciones totales distribuidas en 52 entradas y 95 recompras a lo largo de las tres jornadas.\n\nEl pozo final alcanzó $163,200, repartido entre los 11 jugadores premiados. La burbuja de cobros se rompió en el nivel 27 cuando Jean Franco Sierra cayó con QJ contra Gabriel Valls. Christopher Arismendi terminó 11º y Gustavo Moscón 10º. Sergio Rodríguez fue eliminado en 9ª posición como burbuja de mesa final.\n\nLa mesa final incluyó además a otros competidores que lucharon por el título y el primer premio del evento.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/13013746/CodereCarrasco_Day1_HighRoller_-127-750x422.jpg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/13013746/CodereCarrasco_Day1_HighRoller_-127-750x422.jpg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/torneos-uruguay/juan-hermo-codere-poker-series"
+              }
+            ]
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "13 dic 2026",
+            "titulo": "Malte Henniges lidera mesa final del EPT Praga con 203 ciegas grandes",
+            "resumen": "El alemán Malte Henniges domina la mesa final del EPT Praga Main Event con 20,255,000 fichas tras ganar su plaza gratuita en PokerStars y vencer competidores experimentados. José Espina llega como short stack de los cinco finalistas.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-13",
+                "url": "https://codigopoker.com/noticias/torneos/ept/main-event-ept-praga"
+              }
+            ],
+            "cuerpo": "Los cinco finalistas del EPT Praga Main Event ya están confirmados, liderando el alemán Malte Henniges con 20,255,000 fichas (203 ciegas grandes), según Código Poker.\n\nLa mesa final iniciará con ciegas mínimas de €50,000/€100,000 y ante de €100,000. El primer premio es €1,025,000 para el campeón.\n\nSegún Código Poker, se espera una mesa final de muchas horas para permitir a los participantes desarrollar una estrategia de juego profunda.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/12181318/Malte-Henniges.webp",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/12181318/Malte-Henniges.webp",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/ept/main-event-ept-praga"
+              }
+            ]
+          },
+          {
+            "clasificacion": "discusion",
+            "fecha": "13 dic 2026",
+            "titulo": "Cedric Billot [nacionalidad a confirmar] critica solapamiento de festivales de diciembre entre WSOP Paradise, WPT y EPT",
+            "resumen": "El director de eventos en vivo de PokerStars Cedric Billot cuestionó la falta de coordinación entre WSOP Paradise, WPT y EPT en diciembre, argumentando que una programación independiente habría permitido cifras en los tres festivales. El problema refleja una transformación de la industria desde 2008.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-13",
+                "url": "https://codigopoker.com/noticias/diciembre-poker-en-vivo-guerra"
+              }
+            ],
+            "cuerpo": "Cedric Billot, director asociado de eventos en vivo de PokerStars, criticó el solapamiento de los principales festivales de diciembre, según reportó Código Poker. Billot expresó preocupación sobre lo que para algunos representa \"una saludable competencia comercial\" pero que para otros comienza a transformarse \"en un problema que amenaza el crecimiento de la industria\".\n\n\"Podríamos haber programado estos eventos de manera independiente y los tres habrían tenido cifras\", aseguró el ejecutivo, señalando directamente la falta de coordinación entre WSOP Paradise, World Poker Tour en Las Vegas y EPT Praga.\n\nCuando PokerStars desembarcó en Praga en 2008, diciembre era un mes relativamente tranquilo en el calendario internacional de póker. Dieciocho años después, la aparición de WSOP Paradise y la consolidación de múltiples festivales simultáneos han transformado completamente el panorama.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/10130847/asdafdsfsfgs.webp",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/10130847/asdafdsfsfgs.webp",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/diciembre-poker-en-vivo-guerra"
+              }
+            ]
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 15391,
+        "tokens_cache_escritura": 39321,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 7361,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.101347
+      },
+      "recoleccion": {
+        "corte": "2026-12-12T09:00:29Z",
+        "motivo_corte": "última corrida exitosa (2026-12-12 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 119,
+            "por_orden": 60,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 3,
+            "por_tematica": 11
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 3,
+              "por_tematica": 0,
+              "enviados": 5
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "GamblingNews": {
+              "modo": "fecha",
+              "por_fecha": 2,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 8,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 9,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 2,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 6,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 3,
+              "enviados": 1
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 19,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 27,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 5
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 207,
+        "titulares_nuevos": 14,
+        "titulares_enviados": 14,
+        "pendientes_enviados": 16,
+        "articulos_abiertos": 15,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 13,
+        "fuentes_con_fallo": 3,
+        "fuentes_en_pausa": 5,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 5,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 3,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 2,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 5
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "fallo",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 2,
+            "por_fecha": 2,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 8,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 9,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 3,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 3,
+            "por_fecha": 2,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 7,
+            "por_fecha": 6,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 3,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "fallo",
+            "motivo": "verificación anti-bots (HTTP 202 sin contenido)"
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 19,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 32,
+            "nuevos": 5,
+            "modo": "orden",
+            "leidos": 32,
+            "por_fecha": 0,
+            "por_orden": 27,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 5
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "fallo",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "en_pausa",
+            "motivo": "error del servidor (HTTP 522)"
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 3,
+          "por_tematica": 0,
+          "enviados": 5
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "fecha",
+          "por_fecha": 2,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 8,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 9,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 2,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 6,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 3,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 19,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 27,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 5
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "WPT establece récord histórico: Super Gold Million alcanza 11.043 inscripciones",
+          "motivo": "superlativo quitado: «histórico»",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "WPT establece récord histórico: Super Gold Million alcanza 11.043 inscripciones",
+          "motivo": "superlativo quitado: «histórico»",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Diamond Poker Series anuncia 23 eventos PLO para Batumi en enero 2027 con $1,5M garantizados",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "PokerNewsDaily",
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Daniel Negreanu confronta a Martin Kabrhel en WSOP Paradise por acoso y conducta prohibida",
+          "motivo": "oración quitada (cifra «12», fecha «diciembre»): «Daniel Negreanu enfrentó directamente a Martin Kabrhel duran»",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Casino de criptomonedas Bitz detecta sofisticado esquema de fraude con crupiers en vivo",
+          "motivo": "sin dato concreto (nombre, monto o evento)",
+          "fuentes": [
+            "GamblingNews"
+          ]
+        },
+        {
+          "titulo": "José Espina y Gerard Rubiralta representan a España en la mesa final del EPT Praga Main Event",
+          "motivo": "título con datos que no están en la fuente (lugar «espana»)",
+          "fuentes": [
+            "PokerNews en español"
+          ]
+        },
+        {
+          "titulo": "Juan Manuel Hermo [nacionalidad a confirmar] gana el High Roller de Codere Poker Series en Montevideo",
+          "motivo": "marca de nacionalidad agregada",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Cedric Billot critica solapamiento de festivales de diciembre entre WSOP Paradise, WPT y EPT",
+          "motivo": "superlativo quitado: «más grandes»",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Cedric Billot [nacionalidad a confirmar] critica solapamiento de festivales de diciembre entre WSOP Paradise, WPT y EPT",
+          "motivo": "marca de nacionalidad agregada",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Taye Farrant, canadiense de 23 años, busca ganar $50 millones en WSOP Paradise con ticket de $10",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Rohan Sanganeria gana WPT Prime Championship con $1,130,580",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "tema": "Tema: Martin Kabrhel",
+          "motivo": "línea principal: oración quitada (nombre propio «Negreanu»): «Jason Mercier confrontó a Martin Kabrhel por una disputa fin»"
+        },
+        {
+          "tema": "WSOP Paradise",
+          "url": "https://www.cardplayer.com/poker-news/1800110-alexandros-theologis-wins-world-series-of-poker-paradise-100000-high-roller",
+          "motivo": "oración quitada (cifra «11», lugar «grecia»): «Alexandros Theologis (Grecia) ganó el Event #11 $100,000 Sup»"
+        },
+        {
+          "tema": "WSOP Paradise",
+          "url": "https://www.cardplayer.com/poker-news/1800110-alexandros-theologis-wins-world-series-of-poker-paradise-100000-high-roller",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "tema": "Tema: Triton North Cyprus",
+          "url": "https://www.pokernews.com/news/2026/12/faze-adapt-wins-wsop-paradise-solana-showdown-53004.htm",
+          "motivo": "oración quitada (nombre propio «Alexandra»): «Faze Adapt ganó brazalete WSOP en Solana Showdown tras derro»"
+        },
+        {
+          "tema": "Tema: Triton North Cyprus",
+          "url": "https://www.pokernews.com/news/2026/12/faze-adapt-wins-wsop-paradise-solana-showdown-53004.htm",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "tema": "Tema: Triton North Cyprus",
+          "motivo": "línea principal: oración quitada (nombre propio «Alexandra»): «Faze Adapt ganó un brazalete WSOP en el Solana Showdown, der»"
+        },
+        {
+          "motivo": "cambio en sala descartado: el dato o la sala no figuran tal cual en la nota"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 9,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4127,
+        "tokens_salida": 543,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.006842
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 13,
+        "enviadas": 25,
+        "archivo": 8,
+        "rescatada": false,
+        "costo_usd": 0.006842,
+        "salas": 1
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 106906,
+        "aviso": ""
+      },
+      "temas": [
+        {
+          "tema": "Tema: Martin Kabrhel",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "Jason Mercier confrontó a Kabrhel sobre disputa financiera con Natasha Mercier, según informe sin más detalles",
+              "clasificacion": "discusion",
+              "fecha": "2026-12-13",
+              "url": "https://www.pokernews.com/news/2026/12/martin-kabrhel-accused-of-extortion-53003.htm",
+              "hora": "02:01",
+              "fuente": "PokerNews"
+            }
+          ]
+        },
+        {
+          "tema": "WSOP Paradise",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "Daniel Negreanu terminó séptimo en el Event #11 $100,000 Super High Roller con $465,000; acumula pérdidas de más de $1 millón durante su estadía en Bahamas",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-13",
+              "url": "https://codigopoker.com/noticias/wsop-paradise-negreanu-shr-perdidas",
+              "fuente": "Código Poker"
+            },
+            {
+              "aporta": "El Super Main Event de $26,000 registró 1.374 inscripciones al cierre del Día 1b, según reporte de PokerNews",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-13",
+              "url": "https://www.pokerlistings.com/news/wsop-paradise-super-main-event-1374-entries",
+              "hora": "05:55",
+              "fuente": "PokerListings"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 11264,
+        "tokens_salida": 6818,
+        "tokens_cache_escritura": 39321,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.094505
+      },
+      "registro": {
+        "hechos": 9,
+        "cambios_salas": 0,
+        "paises_confirmados": 0
+      }
+    }
+  ]
+}

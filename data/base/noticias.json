@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12 12:02 UTC",
+  "generado": "2026-12-13 12:02 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,461 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-13-eb2f554e",
+      "fecha": "2026-12-13",
+      "semana": "2026-W50",
+      "titulo": "Daniel Negreanu confronta a Martin Kabrhel en WSOP Paradise por acoso y conducta prohibida",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Daniel Negreanu",
+          "pais": "",
+          "personalidad": "daniel-negreanu"
+        },
+        {
+          "nombre": "Martin Kabrhel",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "WSOP Paradise",
+        "Tema: Lucas Jumalon",
+        "Tema: Martin Kabrhel"
+      ],
+      "cifras": [
+        {
+          "texto": "137 inscripciones",
+          "valor": 137.0,
+          "unidad": "inscripciones",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/negreanu-kabrhel-pelea-wsop",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-13-e1b18e32",
+      "fecha": "2026-12-13",
+      "semana": "2026-W50",
+      "titulo": "Juan Manuel Hermo [nacionalidad a confirmar] gana el High Roller de Codere Poker Series en Montevideo",
+      "tipo": "resultado",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Juan Manuel Hermo",
+          "pais": ""
+        },
+        {
+          "nombre": "Gabriel Valls",
+          "pais": ""
+        },
+        {
+          "nombre": "Jean Franco Sierra",
+          "pais": ""
+        },
+        {
+          "nombre": "Christopher Arismendi",
+          "pais": ""
+        },
+        {
+          "nombre": "Gustavo Moscón",
+          "pais": ""
+        },
+        {
+          "nombre": "Sergio Rodríguez",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$163,200",
+          "valor": 163200.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "52 entradas",
+          "valor": 52.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "11 jugadores",
+          "valor": 11.0,
+          "unidad": "jugadores",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/torneos-uruguay/juan-hermo-codere-poker-series",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento",
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-13-cea45318",
+      "fecha": "2026-12-13",
+      "semana": "2026-W50",
+      "titulo": "WPT establece récord: Super Gold Million alcanza 11.043 inscripciones",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "11.043 inscripciones",
+          "valor": 11043.0,
+          "unidad": "inscripciones",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$400",
+          "valor": 400.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$3 millones",
+          "valor": 3000000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "826 jugadores",
+          "valor": 826.0,
+          "unidad": "jugadores",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$1,100",
+          "valor": 1100.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "11.043 entradas",
+          "valor": 11043.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "10.512 inscripciones",
+          "valor": 10512.0,
+          "unidad": "inscripciones",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "8.846 inscripciones",
+          "valor": 8846.0,
+          "unidad": "inscripciones",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/largest-world-poker-tour-event-in-history-53002.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-13-c55fb8f9",
+      "fecha": "2026-12-13",
+      "semana": "2026-W50",
+      "titulo": "Gerente de club de boliche en Australia organizó el robo de su propio torneo de póker",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "Australia",
+      "paises": [
+        "Australia"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$146,000",
+          "valor": 146000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/el-gerente-que-organizo-el-robo",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-13-949f913d",
+      "fecha": "2026-12-13",
+      "semana": "2026-W50",
+      "titulo": "Stake.us deja de aceptar nuevos jugadores de póker estadounidenses",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "Stake"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/stake-us-stops-accepting-new-poker-players",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-13-64eab663",
+      "fecha": "2026-12-13",
+      "semana": "2026-W50",
+      "titulo": "Malte Henniges lidera mesa final del EPT Praga con 203 ciegas grandes",
+      "tipo": "resultado",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Malte Henniges",
+          "pais": ""
+        },
+        {
+          "nombre": "Ali Abdulzahra",
+          "pais": ""
+        },
+        {
+          "nombre": "Renat Bohdanov",
+          "pais": ""
+        },
+        {
+          "nombre": "Jonas Hagstrom",
+          "pais": ""
+        },
+        {
+          "nombre": "José Espina",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€50,000",
+          "valor": 50000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€100,000",
+          "valor": 100000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€1,025,000",
+          "valor": 1025000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/ept/main-event-ept-praga",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento",
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-13-56b5efc8",
+      "fecha": "2026-12-13",
+      "semana": "2026-W50",
+      "titulo": "Cedric Billot [nacionalidad a confirmar] critica solapamiento de festivales de diciembre entre WSOP Paradise, WPT y EPT",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "polemicas"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "WSOP Paradise"
+      ],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/diciembre-poker-en-vivo-guerra",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
     {
       "id": "2026-12-12-ff324811",
       "fecha": "2026-12-12",
@@ -34987,10 +35442,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35041,10 +35493,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "",
@@ -35091,10 +35540,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35139,9 +35585,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "",

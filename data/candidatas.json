@@ -174,18 +174,6 @@
   ],
   "menciones": [
     {
-      "dominio": "ig.me",
-      "articulo": "https://pokernoticias.com/carlos-holguin-lidera-el-dia-1b-del-main-event-del-clsop-y-se-lleva-un-bono-de-us2-000/",
-      "enlace": "https://ig.me/m/pokernoticiaslatam_",
-      "fecha": "2026-11-29"
-    },
-    {
-      "dominio": "ggpoker.com",
-      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/ggpoker-navidad",
-      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
-      "fecha": "2026-11-29"
-    },
-    {
       "dominio": "raig.org",
       "articulo": "https://www.pokernews.com/news/2026/11/martin-hellmuth-wins-the-2026-gukpt-grand-final-52918.htm",
       "enlace": "https://www.raig.org/",
@@ -766,6 +754,30 @@
       "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
       "enlace": "https://soundcloud.com/pokernewspodcast",
       "fecha": "2026-12-12"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.pokernewsdaily.com/diamond-poker-series-unveils-23event-plo-49334/",
+      "enlace": "https://www.pokernews.com/news/2026/12/diamond-poker-series-plo-grand-slam-batumi-2027-52979.htm",
+      "fecha": "2026-12-13"
+    },
+    {
+      "dominio": "ggpoker.com",
+      "articulo": "https://codigopoker.com/noticias/torneos/wsop/negreanu-kabrhel-pelea-wsop",
+      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
+      "fecha": "2026-12-13"
+    },
+    {
+      "dominio": "ggpoker.com",
+      "articulo": "https://codigopoker.com/noticias/torneos/wsop/us50-millone-nuevo-moneymaker",
+      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
+      "fecha": "2026-12-13"
+    },
+    {
+      "dominio": "opgr.org",
+      "articulo": "https://pokerfuse.com/latest-news/2026/12/ggpoker-brings-back-100m-winter-giveaway-series/",
+      "enlace": "https://opgr.org",
+      "fecha": "2026-12-13"
     }
   ]
 }

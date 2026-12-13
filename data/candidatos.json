@@ -1,8 +1,36 @@
 {
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "ventana_dias": 30,
-  "hechos_revisados": 261,
+  "hechos_revisados": 254,
   "personalidades": [
+    {
+      "texto": "Martin Kabrhel",
+      "clave": "martin kabrhel",
+      "apariciones": 3,
+      "dias": 3,
+      "fuentes": 4,
+      "primera": "2026-12-05",
+      "ultima": "2026-12-13",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-13-eb2f554e",
+          "titulo": "Daniel Negreanu confronta a Martin Kabrhel en WSOP Paradise por acoso y conducta prohibida",
+          "fecha": "2026-12-13"
+        },
+        {
+          "id": "2026-12-07-941fd980",
+          "titulo": "Martin Kabrhel rechazado en la categoría de invitados del $250K WSOP Pro-Am",
+          "fecha": "2026-12-07"
+        },
+        {
+          "id": "2026-12-05-c99b5af7",
+          "titulo": "Martin Kabrhel, ganador de seis brazaletes WSOP, se une a Stake como embajador global de poker",
+          "fecha": "2026-12-05"
+        }
+      ],
+      "nuevo": false
+    },
     {
       "texto": "Carlos Serrano",
       "clave": "carlos serrano",
@@ -55,29 +83,6 @@
           "id": "2026-11-23-9e0cbb0b",
           "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
           "fecha": "2026-11-23"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Martin Kabrhel",
-      "clave": "martin kabrhel",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 4,
-      "primera": "2026-12-05",
-      "ultima": "2026-12-07",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-07-941fd980",
-          "titulo": "Martin Kabrhel rechazado en la categoría de invitados del $250K WSOP Pro-Am",
-          "fecha": "2026-12-07"
-        },
-        {
-          "id": "2026-12-05-c99b5af7",
-          "titulo": "Martin Kabrhel, ganador de seis brazaletes WSOP, se une a Stake como embajador global de poker",
-          "fecha": "2026-12-05"
         }
       ],
       "nuevo": false
@@ -143,36 +148,6 @@
       "nuevo": false
     },
     {
-      "texto": "Santiago Montes",
-      "clave": "santiago montes",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 2,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-17",
-      "paises": [
-        "Colombia"
-      ],
-      "ejemplos": [
-        {
-          "id": "2026-11-17-e8f23a86",
-          "titulo": "Santiago Montes remonta en heads-up para ganar Main Event WSOP Circuit Panamá con US$ 223.200",
-          "fecha": "2026-11-17"
-        },
-        {
-          "id": "2026-11-15-d72a736e",
-          "titulo": "Main Event WSOP Circuit Panamá 2026 avanza con nueve finalistas tras duplicar garantía",
-          "fecha": "2026-11-15"
-        },
-        {
-          "id": "2026-11-12-b77edb4d",
-          "titulo": "Santiago Montes conquista su primer anillo WSOP Circuit en Panamá",
-          "fecha": "2026-11-12"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Eric Wasserson",
       "clave": "eric wasserson",
       "apariciones": 3,
@@ -196,34 +171,6 @@
           "id": "2026-11-26-551089b9",
           "titulo": "Andrew Robl [nacionalidad a confirmar] pierde $1.241.000 (moneda a confirmar) en High Stakes Poker tras dejar decisión clave al azar",
           "fecha": "2026-11-26"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Gabriel Tavares",
-      "clave": "gabriel tavares",
-      "apariciones": 3,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-24",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-24-3ca03845",
-          "titulo": "Gabriel Tavares, Brasil, sixth en el Triton $50.000 eight-max de Chipre por US$ 375.000",
-          "fecha": "2026-11-24"
-        },
-        {
-          "id": "2026-11-12-5421dbd0",
-          "titulo": "Artem Osmirko gana su segundo GGMillion$ de 2026",
-          "fecha": "2026-11-12"
-        },
-        {
-          "id": "2026-11-12-cd875133",
-          "titulo": "Brasileños dominan GGMillion$ High Rollers: Padilha runner-up, Tavares cuarto",
-          "fecha": "2026-11-12"
         }
       ],
       "nuevo": false
@@ -270,121 +217,6 @@
           "id": "2026-11-18-0fd89f2e",
           "titulo": "Joe McKeehen gana el Borgata Fall Poker Open Championship por US$ 210.500",
           "fecha": "2026-11-18"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Martin Zamani",
-      "clave": "martin zamani",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-14",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-14-03862615",
-          "titulo": "Martin Zamani iguala el récord con su quinto brazalete WSOP online",
-          "fecha": "2026-11-14"
-        },
-        {
-          "id": "2026-11-12-dceca8e4",
-          "titulo": "Martin Zamani gana su quinto brazalete WSOP online",
-          "fecha": "2026-11-12"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Shane Martin",
-      "clave": "shane martin",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-14",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-14-03862615",
-          "titulo": "Martin Zamani iguala el récord con su quinto brazalete WSOP online",
-          "fecha": "2026-11-14"
-        },
-        {
-          "id": "2026-11-12-dceca8e4",
-          "titulo": "Martin Zamani gana su quinto brazalete WSOP online",
-          "fecha": "2026-11-12"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "David Peters",
-      "clave": "david peters",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-14",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-14-03862615",
-          "titulo": "Martin Zamani iguala el récord con su quinto brazalete WSOP online",
-          "fecha": "2026-11-14"
-        },
-        {
-          "id": "2026-11-12-dceca8e4",
-          "titulo": "Martin Zamani gana su quinto brazalete WSOP online",
-          "fecha": "2026-11-12"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "James Collopy",
-      "clave": "james collopy",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-14",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-14-03862615",
-          "titulo": "Martin Zamani iguala el récord con su quinto brazalete WSOP online",
-          "fecha": "2026-11-14"
-        },
-        {
-          "id": "2026-11-12-dceca8e4",
-          "titulo": "Martin Zamani gana su quinto brazalete WSOP online",
-          "fecha": "2026-11-12"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Daniel Maor",
-      "clave": "daniel maor",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-14",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-14-03862615",
-          "titulo": "Martin Zamani iguala el récord con su quinto brazalete WSOP online",
-          "fecha": "2026-11-14"
-        },
-        {
-          "id": "2026-11-12-dceca8e4",
-          "titulo": "Martin Zamani gana su quinto brazalete WSOP online",
-          "fecha": "2026-11-12"
         }
       ],
       "nuevo": false
@@ -599,6 +431,54 @@
       "nuevo": false
     },
     {
+      "texto": "Santiago Montes",
+      "clave": "santiago montes",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-15",
+      "ultima": "2026-11-17",
+      "paises": [
+        "Colombia"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-11-17-e8f23a86",
+          "titulo": "Santiago Montes remonta en heads-up para ganar Main Event WSOP Circuit Panamá con US$ 223.200",
+          "fecha": "2026-11-17"
+        },
+        {
+          "id": "2026-11-15-d72a736e",
+          "titulo": "Main Event WSOP Circuit Panamá 2026 avanza con nueve finalistas tras duplicar garantía",
+          "fecha": "2026-11-15"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Gabriel Valls",
+      "clave": "gabriel valls",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-07",
+      "ultima": "2026-12-13",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-13-e1b18e32",
+          "titulo": "Juan Manuel Hermo [nacionalidad a confirmar] gana el High Roller de Codere Poker Series en Montevideo",
+          "fecha": "2026-12-13"
+        },
+        {
+          "id": "2026-12-07-e27c9476",
+          "titulo": "Eduardo Silva gana Super High Roller de Gran Final Millonaria con $130,270",
+          "fecha": "2026-12-07"
+        }
+      ],
+      "nuevo": false
+    },
+    {
       "texto": "Federico Sturzenegger",
       "clave": "federico sturzenegger",
       "apariciones": 2,
@@ -617,6 +497,120 @@
           "id": "2026-11-22-4ed80255",
           "titulo": "Sergio Cobo comanda a 100 sobrevivientes del Main Event del BSOP Millions",
           "fecha": "2026-11-22"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Xuan Liu",
+      "clave": "xuan liu",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-15",
+      "ultima": "2026-12-10",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-10-887379df",
+          "titulo": "Xuan Liu y Jungleman Cates se enfrentan en Season 2 de Hellmuth's Home Game",
+          "fecha": "2026-12-10"
+        },
+        {
+          "id": "2026-11-15-f04a19cb",
+          "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
+          "fecha": "2026-11-15"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "José Gil Rodriguez",
+      "clave": "jose gil rodriguez",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 3,
+      "primera": "2026-12-02",
+      "ultima": "2026-12-02",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-02-276a3839",
+          "titulo": "José Gil Rodriguez gana el WSOP Circuit Sanremo Main Event con €200.000",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Alex Arias",
+      "clave": "alex arias",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-27",
+      "ultima": "2026-11-28",
+      "paises": [
+        "República Dominicana"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-11-28-0f196134",
+          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
+          "fecha": "2026-11-28"
+        },
+        {
+          "id": "2026-11-27-da7d3339",
+          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
+          "fecha": "2026-11-27"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Gonzalo López",
+      "clave": "gonzalo lopez",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-27",
+      "ultima": "2026-11-28",
+      "paises": [
+        "Argentina"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-11-28-8a411ccb",
+          "titulo": "Gonzalo López gana el High Roller del CLSOP Poker Festival con $7.260",
+          "fecha": "2026-11-28"
+        },
+        {
+          "id": "2026-11-27-3d0bcb1b",
+          "titulo": "Gonzalo López lidera High Roller del CLSOP Poker Festival con 272.600 fichas en República Dominicana",
+          "fecha": "2026-11-27"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Kevin Hart",
+      "clave": "kevin hart",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-24",
+      "ultima": "2026-11-27",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-27-b1a457d9",
+          "titulo": "Jason Mercier comparte en podcast su historia de ser apuñalado en Italia la noche que ganó EPT Sanremo",
+          "fecha": "2026-11-27"
+        },
+        {
+          "id": "2026-11-24-46b953b1",
+          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
+          "fecha": "2026-11-24"
         }
       ],
       "nuevo": false
@@ -680,34 +674,6 @@
       "nuevo": false
     },
     {
-      "texto": "WSOP Circuit",
-      "clave": "wsop circuit",
-      "apariciones": 6,
-      "dias": 5,
-      "fuentes": 4,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-20",
-      "ejemplos": [
-        {
-          "id": "2026-11-20-049e410f",
-          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-17-e8f8613e",
-          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
-          "fecha": "2026-11-17"
-        },
-        {
-          "id": "2026-11-16-78eb1169",
-          "titulo": "Francis Cruz gana su primer anillo WSOP Circuit en Panamá con High Roller US$ 3.000",
-          "fecha": "2026-11-16"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "CLSOP Poker Festival",
       "clave": "clsop poker festival",
       "apariciones": 8,
@@ -730,6 +696,34 @@
           "id": "2026-11-30-f1ef11ce",
           "titulo": "CLSOP Poker Festival avanza con Main Event que acumula $58.000 en cuatro vuelos",
           "fecha": "2026-11-30"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "WSOP Circuit",
+      "clave": "wsop circuit",
+      "apariciones": 4,
+      "dias": 4,
+      "fuentes": 4,
+      "primera": "2026-11-15",
+      "ultima": "2026-11-20",
+      "ejemplos": [
+        {
+          "id": "2026-11-20-049e410f",
+          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-17-e8f8613e",
+          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
+          "fecha": "2026-11-17"
+        },
+        {
+          "id": "2026-11-16-78eb1169",
+          "titulo": "Francis Cruz gana su primer anillo WSOP Circuit en Panamá con High Roller US$ 3.000",
+          "fecha": "2026-11-16"
         }
       ],
       "origen": "frase",
@@ -876,34 +870,6 @@
       "nuevo": false
     },
     {
-      "texto": "WSOP Circuit Panamá 2026",
-      "clave": "wsop circuit panama 2026",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 2,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-17",
-      "ejemplos": [
-        {
-          "id": "2026-11-17-e8f23a86",
-          "titulo": "Santiago Montes remonta en heads-up para ganar Main Event WSOP Circuit Panamá con US$ 223.200",
-          "fecha": "2026-11-17"
-        },
-        {
-          "id": "2026-11-14-a5b7cf66",
-          "titulo": "Rafael Pardo gana su primer anillo WSOP Circuit Panamá 2026",
-          "fecha": "2026-11-14"
-        },
-        {
-          "id": "2026-11-12-b77edb4d",
-          "titulo": "Santiago Montes conquista su primer anillo WSOP Circuit en Panamá",
-          "fecha": "2026-11-12"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
       "texto": "Resorts World NYC",
       "clave": "resorts world nyc",
       "apariciones": 2,
@@ -921,6 +887,29 @@
           "id": "2026-11-15-fe22ef52",
           "titulo": "Resorts World NYC planea abrir sala de poker en diciembre",
           "fecha": "2026-11-15"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "EPT Praga",
+      "clave": "ept praga",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-10",
+      "ultima": "2026-12-13",
+      "ejemplos": [
+        {
+          "id": "2026-12-13-64eab663",
+          "titulo": "Malte Henniges lidera mesa final del EPT Praga con 203 ciegas grandes",
+          "fecha": "2026-12-13"
+        },
+        {
+          "id": "2026-12-10-033dbb9c",
+          "titulo": "Léo Rizzo entra en premios del Main Event del EPT Praga; second field",
+          "fecha": "2026-12-10"
         }
       ],
       "origen": "frase",
@@ -1039,6 +1028,29 @@
         }
       ],
       "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "WSOP Circuit Panamá 2026",
+      "clave": "wsop circuit panama 2026",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-14",
+      "ultima": "2026-11-17",
+      "ejemplos": [
+        {
+          "id": "2026-11-17-e8f23a86",
+          "titulo": "Santiago Montes remonta en heads-up para ganar Main Event WSOP Circuit Panamá con US$ 223.200",
+          "fecha": "2026-11-17"
+        },
+        {
+          "id": "2026-11-14-a5b7cf66",
+          "titulo": "Rafael Pardo gana su primer anillo WSOP Circuit Panamá 2026",
+          "fecha": "2026-11-14"
+        }
+      ],
+      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -1225,29 +1237,6 @@
           "id": "2026-11-20-da7ab810",
           "titulo": "Alex Anton en Asian Poker Tour Championship en Taipéi tras breakout 2026",
           "fecha": "2026-11-20"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "GGMillion$ High Rollers",
-      "clave": "ggmillion$ high rollers",
-      "apariciones": 2,
-      "dias": 1,
-      "fuentes": 3,
-      "primera": "2026-11-12",
-      "ultima": "2026-11-12",
-      "ejemplos": [
-        {
-          "id": "2026-11-12-5421dbd0",
-          "titulo": "Artem Osmirko gana su segundo GGMillion$ de 2026",
-          "fecha": "2026-11-12"
-        },
-        {
-          "id": "2026-11-12-cd875133",
-          "titulo": "Brasileños dominan GGMillion$ High Rollers: Padilha runner-up, Tavares cuarto",
-          "fecha": "2026-11-12"
         }
       ],
       "origen": "torneo",
