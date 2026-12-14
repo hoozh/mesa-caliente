@@ -1,0 +1,731 @@
+{
+  "fecha": "2026-12-14",
+  "corridas": [
+    {
+      "id": "2026-12-14T12:00:37Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/home-soil-hero-banks-career-best-at-kings-of-vilnius-53014.htm",
+          "titular": "Home Soil Hero Banks Career-Best €43,544 at Kings of Vilnius",
+          "primera_frase": "Kaziukonis banked a career-best €43,544 following a three-handed deal in Vilnius."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-brings-out-refreshed-daily/",
+          "titular": "PokerStars on FanDuel Brings Out a Refreshed Daily Tournament Schedule",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/mob-associate-seeks-sentencing-delay-chauncey-billups-rigged-poker-trial",
+          "titular": "Alleged Mob Associate Seeks Sentencing Delay Until Chauncey Billups’ Rigged Poker Trial",
+          "primera_frase": "Louis Apicella, an alleged associate of the Gambino crime family, has requested that his sentencing be delayed until after Chauncey Billups stands trial in the rigged poker case that led…"
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800274-jonas-hagstrom-wins-european-poker-tour-prague-main-event",
+          "titular": "Jonas Hagstrom Wins European Poker Tour Prague Main Event",
+          "primera_frase": "Online qualifier Jonas Hagstrom topped 1,316 entries to win the 2026 EPT Prague €5,300 main event for $940,283 and his first major title."
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227080-modern-bounty-formats-arrive-north-american",
+          "titular": "Modern Bounty Formats Arrive in North American Online Poker Markets",
+          "primera_frase": "Multiple new knockout tournament formats have gone live across the Canadian and US online poker markets, with PokerStars, GGPoker and BetMGM all recently launching either progressive mystery bounty to"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jonas-hagstrom-conquista-el-ept-praga-jose-espina-quinto-54555.htm",
+          "titular": "Jonas Hagstrom conquista el EPT Praga por 870.632 € y José Espina finaliza quinto",
+          "primera_frase": "El especialista en póker online sueco consigue su primera gran victoria en el circuito presencial."
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/aiach-turbo-400-gran-final-cap",
+          "titular": "Yemel Abu Aiach se llevó el Turbo 400 y casi repite en el Flash de la Gran Final del CAP en Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 8,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/natasha-mercier-y-kabrhel-enfrentados-por-un-coaching-de-75.000-USD",
+          "titular": "Natasha Mercier y Kabrhel, enfrentados por un coaching de 75.000 $",
+          "primera_frase": "Salsa"
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/jonas-hagstrom-wins-2026-ept-prague-main-event-53013.htm",
+          "titular": "Online Grinder Jonas Hagstrom Proves Live Prowess With €870k EPT Prague Main Event Victory",
+          "primera_frase": "He's crushed online poker for years; now Jonas Hagstrom has a major live title to his name."
+        },
+        {
+          "n": 10,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/ept-prague-main-event-jonas-hagstrom-wins",
+          "titular": "Jonas Hagstrom wins EPT Prague Main Event for €870,632",
+          "primera_frase": "Swedish online specialist Jonas Hagstrom won the €5,300 EPT Prague Main Event on Sunday, December 13, taking €870,632 after a heads-up deal."
+        },
+        {
+          "n": 11,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800160-rohan-sanganeria-wins-wpt-prime-championship-for-1-1-million",
+          "titular": "Rohan Sanganeria Wins WPT Prime Championship For $1.1 Million",
+          "primera_frase": "Rohan Sanganeria topped an 8,846-entry field in the 2026 WPT Prime Championship for $1,130,580 and his first seven-figure score."
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/olivieri-cap-rosario",
+          "titular": "Felipe Olivieri se quedó con el High One Day de la Gran Final del CAP Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/eduardo-sanchez-lleva-el-secreto-y-la-ley-de-la-atraccion-al-episodio-405",
+          "titular": "Eduardo Sánchez lleva \"El Secreto\" y la ley de la atracción al episodio 405",
+          "primera_frase": "MarcaPóker"
+        },
+        {
+          "n": 14,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/gus-hansen-wins-first-bracelet-in-16-years-53012.htm",
+          "titular": "Poker Legend Gus Hansen Wins First WSOP Bracelet in 16 Years",
+          "primera_frase": "Hansen won his second bracelet in the $26,000 9-Game Championship at WSOP Paraside."
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/ept/jonas-hagstrom-conquista-ept",
+          "titular": "De las mesas online a la gloria: Jonas Hagstrom conquista el EPT Praga",
+          "primera_frase": ""
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-gutierrez-de-un-satelite-online-de-6-eu-a-ganar-41.000-eu-en-el-sixers",
+          "titular": "José Gutiérrez: de un satélite online de 6 € a ganar 41.000 € en el SIXERS",
+          "primera_frase": "SIXERS 2026"
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1023-wsopp-solana-showdown-53008.htm",
+          "titular": "Poker’s Power Couple, a Playboy Playmate & Crypto Influencers Battle at Solana Showdown | PokerNews Podcast #1,023",
+          "primera_frase": "Chad Holloway caught up with Kristen & Alen Foxen ahead of the Solana Showdown II."
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/record-super-gold-million",
+          "titular": "¡Récord histórico! El Super Gold Million pasa las 11.000 entradas y tiene a un latino entre los favoritos",
+          "primera_frase": ""
+        },
+        {
+          "n": 19,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/hagstrom-remonta-y-conquista-el-ept-praga-por-870.632-eu",
+          "titular": "Hagstrom remonta y conquista el EPT Praga por 870.632 €",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ramon-fernandez-lidera-a-los-seis-finalistas-de-sixers-que-lucharan-por-el-pack-wsop",
+          "titular": "Ramón Fernández lidera a los seis finalistas de SIXERS que lucharán por el Pack WSOP",
+          "primera_frase": "SIXERS Madrid"
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/borja-camara-manda-entre-los-27-clasificados-de-un-main-event-que-cerro-en-592-entradas",
+          "titular": "Borja Cámara manda entre los 27 clasificados de un Main Event que cerró en 592 entradas",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 22,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-julio-espina-se-cuela-entre-los-cinco-finalistas-del-main-event",
+          "titular": "José Julio Espina se cuela entre los cinco finalistas del Main Event",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 23,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/vicente-delgado-codelsa-entra-en-el-hall-of-fame-del-poker-espanol",
+          "titular": "Vicente Delgado ‘Codelsa’ entra en el Hall of Fame del poker español",
+          "primera_frase": "HOFE"
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-cnp-winamax-presenta-su-calendario-para-2027-tras-un-ano-de-records",
+          "titular": "El CNP Winamax presenta su calendario para 2027 tras un año de récords",
+          "primera_frase": "CNP Winamax"
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-prime-championship-final-table-53006.htm",
+          "titular": "Rohan Sanganeria Takes Down the WPT Prime Championship for Over $1.1 Million",
+          "primera_frase": "Sanganeria dominated this event."
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/diamond-poker-series-unveils-23event-plo-49334/",
+          "titular": "Diamond Poker Series Unveils 23-Event PLO Schedule for Batumi Stop in January 2027",
+          "primera_frase": "Diamond Poker Series has announced the schedule for its upcoming stop in Batumi, Georgia, running January 28 through February 7, 2027, at Eclipse Casino."
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jose-espina-entre-los-cinco-aspirantes-al-titulo-del-ept-pra-54547.htm",
+          "titular": "José Espina, entre los cinco aspirantes al título del EPT Praga que domina Malte Henniges",
+          "primera_frase": "Gerard Rubiralta se despidió en 13ª posición con un premio de 62.400 €."
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/depositar-dinero-en-astropay",
+          "titular": "¿Cómo depositar dinero en AstroPay? Guía rápida para cargar saldo",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/artus-gimenez-roza-la-pica-en-el-mystery-bounty-por-162.730-eu",
+          "titular": "Artús Giménez roza la pica en el Mystery Bounty por 162.730 €",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 30,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/alexandros-theologis-wins-wsop-paradise-100k-nlh-53005.htm",
+          "titular": "Online Wizard Alexandros Theologis Wins $100K Super High Roller for $3.2M",
+          "primera_frase": "The longtime Greek pro won his second WSOP bracelet."
+        },
+        {
+          "n": 31,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/sly-stallone-lidera-el-dia-2-de-la-posada-navidena-en-palace-cdmx",
+          "titular": "Sly Stallone lidera el Día 2 de la Posada Navideña en Palace CDMX",
+          "primera_frase": ""
+        },
+        {
+          "n": 32,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-julio-espina-y-grubi-estaran-en-el-dia-5-del-main-event",
+          "titular": "José Julio Espina y Grubi estarán en el Día 5 del Main Event",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/identidad-jugador-mas-temido-poker-online",
+          "titular": "Se reveló la identidad del jugador más temido del poker online",
+          "primera_frase": ""
+        },
+        {
+          "n": 34,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/888poker-rebaja-al-50--por-ciento--los-buy-ins-de-sus-torneos-clasicos-con-la-happy-holidays-sale",
+          "titular": "888poker rebaja al 50 % los buy-ins de sus torneos clásicos con la Happy Holidays Sale",
+          "primera_frase": "888"
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/gran-final-cap-codigopoker",
+          "titular": "Seguí la Gran Final del CAP en Rosario a través de las redes de CodigoPoker",
+          "primera_frase": ""
+        },
+        {
+          "n": 36,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/888.es-rebaja-los-buy-ins-de-sus-torneos-clasicos-con-el-especial-navidad",
+          "titular": "888.es rebaja los buy-ins de sus torneos clásicos con el Especial Navidad",
+          "primera_frase": "888.es"
+        },
+        {
+          "n": 37,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/us50-millone-nuevo-moneymaker",
+          "titular": "De un ticket gratis a jugar por US$50 millones: ¿estamos ante el nuevo Moneymaker del poker?",
+          "primera_frase": ""
+        },
+        {
+          "n": 38,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-dispara-los-garantizados-este-domingo-con-el-space-sunday-el-road-to-series-y-sunday-surprise",
+          "titular": "Winamax dispara los garantizados este domingo con el Space Sunday, el Road to Series y Sunday Surprise",
+          "primera_frase": "Winamax"
+        },
+        {
+          "n": 39,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ramon-fernandez-culmina-la-remontada-y-conquista-el-high-roller-de-sixers-madrid-por-31.000-eu",
+          "titular": "Ramón Fernández culmina la remontada y conquista el High Roller de Sixers Madrid por 31.000 €",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 40,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/emilio-vidarte-encabeza-a-los-cuatro-espanoles-que-sobreviven-al-dia-3",
+          "titular": "Emilio Vidarte encabeza a los cuatro españoles que sobreviven al Día 3",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 41,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/como-una-racha-de-bad-beats-afecta-a-tus-decisiones-futuras",
+          "titular": "Cómo una racha de bad beats afecta a tus decisiones futuras",
+          "primera_frase": "ASSES"
+        },
+        {
+          "n": 42,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/marc-bons-mubuf-impone-su-ley-en-el-estreno-del-high-roller",
+          "titular": "Marc Bons 'Mubuf' impone su ley en el estreno del High Roller",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 43,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/angel-martin-pasa-en-sexta-posicion-al-dia-3-del-main-event",
+          "titular": "Ángel Martín pasa en sexta posición al Día 3 del Main Event",
+          "primera_frase": "EPT Praga 2026"
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-14T12:00:37Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/exclusive-natasha-mercier-reveals-all-on-martin-kabrhel-situ-13523.htm",
+          "titular": "Exclusive: Natasha Mercier Reveals All on Martin Kabrhel Situation | PokerNews Podcast #1024",
+          "primera_frase": "In the 1,024th episode of the PokerNews Podcast, which is sponsored by Solana, Chad Holloway is in The Bahamas for the 2026 World Series of Poker (WSOP) Paradise, where he dives headfirst into the lat",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/poker-s-power-couple-influencers-more-at-the-solana-showdown-13522.htm",
+          "titular": "Poker’s Power Couple, Influencers & More at the Solana Showdown | PokerNews Podcast #1023",
+          "primera_frase": "In the 1,023nd episode of the PokerNews Podcast, which is sponsored by Solana, Chad Holloway is in The Bahamas for the 2026 World Series of Poker (WSOP) Paradise.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/natasha-mercier-on-martin-kabrhel-dispute-53010.htm",
+          "titular": "Natasha Mercier Speaks Out on Martin Kabrhel Dispute: \"I Just Want Him to Leave Me Alone\"",
+          "primera_frase": "Natasha Mercier spoke to PokerNews about the situation in an interview with Chad Holloway.",
+          "tema": "Tema: Martin Kabrhel"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1024-natasha-mercier-martin-kabrhel-53011.htm",
+          "titular": "Exclusive: Natasha Mercier Reveals All on Martin Kabrhel Situation | PokerNews Podcast #1,024",
+          "primera_frase": "Chad Holloway chats with Natasha Mercier about Saturday's explosive report.",
+          "tema": "Tema: Martin Kabrhel"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/daniel-negreanu-calls-for-martin-kabrhel-wsop-paradise-ban-53009.htm",
+          "titular": "'Enough’s Enough' - Daniel Negreanu Calls for WSOP Paradise to Ban Kabrhel",
+          "primera_frase": "Negreanu says it's time for Kabrhel to be banned...",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/martin-kabrhel-responds-to-natasha-mercier-allegations-53007.htm",
+          "titular": "'I'm Still Owed $60,000:' Martin Kabrhel Responds to Mercier Allegations",
+          "primera_frase": "Martin Kabrhel denies intimidation allegations and claims Natasha Mercier still owes $60K.",
+          "tema": "Tema: Martin Kabrhel"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/jason-mercier-confronts-martin-kabrhel-wsop-49336/",
+          "titular": "Jason Mercier Confronts Martin Kabrhel at WSOP Paradise in the Bahamas",
+          "primera_frase": "Jason Mercier confronted Martin Kabrhel at WSOP Paradise on Saturday at the Baha Mar Hotel & Resort in the Bahamas, according to PokerNews.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/gus-hansen-vuelve-a-reinar-en-las-wsop-segundo-brazalete-16-54556.htm",
+          "titular": "Gus Hansen vuelve a reinar en las WSOP: segundo brazalete 16 años después",
+          "primera_frase": "\"El Gran Danés\" se adjudica el 9-Game Mixed Championship de las WSOP Paradise por 580.000 $.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gus-hansen-wsop-paradise",
+          "titular": "Gus Hansen cortó una sequía de 16 años en la WSOP Paradise",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/negreanu-kabrhel-wsop-paradise",
+          "titular": "Daniel Negreanu se cansó de Martin Kabrhel y pidió que lo baneen de WSOP",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-dia-1c-super-main-event",
+          "titular": "WSOP Paradise: Ciro Souza pasó entre los mejores del Día 1C del Super Main Event",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-botez",
+          "titular": "Jaque mate en la WSOP Paradise: FaZe Adapt derriba a Alexandra Botez, la reina del ajedrez",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/us75-000coacg-martin-kabrhel",
+          "titular": "US$75.000 por dos días de coaching: la nueva e intensa polémica de Martin Kabrhel",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Tema: Martin Kabrhel"
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-wsop-paradise-ponen-cara-a-king153246-el-hombre-record-de-las-scoop",
+          "titular": "Las WSOP Paradise ponen cara a «king153246», el hombre récord de las SCOOP",
+          "primera_frase": "WSOP Paradise 2026",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/gus-hansen-vuelve-a-ganar-un-brazalete-de-las-wsop-16-anos-despues",
+          "titular": "Gus Hansen vuelve a ganar un brazalete de las WSOP 16 años después",
+          "primera_frase": "WSOP Paradise 2026",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 16,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800274-jonas-hagstrom-wins-european-poker-tour-prague-main-event",
+          "titular": "Jonas Hagstrom Wins European Poker Tour Prague Main Event",
+          "primera_frase": "Online qualifier Jonas Hagstrom topped 1,316 entries to win the 2026 EPT Prague €5,300 main event for $940,283 and his first major title.",
+          "con_extracto": true
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jonas-hagstrom-conquista-el-ept-praga-jose-espina-quinto-54555.htm",
+          "titular": "Jonas Hagstrom conquista el EPT Praga por 870.632 € y José Espina finaliza quinto",
+          "primera_frase": "El especialista en póker online sueco consigue su primera gran victoria en el circuito presencial."
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/jonas-hagstrom-wins-2026-ept-prague-main-event-53013.htm",
+          "titular": "Online Grinder Jonas Hagstrom Proves Live Prowess With €870k EPT Prague Main Event Victory",
+          "primera_frase": "He's crushed online poker for years; now Jonas Hagstrom has a major live title to his name."
+        },
+        {
+          "n": 19,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/ept-prague-main-event-jonas-hagstrom-wins",
+          "titular": "Jonas Hagstrom wins EPT Prague Main Event for €870,632",
+          "primera_frase": "Swedish online specialist Jonas Hagstrom won the €5,300 EPT Prague Main Event on Sunday, December 13, taking €870,632 after a heads-up deal."
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/ept/jonas-hagstrom-conquista-ept",
+          "titular": "De las mesas online a la gloria: Jonas Hagstrom conquista el EPT Praga",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/hagstrom-remonta-y-conquista-el-ept-praga-por-870.632-eu",
+          "titular": "Hagstrom remonta y conquista el EPT Praga por 870.632 €",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 22,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800160-rohan-sanganeria-wins-wpt-prime-championship-for-1-1-million",
+          "titular": "Rohan Sanganeria Wins WPT Prime Championship For $1.1 Million",
+          "primera_frase": "Rohan Sanganeria topped an 8,846-entry field in the 2026 WPT Prime Championship for $1,130,580 and his first seven-figure score.",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-prime-championship-final-table-53006.htm",
+          "titular": "Rohan Sanganeria Takes Down the WPT Prime Championship for Over $1.1 Million",
+          "primera_frase": "Sanganeria dominated this event."
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/gus-hansen-wins-first-bracelet-in-16-years-53012.htm",
+          "titular": "Poker Legend Gus Hansen Wins First WSOP Bracelet in 16 Years",
+          "primera_frase": "Hansen won his second bracelet in the $26,000 9-Game Championship at WSOP Paraside.",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/alexandros-theologis-wins-wsop-paradise-100k-nlh-53005.htm",
+          "titular": "Online Wizard Alexandros Theologis Wins $100K Super High Roller for $3.2M",
+          "primera_frase": "The longtime Greek pro won his second WSOP bracelet."
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1023-wsopp-solana-showdown-53008.htm",
+          "titular": "Poker’s Power Couple, a Playboy Playmate & Crypto Influencers Battle at Solana Showdown | PokerNews Podcast #1,023",
+          "primera_frase": "Chad Holloway caught up with Kristen & Alen Foxen ahead of the Solana Showdown II.",
+          "con_extracto": true
+        },
+        {
+          "n": 27,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/mob-associate-seeks-sentencing-delay-chauncey-billups-rigged-poker-trial",
+          "titular": "Alleged Mob Associate Seeks Sentencing Delay Until Chauncey Billups’ Rigged Poker Trial",
+          "primera_frase": "Louis Apicella, an alleged associate of the Gambino crime family, has requested that his sentencing be delayed until after Chauncey Billups stands trial in the rigged poker case that led…",
+          "con_extracto": true
+        },
+        {
+          "n": 28,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-brings-out-refreshed-daily/",
+          "titular": "PokerStars on FanDuel Brings Out a Refreshed Daily Tournament Schedule",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 29,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227080-modern-bounty-formats-arrive-north-american",
+          "titular": "Modern Bounty Formats Arrive in North American Online Poker Markets",
+          "primera_frase": "Multiple new knockout tournament formats have gone live across the Canadian and US online poker markets, with PokerStars, GGPoker and BetMGM all recently launching either progressive mystery bounty to"
+        },
+        {
+          "n": 30,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/diamond-poker-series-unveils-23event-plo-49334/",
+          "titular": "Diamond Poker Series Unveils 23-Event PLO Schedule for Batumi Stop in January 2027",
+          "primera_frase": "Diamond Poker Series has announced the schedule for its upcoming stop in Batumi, Georgia, running January 28 through February 7, 2027, at Eclipse Casino.",
+          "con_extracto": true
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/jose-espina-entre-los-cinco-aspirantes-al-titulo-del-ept-pra-54547.htm",
+          "titular": "José Espina, entre los cinco aspirantes al título del EPT Praga que domina Malte Henniges",
+          "primera_frase": "Gerard Rubiralta se despidió en 13ª posición con un premio de 62.400 €.",
+          "con_extracto": true
+        },
+        {
+          "n": 32,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-julio-espina-y-grubi-estaran-en-el-dia-5-del-main-event",
+          "titular": "José Julio Espina y Grubi estarán en el Día 5 del Main Event",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 33,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/emilio-vidarte-encabeza-a-los-cuatro-espanoles-que-sobreviven-al-dia-3",
+          "titular": "Emilio Vidarte encabeza a los cuatro españoles que sobreviven al Día 3",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 34,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/angel-martin-pasa-en-sexta-posicion-al-dia-3-del-main-event",
+          "titular": "Ángel Martín pasa en sexta posición al Día 3 del Main Event",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/aiach-turbo-400-gran-final-cap",
+          "titular": "Yemel Abu Aiach se llevó el Turbo 400 y casi repite en el Flash de la Gran Final del CAP en Rosario",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 36,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/olivieri-cap-rosario",
+          "titular": "Felipe Olivieri se quedó con el High One Day de la Gran Final del CAP Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 37,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/record-super-gold-million",
+          "titular": "¡Récord histórico! El Super Gold Million pasa las 11.000 entradas y tiene a un latino entre los favoritos",
+          "primera_frase": ""
+        },
+        {
+          "n": 38,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/sly-stallone-lidera-el-dia-2-de-la-posada-navidena-en-palace-cdmx",
+          "titular": "Sly Stallone lidera el Día 2 de la Posada Navideña en Palace CDMX",
+          "primera_frase": ""
+        },
+        {
+          "n": 39,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/gran-final-cap-codigopoker",
+          "titular": "Seguí la Gran Final del CAP en Rosario a través de las redes de CodigoPoker",
+          "primera_frase": ""
+        },
+        {
+          "n": 40,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/us50-millone-nuevo-moneymaker",
+          "titular": "De un ticket gratis a jugar por US$50 millones: ¿estamos ante el nuevo Moneymaker del poker?",
+          "primera_frase": ""
+        },
+        {
+          "n": 41,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/vicente-delgado-codelsa-entra-en-el-hall-of-fame-del-poker-espanol",
+          "titular": "Vicente Delgado ‘Codelsa’ entra en el Hall of Fame del poker español",
+          "primera_frase": "HOFE",
+          "con_extracto": true
+        },
+        {
+          "n": 42,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-cnp-winamax-presenta-su-calendario-para-2027-tras-un-ano-de-records",
+          "titular": "El CNP Winamax presenta su calendario para 2027 tras un año de récords",
+          "primera_frase": "CNP Winamax"
+        },
+        {
+          "n": 43,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/natasha-mercier-y-kabrhel-enfrentados-por-un-coaching-de-75.000-USD",
+          "titular": "Natasha Mercier y Kabrhel, enfrentados por un coaching de 75.000 $",
+          "primera_frase": "Salsa",
+          "con_extracto": true
+        },
+        {
+          "n": 44,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/eduardo-sanchez-lleva-el-secreto-y-la-ley-de-la-atraccion-al-episodio-405",
+          "titular": "Eduardo Sánchez lleva \"El Secreto\" y la ley de la atracción al episodio 405",
+          "primera_frase": "MarcaPóker"
+        },
+        {
+          "n": 45,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-gutierrez-de-un-satelite-online-de-6-eu-a-ganar-41.000-eu-en-el-sixers",
+          "titular": "José Gutiérrez: de un satélite online de 6 € a ganar 41.000 € en el SIXERS",
+          "primera_frase": "SIXERS 2026"
+        },
+        {
+          "n": 46,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ramon-fernandez-lidera-a-los-seis-finalistas-de-sixers-que-lucharan-por-el-pack-wsop",
+          "titular": "Ramón Fernández lidera a los seis finalistas de SIXERS que lucharán por el Pack WSOP",
+          "primera_frase": "SIXERS Madrid"
+        },
+        {
+          "n": 47,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/borja-camara-manda-entre-los-27-clasificados-de-un-main-event-que-cerro-en-592-entradas",
+          "titular": "Borja Cámara manda entre los 27 clasificados de un Main Event que cerró en 592 entradas",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 48,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-julio-espina-se-cuela-entre-los-cinco-finalistas-del-main-event",
+          "titular": "José Julio Espina se cuela entre los cinco finalistas del Main Event",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 49,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/artus-gimenez-roza-la-pica-en-el-mystery-bounty-por-162.730-eu",
+          "titular": "Artús Giménez roza la pica en el Mystery Bounty por 162.730 €",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 50,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ramon-fernandez-culmina-la-remontada-y-conquista-el-high-roller-de-sixers-madrid-por-31.000-eu",
+          "titular": "Ramón Fernández culmina la remontada y conquista el High Roller de Sixers Madrid por 31.000 €",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 51,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/marc-bons-mubuf-impone-su-ley-en-el-estreno-del-high-roller",
+          "titular": "Marc Bons 'Mubuf' impone su ley en el estreno del High Roller",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 52,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/888poker-rebaja-al-50--por-ciento--los-buy-ins-de-sus-torneos-clasicos-con-la-happy-holidays-sale",
+          "titular": "888poker rebaja al 50 % los buy-ins de sus torneos clásicos con la Happy Holidays Sale",
+          "primera_frase": "888",
+          "con_extracto": true
+        },
+        {
+          "n": 53,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/888.es-rebaja-los-buy-ins-de-sus-torneos-clasicos-con-el-especial-navidad",
+          "titular": "888.es rebaja los buy-ins de sus torneos clásicos con el Especial Navidad",
+          "primera_frase": "888.es"
+        },
+        {
+          "n": 54,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-dispara-los-garantizados-este-domingo-con-el-space-sunday-el-road-to-series-y-sunday-surprise",
+          "titular": "Winamax dispara los garantizados este domingo con el Space Sunday, el Road to Series y Sunday Surprise",
+          "primera_frase": "Winamax"
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

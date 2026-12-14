@@ -1645,6 +1645,56 @@
       "estado": "ok",
       "tokens_cache_escritura": 39321,
       "documentos_sei": "completos"
+    },
+    {
+      "fecha": "2026-12-14",
+      "id": "2026-12-14T12:00:37Z",
+      "tipo": "seleccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 5270,
+      "tokens_salida": 411,
+      "costo_usd": 0.007325,
+      "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-14",
+      "id": "2026-12-14T12:00:37Z",
+      "tipo": "redaccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 15360,
+      "tokens_salida": 8452,
+      "costo_usd": 0.106771,
+      "estado": "ok",
+      "tokens_cache_escritura": 39321,
+      "documentos_sei": "completos",
+      "medicion_sei": {
+        "sin_documentos": {
+          "tokens_entrada": 15361,
+          "tokens_salida": 7516,
+          "costo_usd": 0.052941,
+          "truncado": null
+        },
+        "tarjetas_sin_documentos": 5,
+        "con_documentos": {
+          "tokens_entrada": 15360,
+          "tokens_cache_escritura": 39321,
+          "tokens_cache_lectura": null,
+          "tokens_salida": 8452,
+          "costo_usd": 0.106771,
+          "truncado": null
+        },
+        "tarjetas_con_documentos": 5
+      }
+    },
+    {
+      "fecha": "2026-12-14",
+      "id": "2026-12-14T12:00:37Z",
+      "tipo": "medicion_sin_documentos",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 15361,
+      "tokens_salida": 7516,
+      "costo_usd": 0.052941,
+      "estado": "ok"
     }
   ]
 }

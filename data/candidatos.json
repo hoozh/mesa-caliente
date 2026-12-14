@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "ventana_dias": 30,
-  "hechos_revisados": 254,
+  "hechos_revisados": 249,
   "personalidades": [
     {
       "texto": "Martin Kabrhel",
@@ -220,6 +220,52 @@
         }
       ],
       "nuevo": false
+    },
+    {
+      "texto": "Malte Henniges",
+      "clave": "malte henniges",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-13",
+      "ultima": "2026-12-14",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-14-cb6a6307",
+          "titulo": "José Espina [nacionalidad a confirmar] llega a mesa final del EPT Praga como short stack con €278.400 ya asegurado",
+          "fecha": "2026-12-14"
+        },
+        {
+          "id": "2026-12-13-64eab663",
+          "titulo": "Malte Henniges lidera mesa final del EPT Praga con 203 ciegas grandes",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "nuevo": true
+    },
+    {
+      "texto": "José Espina",
+      "clave": "jose espina",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-13",
+      "ultima": "2026-12-14",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-14-cb6a6307",
+          "titulo": "José Espina [nacionalidad a confirmar] llega a mesa final del EPT Praga como short stack con €278.400 ya asegurado",
+          "fecha": "2026-12-14"
+        },
+        {
+          "id": "2026-12-13-64eab663",
+          "titulo": "Malte Henniges lidera mesa final del EPT Praga con 203 ciegas grandes",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "nuevo": true
     },
     {
       "texto": "Scott Gaughan",
@@ -566,54 +612,6 @@
         }
       ],
       "nuevo": false
-    },
-    {
-      "texto": "Gonzalo López",
-      "clave": "gonzalo lopez",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-27",
-      "ultima": "2026-11-28",
-      "paises": [
-        "Argentina"
-      ],
-      "ejemplos": [
-        {
-          "id": "2026-11-28-8a411ccb",
-          "titulo": "Gonzalo López gana el High Roller del CLSOP Poker Festival con $7.260",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-27-3d0bcb1b",
-          "titulo": "Gonzalo López lidera High Roller del CLSOP Poker Festival con 272.600 fichas en República Dominicana",
-          "fecha": "2026-11-27"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Kevin Hart",
-      "clave": "kevin hart",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-24",
-      "ultima": "2026-11-27",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-27-b1a457d9",
-          "titulo": "Jason Mercier comparte en podcast su historia de ser apuñalado en Italia la noche que ganó EPT Sanremo",
-          "fecha": "2026-11-27"
-        },
-        {
-          "id": "2026-11-24-46b953b1",
-          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "nuevo": false
     }
   ],
   "palabras_clave": [
@@ -758,6 +756,34 @@
       "nuevo": false
     },
     {
+      "texto": "EPT Praga",
+      "clave": "ept praga",
+      "apariciones": 3,
+      "dias": 3,
+      "fuentes": 3,
+      "primera": "2026-12-10",
+      "ultima": "2026-12-14",
+      "ejemplos": [
+        {
+          "id": "2026-12-14-cb6a6307",
+          "titulo": "José Espina [nacionalidad a confirmar] llega a mesa final del EPT Praga como short stack con €278.400 ya asegurado",
+          "fecha": "2026-12-14"
+        },
+        {
+          "id": "2026-12-13-64eab663",
+          "titulo": "Malte Henniges lidera mesa final del EPT Praga con 203 ciegas grandes",
+          "fecha": "2026-12-13"
+        },
+        {
+          "id": "2026-12-10-033dbb9c",
+          "titulo": "Léo Rizzo entra en premios del Main Event del EPT Praga; second field",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
       "texto": "Industry PRO Awards 2026",
       "clave": "industry pro awards 2026",
       "apariciones": 3,
@@ -887,29 +913,6 @@
           "id": "2026-11-15-fe22ef52",
           "titulo": "Resorts World NYC planea abrir sala de poker en diciembre",
           "fecha": "2026-11-15"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "EPT Praga",
-      "clave": "ept praga",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-12-10",
-      "ultima": "2026-12-13",
-      "ejemplos": [
-        {
-          "id": "2026-12-13-64eab663",
-          "titulo": "Malte Henniges lidera mesa final del EPT Praga con 203 ciegas grandes",
-          "fecha": "2026-12-13"
-        },
-        {
-          "id": "2026-12-10-033dbb9c",
-          "titulo": "Léo Rizzo entra en premios del Main Event del EPT Praga; second field",
-          "fecha": "2026-12-10"
         }
       ],
       "origen": "frase",

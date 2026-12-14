@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WSOP Paradise · Mesa Caliente</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../noticia.css">
+<script>try { var tema = localStorage.getItem('mc-tema'); if (tema) document.documentElement.setAttribute('data-theme', tema); } catch (e) {}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap top">
+    <a class="logo" href="../index.html"><span class="chip" aria-hidden="true"></span><b>Mesa Caliente</b></a>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="b-tema" type="button" aria-label="Cambiar entre tema claro y oscuro">◐</button>
+  </div>
+</header>
+
+<main class="wrap nota">
+  <p class="sec">Tema caliente</p>
+  <h1>WSOP Paradise</h1>
+  <p class="fecha">14 de diciembre de 2026</p>
+
+
+  <div class="cuerpo">
+  </div>
+
+  <h2>Novedades</h2>
+  <ul class="novedades">
+    <li>Gus Hansen gana el 9-Game Mixed Championship de WSOP Paradise por $580.000, su segundo brazalete en 16 años. <a href="https://es.pokernews.com/noticias/2026/12/gus-hansen-vuelve-a-reinar-en-las-wsop-segundo-brazalete-16-54556.htm" target="_blank" rel="noopener">PokerNews en español ↗</a></li>
+    <li>El torneo del 9-Game Mixed Championship contó con 84 entradas y un pozo de $2.100.000; menciona a Jason Mercier, Michael Moncek, Benjamin Lamb y Jack Germaine en burbuja. <a href="https://codigopoker.com/noticias/torneos/wsop/gus-hansen-wsop-paradise" target="_blank" rel="noopener">Código Poker ↗</a></li>
+    <li>FaZe Adapt gana el Solana Showdown invitacional sobre Alexandra Botez, con $25.000 y un brazalete especial de WSOP Paradise; el torneo fue de ocho jugadores por invitación con $50.000 en premios totales. <a href="https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-botez" target="_blank" rel="noopener">Código Poker ↗</a></li>
+    <li>Natasha Mercier reveló públicamente el conflicto con Martin Kabrhel en una entrevista con Chad Holloway en el PokerNews Podcast #1024. <a href="https://www.pokernews.com/video/exclusive-natasha-mercier-reveals-all-on-martin-kabrhel-situ-13523.htm" target="_blank" rel="noopener">PokerNews ↗</a></li>
+    <li>Daniel Negreanu llamó públicamente a banear a Martin Kabrhel de WSOP Paradise, diciendo &#39;Enough&#39;s enough, we gotta put our foot down and get rid of this guy&#39;. Negreanu compartió video inédito de una discusión en la que participaron Kabrhel, Jason Mercier y Shaun Deeb, y mencionó un confrontamiento previo entre Negreanu y Kabrhel en el $100.000 Super High Roller. <a href="https://www.pokernews.com/news/2026/12/daniel-negreanu-calls-for-martin-kabrhel-wsop-paradise-ban-53009.htm" target="_blank" rel="noopener">PokerNews ↗</a></li>
+    <li>Jason Mercier confrontó a Martin Kabrhel el sábado en WSOP Paradise en el Baha Mar Hotel &amp; Resort en Bahamas, según PokerNews. <a href="https://www.pokernewsdaily.com/jason-mercier-confronts-martin-kabrhel-wsop-49336/" target="_blank" rel="noopener">PokerNewsDaily ↗</a></li>
+  </ul>
+
+  <p class="volver"><a href="../index.html">← Volver a Mesa Caliente</a></p>
+</main>
+<script>
+document.getElementById('b-tema').onclick = function () {
+  var r = document.documentElement, actual = r.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var nuevo = actual === 'dark' ? 'light' : 'dark'; r.setAttribute('data-theme', nuevo);
+  try { localStorage.setItem('mc-tema', nuevo); } catch (e) {}
+};
+</script>
+</body>
+</html>
