@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "ventana_dias": 30,
-  "hechos_revisados": 249,
+  "hechos_revisados": 247,
   "personalidades": [
     {
       "texto": "Martin Kabrhel",
@@ -242,7 +242,7 @@
           "fecha": "2026-12-13"
         }
       ],
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "José Espina",
@@ -265,7 +265,7 @@
           "fecha": "2026-12-13"
         }
       ],
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Scott Gaughan",
@@ -644,34 +644,6 @@
       "nuevo": false
     },
     {
-      "texto": "BSOP Millions 2026",
-      "clave": "bsop millions 2026",
-      "apariciones": 8,
-      "dias": 6,
-      "fuentes": 3,
-      "primera": "2026-11-14",
-      "ultima": "2026-11-22",
-      "ejemplos": [
-        {
-          "id": "2026-11-22-9c5d6ecd",
-          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-20-dad10284",
-          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-18-5f47713c",
-          "titulo": "Emanuel Maluf [nacionalidad a confirmar] gana el 2-Day High Roller del BSOP Millions 2026 por R$ 265.000",
-          "fecha": "2026-11-18"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
       "texto": "CLSOP Poker Festival",
       "clave": "clsop poker festival",
       "apariciones": 8,
@@ -697,6 +669,34 @@
         }
       ],
       "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "BSOP Millions 2026",
+      "clave": "bsop millions 2026",
+      "apariciones": 7,
+      "dias": 5,
+      "fuentes": 3,
+      "primera": "2026-11-16",
+      "ultima": "2026-11-22",
+      "ejemplos": [
+        {
+          "id": "2026-11-22-9c5d6ecd",
+          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
+          "fecha": "2026-11-22"
+        },
+        {
+          "id": "2026-11-20-dad10284",
+          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-18-5f47713c",
+          "titulo": "Emanuel Maluf [nacionalidad a confirmar] gana el 2-Day High Roller del BSOP Millions 2026 por R$ 265.000",
+          "fecha": "2026-11-18"
+        }
+      ],
+      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -919,6 +919,29 @@
       "nuevo": false
     },
     {
+      "texto": "Super Gold Million",
+      "clave": "super gold million",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-13",
+      "ultima": "2026-12-15",
+      "ejemplos": [
+        {
+          "id": "2026-12-15-b6f7b99f",
+          "titulo": "Super Gold Million rompe récord del WPT con 11.043 entradas; latino entre favoritos para mesa final",
+          "fecha": "2026-12-15"
+        },
+        {
+          "id": "2026-12-13-cea45318",
+          "titulo": "WPT establece récord: Super Gold Million alcanza 11.043 inscripciones",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
       "texto": "WSOP Player",
       "clave": "wsop player",
       "apariciones": 2,
@@ -1034,27 +1057,27 @@
       "nuevo": false
     },
     {
-      "texto": "WSOP Circuit Panamá 2026",
-      "clave": "wsop circuit panama 2026",
+      "texto": "CAP Rosario",
+      "clave": "cap rosario",
       "apariciones": 2,
       "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-14",
-      "ultima": "2026-11-17",
+      "fuentes": 1,
+      "primera": "2026-12-14",
+      "ultima": "2026-12-15",
       "ejemplos": [
         {
-          "id": "2026-11-17-e8f23a86",
-          "titulo": "Santiago Montes remonta en heads-up para ganar Main Event WSOP Circuit Panamá con US$ 223.200",
-          "fecha": "2026-11-17"
+          "id": "2026-12-15-799e1185",
+          "titulo": "Felipe Olivieri [nacionalidad a confirmar] gana High One Day de Gran Final del CAP Rosario con $6.600",
+          "fecha": "2026-12-15"
         },
         {
-          "id": "2026-11-14-a5b7cf66",
-          "titulo": "Rafael Pardo gana su primer anillo WSOP Circuit Panamá 2026",
-          "fecha": "2026-11-14"
+          "id": "2026-12-14-ac911cff",
+          "titulo": "Yemel Abu Aiach gana Turbo 400 en Gran Final del CAP Rosario y casi repite en Flash",
+          "fecha": "2026-12-14"
         }
       ],
-      "origen": "torneo",
-      "nuevo": false
+      "origen": "frase",
+      "nuevo": true
     },
     {
       "texto": "Senior Event",
@@ -1217,29 +1240,6 @@
           "id": "2026-11-24-46b953b1",
           "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
           "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "Asian Poker Tour Championship",
-      "clave": "asian poker tour championship",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-20",
-      "ultima": "2026-11-22",
-      "ejemplos": [
-        {
-          "id": "2026-11-22-b255bab5",
-          "titulo": "Linda Johnson comenta presencia femenina en campos del poker en Asian Poker Tour Championship",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-20-da7ab810",
-          "titulo": "Alex Anton en Asian Poker Tour Championship en Taipéi tras breakout 2026",
-          "fecha": "2026-11-20"
         }
       ],
       "origen": "torneo",

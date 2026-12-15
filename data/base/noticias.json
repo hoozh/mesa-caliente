@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14 12:03 UTC",
+  "generado": "2026-12-15 12:02 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,527 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-15-e4567be6",
+      "fecha": "2026-12-15",
+      "semana": "2026-W51",
+      "titulo": "PokerStars Power Path ofrece paquetes a grandes festivales 2027 con Gold Passes de $10.300",
+      "tipo": "oferta",
+      "tipo_nota": "I",
+      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "ofertas"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$10.300",
+          "valor": 10300.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$0.50",
+          "valor": 0.5,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2024/04/what-you-can-win-on-pokerstars-power-path-this-month-45788.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-15-d14d4357",
+      "fecha": "2026-12-15",
+      "semana": "2026-W51",
+      "titulo": "Kristen y Alex Foxen participan en Solana Showdown II durante WSOP Paradise",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Kristen Foxen",
+          "pais": "",
+          "personalidad": "kristen-foxen"
+        },
+        {
+          "nombre": "Alex Foxen",
+          "pais": "",
+          "personalidad": "alex-foxen"
+        },
+        {
+          "nombre": "Alexandra Botez",
+          "pais": ""
+        }
+      ],
+      "torneo": "Solana Showdown II",
+      "pais_evento": "Bahamas",
+      "paises": [
+        "Bahamas"
+      ],
+      "temas": [
+        "WSOP Paradise",
+        "Tema: Lucas Jumalon",
+        "Tema: Triton North Cyprus"
+      ],
+      "cifras": [
+        {
+          "texto": "$25.000",
+          "valor": 25000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1023-wsopp-solana-showdown-53008.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-15-c953909c",
+      "fecha": "2026-12-15",
+      "semana": "2026-W51",
+      "titulo": "ACR Poker cierra 2026 con 'The Big Finish': $2,5 millones garantizados en finales de diciembre",
+      "tipo": "oferta",
+      "tipo_nota": "I",
+      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "ofertas"
+      ],
+      "salas": [
+        "ACR"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$2,5 millones",
+          "valor": 2500000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$3 millones",
+          "valor": 3000000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$250",
+          "valor": 250.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$250.000",
+          "valor": 250000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$66",
+          "valor": 66.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/acr-poker-2-5-millones",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-15-b6f7b99f",
+      "fecha": "2026-12-15",
+      "semana": "2026-W51",
+      "titulo": "Super Gold Million rompe récord del WPT con 11.043 entradas; latino entre favoritos para mesa final",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [
+        "WPT"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "WSOP Paradise"
+      ],
+      "cifras": [
+        {
+          "texto": "11.043 entradas",
+          "valor": 11043.0,
+          "unidad": "entradas",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$400",
+          "valor": 400.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$3.677.319",
+          "valor": 3677319.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "11.043 inscripciones",
+          "valor": 11043.0,
+          "unidad": "inscripciones",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$3 millones",
+          "valor": 3000000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$1.386.280",
+          "valor": 1386280.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "10.512 inscripciones",
+          "valor": 10512.0,
+          "unidad": "inscripciones",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/record-super-gold-million",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "jugadores",
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-15-b52ae348",
+      "fecha": "2026-12-15",
+      "semana": "2026-W51",
+      "titulo": "PokerStars en FanDuel ofrece 12 Days of Tickets con misiones diarias hasta 23 de diciembre",
+      "tipo": "oferta",
+      "tipo_nota": "I",
+      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "ofertas"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-welcomes-holiday-season-12/",
+          "dominio": "pokerfuse.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-on-fanduel-12-days-of-tickets-52990.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "Pokerfuse",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-15-799e1185",
+      "fecha": "2026-12-15",
+      "semana": "2026-W51",
+      "titulo": "Felipe Olivieri [nacionalidad a confirmar] gana High One Day de Gran Final del CAP Rosario con $6.600",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Felipe Olivieri",
+          "pais": ""
+        },
+        {
+          "nombre": "Ezequiel González",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$6.600",
+          "valor": 6600.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$700",
+          "valor": 700.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$4.100",
+          "valor": 4100.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "25 inscripciones",
+          "valor": 25.0,
+          "unidad": "inscripciones",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$14.350",
+          "valor": 14350.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$3.650",
+          "valor": 3650.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/olivieri-cap-rosario",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-15-7992528e",
+      "fecha": "2026-12-15",
+      "semana": "2026-W51",
+      "titulo": "WPT Global lanza juegos cash All-In or Fold con 100% rakeback",
+      "tipo": "oferta",
+      "tipo_nota": "I",
+      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "ofertas"
+      ],
+      "salas": [
+        "GGPoker",
+        "PokerStars",
+        "WPT Global"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227086-wpt-global-launches-all-or-fold-cash-games-100",
+          "dominio": "pokerindustrypro.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/wpt-global-launches-all-in-or-fold-poker-with-rakeback-53018.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "Poker Industry PRO",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-15-4ab79933",
+      "fecha": "2026-12-15",
+      "semana": "2026-W51",
+      "titulo": "PartyPoker y BetMGM Poker Ontario cambian a software iPoker de Playtech",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "BetMGM Poker",
+        "PartyPoker",
+        "PokerStars"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/partypoker-and-betmgm-poker-ontario-switch-ipoker/",
+          "dominio": "pokerfuse.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Pokerfuse",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "faltan": [],
+      "completa": true
+    },
     {
       "id": "2026-12-14-cb6a6307",
       "fecha": "2026-12-14",
@@ -34830,10 +35351,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -34875,10 +35393,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34890,14 +35405,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "34 jugadores",
-          "valor": 34.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Red",
@@ -34931,10 +35439,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -34946,20 +35451,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "£26,220",
-          "valor": 26220.0,
-          "moneda": "£",
-          "campo": "resumen"
-        },
-        {
-          "texto": "402 participantes",
-          "valor": 402.0,
-          "unidad": "participantes",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -34977,7 +35469,8 @@
       "revisar": [],
       "faltan": [
         "texto de la noticia",
-        "país del evento"
+        "país del evento",
+        "premio"
       ],
       "completa": false
     },
@@ -34991,10 +35484,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35010,20 +35500,7 @@
         "Tema: Adrián Mateos",
         "Tema: No-Limit Hold'em"
       ],
-      "cifras": [
-        {
-          "texto": "$151,200",
-          "valor": 151200.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "84 entradas",
-          "valor": 84.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews en español",
@@ -35049,7 +35526,8 @@
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
-        "país del evento"
+        "país del evento",
+        "premio"
       ],
       "completa": false
     },
@@ -35063,10 +35541,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "888poker"
       ],
@@ -35080,20 +35555,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$2,500",
-          "valor": 2500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$10,000",
-          "valor": 10000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerListings",
@@ -35112,7 +35574,8 @@
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
-        "país del evento"
+        "país del evento",
+        "premio"
       ],
       "completa": false
     },
@@ -35126,10 +35589,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35172,10 +35632,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
