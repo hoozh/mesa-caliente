@@ -1774,6 +1774,17 @@
       "tokens_salida": 22746,
       "costo_usd": 0.008089,
       "noticias": 20
+    },
+    {
+      "fecha": "2026-12-16",
+      "id": "completar-base-yNoLzWyr",
+      "tipo": "completar_base",
+      "modelo": "claude-haiku-5-5",
+      "lote": true,
+      "tokens_entrada": 2008191,
+      "tokens_salida": 906317,
+      "costo_usd": 0.326989,
+      "noticias": 844
     }
   ]
 }
