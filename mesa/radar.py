@@ -121,7 +121,20 @@ SISTEMA = (
 )
 
 
-def construir(noticias: list[dict], semana: str, previas: list[str], urls: list[str], cfg: dict) -> tuple[str, dict]:
+def temas_lb_usados(dir_sei: Path | None, cfg: dict) -> str:
+    """Registro de temas de LB ya usados (de la instalación). Vacío si todavía no está."""
+    if not dir_sei or not cfg.get("temas_lb_usados"):
+        return ""
+    ruta = Path(dir_sei) / cfg["temas_lb_usados"]
+    try:
+        texto = ruta.read_text(encoding="utf-8").strip()
+    except (OSError, UnicodeDecodeError):
+        return ""
+    return texto[-int(cfg.get("max_caracteres_temas_lb", 6000)):]
+
+
+def construir(noticias: list[dict], semana: str, previas: list[str], urls: list[str], cfg: dict,
+              lb_usados: str = "") -> tuple[str, dict]:
     sem = [n for n in noticias if n["semana"] == semana and not n.get("duplicado_de") and not n.get("oculta")]
     refs: dict[str, dict] = {}
     lineas = [f"Audiencia: {cfg.get('audiencia', '')}"]
@@ -148,6 +161,8 @@ def construir(noticias: list[dict], semana: str, previas: list[str], urls: list[
     for i, t in enumerate(tendencias(noticias, semana, previas), 1):
         refs[f"T{i}"] = {"tipo": "tendencia", **t}
         lineas.append(f"T{i} {t['clase']} {t['nombre']}: {t['semana']} esta semana, {t['promedio_antes']} por semana antes")
+    if lb_usados:
+        lineas += ["", "Temas de LB ya usados (no los repitas en «lb»):", lb_usados]
     lineas += ["", "Páginas del sitio que nombran la sala o la serie de una noticia de tipo A, B o I:"]
     inv = {v["id"]: k for k, v in refs.items() if v["tipo"] == "noticia"}
     for i, u in enumerate(urls_candidatas(sem, urls, cfg.get("dominio", ""), mx.get("urls_candidatas", 60)), 1):
@@ -222,16 +237,17 @@ def generar(raiz: Path, privado: Path, hoy: date, ahora: datetime, dir_sei: Path
     previas = [_semana_iso(desde - timedelta(weeks=k)) for k in range(1, 5)]
     noticias = (leer_json(Path(raiz) / "data" / "base" / "noticias.json", {}) or {}).get("noticias", [])
     urls = cargar_indice(dir_sei, cfg)
-    mensaje, refs = construir(noticias, etiqueta, previas, urls, cfg)
+    lb = temas_lb_usados(dir_sei, cfg)
+    mensaje, refs = construir(noticias, etiqueta, previas, urls, cfg, lb)
     n_sem = sum(1 for v in refs.values() if v["tipo"] == "noticia")
     entrada = int((len(SISTEMA) + len(mensaje)) / 3.2)
     estimado = costo(cfg.get("modelo", ""), {"tokens_entrada": entrada, "tokens_salida": 3000})
     if solo_estimar:
-        return {"semana": etiqueta, "noticias": n_sem, "urls_indice": len(urls), "tokens_entrada_aprox": entrada,
+        return {"semana": etiqueta, "noticias": n_sem, "urls_indice": len(urls), "temas_lb_usados": bool(lb), "tokens_entrada_aprox": entrada,
                 "costo_estimado_usd": estimado, "costo_maximo_usd": costo(cfg.get("modelo", ""), {"tokens_entrada": entrada,
                                                                                                     "tokens_salida": cfg.get("max_tokens", 8000)})}
     r = {"semana": etiqueta, "generado": ahora.strftime("%Y-%m-%d %H:%M UTC"), "modelo": cfg.get("modelo"),
-         "noticias_semana": n_sem, "urls_indice": len(urls), "notas": [], "seo": [], "lb": [], "desactualizadas": []}
+         "noticias_semana": n_sem, "urls_indice": len(urls), "temas_lb_usados": bool(lb), "notas": [], "seo": [], "lb": [], "desactualizadas": []}
     if not n_sem:
         r["nota"] = "No hay noticias en la base para esta semana: no se consultó al modelo."
     else:

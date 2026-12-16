@@ -61,7 +61,7 @@ jobs:
           token: ${{ secrets.MESA_PRIVADO_TOKEN }}
           path: privado
 
-      - name: Descargar el índice de URLs del sitio (radar)
+      - name: Descargar el índice de URLs del sitio y los temas de LB usados (radar)
         if: env.TIENE_PRIVADO == 'true' && env.TIENE_SEI == 'true'
         uses: actions/checkout@v7
         with:
@@ -71,6 +71,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /Herramientas/tool/datos/
+            /Entregas/LB/registro_temas_lb.md
 
       - name: Radar de temas
         if: env.TIENE_PRIVADO == 'true'

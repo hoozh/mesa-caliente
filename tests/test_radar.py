@@ -46,3 +46,13 @@ def test_generar_en_el_privado(tmp_path):
     assert json.loads((raiz / "data" / "costos.json").read_text())["corridas"][0]["tipo"] == "radar"
     e = radar.generar(raiz, priv, date(2026, 12, 16), datetime(2026, 12, 16, tzinfo=timezone.utc), None, "2026-W50", solo_estimar=True)
     assert e["noticias"] == 2 and e["costo_estimado_usd"] > 0
+
+
+def test_temas_lb_usados(tmp_path):
+    cfg = json.loads((RAIZ / "config" / "radar.json").read_text(encoding="utf-8"))
+    assert radar.temas_lb_usados(tmp_path, cfg) == ""  # todavía no está en git: el radar sigue sin él
+    (tmp_path / "Entregas" / "LB").mkdir(parents=True)
+    (tmp_path / "Entregas" / "LB" / "registro_temas_lb.md").write_text("- Bankroll para principiantes", encoding="utf-8")
+    lb = radar.temas_lb_usados(tmp_path, cfg)
+    m, _ = radar.construir(N, "2026-W50", ["2026-W49"], [], cfg, lb)
+    assert "Temas de LB ya usados" in m and "Bankroll para principiantes" in m

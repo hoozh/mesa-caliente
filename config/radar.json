@@ -11,5 +11,13 @@
   },
   "indice_urls": "Herramientas/tool/datos",
   "dominio": "latam.gipsyteam.com",
-  "max": {"notas": 8, "seo": 5, "lb": 5, "desactualizadas": 15, "urls_candidatas": 60}
+  "max": {
+    "notas": 8,
+    "seo": 5,
+    "lb": 5,
+    "desactualizadas": 15,
+    "urls_candidatas": 60
+  },
+  "temas_lb_usados": "Entregas/LB/registro_temas_lb.md",
+  "max_caracteres_temas_lb": 6000
 }
