@@ -1098,7 +1098,11 @@
       ],
       "recogido": "2026-12-16 06:19 UTC",
       "costo_usd": 0.298378,
-      "errores": 864
+      "errores": 864,
+      "releido": "2026-12-16 06:23 UTC",
+      "motivos": {
+        "cortado (max_tokens)": 864
+      }
     }
   ]
 }
