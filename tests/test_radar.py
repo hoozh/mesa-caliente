@@ -56,3 +56,12 @@ def test_temas_lb_usados(tmp_path):
     lb = radar.temas_lb_usados(tmp_path, cfg)
     m, _ = radar.construir(N, "2026-W50", ["2026-W49"], [], cfg, lb)
     assert "Temas de LB ya usados" in m and "Bankroll para principiantes" in m
+
+
+def test_url_literal_y_titulo_con_pais():
+    cfg = json.loads((RAIZ / "config" / "radar.json").read_text(encoding="utf-8"))
+    n = [{**N[1], "titulo": "Juan Perez Lopez [nacionalidad a confirmar] gana"}, N[0]]
+    m, refs = radar.construir(n, "2026-W50", [], URLS, cfg)
+    assert "Juan Perez Lopez (Panamá) gana" in m
+    v, fuera = radar.verificar({"desactualizadas": [{"url": "https://latam.gipsyteam.com/poker/ggpoker-pc", "ref": "N2"}]}, refs, cfg)
+    assert len(v["desactualizadas"]) == 1 and not fuera

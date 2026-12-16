@@ -114,7 +114,8 @@ SISTEMA = (
     '"lb":[{"tema":"…","refs":["T1"],"por_que":"…"}],'
     '"desactualizadas":[{"url":"U1","ref":"N2","que_revisar":"…"}]}\n'
     "Reglas: usa solo referencias recibidas; no inventes datos, nombres ni cifras que no estén en las líneas; "
-    "«por_que» y «que_revisar» en una oración, en español neutro, sin voseo. prioridad 1 es la más alta. Una noticia "
+    "«por_que» y «que_revisar» en una oración, en español neutro, sin voseo y sin nombrar referencias (N1, T2, U3): "
+    "si hace falta, nombra la noticia o el dato. En «desactualizadas», «url» es la referencia U y «ref» la N. Prioridad 1 es la más alta. Una noticia "
     "que el sitio ya cubrió no va a «notas» salvo que traiga algo nuevo (dilo). En «desactualizadas» van solo las "
     "páginas cuyo contenido probablemente cambió por la noticia (un cambio de software, de promoción, de fechas o de "
     "reglas), no cualquier página que nombre la sala."
@@ -146,7 +147,12 @@ def construir(noticias: list[dict], semana: str, previas: list[str], urls: list[
     pub = ya_publicadas(sem, urls)
     for i, n in enumerate(sem, 1):
         r = f"N{i}"
-        refs[r] = {"tipo": "noticia", "id": n["id"], "titulo": n["titulo"]}
+        titulo = n["titulo"]
+        for j in n.get("jugadores") or []:
+            if j.get("pais") and j.get("nombre"):
+                titulo = re.sub(re.escape(j["nombre"]) + r"\s*\[nacionalidad a confirmar\]", f"{j['nombre']} ({j['pais']})", titulo)
+        n = {**n, "titulo": titulo}
+        refs[r] = {"tipo": "noticia", "id": n["id"], "titulo": titulo}
         jug = ", ".join(j["nombre"] + (f" ({j['pais']})" if j.get("pais") else "") for j in (n.get("jugadores") or [])[:4])
         partes = [f"{r} [{n.get('tipo_nota')}] {n['titulo']}", f"clasificación {n.get('clasificacion')}", f"sección {n.get('seccion')}",
                   f"{n.get('n_fuentes', 0)} fuentes"]
@@ -185,12 +191,15 @@ def verificar(datos: dict, refs: dict, cfg: dict) -> tuple[dict, list[str]]:
                 out[k].append({**x, "refs": buenas, "detalle": [refs[r] for r in buenas]})
             else:
                 fuera.append(f"{k} sin referencias válidas: {x.get('tema', '')[:60]}")
+    por_url = {v["url"].rstrip("/"): k for k, v in refs.items() if v.get("tipo") == "url"}
     for x in datos.get("desactualizadas") or []:
-        u, n = refs.get(x.get("url"), {}), refs.get(x.get("ref"), {})
+        clave = str(x.get("url") or "").strip()
+        clave = clave if clave in refs else por_url.get(clave.rstrip("/"), por_url.get("https://" + clave.rstrip("/").split("://")[-1], ""))
+        u, n = refs.get(clave, {}), refs.get(x.get("ref"), {})
         if u.get("tipo") == "url" and n.get("tipo") == "noticia":
             out["desactualizadas"].append({**x, "pagina": u["url"], "noticia": n})
         else:
-            fuera.append("página desactualizada con referencias inexistentes")
+            fuera.append(f"página para revisar con referencias inexistentes: {str(x.get('url'))[:80]} / {x.get('ref')}")
     for k in out:
         out[k] = out[k][: mx.get(k, 15)]
     return out, fuera
@@ -260,6 +269,7 @@ def generar(raiz: Path, privado: Path, hoy: date, ahora: datetime, dir_sei: Path
             datos = json.loads(texto[i:f + 1]) if i >= 0 and f > i else {}
             if not datos:
                 r["nota"] = "La respuesta del modelo no se pudo leer" + (" (quedó cortada)." if uso.get("truncado") else ".")
+        r["respuesta"] = datos  # cruda, para revisar lo descartado (solo en el privado)
         verificados, fuera = verificar(datos, refs, cfg)
         r.update(verificados)
         r["descartado"] = fuera
