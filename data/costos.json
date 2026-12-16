@@ -1826,6 +1826,29 @@
       "truncado": true,
       "tokens_cache_escritura": 43506,
       "documentos_sei": "completos"
+    },
+    {
+      "fecha": "2026-12-16",
+      "id": "preparar-nota-2026-12-10-9beb8731",
+      "tipo": "preparar_nota",
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 1525,
+      "tokens_salida": 2029,
+      "costo_usd": 0.001167,
+      "estado": "lista"
+    },
+    {
+      "fecha": "2026-12-16",
+      "id": "preparar-nota-2026-12-10-9beb8731",
+      "tipo": "preparar_nota",
+      "paso": "redactar",
+      "modelo": "claude-opus-5-5",
+      "tokens_entrada": 1168,
+      "tokens_salida": 4077,
+      "tokens_cache_escritura": 56658,
+      "costo_usd": 0.369502,
+      "estado": "lista"
     }
   ]
 }
