@@ -1,0 +1,23 @@
+{
+  "nota": "Radar de temas del brief semanal (plan de créditos, 16 dic 2026). Lo que depende de la instalación: audiencia, tipos de pieza, índice de URLs del sitio y modelo. El resultado va al repositorio privado; no se publica.",
+  "modelo": "claude-opus-5-5",
+  "max_tokens": 8000,
+  "esfuerzo": "medium",
+  "audiencia": "lectores de poker de Latinoamérica, en español neutro; el sitio publica notas de noticias, artículos SEO (guías y reseñas de salas) y artículos de linkbuilding (LB) para medios externos",
+  "piezas": {
+    "notas": "noticias de la semana que merecen una nota propia (tipos A a I del estándar de notas)",
+    "seo": "temas o keywords para un artículo SEO nuevo o un update, a partir de lo que se repite en las noticias",
+    "lb": "temas para artículos de linkbuilding: generales, útiles para un medio externo, sin depender de una noticia puntual"
+  },
+  "indice_urls": "Herramientas/tool/datos",
+  "dominio": "latam.gipsyteam.com",
+  "max": {
+    "notas": 8,
+    "seo": 5,
+    "lb": 5,
+    "desactualizadas": 15,
+    "urls_candidatas": 60
+  },
+  "temas_lb_usados": "Entregas/LB/registro_temas_lb.md",
+  "max_caracteres_temas_lb": 6000
+}

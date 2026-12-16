@@ -152,6 +152,10 @@ Esto reemplaza a la antigua "recuperación" (una segunda llamada que se hacía s
 
 `mesa/completar.py` y `.github/workflows/completar-base.yml`: país del evento, jugadores (con país), serie, festival, evento, salas, premio y tipo de nota de cada noticia del registro y de cada nota del archivo privado, con Haiku 5.5 por la API Batch (mitad de precio). País y premio solo valen con un fragmento literal del texto que los respalde; si no, se descartan y queda anotado. La serie se normaliza con `config/series.json`; las que faltan quedan como propuestas. Resultado en `data/base/completado.json` (registro) y `resultados/completado_archivo.json` del privado (archivo). `mesa/base.py` lo usa solo donde el registro está vacío o el tipo de nota estaba «a revisar». Acciones: `estimar` (sin costo), `enviar` (con tope, default US$ 1) y `recoger`. Todos los días a las 16:17 UTC recoge lo del día anterior y envía lo nuevo con tope de US$ 0,10.
 
+### Radar de temas (rama `radar-temas`, 16 dic 2026)
+
+`mesa/radar.py`, dentro del flujo del brief semanal: con la base completada y el índice de URLs del sitio, una llamada a Opus 5.5 propone notas, temas SEO y LB, y páginas del sitio que una noticia pudo dejar viejas. El programa descarta toda referencia que no exista. Resultado en `resultados/radar/<semana>.md` y `.json` del repositorio privado (no se publica); costo en `data/costos.json` (tipo «radar»). Configuración en `config/radar.json`. Costo estimado: unos US$ 0,09 por semana.
+
 ### Meta diaria de 10 notas
 
 El objetivo es publicar 10 tarjetas por día, sumando todas las corridas del día (las tarjetas de la escena latina cuentan, y cada tema caliente cuenta una vez). La meta es solo una medida del pie: **la selección no la conoce** y elige todos los hechos relevantes que haya, sin apuntar a un número. Desde el 20 de octubre de 2026 ya no hay "segundo nivel" (relleno con torneos menores para completar la meta); las tarjetas viejas con esa etiqueta se siguen mostrando como estaban.

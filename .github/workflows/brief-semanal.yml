@@ -22,7 +22,10 @@ concurrency:
 jobs:
   brief:
     runs-on: ubuntu-24.04   # versión fija
-    timeout-minutes: 10
+    timeout-minutes: 15
+    env:
+      TIENE_PRIVADO: ${{ secrets.MESA_PRIVADO_TOKEN != '' }}
+      TIENE_SEI: ${{ secrets.SEI_LECTURA_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -47,6 +50,53 @@ jobs:
           grep '^SEMANA=' salida.txt | sed 's/^SEMANA=/semana=/' >> "$GITHUB_OUTPUT"
           grep '^MD=' salida.txt | sed 's/^MD=/md=/' >> "$GITHUB_OUTPUT"
           rm salida.txt
+
+      # Radar de temas (16 dic): notas, SEO, LB y páginas del sitio para revisar. Una llamada al mejor modelo, con la
+      # base ya completada y el índice de URLs del sitio. El resultado va al repositorio privado; aquí solo el costo.
+      - name: Descargar el repositorio privado (radar)
+        if: env.TIENE_PRIVADO == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_PRIVADO || 'hoozh/mesa-caliente-privado' }}
+          token: ${{ secrets.MESA_PRIVADO_TOKEN }}
+          path: privado
+
+      - name: Descargar el índice de URLs del sitio y los temas de LB usados (radar)
+        if: env.TIENE_PRIVADO == 'true' && env.TIENE_SEI == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_SEI || 'hoozh/SEO-Articles' }}
+          token: ${{ secrets.SEI_LECTURA_TOKEN }}
+          path: sei
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /Herramientas/tool/datos/
+            /Entregas/LB/registro_temas_lb.md
+
+      - name: Radar de temas
+        if: env.TIENE_PRIVADO == 'true'
+        continue-on-error: true   # si falla, el brief se guarda igual
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MESA_DIR_PRIVADO: ${{ format('{0}/privado', github.workspace) }}
+          PREPARAR_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei', github.workspace) || '' }}
+          SEMANA: ${{ steps.brief.outputs.semana }}
+        run: python -m mesa.radar --semana "$SEMANA"
+
+      - name: Guardar el radar en el repositorio privado
+        if: ${{ !cancelled() && env.TIENE_PRIVADO == 'true' }}
+        working-directory: privado
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultados/radar 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar de temas ${{ steps.brief.outputs.semana }}"
+          for intento in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1
 
       - name: Guardar datos y páginas en main
         env:
