@@ -11,11 +11,11 @@ on:
   workflow_dispatch:
     inputs:
       accion:
-        description: "estimar (sin costo), enviar o recoger"
+        description: "estimar (sin costo), enviar, recoger o releer (vuelve a leer el último lote con errores, sin costo)"
         required: true
         default: "estimar"
         type: choice
-        options: [estimar, enviar, recoger]
+        options: [estimar, enviar, recoger, releer]
       tope:
         description: "Costo máximo del lote en US$"
         required: false
