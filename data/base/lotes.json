@@ -1103,6 +1103,37 @@
       "motivos": {
         "cortado (max_tokens)": 864
       }
+    },
+    {
+      "id": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "estado": "enviado",
+      "creado": "2026-12-16 06:28 UTC",
+      "noticias": 20,
+      "registro": 9,
+      "archivo": 11,
+      "costo_maximo_usd": 0.011794,
+      "ids": [
+        "2026-12-15-d14d4357",
+        "2026-12-15-e4567be6",
+        "2026-12-15-b6f7b99f",
+        "2026-12-15-799e1185",
+        "a-e3169bcf8048556c",
+        "a-abfe26cc3bda685f",
+        "a-34115402f0d43ebd",
+        "a-38aecc313886b6c9",
+        "a-bf822fcfb09c5e73",
+        "a-b4cfd59ef8c590fe",
+        "a-4a0efa84a46c7141",
+        "a-14a11001dec2b3fb",
+        "2026-12-14-b2f6d96c",
+        "2026-12-14-595423f7",
+        "2026-12-14-71504944",
+        "2026-12-14-cb6a6307",
+        "2026-12-14-ac911cff",
+        "a-750a1cde8ddb3ec7",
+        "a-a4bbf261ba7c6bb9",
+        "a-1c9d1914114a5aa7"
+      ]
     }
   ]
 }
