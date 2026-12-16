@@ -134,3 +134,9 @@ def test_json_con_texto_alrededor_y_releer(tmp_path):
     assert t["datos"] == 0 and t["motivos"] == {"sin texto guardado": 2}
     x = completar.releer(r, priv, "msgbatch_prueba0001", AHORA, cliente, descargar=lambda u, m: TEXTO_A)
     assert x["faltaban"] == 2 and x["datos"] == 2 and x["motivos"] == {}
+
+
+def test_pedido_con_esfuerzo_bajo(tmp_path):
+    r = _raiz(tmp_path)
+    pedidos, _, _ = completar.preparar_lote(completar.candidatos(r, None, {}, {}), r, 1.0, 1, descargar=lambda u, m: "")
+    assert pedidos[0]["params"]["output_config"] == {"effort": "low"} and pedidos[0]["params"]["max_tokens"] >= 2000
