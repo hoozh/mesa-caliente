@@ -1,0 +1,87 @@
+name: Radar de temas (a mano)
+
+# El radar corre solo dentro del brief de los lunes. Este flujo es para correrlo a mano sobre una semana, sin
+# rehacer el brief. Resultado en el repositorio privado (resultados/radar/<semana>.md); costo en data/costos.json.
+on:
+  workflow_dispatch:
+    inputs:
+      semana:
+        description: "Semana AAAA-Wnn (vacío: la semana anterior completa)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mesa-caliente-barrido
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      TIENE_SEI: ${{ secrets.SEI_LECTURA_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Descargar el repositorio privado
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_PRIVADO || 'hoozh/mesa-caliente-privado' }}
+          token: ${{ secrets.MESA_PRIVADO_TOKEN }}
+          path: privado
+
+      - name: Descargar el índice de URLs del sitio y los temas de LB usados
+        if: env.TIENE_SEI == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_SEI || 'hoozh/SEO-Articles' }}
+          token: ${{ secrets.SEI_LECTURA_TOKEN }}
+          path: sei
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /Herramientas/tool/datos/
+            /Entregas/LB/registro_temas_lb.md
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Radar de temas
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MESA_DIR_PRIVADO: ${{ format('{0}/privado', github.workspace) }}
+          PREPARAR_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei', github.workspace) || '' }}
+          SEMANA: ${{ inputs.semana }}
+        run: python -m mesa.radar --semana "$SEMANA"
+
+      - name: Guardar en el repositorio privado
+        if: ${{ !cancelled() }}
+        working-directory: privado
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultados/radar
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar de temas (a mano, $(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((intento * 5)); done
+          exit 1
+
+      - name: Guardar el costo en main
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/costos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar: costo ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep $((intento * 5)); done
+          exit 1
