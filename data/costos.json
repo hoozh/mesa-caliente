@@ -1785,6 +1785,15 @@
       "tokens_salida": 906317,
       "costo_usd": 0.326989,
       "noticias": 844
+    },
+    {
+      "fecha": "2026-12-16",
+      "id": "radar-2026-W50",
+      "tipo": "radar",
+      "modelo": "claude-opus-5-5",
+      "tokens_entrada": 9328,
+      "tokens_salida": 4025,
+      "costo_usd": 0.117812
     }
   ]
 }
