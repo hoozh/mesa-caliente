@@ -1,0 +1,1319 @@
+{
+  "version": 1,
+  "modelo": "claude-haiku-5-5",
+  "regla": "Datos sacados por un modelo chico del texto de la tarjeta y de la fuente. País y premio solo con un fragmento literal del texto que los respalde. Base.py los usa solo donde el registro está vacío.",
+  "noticias": {
+    "2026-11-17-f2238333": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-15-32387cc9": {
+      "tipo_nota": "B",
+      "serie": "EPT",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-13-a6729809": {
+      "tipo_nota": "B",
+      "serie": "EPT",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-21-1ac3fb2e": {
+      "tipo_nota": "B",
+      "pais_evento": "Sri Lanka",
+      "serie_propuesta": "Poker Dream",
+      "festival": "Poker Dream 27 Sri Lanka",
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-24-0d2ecb16": {
+      "tipo_nota": "B",
+      "serie": "WSOP Circuit",
+      "festival": "WSOP Circuit Lake Tahoe y Southern Indiana",
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-04-d299e93e": {
+      "tipo_nota": "A",
+      "salas": [
+        "GGPoker",
+        "PokerStars",
+        "WPT Global"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-14-ae1dfd8e": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Umut Ozturk",
+          "pais": ""
+        }
+      ],
+      "serie_propuesta": "MSPT",
+      "festival": "MSPT Riverside Casino",
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-03-42007321": {
+      "tipo_nota": "I",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-19-a0c0fea0": {
+      "tipo_nota": "E",
+      "jugadores": [
+        {
+          "nombre": "Miguel Mogedas",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-15-b52ae348": {
+      "tipo_nota": "I",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-26-c6a88a10": {
+      "tipo_nota": "I",
+      "salas": [
+        "WPT Global"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-25-5588b2d8": {
+      "tipo_nota": "B",
+      "serie": "WSOP Circuit",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-01-78cfe2a3": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-20-beca70ec": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-11-38519fca": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Pau Veciana",
+          "pais": ""
+        }
+      ],
+      "serie_propuesta": "partypoker Tour",
+      "festival": "partypoker Tour Castellón",
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-02-d6e8852c": {
+      "tipo_nota": "B",
+      "serie": "WSOP Circuit",
+      "festival": "WSOP Circuit Harrah's Pompano Beach",
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-05-23ab1278": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Matt Savage",
+          "pais": ""
+        },
+        {
+          "nombre": "Justin Hammer",
+          "pais": ""
+        }
+      ],
+      "serie": "WPT",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-16-1b82344f": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-16-52ff09a6": {
+      "tipo_nota": "A",
+      "salas": [
+        "GGPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-02-4f7c33ab": {
+      "tipo_nota": "I",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-e1b018e9": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-02-9de7ee7e": {
+      "tipo_nota": "I",
+      "evento": "Venom PKO",
+      "salas": [
+        "ACR"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-02-2e699a84": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-23-50949bf3": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars",
+        "GGPoker",
+        "WPT Global"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-08-360546b1": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Eric Persson",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-02-b376a33e": {
+      "tipo_nota": "B",
+      "serie": "RunGood Poker Series",
+      "festival": "RGPS Golden Expedition at bestbet Jacksonville",
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-10-26f3c686": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-21-fcf02746": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-23-8f66b586": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Kevin «KGAO» Gao",
+          "pais": ""
+        },
+        {
+          "nombre": "Lynne Ji",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-02-989fa16c": {
+      "tipo_nota": "B",
+      "serie_propuesta": "iPOPS",
+      "festival": "iPOPS II",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-11-efe0f551": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-13-56b5efc8": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Cedric Billot",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-21-05ff4b19": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-25-b4c40b80": {
+      "tipo_nota": "H",
+      "jugadores": [
+        {
+          "nombre": "Giselle54",
+          "pais": ""
+        },
+        {
+          "nombre": "Jared Bleznick",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "CoinPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-08-a3c1a5be": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-04-c1a21553": {
+      "tipo_nota": "H",
+      "jugadores": [
+        {
+          "nombre": "Jared Bleznick",
+          "pais": ""
+        },
+        {
+          "nombre": "Dirk Gerritse",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "CoinPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-4d6a2510": {
+      "tipo_nota": "B",
+      "serie_propuesta": "GOPC",
+      "festival": "GOPC 2026",
+      "salas": [
+        "CoinPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-19-f37c7d3a": {
+      "tipo_nota": "A",
+      "salas": [
+        "GGPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-29-aecdf6d9": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-10-47a42ef3": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Thanh Tran",
+          "pais": ""
+        },
+        {
+          "nombre": "John Andress",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-12-80ceb18c": {
+      "tipo_nota": "B",
+      "serie_propuesta": "Stake Showdown",
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-05-cbdeeded": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-01-0bdef061": {
+      "tipo_nota": "I",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-16-56feab83": {
+      "tipo_nota": "A",
+      "salas": [
+        "WPT Global"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-12-e21aa855": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Phil Nagy",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "ACR"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-23-50516cb6": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "David Lappin",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-31-24936f7f": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-27-0832febc": {
+      "tipo_nota": "B",
+      "serie": "PokerGO Tour",
+      "festival": "PGT Online",
+      "salas": [
+        "CoinPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-27-2b28f0b0": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Kyle Grupp",
+          "pais": ""
+        },
+        {
+          "nombre": "Joel Cattelane",
+          "pais": ""
+        }
+      ],
+      "serie": "WSOP Circuit",
+      "festival": "WSOP Circuit Turning Stone",
+      "evento": "Main Event",
+      "premio": "US$ 246.362",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-45ae3c94": {
+      "tipo_nota": "B",
+      "serie": "WSOP Paradise",
+      "festival": "WSOP Paradise 2026",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-20-6cd9ae5d": {
+      "tipo_nota": "A",
+      "salas": [
+        "GGPoker",
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-15-633b6f4a": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Shane Hennen",
+          "pais": ""
+        },
+        {
+          "nombre": "Chauncey Billups",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-98c5704f": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-09-b1e11125": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Jontay Porter",
+          "pais": ""
+        },
+        {
+          "nombre": "Ammar Awawdeh",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-25-4b208177": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "C Ye",
+          "pais": ""
+        },
+        {
+          "nombre": "Britney",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-04-1b239c6f": {
+      "tipo_nota": "I",
+      "festival": "$8,000 December Festival",
+      "evento": "$2,000 December Festival Freeroll",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-20-de409726": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Vojtech Cervinka",
+          "pais": "República Checa"
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-25-a59c1dba": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-11-1f74c497": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-19-9f4cf737": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Gonzalo Almeida",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Carlos Serrano",
+          "pais": ""
+        }
+      ],
+      "serie": "BSOP",
+      "festival": "BSOP Millions 2026",
+      "evento": "R$ 10.000 2-Day High Roller PKO",
+      "premio": "R$ 243.000",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-24-3c2d9f57": {
+      "tipo_nota": "B",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-14-1bafca92": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-04-9e95b218": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-05-8511ab17": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-ba36fe0f": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Jared Griener",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-fab027fe": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Valentin Lita",
+          "pais": ""
+        }
+      ],
+      "serie": "WSOP Circuit",
+      "festival": "WSOPC Caesars Virginia",
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-02-fc8a4191": {
+      "tipo_nota": "A",
+      "salas": [
+        "CoinPoker",
+        "GGPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-23-f9064133": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-26-b63acca6": {
+      "tipo_nota": "B",
+      "serie_propuesta": "BetRivers Poker Championship",
+      "festival": "BetRivers Poker Championship 2026",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-15-4ab79933": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-31-4d5bbd2a": {
+      "tipo_nota": "B",
+      "serie_propuesta": "Clubs Poker Championship",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-20-23403c43": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-02-dc388a61": {
+      "tipo_nota": "B",
+      "serie": "EPT",
+      "festival": "EPT Prague 2026",
+      "evento": "Open Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-04-7af46a94": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-25-73fa6a05": {
+      "tipo_nota": "I",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-05-16ffc8e6": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Fernando Habegger",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-582bfaa2": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Stella David",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-26-567bd11d": {
+      "tipo_nota": "B",
+      "serie_propuesta": "Australian Poker Tour",
+      "festival": "Melbourne Champs II",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-15-77e6c140": {
+      "tipo_nota": "I",
+      "jugadores": [
+        {
+          "nombre": "Aaron Barone",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-07-77d7935a": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-15-c953909c": {
+      "tipo_nota": "B",
+      "festival": "The Big Finish",
+      "evento": "Gran Final del 25° Aniversario",
+      "salas": [
+        "ACR"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-24-3c104aed": {
+      "tipo_nota": "F",
+      "jugadores": [
+        {
+          "nombre": "Mike Caro",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-25-51e8544f": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Victoria Livschitz",
+          "pais": ""
+        },
+        {
+          "nombre": "Kerryjane Craigie",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-26-bfbab13d": {
+      "tipo_nota": "B",
+      "serie_propuesta": "Galactic Series",
+      "festival": "Galactic Series 2026",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-09-d720f4dc": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Garrett Adelstein",
+          "pais": ""
+        },
+        {
+          "nombre": "Bart Hanson",
+          "pais": ""
+        },
+        {
+          "nombre": "Robbi Jade Lew",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-22-f22ea011": {
+      "tipo_nota": "F",
+      "jugadores": [
+        {
+          "nombre": "Lafaya Mitchell",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-9726199d": {
+      "tipo_nota": "A",
+      "salas": [
+        "WPT Global",
+        "CoinPoker",
+        "PokerStars",
+        "GGPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-28-a211706a": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-02-bba47980": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "@wolfsec0x0",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-20-3cfae078": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars",
+        "GGPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-09-de2b7ac9": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Thanh Tran",
+          "pais": ""
+        },
+        {
+          "nombre": "John Andress",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-20-c47e6957": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-05-c99b5af7": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Martin Kabrhel",
+          "pais": ""
+        }
+      ],
+      "serie": "WSOP",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-15-7992528e": {
+      "tipo_nota": "I",
+      "salas": [
+        "WPT Global",
+        "GGPoker",
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-24-7d052e60": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Sammy Farha",
+          "pais": ""
+        },
+        {
+          "nombre": "Doug Caillier",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-17-267b4cdd": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-23-4478b147": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Will Kassouf",
+          "pais": ""
+        }
+      ],
+      "evento": "Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-07-052b6b59": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars",
+        "GGPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-12-488466ef": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-58ec74fe": {
+      "tipo_nota": "B",
+      "serie": "WSOP Paradise",
+      "festival": "WSOP Paradise 2026",
+      "premio": "US$1M",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-23-017a7c4a": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Damien LeForbes",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-27-7257f43c": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-02-04f9c48b": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Barry Diller",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-27-7e5439cf": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-27-5f8a71f4": {
+      "tipo_nota": "I",
+      "jugadores": [
+        {
+          "nombre": "Farid Jattin",
+          "pais": "Colombia"
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-26-e741540e": {
+      "tipo_nota": "B",
+      "pais_evento": "Bahamas",
+      "serie": "WSOP Paradise",
+      "festival": "WSOP Paradise 2026",
+      "evento": "Super Main Event",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-02-80c29c4c": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Keegan-Michael Key",
+          "pais": ""
+        },
+        {
+          "nombre": "Yaron Leyvand",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-04-87467226": {
+      "tipo_nota": "B",
+      "serie": "SCOOP",
+      "festival": "Spring Championship of Online Poker 2027",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-09-712019d4": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-27-6643e06b": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-25-82e38218": {
+      "tipo_nota": "B",
+      "serie_propuesta": "PartyPoker Tour",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-07-37b517aa": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Matt Berkey",
+          "pais": ""
+        },
+        {
+          "nombre": "Landon Tice",
+          "pais": ""
+        },
+        {
+          "nombre": "Conrad Simpson",
+          "pais": ""
+        },
+        {
+          "nombre": "Melissa Schubert",
+          "pais": ""
+        },
+        {
+          "nombre": "Brian Lamanna",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-4ba504c4": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-04-847c397a": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Connor Hayward",
+          "pais": ""
+        }
+      ],
+      "serie": "WSOP Circuit",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-02-db517489": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-09-9c3e67de": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-06-5a1bd472": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-03-96ecf394": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Matt Berkey",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-28-77398a97": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-25-92f94a44": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Jeremy S. McPike",
+          "pais": ""
+        },
+        {
+          "nombre": "Brian Stewart",
+          "pais": ""
+        },
+        {
+          "nombre": "David K. Muradian",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-25-ad069605": {
+      "tipo_nota": "B",
+      "jugadores": [
+        {
+          "nombre": "Alan Keating",
+          "pais": ""
+        }
+      ],
+      "evento": "Founders Poker Tournament",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-05-cbc6a38d": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Dante Lenell",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-15-2505c2d4": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-22-3d58a785": {
+      "tipo_nota": "A",
+      "salas": [
+        "GGPoker"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-30-8c51dd86": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Egor Rodionov",
+          "pais": "Rusia"
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-13-55ceca4f": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-19-2ac8bc00": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-26-12e4e8a5": {
+      "tipo_nota": "B",
+      "serie_propuesta": "Dynasty Series",
+      "evento": "Main Event",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-9bd91ce4": {
+      "tipo_nota": "B",
+      "serie_propuesta": "OSS XL",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-27-45aa9aae": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-02-90f3f19c": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-30-355bfcb6": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-10-04-cce43372": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Daniel Negreanu",
+          "pais": ""
+        },
+        {
+          "nombre": "Josh Arieh",
+          "pais": ""
+        },
+        {
+          "nombre": "Steven Horsford",
+          "pais": ""
+        },
+        {
+          "nombre": "Max Miller",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-12-24d7ae9d": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-11-d7ee974a": {
+      "tipo_nota": "F",
+      "jugadores": [
+        {
+          "nombre": "Gaspi Fernández",
+          "pais": "Argentina"
+        }
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-08-55af7a28": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-11-24-6faa60c3": {
+      "tipo_nota": "A",
+      "salas": [
+        "PokerStars",
+        "GGPoker",
+        "CoinPoker",
+        "ACR"
+      ],
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    },
+    "2026-09-21-5e3735ae": {
+      "tipo_nota": "A",
+      "premio": "casi $2M",
+      "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
+      "fecha": "2026-12-16"
+    }
+  },
+  "series_propuestas": {
+    "Poker Dream": 1,
+    "MSPT": 1,
+    "partypoker Tour": 1,
+    "iPOPS": 1,
+    "GOPC": 1,
+    "Stake Showdown": 1,
+    "BetRivers Poker Championship": 1,
+    "Clubs Poker Championship": 1,
+    "Australian Poker Tour": 1,
+    "Galactic Series": 1,
+    "PartyPoker Tour": 1,
+    "Dynasty Series": 1,
+    "OSS XL": 1
+  }
+}

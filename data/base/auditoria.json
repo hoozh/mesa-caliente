@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-16 06:10 UTC",
+  "generado": "2026-12-16 06:19 UTC",
   "fecha": "2026-12-16",
   "desde": "2026-09-21",
   "hasta": "2026-12-15",
   "noticias": 798,
   "temas_fuera_de_la_base": 80,
   "duplicadas": 7,
-  "completas": 51,
+  "completas": 55,
   "sin_fecha": 0,
   "sin_fuente": 0,
   "con_una_sola_fuente": 637,
@@ -14,31 +14,31 @@
   "fuente_es_portada": 6,
   "faltan": {
     "texto de la noticia": 651,
-    "país del evento": 457,
-    "torneo o serie": 309,
+    "país del evento": 458,
+    "torneo o serie": 297,
     "premio": 109,
-    "confirmar el tipo de nota": 105,
+    "confirmar el tipo de nota": 91,
     "jugadores": 16,
     "enlace propio (la fuente es una portada)": 6
   },
-  "jugadores": 889,
-  "jugadores_con_pais": 52,
+  "jugadores": 925,
+  "jugadores_con_pais": 56,
   "por_seccion": {
     "general": 570,
     "latam": 215,
     "europa": 6
   },
   "por_tipo_nota": {
-    "A": 212,
-    "B": 176,
+    "A": 213,
+    "B": 177,
     "C": 350,
     "D": 32,
     "E": 8,
-    "F": 1,
+    "F": 2,
     "H": 2,
-    "I": 10
+    "I": 7
   },
-  "tipo_nota_a_revisar": 105,
+  "tipo_nota_a_revisar": 91,
   "por_pais_evento": {
     "(sin país)": 666,
     "Panamá": 26,
@@ -66,8 +66,18 @@
     "Colombia": 1,
     "Bélgica": 1
   },
-  "completadas_por_lote": 0,
-  "por_serie": {},
+  "completadas_por_lote": 57,
+  "por_serie": {
+    "WSOP Circuit": 6,
+    "WSOP Paradise": 3,
+    "EPT": 3,
+    "RunGood Poker Series": 1,
+    "WPT": 1,
+    "PokerGO Tour": 1,
+    "BSOP": 1,
+    "SCOOP": 1,
+    "WSOP": 1
+  },
   "fuentes_caidas": [
     {
       "nombre": "Poker Noticias",

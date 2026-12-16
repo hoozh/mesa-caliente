@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 06:10 UTC",
+  "generado": "2026-12-16 06:19 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -148,8 +148,8 @@
       "semana": "2026-W51",
       "titulo": "ACR Poker cierra 2026 con 'The Big Finish': $2,5 millones garantizados en finales de diciembre",
       "tipo": "oferta",
-      "tipo_nota": "I",
-      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
       "secciones": [
@@ -160,7 +160,7 @@
         "ACR"
       ],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "The Big Finish",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -213,9 +213,12 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo",
+        "tipo de nota"
+      ],
       "faltan": [
-        "confirmar el tipo de nota"
+        "país del evento"
       ],
       "completa": false
     },
@@ -319,7 +322,7 @@
       "titulo": "PokerStars en FanDuel ofrece 12 Days of Tickets con misiones diarias hasta 23 de diciembre",
       "tipo": "oferta",
       "tipo_nota": "I",
-      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -359,11 +362,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
-      "faltan": [
-        "confirmar el tipo de nota"
+      "completado": [
+        "tipo de nota"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-15-799e1185",
@@ -463,7 +466,7 @@
       "titulo": "WPT Global lanza juegos cash All-In or Fold con 100% rakeback",
       "tipo": "oferta",
       "tipo_nota": "I",
-      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -505,11 +508,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
-      "faltan": [
-        "confirmar el tipo de nota"
+      "completado": [
+        "tipo de nota"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-15-4ab79933",
@@ -1385,7 +1388,12 @@
       "salas": [
         "PokerStars"
       ],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Cedric Billot",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -1410,7 +1418,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -2863,7 +2873,21 @@
         "polemicas"
       ],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Garrett Adelstein",
+          "pais": "",
+          "personalidad": "garrett-adelstein"
+        },
+        {
+          "nombre": "Bart Hanson",
+          "pais": ""
+        },
+        {
+          "nombre": "Robbi Jade Lew",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -2888,7 +2912,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -2994,7 +3020,16 @@
         "polemicas"
       ],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Jontay Porter",
+          "pais": ""
+        },
+        {
+          "nombre": "Ammar Awawdeh",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -3036,7 +3071,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -3090,8 +3127,8 @@
       "semana": "2026-W50",
       "titulo": "BetMGM y PartyPoker migraron a software iPoker de Playtech en Ontario",
       "tipo": "otro",
-      "tipo_nota": "I",
-      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -3124,11 +3161,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
-      "faltan": [
-        "confirmar el tipo de nota"
+      "completado": [
+        "tipo de nota"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-09-5c49eee3",
@@ -3845,7 +3882,10 @@
         "mundial",
         "polemicas"
       ],
-      "salas": [],
+      "salas": [
+        "GGPoker",
+        "PokerStars"
+      ],
       "jugadores": [],
       "torneo": "",
       "pais_evento": "",
@@ -3869,7 +3909,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -3996,7 +4038,7 @@
           "pais": ""
         }
       ],
-      "torneo": "",
+      "torneo": "WSOP",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -4016,9 +4058,11 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -4453,7 +4497,9 @@
         "polemicas"
       ],
       "salas": [
-        "GGPoker"
+        "GGPoker",
+        "PokerStars",
+        "WPT Global"
       ],
       "jugadores": [],
       "torneo": "",
@@ -4487,7 +4533,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -4529,7 +4577,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "SCOOP",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -4775,7 +4823,7 @@
       "titulo": "888 lanza $8.000 December Festival con $2.000 freerolls cada domingo de diciembre",
       "tipo": "oferta",
       "tipo_nota": "I",
-      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -4786,7 +4834,7 @@
         "888"
       ],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "$8,000 December Festival",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -4827,11 +4875,12 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
-      "faltan": [
-        "confirmar el tipo de nota"
+      "completado": [
+        "torneo",
+        "tipo de nota"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-03-d4833ba3",
@@ -5055,7 +5104,12 @@
         "polemicas"
       ],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Matt Berkey",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -5097,7 +5151,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -5694,7 +5750,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -5813,7 +5871,7 @@
       ],
       "salas": [],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "EPT Prague 2026",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -5833,11 +5891,12 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "EPT",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -5860,7 +5919,7 @@
         "iPoker"
       ],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "iPOPS II",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -5889,9 +5948,10 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -7193,10 +7253,17 @@
         "polemicas"
       ],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Egor Rodionov",
+          "pais": "Rusia"
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Rusia"
+      ],
       "temas": [],
       "cifras": [],
       "fuentes": [
@@ -7216,7 +7283,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -8272,7 +8341,9 @@
         "mundial",
         "polemicas"
       ],
-      "salas": [],
+      "salas": [
+        "PokerStars"
+      ],
       "jugadores": [],
       "torneo": "",
       "pais_evento": "",
@@ -8296,7 +8367,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -8512,7 +8585,7 @@
       "corregida": true,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Paradise",
       "premio": "",
       "completado": [],
       "faltan": [],
@@ -10675,6 +10748,7 @@
         "eventos"
       ],
       "salas": [
+        "ACR",
         "BetRivers Poker",
         "CoinPoker",
         "GGPoker",
@@ -10717,7 +10791,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -11637,7 +11713,9 @@
         "polemicas"
       ],
       "salas": [
-        "PokerStars"
+        "GGPoker",
+        "PokerStars",
+        "WPT Global"
       ],
       "jugadores": [],
       "torneo": "",
@@ -11666,7 +11744,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -11724,8 +11804,8 @@
       "semana": "2026-W47",
       "titulo": "Lafaya Mitchell publica \"Poker: A Woman's Game\" con perspectiva terapéutica",
       "tipo": "otro",
-      "tipo_nota": "A",
-      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "tipo_nota": "F",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -11760,10 +11840,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -13826,12 +13907,14 @@
       "jugadores": [
         {
           "nombre": "Gonzalo Almeida",
-          "pais": ""
+          "pais": "Argentina"
         }
       ],
-      "torneo": "",
+      "torneo": "BSOP Millions 2026",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Argentina"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -13868,12 +13951,14 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "BSOP",
+      "premio": "R$ 243.000",
+      "completado": [
+        "pais de jugador",
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -16276,7 +16361,7 @@
       "titulo": "WPT Global se retira de Nueva Zelanda antes del 1 de diciembre",
       "tipo": "otro",
       "tipo_nota": "A",
-      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -16310,10 +16395,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -16847,7 +16933,7 @@
         "PokerStars"
       ],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "EPT",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -16898,12 +16984,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "EPT",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -17966,7 +18053,7 @@
         "PokerStars"
       ],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "EPT",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -17986,12 +18073,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "EPT",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -19298,7 +19386,7 @@
       "titulo": "ClubWPT Gold prueba modelo de asientos cronometrados sin rake",
       "tipo": "otro",
       "tipo_nota": "A",
-      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -19328,10 +19416,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -22629,14 +22718,35 @@
       "titulo": "Only Friends Podcast regresa con cuatro emisiones semanales a partir del 9 de noviembre",
       "tipo": "otro",
       "tipo_nota": "A",
-      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
         "mundial"
       ],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Matt Berkey",
+          "pais": ""
+        },
+        {
+          "nombre": "Landon Tice",
+          "pais": ""
+        },
+        {
+          "nombre": "Conrad Simpson",
+          "pais": ""
+        },
+        {
+          "nombre": "Melissa Schubert",
+          "pais": ""
+        },
+        {
+          "nombre": "Brian Lamanna",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -22659,10 +22769,12 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores",
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -23965,14 +24077,21 @@
       "titulo": "Fernando Habegger publica nuevo libro sobre Pot-Limit Omaha con D+B Publishing",
       "tipo": "otro",
       "tipo_nota": "A",
-      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
         "mundial"
       ],
-      "salas": [],
-      "jugadores": [],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Fernando Habegger",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -23997,10 +24116,13 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores",
+        "salas",
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -25014,7 +25136,8 @@
         "mundial"
       ],
       "salas": [
-        "BetRivers Poker"
+        "BetRivers Poker",
+        "PokerStars"
       ],
       "jugadores": [],
       "torneo": "",
@@ -25066,7 +25189,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -27572,7 +27697,9 @@
         "mundial",
         "polemicas"
       ],
-      "salas": [],
+      "salas": [
+        "PokerStars"
+      ],
       "jugadores": [],
       "torneo": "",
       "pais_evento": "",
@@ -27596,7 +27723,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -29712,12 +29841,14 @@
       "jugadores": [
         {
           "nombre": "Farid Jattin",
-          "pais": ""
+          "pais": "Colombia"
         }
       ],
       "torneo": "",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Colombia"
+      ],
       "temas": [],
       "cifras": [],
       "fuentes": [
@@ -29744,7 +29875,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "pais de jugador"
+      ],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -29914,8 +30047,8 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
+      "serie": "WSOP Circuit",
+      "premio": "US$ 246.362",
       "completado": [],
       "faltan": [
         "texto de la noticia",
@@ -30163,7 +30296,7 @@
         "CoinPoker"
       ],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "PGT Online",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -30247,12 +30380,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PokerGO Tour",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -31400,7 +31534,7 @@
       "titulo": "Mike Caro concede entrevista exclusiva tras 20 años ausente del poker",
       "tipo": "otro",
       "tipo_nota": "F",
-      "tipo_nota_origen": "titular (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -31442,10 +31576,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -31500,7 +31635,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Circuit",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -32531,7 +32666,7 @@
       "titulo": "Damien LeForbes podría evitar cárcel en caso de Resorts World Las Vegas",
       "tipo": "otro",
       "tipo_nota": "A",
-      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -32566,10 +32701,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -33997,10 +34133,17 @@
       "salas": [
         "QQPK"
       ],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Vojtech Cervinka",
+          "pais": "República Checa"
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "República Checa"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -34033,7 +34176,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -34651,8 +34796,8 @@
       "semana": "2026-W43",
       "titulo": "Nueva Zelanda: solo Stake dispondrá de poker legal a partir de diciembre de 2026",
       "tipo": "otro",
-      "tipo_nota": "I",
-      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -34688,10 +34833,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -35637,7 +35783,9 @@
       "secciones": [
         "mundial"
       ],
-      "salas": [],
+      "salas": [
+        "PokerStars"
+      ],
       "jugadores": [
         {
           "nombre": "Miguel Mogedas",
@@ -35666,7 +35814,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38050,7 +38200,12 @@
       "salas": [
         "ACR"
       ],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Phil Nagy",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -38073,7 +38228,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38482,7 +38639,7 @@
           "pais": ""
         }
       ],
-      "torneo": "",
+      "torneo": "partypoker Tour Castellón",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -38504,10 +38661,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento",
         "premio"
       ],
@@ -38673,8 +38831,19 @@
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [],
-      "salas": [],
-      "jugadores": [],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Thanh Tran",
+          "pais": ""
+        },
+        {
+          "nombre": "John Andress",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -38697,7 +38866,10 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores",
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38852,7 +39024,16 @@
       "seccion": "general",
       "secciones": [],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Thanh Tran",
+          "pais": ""
+        },
+        {
+          "nombre": "John Andress",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -38889,7 +39070,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -39328,7 +39511,12 @@
       "seccion": "general",
       "secciones": [],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Eric Persson",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -39351,7 +39539,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -41162,13 +41352,22 @@
       "titulo": "Director de torneos advierte que el problema del tiro de cartas no se resolverá rápidamente",
       "tipo": "otro",
       "tipo_nota": "A",
-      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "discusion",
       "seccion": "general",
       "secciones": [],
       "salas": [],
-      "jugadores": [],
-      "torneo": "",
+      "jugadores": [
+        {
+          "nombre": "Matt Savage",
+          "pais": ""
+        },
+        {
+          "nombre": "Justin Hammer",
+          "pais": ""
+        }
+      ],
+      "torneo": "WPT",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -41188,12 +41387,15 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WPT",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores",
+        "torneo",
+        "tipo de nota"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "confirmar el tipo de nota"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -41523,7 +41725,25 @@
       "seccion": "general",
       "secciones": [],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Daniel Negreanu",
+          "pais": "",
+          "personalidad": "daniel-negreanu"
+        },
+        {
+          "nombre": "Josh Arieh",
+          "pais": ""
+        },
+        {
+          "nombre": "Steven Horsford",
+          "pais": ""
+        },
+        {
+          "nombre": "Max Miller",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -41546,7 +41766,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -41780,7 +42002,9 @@
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [],
-      "salas": [],
+      "salas": [
+        "PokerStars"
+      ],
       "jugadores": [],
       "torneo": "",
       "pais_evento": "",
@@ -41804,7 +42028,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -42087,7 +42313,7 @@
           "pais": ""
         }
       ],
-      "torneo": "",
+      "torneo": "WSOP Circuit",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -42107,12 +42333,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Circuit",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento",
         "premio"
       ],
@@ -42418,7 +42645,7 @@
       "secciones": [],
       "salas": [],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "WSOP Circuit Harrah's Pompano Beach",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -42445,12 +42672,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Circuit",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -42595,7 +42823,12 @@
       "seccion": "general",
       "secciones": [],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "@wolfsec0x0",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -42634,7 +42867,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -42653,7 +42888,7 @@
       "secciones": [],
       "salas": [],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "RGPS Golden Expedition at bestbet Jacksonville",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -42680,12 +42915,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "RunGood Poker Series",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -43007,7 +43243,16 @@
       "seccion": "general",
       "secciones": [],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Keegan-Michael Key",
+          "pais": ""
+        },
+        {
+          "nombre": "Yaron Leyvand",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -43030,7 +43275,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -43456,7 +43703,12 @@
       "seccion": "general",
       "secciones": [],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Barry Diller",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -43486,7 +43738,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -46114,7 +46368,7 @@
       "secciones": [],
       "salas": [],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "BetRivers Poker Championship 2026",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -46150,10 +46404,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -46227,7 +46482,7 @@
       "secciones": [],
       "salas": [],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "Melbourne Champs II",
       "pais_evento": "Australia",
       "paises": [
         "Australia"
@@ -46253,10 +46508,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "torneo o serie"
+        "texto de la noticia"
       ],
       "completa": false
     },
@@ -46858,7 +47114,20 @@
       "seccion": "general",
       "secciones": [],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Jeremy S. McPike",
+          "pais": ""
+        },
+        {
+          "nombre": "Brian Stewart",
+          "pais": ""
+        },
+        {
+          "nombre": "David K. Muradian",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -46881,7 +47150,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -47023,7 +47294,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Circuit",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -48196,7 +48467,12 @@
       "salas": [
         "PokerStars"
       ],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "David Lappin",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -48233,7 +48509,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -48985,7 +49263,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Circuit",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -49360,7 +49638,9 @@
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [],
-      "salas": [],
+      "salas": [
+        "PokerStars"
+      ],
       "jugadores": [],
       "torneo": "",
       "pais_evento": "",
@@ -49384,7 +49664,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -49463,6 +49745,8 @@
       "secciones": [],
       "salas": [
         "CoinPoker",
+        "GGPoker",
+        "PokerStars",
         "WPT Global"
       ],
       "jugadores": [],
@@ -49488,7 +49772,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -50099,7 +50385,7 @@
       "oculta": false,
       "revisar": [],
       "serie": "",
-      "premio": "",
+      "premio": "casi $2M",
       "completado": [],
       "faltan": [
         "texto de la noticia",
@@ -50219,8 +50505,8 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
+      "serie": "WSOP Paradise",
+      "premio": "US$1M",
       "completado": [],
       "faltan": [
         "texto de la noticia"
@@ -50238,8 +50524,15 @@
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [],
-      "salas": [],
-      "jugadores": [],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Stella David",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -50262,7 +50555,10 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores",
+        "salas"
+      ],
       "faltan": [
         "texto de la noticia"
       ],
@@ -50542,7 +50838,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Paradise",
       "premio": "",
       "completado": [],
       "faltan": [

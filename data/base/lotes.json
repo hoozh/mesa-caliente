@@ -2,7 +2,7 @@
   "lotes": [
     {
       "id": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
-      "estado": "enviado",
+      "estado": "recogido",
       "creado": "2026-12-16 06:09 UTC",
       "noticias": 1086,
       "registro": 798,
@@ -1095,7 +1095,10 @@
         "2026-09-21-e44863bb",
         "2026-09-21-4ba504c4",
         "2026-09-21-84523fcd"
-      ]
+      ],
+      "recogido": "2026-12-16 06:19 UTC",
+      "costo_usd": 0.298378,
+      "errores": 864
     }
   ]
 }

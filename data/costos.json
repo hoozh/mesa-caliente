@@ -1752,6 +1752,17 @@
       "tokens_cache_escritura": 51323,
       "costo_usd": 0.367379,
       "estado": "lista"
+    },
+    {
+      "fecha": "2026-12-16",
+      "id": "completar-base-KXFAVcXr",
+      "tipo": "completar_base",
+      "modelo": "claude-haiku-5-5",
+      "lote": true,
+      "tokens_entrada": 2400865,
+      "tokens_salida": 713337,
+      "costo_usd": 0.298378,
+      "noticias": 1086
     }
   ]
 }
