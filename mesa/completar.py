@@ -29,6 +29,7 @@ import os
 import re
 import sys
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
@@ -40,14 +41,15 @@ from .util import RAIZ, escribir_json, leer_json
 
 MODELO = "claude-haiku-5-5"
 PRECIO_LOTE = {"entrada": 0.05, "salida": 0.25}  # US$ por millón de tokens: Haiku 5.5 con 50% de descuento por lote
-MAX_TOKENS = 700
+MAX_TOKENS = 1500  # 700 cortó el 80% del primer lote (16 dic): JSON con evidencias largas
 CARACTERES_FUENTE = 6000
 CARACTERES_POR_TOKEN = 3.2  # estimación prudente (español e inglés)
 VERSION = 1
 LETRAS = "ABCDEFGHI"
 
 SISTEMA = (
-    "Lees una noticia de poker y devuelves solo JSON con sus datos. No agregas nada que no diga el texto. Formato:\n"
+    "Lees una noticia de poker y devuelves solo JSON compacto, en una sola línea, sin explicaciones ni texto antes o "
+    "después. No agregas nada que no diga el texto. Formato:\n"
     '{"tipo_nota":"C","pais_evento":"","pais_evento_evidencia":"","jugadores":[{"nombre":"","pais":"","evidencia":""}],'
     '"serie":"","festival":"","evento":"","salas":[],"premio":{"monto":"","evidencia":""}}\n'
     "- tipo_nota: A industria, polémica o software; B anuncio de evento; C resultado individual; D resumen de festival "
@@ -55,7 +57,7 @@ SISTEMA = (
     "- pais_evento: país donde se juega el evento en vivo, en español (\"Estados Unidos\", \"Panamá\"); vacío si es online o "
     "si el texto no lo dice. pais_evento_evidencia: fragmento literal y breve (hasta 10 palabras) del texto que lo dice, "
     "copiado tal cual, en el idioma del texto.\n"
-    "- jugadores: los protagonistas con nombre (hasta 8). pais, en español, solo si el texto lo dice (nacionalidad o "
+    "- jugadores: los protagonistas con nombre (hasta 6). pais, en español, solo si el texto lo dice (nacionalidad o "
     "bandera escrita); evidencia: el fragmento literal que lo dice. Si el texto no lo dice, pais y evidencia vacíos: no "
     "uses lo que sepas del jugador.\n"
     "- serie: el circuito o serie, con el nombre de la lista de series si está ahí; si no está, el nombre más corto con "
@@ -145,7 +147,7 @@ def validar(c: dict, r: dict, series: dict[str, str], salas: set[str]) -> dict:
         else:
             fuera.append(f"país del evento «{pais}» sin evidencia en el texto")
     jugadores = []
-    for j in (r.get("jugadores") or [])[:8]:
+    for j in (r.get("jugadores") or [])[:6]:
         nombre = (j.get("nombre") or "").strip()
         if not nombre:
             continue
@@ -277,6 +279,18 @@ def enviar(raiz: Path, privado: Path | None, tope: float, limite: int | None, ah
             "costo_maximo_usd": maximo}
 
 
+def _leer_json(texto: str) -> dict | None:
+    t = re.sub(r"^```(?:json)?\s*|\s*```$", "", (texto or "").strip())
+    for intento in (t, t[t.find("{"): t.rfind("}") + 1] if "{" in t else ""):
+        try:
+            d = json.loads(intento)
+            if isinstance(d, dict):
+                return d
+        except json.JSONDecodeError:
+            continue
+    return None
+
+
 def _resultados(cliente, lote_id: str):
     for x in cliente.messages.batches.results(lote_id):
         r = x.result
@@ -286,6 +300,38 @@ def _resultados(cliente, lote_id: str):
         m = r.message
         texto = "".join(b.text for b in m.content if getattr(b, "type", "") == "text")
         yield x.custom_id, texto, {"input_tokens": m.usage.input_tokens, "output_tokens": m.usage.output_tokens}, m.stop_reason
+
+
+def _procesar(cliente, l: dict, pend: dict, reg: dict, arc: dict, series: dict, salas: set, ahora: datetime,
+              solo: set | None = None) -> tuple[dict, dict, Counter, int, list]:
+    """Lee los resultados de un lote. Devuelve (uso, motivos de error, datos guardados, muestras de error)."""
+    uso_total, motivos, datos, muestras = {"input_tokens": 0, "output_tokens": 0}, Counter(), 0, []
+    for cid, texto, uso, motivo in _resultados(cliente, l["id"]):
+        for k in uso_total:
+            uso_total[k] += uso.get(k, 0)
+        if solo is not None and cid not in solo:
+            continue
+        c = pend.get(cid)
+        if texto is None:
+            motivos[f"lote: {motivo}"] += 1
+            continue
+        if c is None:
+            motivos["sin texto guardado"] += 1
+            continue
+        d = _leer_json(texto)
+        if d is None:
+            motivos["cortado (max_tokens)" if motivo == "max_tokens" else "JSON inválido"] += 1
+            if len(muestras) < 5:
+                muestras.append({"id": cid, "fin": motivo, "salida": len(texto), "inicio": texto[:300]})
+            continue
+        v = validar(c, d, series, salas)
+        v.update({"lote": l["id"], "fecha": ahora.date().isoformat()})
+        destino = reg if c["origen"] == "registro" else arc
+        destino["noticias"][cid] = v if c["origen"] == "registro" else {**v, "url": c.get("url", "")}
+        if v.get("serie_propuesta"):
+            destino["series_propuestas"][v["serie_propuesta"]] = destino["series_propuestas"].get(v["serie_propuesta"], 0) + 1
+        datos += 1
+    return uso_total, motivos, datos, muestras
 
 
 def recoger(raiz: Path, privado: Path | None, ahora: datetime, cliente=None) -> dict:
@@ -298,49 +344,69 @@ def recoger(raiz: Path, privado: Path | None, ahora: datetime, cliente=None) -> 
     reg, arc = _cargar(r["registro"]), _cargar(r["archivo"])
     series, salas = catalogo_series(raiz), {s["nombre"] for s in cargar_salas(raiz)["salas"]}
     costos = leer_json(Path(raiz) / "data" / "costos.json", {"corridas": []}) or {"corridas": []}
-    total = {"recogidos": 0, "datos": 0, "errores": 0, "costo_usd": 0.0, "en_curso": 0}
+    total = {"recogidos": 0, "datos": 0, "errores": 0, "costo_usd": 0.0, "en_curso": 0, "motivos": {}}
     for l in abiertos:
         estado = cliente.messages.batches.retrieve(l["id"])
         if estado.processing_status != "ended":
             total["en_curso"] += 1
             continue
         pend = leer_json(r["pendientes"] / f"{l['id']}.json", {}) or {}
-        uso_total = {"input_tokens": 0, "output_tokens": 0}
-        errores = 0
-        for cid, texto, uso, motivo in _resultados(cliente, l["id"]):
-            for k in uso_total:
-                uso_total[k] += uso.get(k, 0)
-            c = pend.get(cid)
-            if texto is None or c is None:
-                errores += 1
-                continue
-            try:
-                datos = json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", texto.strip()))
-            except json.JSONDecodeError:
-                errores += 1
-                continue
-            v = validar(c, datos, series, salas)
-            v.update({"lote": l["id"], "fecha": ahora.date().isoformat()})
-            destino = reg if c["origen"] == "registro" else arc
-            destino["noticias"][cid] = v if c["origen"] == "registro" else {**v, "url": c.get("url", "")}
-            if v.get("serie_propuesta"):
-                destino["series_propuestas"][v["serie_propuesta"]] = destino["series_propuestas"].get(v["serie_propuesta"], 0) + 1
-            total["datos"] += 1
+        uso_total, motivos, datos, muestras = _procesar(cliente, l, pend, reg, arc, series, salas, ahora)
+        errores = sum(motivos.values())
         costo = costo_real(uso_total)
-        l.update({"estado": "recogido", "recogido": ahora.strftime("%Y-%m-%d %H:%M UTC"), "costo_usd": costo, "errores": errores})
+        l.update({"estado": "recogido", "recogido": ahora.strftime("%Y-%m-%d %H:%M UTC"), "costo_usd": costo, "errores": errores,
+                  "motivos": dict(motivos)})
         costos["corridas"].append({"fecha": ahora.date().isoformat(), "id": f"completar-base-{l['id'][-8:]}", "tipo": "completar_base",
                                    "modelo": MODELO, "lote": True, "tokens_entrada": uso_total["input_tokens"],
                                    "tokens_salida": uso_total["output_tokens"], "costo_usd": costo, "noticias": l["noticias"]})
         total["recogidos"] += 1
+        total["datos"] += datos
         total["errores"] += errores
         total["costo_usd"] = round(total["costo_usd"] + costo, 6)
-        (r["pendientes"] / f"{l['id']}.json").unlink(missing_ok=True)
+        for k, v in motivos.items():
+            total["motivos"][k] = total["motivos"].get(k, 0) + v
+        if muestras:  # muestras de salidas fallidas, solo en el privado (o junto a los pendientes)
+            escribir_json(r["pendientes"] / f"{l['id']}_errores.json", muestras)
+        if not errores:
+            (r["pendientes"] / f"{l['id']}.json").unlink(missing_ok=True)
     escribir_json(r["registro"], reg)
     if r["archivo"]:
         escribir_json(r["archivo"], arc)
     escribir_json(r["lotes"], lotes)
     escribir_json(Path(raiz) / "data" / "costos.json", costos)
     return total
+
+
+def releer(raiz: Path, privado: Path | None, lote_id: str, ahora: datetime, cliente=None, descargar=None) -> dict:
+    """Vuelve a leer un lote ya recogido (leer resultados no cuesta) para las noticias que quedaron sin datos.
+    Si los textos del lote ya no están guardados, los vuelve a descargar."""
+    r = rutas(raiz, privado)
+    lotes = leer_json(r["lotes"], {"lotes": []}) or {"lotes": []}
+    l = next((x for x in lotes["lotes"] if x["id"] == lote_id), None)
+    if not l:
+        return {"releido": False, "motivo": "No existe ese lote."}
+    cliente = cliente or _cliente()
+    reg, arc = _cargar(r["registro"]), _cargar(r["archivo"])
+    faltan = {i for i in l.get("ids", []) if i not in reg["noticias"] and i not in arc["noticias"]}
+    pend = leer_json(r["pendientes"] / f"{lote_id}.json", {}) or {}
+    if not pend:
+        cands = {c["id"]: c for c in candidatos(raiz, privado, reg["noticias"], arc["noticias"]) if c["id"] in faltan}
+        dl = descargar or _descargar
+        with ThreadPoolExecutor(8) as ex:
+            textos = list(ex.map(lambda c: dl(c["fuentes"][0], CARACTERES_FUENTE) if c["fuentes"] else "", cands.values()))
+        for c, t in zip(cands.values(), textos):
+            c["texto_fuente"] = t
+        pend = cands
+    series, salas = catalogo_series(raiz), {s["nombre"] for s in cargar_salas(raiz)["salas"]}
+    _, motivos, datos, muestras = _procesar(cliente, l, pend, reg, arc, series, salas, ahora, solo=faltan)
+    if muestras:
+        escribir_json(r["pendientes"] / f"{lote_id}_errores.json", muestras)
+    l.update({"releido": ahora.strftime("%Y-%m-%d %H:%M UTC"), "errores": sum(motivos.values()), "motivos": dict(motivos)})
+    escribir_json(r["registro"], reg)
+    if r["archivo"]:
+        escribir_json(r["archivo"], arc)
+    escribir_json(r["lotes"], lotes)
+    return {"releido": True, "faltaban": len(faltan), "datos": datos, "motivos": dict(motivos)}
 
 
 def estimar(raiz: Path, privado: Path | None) -> dict:
@@ -360,7 +426,8 @@ def estimar(raiz: Path, privado: Path | None) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Completar la base por lotes (API Batch, modelo chico).")
-    ap.add_argument("accion", choices=["estimar", "enviar", "recoger", "enviar-y-recoger"])
+    ap.add_argument("accion", choices=["estimar", "enviar", "recoger", "enviar-y-recoger", "releer"])
+    ap.add_argument("--lote", default="", help="Id del lote para «releer» (vacío = el último recogido con errores)")
     ap.add_argument("--tope", type=float, default=1.0, help="Costo máximo de la corrida en US$ (default 1)")
     ap.add_argument("--limite", type=int, default=None, help="Máximo de noticias en el lote")
     ap.add_argument("--esperar", type=int, default=0, help="Minutos de espera para recoger en la misma corrida")
@@ -370,6 +437,11 @@ def main() -> None:
     ahora = datetime.now(timezone.utc)
     if a.accion == "estimar":
         print(json.dumps(estimar(RAIZ, priv), ensure_ascii=False))
+        return
+    if a.accion == "releer":
+        lotes = (leer_json(rutas(RAIZ, priv)["lotes"], {"lotes": []}) or {"lotes": []})["lotes"]
+        lote = a.lote or next((l["id"] for l in reversed(lotes) if l.get("errores")), "")
+        print(json.dumps(releer(RAIZ, priv, lote, ahora), ensure_ascii=False))
         return
     if a.accion in ("enviar", "enviar-y-recoger"):
         print(json.dumps(enviar(RAIZ, priv, a.tope, a.limite, ahora), ensure_ascii=False))

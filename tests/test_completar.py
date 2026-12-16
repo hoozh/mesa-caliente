@@ -117,3 +117,20 @@ def test_lo_del_registro_no_se_pisa():
     h = {**HECHOS[0], "pais_evento": "Chile", "torneo": "LAPT Chile", "jugadores": [{"nombre": "Juan Pérez", "pais": "Chile"}]}
     nuevo, usados = base.completar_hecho(h, {"pais_evento": "Panamá", "festival": "Otro", "jugadores": [{"nombre": "Juan Pérez", "pais": "Panamá"}]})
     assert nuevo["pais_evento"] == "Chile" and nuevo["torneo"] == "LAPT Chile" and nuevo["jugadores"][0]["pais"] == "Chile" and usados == []
+
+
+def test_json_con_texto_alrededor_y_releer(tmp_path):
+    assert completar._leer_json('Aquí va: {"tipo_nota": "A"} listo') == {"tipo_nota": "A"}
+    assert completar._leer_json('{"tipo_nota": "A", "jugad') is None
+    r = _raiz(tmp_path)
+    priv = tmp_path / "priv"
+    (priv / "resultados").mkdir(parents=True)
+    lotes = Lotes({"2026-12-14-aaaa1111": {"tipo_nota": "C"}, "2026-12-13-bbbb2222": {"tipo_nota": "I"}})
+    cliente = SimpleNamespace(messages=SimpleNamespace(batches=lotes))
+    completar.enviar(r, priv, 1.0, None, AHORA, cliente, descargar=lambda u, m: TEXTO_A)
+    (priv / "resultados" / "lotes_pendientes" / "msgbatch_prueba0001.json").unlink()  # como en el primer lote real
+    lotes.estado = "ended"
+    t = completar.recoger(r, priv, AHORA, cliente)
+    assert t["datos"] == 0 and t["motivos"] == {"sin texto guardado": 2}
+    x = completar.releer(r, priv, "msgbatch_prueba0001", AHORA, cliente, descargar=lambda u, m: TEXTO_A)
+    assert x["faltaban"] == 2 and x["datos"] == 2 and x["motivos"] == {}
