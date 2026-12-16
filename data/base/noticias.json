@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15 12:02 UTC",
+  "generado": "2026-12-16 06:10 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -63,6 +63,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -131,6 +134,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -205,6 +211,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -293,6 +302,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "jugadores",
         "torneo o serie",
@@ -345,6 +357,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -432,6 +447,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -485,6 +503,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -530,6 +551,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -609,6 +633,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -667,6 +694,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -740,6 +770,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -792,6 +825,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -894,6 +930,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -956,6 +995,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -1039,6 +1081,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento",
@@ -1131,6 +1176,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -1182,6 +1230,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -1223,6 +1274,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -1304,6 +1358,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento",
@@ -1351,6 +1408,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -1427,6 +1487,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -1468,6 +1531,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -1519,6 +1585,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -1569,6 +1638,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento",
@@ -1641,6 +1713,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -1736,6 +1811,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "país del evento"
       ],
@@ -1799,6 +1877,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -1839,6 +1920,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -1902,6 +1986,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -1970,6 +2057,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2011,6 +2101,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2057,6 +2150,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2118,6 +2214,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -2208,6 +2307,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -2267,6 +2369,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -2316,6 +2421,9 @@
       "revisar": [
         "habla de la fuente en vez de la noticia: «La fuente no precisa»"
       ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -2402,6 +2510,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -2449,6 +2560,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -2504,6 +2618,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "país del evento"
       ],
@@ -2559,6 +2676,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2619,6 +2739,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -2662,6 +2785,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -2716,6 +2842,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2757,6 +2886,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2795,6 +2927,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2836,6 +2971,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -2896,6 +3034,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2937,6 +3078,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -2978,6 +3122,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -3061,6 +3208,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -3111,6 +3261,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3152,6 +3305,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3213,6 +3369,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "país del evento"
       ],
@@ -3276,6 +3435,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3317,6 +3479,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3358,6 +3523,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3447,6 +3615,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -3525,6 +3696,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3580,6 +3754,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -3645,6 +3822,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "premio"
@@ -3687,6 +3867,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3741,6 +3924,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3781,6 +3967,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3827,6 +4016,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -3903,6 +4095,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -3959,6 +4154,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -4057,6 +4255,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -4131,6 +4332,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -4228,6 +4432,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -4278,6 +4485,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -4319,6 +4529,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "país del evento"
       ],
@@ -4367,6 +4580,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -4460,6 +4676,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -4541,6 +4760,9 @@
       "revisar": [
         "habla de la fuente en vez de la noticia: «no se especifica»"
       ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -4603,6 +4825,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -4664,6 +4889,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -4708,6 +4936,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -4799,6 +5030,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento",
@@ -4861,6 +5095,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -4900,6 +5137,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -4964,6 +5204,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "país del evento"
       ],
@@ -5009,6 +5252,9 @@
       "revisar": [
         "habla de la fuente en vez de la noticia: «la fuente no precisa»"
       ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "país del evento"
       ],
@@ -5077,6 +5323,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -5125,6 +5374,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -5208,6 +5460,9 @@
       "corregida": true,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -5276,6 +5531,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -5363,6 +5621,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -5431,6 +5692,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -5524,6 +5788,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -5566,6 +5833,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -5617,6 +5887,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -5662,6 +5935,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -5717,6 +5993,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -5787,6 +6066,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "jugadores",
         "país del evento"
@@ -5913,6 +6195,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -5954,6 +6239,9 @@
       "revisar": [
         "comillas « » (van comillas rectas dobles)"
       ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -5997,6 +6285,9 @@
       "revisar": [
         "comillas « » (van comillas rectas dobles)"
       ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -6081,6 +6372,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -6124,6 +6418,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -6218,6 +6515,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -6279,6 +6579,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -6358,6 +6661,9 @@
       "revisar": [
         "comillas « » (van comillas rectas dobles)"
       ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -6444,6 +6750,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -6568,6 +6877,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -6657,6 +6969,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -6742,6 +7057,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "país del evento"
       ],
@@ -6799,6 +7117,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento",
@@ -6849,6 +7170,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -6890,6 +7214,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -6935,6 +7262,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -6993,6 +7323,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -7065,6 +7398,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -7129,6 +7465,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -7201,6 +7540,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -7256,6 +7598,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -7320,6 +7665,9 @@
         "cita en inglés sin traducir: «Doing it once could be lucky. Let's be real... I've seen that been wrong many, m»",
         "cita en inglés sin traducir: «What would we like is having November being marked off in a global poker calenda»"
       ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -7400,6 +7748,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -7479,6 +7830,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -7567,6 +7921,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -7643,6 +8000,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -7753,6 +8113,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento",
@@ -7824,6 +8187,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -7886,6 +8252,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -7925,6 +8294,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -8015,6 +8387,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -8090,6 +8465,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -8134,6 +8512,9 @@
       "corregida": true,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -8200,6 +8581,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -8292,6 +8676,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -8352,6 +8739,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -8402,6 +8792,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -8463,6 +8856,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -8597,6 +8993,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento",
@@ -8657,6 +9056,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -8700,6 +9102,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -8756,6 +9161,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -8810,6 +9218,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -8895,6 +9306,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -8971,6 +9385,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "confirmar el tipo de nota"
       ],
@@ -9070,6 +9487,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -9120,6 +9540,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie"
       ],
@@ -9168,6 +9591,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "torneo o serie",
         "país del evento"
@@ -9219,6 +9645,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [],
       "completa": true
     },
@@ -9262,6 +9691,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -9361,6 +9793,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -9403,6 +9838,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -9448,6 +9886,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -9520,6 +9961,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -9602,6 +10046,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -9669,6 +10116,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -9718,6 +10168,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -9808,6 +10261,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -9876,6 +10332,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -9962,6 +10421,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -10004,6 +10466,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -10095,6 +10560,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -10180,6 +10648,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -10244,6 +10715,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -10332,6 +10806,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -10393,6 +10870,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -10465,6 +10945,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -10538,6 +11021,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -10610,6 +11096,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -10671,6 +11160,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -10722,6 +11214,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -10810,6 +11305,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -10897,6 +11395,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -10967,6 +11468,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -11048,6 +11552,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -11104,6 +11611,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -11154,6 +11664,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -11197,6 +11710,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -11242,6 +11758,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -11296,6 +11815,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -11380,6 +11902,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -11421,6 +11946,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -11466,6 +11994,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -11529,6 +12060,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -11608,6 +12142,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -11677,6 +12214,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -11745,6 +12285,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -11842,6 +12385,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -11935,6 +12481,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -12022,6 +12571,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -12080,6 +12632,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -12151,6 +12706,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -12253,6 +12811,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -12313,6 +12874,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -12372,6 +12936,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -12458,6 +13025,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -12504,6 +13074,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -12584,6 +13157,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -12660,6 +13236,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -12716,6 +13295,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -12779,6 +13361,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -12850,6 +13435,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -12919,6 +13507,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -12992,6 +13583,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -13067,6 +13661,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -13136,6 +13733,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -13198,6 +13798,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -13265,6 +13868,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -13339,6 +13945,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -13413,6 +14022,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -13477,6 +14089,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -13547,6 +14162,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -13598,6 +14216,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -13678,6 +14299,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -13724,6 +14348,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -13765,6 +14392,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -13808,6 +14438,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -13903,6 +14536,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -13987,6 +14623,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -14037,6 +14676,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -14110,6 +14752,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -14189,6 +14834,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -14230,6 +14878,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -14309,6 +14960,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -14400,6 +15054,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -14463,6 +15120,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -14530,6 +15190,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -14608,6 +15271,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -14652,6 +15318,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -14719,6 +15388,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -14787,6 +15459,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -14855,6 +15530,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -14939,6 +15617,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -15003,6 +15684,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -15062,6 +15746,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -15129,6 +15816,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -15204,6 +15894,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -15254,6 +15947,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -15325,6 +16021,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -15391,6 +16090,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -15461,6 +16163,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -15554,6 +16259,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -15600,6 +16308,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -15689,6 +16400,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -15731,6 +16445,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -15781,6 +16498,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -15844,6 +16564,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -15933,6 +16656,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -16015,6 +16741,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -16091,6 +16820,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -16166,6 +16898,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -16222,6 +16957,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -16307,6 +17045,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -16355,6 +17096,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -16404,6 +17148,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -16459,6 +17206,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -16519,6 +17269,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -16570,6 +17323,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "premio"
@@ -16651,6 +17407,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -16720,6 +17479,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -16770,6 +17532,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -16853,6 +17618,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -16944,6 +17712,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -16995,6 +17766,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -17074,6 +17848,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -17162,6 +17939,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -17206,6 +17986,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -17274,6 +18057,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -17339,6 +18125,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -17431,6 +18220,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -17492,6 +18284,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -17558,6 +18353,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -17608,6 +18406,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -17680,6 +18481,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -17765,6 +18569,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -17839,6 +18646,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -17909,6 +18719,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -17958,6 +18771,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "premio"
@@ -18015,6 +18831,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -18096,6 +18915,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -18181,6 +19003,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -18273,6 +19098,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -18341,6 +19169,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -18405,6 +19236,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -18449,6 +19283,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -18489,6 +19326,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -18545,6 +19385,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -18620,6 +19463,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -18663,6 +19509,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -18730,6 +19579,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -18801,6 +19653,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -18851,6 +19706,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -18952,6 +19810,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -19047,6 +19908,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -19120,6 +19984,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -19164,6 +20031,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -19240,6 +20110,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -19305,6 +20178,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -19397,6 +20273,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -19496,6 +20375,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -19568,6 +20450,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -19615,6 +20500,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -19683,6 +20571,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -19775,6 +20666,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -19859,6 +20753,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -19941,6 +20838,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -20028,6 +20928,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -20083,6 +20986,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -20139,6 +21045,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -20209,6 +21118,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -20269,6 +21181,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -20337,6 +21252,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -20416,6 +21334,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -20468,6 +21389,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -20551,6 +21475,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -20629,6 +21556,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -20710,6 +21640,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -20782,6 +21715,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -20855,6 +21791,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -20929,6 +21868,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -21002,6 +21944,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -21085,6 +22030,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -21139,6 +22087,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -21200,6 +22151,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -21255,6 +22209,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -21332,6 +22289,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -21389,6 +22349,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -21454,6 +22417,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -21525,6 +22491,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -21567,6 +22536,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -21641,6 +22613,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -21682,6 +22657,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -21748,6 +22726,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -21817,6 +22798,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -21893,6 +22877,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -21950,6 +22937,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -22010,6 +23000,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -22083,6 +23076,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -22168,6 +23164,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -22236,6 +23235,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -22329,6 +23331,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -22399,6 +23404,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -22453,6 +23461,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -22496,6 +23507,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -22578,6 +23592,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -22619,6 +23636,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -22692,6 +23712,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "premio"
@@ -22759,6 +23782,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -22838,6 +23864,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -22920,6 +23949,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -22963,6 +23995,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -23029,6 +24064,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -23109,6 +24147,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -23193,6 +24234,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -23268,6 +24312,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -23315,6 +24362,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -23364,6 +24414,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -23406,6 +24459,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -23456,6 +24512,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -23548,6 +24607,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -23592,6 +24654,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -23680,6 +24745,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -23725,6 +24793,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -23802,6 +24873,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -23846,6 +24920,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -23911,6 +24988,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -23984,6 +25064,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -24058,6 +25141,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -24135,6 +25221,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -24193,6 +25282,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -24261,6 +25353,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -24303,6 +25398,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -24374,6 +25472,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -24431,6 +25532,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -24511,6 +25615,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -24569,6 +25676,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -24654,6 +25764,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -24751,6 +25864,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -24849,6 +25965,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -24897,6 +26016,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -24967,6 +26089,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -25074,6 +26199,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -25128,6 +26256,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -25224,6 +26355,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -25321,6 +26455,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -25395,6 +26532,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -25475,6 +26615,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -25522,6 +26665,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -25571,6 +26717,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -25624,6 +26773,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -25701,6 +26853,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -25745,6 +26900,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -25821,6 +26979,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -25877,6 +27038,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -25939,6 +27103,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -26011,6 +27178,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -26106,6 +27276,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -26174,6 +27347,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -26254,6 +27430,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -26316,6 +27495,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -26365,6 +27547,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -26409,6 +27594,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -26473,6 +27661,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -26553,6 +27744,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -26614,6 +27808,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -26669,6 +27866,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -26748,6 +27948,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -26790,6 +27993,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -26858,6 +28064,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -26902,6 +28111,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -26978,6 +28190,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -27041,6 +28256,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -27112,6 +28330,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -27168,6 +28389,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -27235,6 +28459,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -27302,6 +28529,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -27349,6 +28579,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -27427,6 +28660,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -27510,6 +28746,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -27562,6 +28801,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -27604,6 +28846,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -27662,6 +28907,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -27756,6 +29004,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -27855,6 +29106,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -27930,6 +29184,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -28007,6 +29264,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -28083,6 +29343,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -28132,6 +29395,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -28198,6 +29464,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -28277,6 +29546,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -28369,6 +29641,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -28411,6 +29686,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -28464,6 +29742,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -28516,6 +29797,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -28630,6 +29914,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -28706,6 +29993,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -28790,6 +30080,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -28844,6 +30137,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -28951,6 +30247,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -29022,6 +30321,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -29074,6 +30376,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -29136,6 +30441,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -29180,6 +30488,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -29220,6 +30531,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -29298,6 +30612,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -29362,6 +30679,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -29417,6 +30737,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -29491,6 +30814,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -29548,6 +30874,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -29616,6 +30945,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -29689,6 +31021,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -29769,6 +31104,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -29815,6 +31153,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -29905,6 +31246,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -29981,6 +31325,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -30038,6 +31385,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -30090,6 +31440,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -30147,6 +31500,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -30209,6 +31565,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -30289,6 +31648,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -30346,6 +31708,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -30396,6 +31761,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -30453,6 +31821,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -30499,6 +31870,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -30555,6 +31929,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -30621,6 +31998,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -30705,6 +32085,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -30777,6 +32160,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -30831,6 +32217,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -30926,6 +32315,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -30971,6 +32363,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -31063,6 +32458,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -31118,6 +32516,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -31163,6 +32564,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -31224,6 +32628,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -31303,6 +32710,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -31355,6 +32765,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -31412,6 +32825,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -31471,6 +32887,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -31547,6 +32966,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -31647,6 +33069,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -31690,6 +33115,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -31732,6 +33160,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -31774,6 +33205,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -31846,6 +33280,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -31902,6 +33339,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -31970,6 +33410,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -32027,6 +33470,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -32094,6 +33540,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -32178,6 +33627,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -32251,6 +33703,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -32321,6 +33776,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -32388,6 +33846,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -32445,6 +33906,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -32508,6 +33972,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -32564,6 +34031,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -32604,6 +34074,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -32673,6 +34146,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -32757,6 +34233,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -32801,6 +34280,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -32903,6 +34385,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -32976,6 +34461,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -33044,6 +34532,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -33094,6 +34585,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -33142,6 +34636,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -33189,6 +34686,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -33231,6 +34731,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -33291,6 +34794,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -33366,6 +34872,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -33431,6 +34940,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -33501,6 +35013,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -33547,6 +35062,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -33611,6 +35129,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -33664,6 +35185,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -33725,6 +35249,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -33776,6 +35303,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -33819,6 +35349,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -33891,6 +35424,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -34020,6 +35556,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34076,6 +35615,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -34122,6 +35664,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -34185,6 +35730,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -34261,6 +35809,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34314,6 +35865,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -34374,6 +35928,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34424,6 +35981,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34473,6 +36033,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -34523,6 +36086,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34586,6 +36152,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34677,6 +36246,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34743,6 +36315,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34786,6 +36361,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -34836,6 +36414,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -34888,6 +36469,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -34948,6 +36532,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -34991,6 +36578,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -35042,6 +36632,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -35097,6 +36690,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -35161,6 +36757,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -35203,6 +36802,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -35244,6 +36846,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -35292,6 +36897,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -35335,6 +36943,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -35378,6 +36989,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -35421,6 +37035,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -35467,6 +37084,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -35523,6 +37143,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -35571,6 +37194,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -35617,6 +37243,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -35662,6 +37291,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -35707,6 +37339,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -35752,6 +37387,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -35806,6 +37444,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -35850,6 +37491,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -35899,6 +37543,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -35939,6 +37586,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -35984,6 +37634,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -36029,6 +37682,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -36078,6 +37734,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -36116,6 +37775,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -36171,6 +37833,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -36223,6 +37888,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -36271,6 +37939,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -36314,6 +37985,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -36354,6 +38028,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -36394,6 +38071,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -36439,6 +38119,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -36502,6 +38185,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -36548,6 +38234,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -36601,6 +38290,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -36657,6 +38349,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "premio"
@@ -36705,6 +38400,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -36757,6 +38455,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -36801,6 +38502,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -36855,6 +38559,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -36897,6 +38604,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -36943,6 +38653,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -36982,6 +38695,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -37024,6 +38740,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -37069,6 +38788,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -37108,6 +38830,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -37162,6 +38887,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -37207,6 +38935,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -37263,6 +38994,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -37309,6 +39043,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -37352,6 +39089,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -37410,6 +39150,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -37465,6 +39208,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -37507,6 +39253,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -37558,6 +39307,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -37597,6 +39349,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -37653,6 +39408,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -37701,6 +39459,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -37755,6 +39516,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -37798,6 +39562,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -37843,6 +39610,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -37888,6 +39658,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -37962,6 +39735,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -38007,6 +39783,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -38056,6 +39835,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38106,6 +39888,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -38152,6 +39937,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -38199,6 +39987,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38255,6 +40046,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -38296,6 +40090,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38339,6 +40136,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -38386,6 +40186,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -38437,6 +40240,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -38493,6 +40299,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -38544,6 +40353,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -38591,6 +40403,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38636,6 +40451,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -38706,6 +40524,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -38784,6 +40605,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38827,6 +40651,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -38867,6 +40694,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -38926,6 +40756,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -38964,6 +40797,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -39014,6 +40850,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -39054,6 +40893,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -39099,6 +40941,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -39144,6 +40989,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -39190,6 +41038,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "premio"
@@ -39236,6 +41087,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -39293,6 +41147,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -39331,6 +41188,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -39389,6 +41249,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -39430,6 +41293,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -39473,6 +41339,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -39537,6 +41406,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -39580,6 +41452,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -39628,6 +41503,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -39666,6 +41544,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -39715,6 +41596,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -39763,6 +41647,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -39821,6 +41708,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -39868,6 +41758,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -39909,6 +41802,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -40040,6 +41936,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -40099,6 +41998,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -40148,6 +42050,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -40202,6 +42107,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -40250,6 +42158,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -40298,6 +42209,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "premio"
@@ -40337,6 +42251,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -40384,6 +42301,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -40434,6 +42354,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -40472,6 +42395,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -40519,6 +42445,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -40574,6 +42503,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -40640,6 +42572,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -40697,6 +42632,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -40742,6 +42680,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -40784,6 +42725,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -40833,6 +42777,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -40877,6 +42824,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -40934,6 +42884,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "premio"
@@ -40975,6 +42928,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -41030,6 +42986,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -41069,6 +43028,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -41118,6 +43080,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -41160,6 +43125,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -41208,6 +43176,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -41260,6 +43231,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "premio"
@@ -41307,6 +43281,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -41354,6 +43331,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -41401,6 +43381,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -41452,6 +43435,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -41498,6 +43484,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -41558,6 +43547,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -41600,6 +43592,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -41655,6 +43650,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -41705,6 +43703,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -41746,6 +43747,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -41789,6 +43793,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -41827,6 +43834,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -41883,6 +43893,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -41942,6 +43955,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -42012,6 +44028,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -42068,6 +44087,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -42112,6 +44134,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -42191,6 +44216,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -42241,6 +44269,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -42295,6 +44326,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -42362,6 +44396,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -42426,6 +44463,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -42466,6 +44506,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -42509,6 +44552,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -42565,6 +44611,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -42604,6 +44653,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -42654,6 +44706,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -42692,6 +44747,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -42744,6 +44802,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -42789,6 +44850,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -42845,6 +44909,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -42912,6 +44979,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -42953,6 +45023,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -43001,6 +45074,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43049,6 +45125,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43089,6 +45168,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -43136,6 +45218,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43202,6 +45287,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43258,6 +45346,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -43327,6 +45418,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43384,6 +45478,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43438,6 +45535,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -43484,6 +45584,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43537,6 +45640,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43598,6 +45704,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -43653,6 +45762,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43695,6 +45807,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -43753,6 +45868,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -43794,6 +45912,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -43858,6 +45979,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -43913,6 +46037,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -43964,6 +46091,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -44018,6 +46148,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -44072,6 +46205,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -44115,6 +46251,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -44161,6 +46300,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -44209,6 +46351,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -44257,6 +46402,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -44305,6 +46453,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -44359,6 +46510,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -44416,6 +46570,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -44462,6 +46619,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -44506,6 +46666,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -44552,6 +46715,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -44594,6 +46760,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "enlace propio (la fuente es una portada)"
@@ -44668,6 +46837,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -44707,6 +46879,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -44754,6 +46929,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -44796,6 +46974,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -44842,6 +47023,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -44890,6 +47074,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -44940,6 +47127,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -44991,6 +47181,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -45049,6 +47242,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -45094,6 +47290,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -45134,6 +47333,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "enlace propio (la fuente es una portada)"
@@ -45189,6 +47391,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -45246,6 +47451,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -45294,6 +47502,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -45358,6 +47569,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -45425,6 +47639,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -45481,6 +47698,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -45548,6 +47768,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -45588,6 +47811,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -45640,6 +47866,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -45695,6 +47924,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -45751,6 +47983,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -45798,6 +48033,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -45872,6 +48110,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -45930,6 +48171,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -45987,6 +48231,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -46032,6 +48279,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -46070,6 +48320,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -46115,6 +48368,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -46159,6 +48415,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -46204,6 +48463,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -46253,6 +48515,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -46300,6 +48565,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -46352,6 +48620,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -46401,6 +48672,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -46451,6 +48725,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -46505,6 +48782,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -46554,6 +48834,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -46599,6 +48882,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -46650,6 +48936,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -46696,6 +48985,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -46738,6 +49030,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -46785,6 +49080,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -46832,6 +49130,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -46879,6 +49180,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -46932,6 +49236,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -46977,6 +49284,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -47030,6 +49340,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -47069,6 +49382,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -47125,6 +49441,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -47167,6 +49486,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -47214,6 +49536,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -47264,6 +49589,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -47317,6 +49645,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -47366,6 +49697,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -47423,6 +49757,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -47476,6 +49813,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie"
@@ -47535,6 +49875,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -47591,6 +49934,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -47646,6 +49992,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "confirmar el tipo de nota"
@@ -47694,6 +50043,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -47746,6 +50098,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores",
@@ -47812,6 +50167,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -47861,6 +50219,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -47899,6 +50260,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -47942,6 +50306,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento",
@@ -47996,6 +50363,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -48046,6 +50416,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -48085,6 +50458,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -48123,6 +50499,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -48163,6 +50542,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia"
       ],
@@ -48208,6 +50590,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -48254,6 +50639,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
@@ -48314,6 +50702,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -48362,6 +50753,9 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
       "faltan": [
         "texto de la noticia",
         "jugadores"
