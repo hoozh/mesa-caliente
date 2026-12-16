@@ -1,5 +1,5 @@
 {
-  "nota": "Catálogo de series y circuitos para normalizar el torneo de cada noticia (estadísticas). «nombre» es como se cuenta; «alias», cómo aparece en titulares y fuentes. Si el modelo devuelve una serie que no está aquí, queda en data/base/completado.json → series_propuestas para que se agregue a mano. 16 dic: se sumaron las propuestas del primer lote con 3 apariciones o más.",
+  "nota": "Catálogo de series y circuitos para normalizar el torneo de cada noticia (estadísticas). «nombre» es como se cuenta; «alias», cómo aparece en titulares y fuentes. Si el modelo devuelve una serie que no está aquí, queda en data/base/completado.json → series_propuestas para que se agregue a mano. 16 dic: se sumaron las propuestas del primer lote con 3 apariciones o más. No son series (H 16 dic): programas (Hellmuth's Home Game) ni eventos sueltos (Tres Mundos Místicos, Posada Navideña); si hacen falta, entran como otro tipo.",
   "series": [
     {
       "nombre": "WSOP",
@@ -287,10 +287,6 @@
       "alias": []
     },
     {
-      "nombre": "Hellmuth's Home Game",
-      "alias": []
-    },
-    {
       "nombre": "GGMasters",
       "alias": []
     },
@@ -313,14 +309,6 @@
       "alias": [
         "OSS XL"
       ]
-    },
-    {
-      "nombre": "Tres Mundos Místicos",
-      "alias": []
-    },
-    {
-      "nombre": "Posada Navideña",
-      "alias": []
     }
   ]
 }
