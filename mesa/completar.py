@@ -41,7 +41,8 @@ from .util import RAIZ, escribir_json, leer_json
 
 MODELO = "claude-haiku-5-5"
 PRECIO_LOTE = {"entrada": 0.05, "salida": 0.25}  # US$ por millón de tokens: Haiku 5.5 con 50% de descuento por lote
-MAX_TOKENS = 1500  # 700 cortó el 80% del primer lote (16 dic): JSON con evidencias largas
+MAX_TOKENS = 2000  # el razonamiento cuenta dentro de este tope (16 dic: con 700, 864 de 1.086 salieron vacías o cortadas)
+ESFUERZO = "low"  # extracción simple: casi sin razonamiento previo
 CARACTERES_FUENTE = 6000
 CARACTERES_POR_TOKEN = 3.2  # estimación prudente (español e inglés)
 VERSION = 1
@@ -224,6 +225,7 @@ def preparar_lote(cands: list[dict], raiz: Path, tope: float, limite: int | None
         entradas.append(e)
         incluidos.append(c)
         pedidos.append({"custom_id": c["id"], "params": {"model": MODELO, "max_tokens": MAX_TOKENS, "system": SISTEMA,
+                                                         "output_config": {"effort": ESFUERZO},
                                                          "messages": [{"role": "user", "content": m}]}})
     return pedidos, incluidos, costo_maximo(entradas)
 
