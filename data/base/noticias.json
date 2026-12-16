@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 06:28 UTC",
+  "generado": "2026-12-16 06:30 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -19,7 +19,7 @@
       "titulo": "PokerStars Power Path ofrece paquetes a grandes festivales 2027 con Gold Passes de $10.300",
       "tipo": "oferta",
       "tipo_nota": "I",
-      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -30,7 +30,7 @@
         "PokerStars"
       ],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "EPT Paris",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -63,13 +63,14 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "EPT",
       "premio": "",
-      "completado": [],
-      "faltan": [
-        "confirmar el tipo de nota"
+      "completado": [
+        "torneo",
+        "tipo de nota"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-15-d14d4357",
@@ -77,8 +78,8 @@
       "semana": "2026-W51",
       "titulo": "Kristen y Alex Foxen participan en Solana Showdown II durante WSOP Paradise",
       "tipo": "otro",
-      "tipo_nota": "A",
-      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "tipo_nota": "F",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -134,13 +135,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
-      "faltan": [
-        "confirmar el tipo de nota"
+      "serie": "WSOP Paradise",
+      "premio": "$25,000",
+      "completado": [
+        "tipo de nota"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-15-c953909c",
@@ -239,10 +240,26 @@
       "salas": [
         "WPT"
       ],
-      "jugadores": [],
-      "torneo": "",
-      "pais_evento": "",
-      "paises": [],
+      "jugadores": [
+        {
+          "nombre": "Luis Yepez",
+          "pais": "Venezuela"
+        },
+        {
+          "nombre": "Calvin Anderson",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Rohan Sanganeria",
+          "pais": ""
+        }
+      ],
+      "torneo": "WPT",
+      "pais_evento": "Estados Unidos",
+      "paises": [
+        "Estados Unidos",
+        "Venezuela"
+      ],
       "temas": [
         "WSOP Paradise"
       ],
@@ -305,15 +322,15 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WPT",
       "premio": "",
-      "completado": [],
-      "faltan": [
+      "completado": [
         "jugadores",
-        "torneo o serie",
-        "país del evento"
+        "pais_evento",
+        "torneo"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-15-b52ae348",
@@ -393,9 +410,11 @@
           "pais": ""
         }
       ],
-      "torneo": "",
-      "pais_evento": "",
-      "paises": [],
+      "torneo": "Gran Final del CAP Rosario",
+      "pais_evento": "Argentina",
+      "paises": [
+        "Argentina"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -450,14 +469,14 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
-      "faltan": [
-        "torneo o serie",
-        "país del evento"
+      "serie": "CAP",
+      "premio": "US$6.600",
+      "completado": [
+        "pais_evento",
+        "torneo"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-15-7992528e",
@@ -580,7 +599,7 @@
       "jugadores": [
         {
           "nombre": "José Espina",
-          "pais": ""
+          "pais": "España"
         },
         {
           "nombre": "Gerard Rubiralta",
@@ -588,12 +607,15 @@
         },
         {
           "nombre": "Malte Henniges",
-          "pais": ""
+          "pais": "Alemania"
         }
       ],
-      "torneo": "",
+      "torneo": "EPT Praga",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Alemania",
+        "España"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -636,11 +658,14 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "EPT",
+      "premio": "1.025.000 €",
+      "completado": [
+        "pais de jugador",
+        "salas",
+        "torneo"
+      ],
       "faltan": [
-        "torneo o serie",
         "país del evento"
       ],
       "completa": false
@@ -721,16 +746,18 @@
       "jugadores": [
         {
           "nombre": "Yemel Abu Aiach",
-          "pais": ""
+          "pais": "Argentina"
         },
         {
           "nombre": "Lucio Vélez",
           "pais": ""
         }
       ],
-      "torneo": "",
-      "pais_evento": "",
-      "paises": [],
+      "torneo": "Gran Final del CAP Rosario",
+      "pais_evento": "Argentina",
+      "paises": [
+        "Argentina"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -773,14 +800,15 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
-      "faltan": [
-        "torneo o serie",
-        "país del evento"
+      "serie": "CAP",
+      "premio": "$3.216",
+      "completado": [
+        "pais de jugador",
+        "pais_evento",
+        "torneo"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-14-71504944",
@@ -801,7 +829,7 @@
       "jugadores": [
         {
           "nombre": "Vicente Delgado 'Codelsa'",
-          "pais": ""
+          "pais": "España"
         }
       ],
       "torneo": "",
@@ -830,7 +858,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "pais de jugador"
+      ],
       "faltan": [],
       "completa": true
     },
@@ -850,7 +880,7 @@
       ],
       "salas": [],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "Diamond Poker Series Batumi 2027",
       "pais_evento": "Georgia",
       "paises": [
         "Georgia"
@@ -933,13 +963,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Diamond Poker Series",
       "premio": "",
-      "completado": [],
-      "faltan": [
-        "torneo o serie"
+      "completado": [
+        "torneo"
       ],
-      "completa": false
+      "faltan": [],
+      "completa": true
     },
     {
       "id": "2026-12-13-eb2f554e",

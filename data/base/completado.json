@@ -1299,6 +1299,202 @@
       "premio": "casi $2M",
       "lote": "msgbatch_01SEvHeRQEkrVkcQKXFAVcXr",
       "fecha": "2026-12-16"
+    },
+    "2026-12-14-ac911cff": {
+      "tipo_nota": "C",
+      "pais_evento": "Argentina",
+      "jugadores": [
+        {
+          "nombre": "Yemel Abu Aiach",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Lucio Vélez",
+          "pais": ""
+        }
+      ],
+      "serie": "CAP",
+      "festival": "Gran Final del CAP Rosario",
+      "evento": "Turbo 400",
+      "premio": "$3.216",
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-14-595423f7": {
+      "tipo_nota": "B",
+      "pais_evento": "Georgia",
+      "serie": "Diamond Poker Series",
+      "festival": "Diamond Poker Series Batumi 2027",
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-15-d14d4357": {
+      "tipo_nota": "F",
+      "pais_evento": "Bahamas",
+      "jugadores": [
+        {
+          "nombre": "Kristen Foxen",
+          "pais": ""
+        },
+        {
+          "nombre": "Alex Foxen",
+          "pais": ""
+        },
+        {
+          "nombre": "Alexandra Botez",
+          "pais": ""
+        },
+        {
+          "nombre": "Jaylene",
+          "pais": ""
+        },
+        {
+          "nombre": "Trader Mayne",
+          "pais": ""
+        }
+      ],
+      "serie": "WSOP Paradise",
+      "festival": "WSOP Paradise 2026",
+      "evento": "Solana Showdown",
+      "premio": "$25,000",
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-15-b6f7b99f": {
+      "tipo_nota": "B",
+      "pais_evento": "Estados Unidos",
+      "jugadores": [
+        {
+          "nombre": "Luis Yepez",
+          "pais": "Venezuela"
+        },
+        {
+          "nombre": "Calvin Anderson",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Rohan Sanganeria",
+          "pais": ""
+        }
+      ],
+      "serie": "WPT",
+      "evento": "Super Gold Million",
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-15-799e1185": {
+      "tipo_nota": "C",
+      "pais_evento": "Argentina",
+      "jugadores": [
+        {
+          "nombre": "Felipe Olivieri",
+          "pais": ""
+        },
+        {
+          "nombre": "Ezequiel González",
+          "pais": ""
+        },
+        {
+          "nombre": "Francisco Herrera",
+          "pais": ""
+        },
+        {
+          "nombre": "Cristian Tucci",
+          "pais": ""
+        },
+        {
+          "nombre": "Pablo Boegershausen",
+          "pais": ""
+        },
+        {
+          "nombre": "Marcelo Scordamaglia",
+          "pais": ""
+        }
+      ],
+      "serie": "CAP",
+      "festival": "Gran Final del CAP Rosario",
+      "evento": "High One Day",
+      "premio": "US$6.600",
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-14-cb6a6307": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "José Espina",
+          "pais": "España"
+        },
+        {
+          "nombre": "Gerard Rubiralta",
+          "pais": ""
+        },
+        {
+          "nombre": "Malte Henniges",
+          "pais": "Alemania"
+        },
+        {
+          "nombre": "Ali Abdulzahra",
+          "pais": ""
+        },
+        {
+          "nombre": "Renat Bohdanov",
+          "pais": ""
+        },
+        {
+          "nombre": "Jonas Hagstrom",
+          "pais": ""
+        }
+      ],
+      "serie": "EPT",
+      "festival": "EPT Praga",
+      "evento": "Main Event",
+      "salas": [
+        "PokerStars"
+      ],
+      "premio": "1.025.000 €",
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-15-e4567be6": {
+      "tipo_nota": "I",
+      "serie": "EPT",
+      "festival": "EPT Paris",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-14-71504944": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Vicente Delgado 'Codelsa'",
+          "pais": "España"
+        }
+      ],
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
+    },
+    "2026-12-14-b2f6d96c": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Louis Apicella",
+          "pais": ""
+        },
+        {
+          "nombre": "Chauncey Billups",
+          "pais": ""
+        },
+        {
+          "nombre": "Ammar Awawdeh",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
+      "fecha": "2026-12-16"
     }
   },
   "series_propuestas": {

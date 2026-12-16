@@ -1106,7 +1106,7 @@
     },
     {
       "id": "msgbatch_01HU9rxTsyp8yyrNEkywFR9L",
-      "estado": "enviado",
+      "estado": "recogido",
       "creado": "2026-12-16 06:28 UTC",
       "noticias": 20,
       "registro": 9,
@@ -1133,7 +1133,11 @@
         "a-750a1cde8ddb3ec7",
         "a-a4bbf261ba7c6bb9",
         "a-1c9d1914114a5aa7"
-      ]
+      ],
+      "recogido": "2026-12-16 06:30 UTC",
+      "costo_usd": 0.008089,
+      "errores": 0,
+      "motivos": {}
     }
   ]
 }
