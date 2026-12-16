@@ -1,37 +1,314 @@
 {
-  "nota": "Catálogo de series y circuitos para normalizar el torneo de cada noticia (estadísticas). «nombre» es como se cuenta; «alias», cómo aparece en titulares y fuentes. Si el modelo devuelve una serie que no está aquí, queda en data/base/completado.json → series_propuestas para que se agregue a mano.",
+  "nota": "Catálogo de series y circuitos para normalizar el torneo de cada noticia (estadísticas). «nombre» es como se cuenta; «alias», cómo aparece en titulares y fuentes. Si el modelo devuelve una serie que no está aquí, queda en data/base/completado.json → series_propuestas para que se agregue a mano. 16 dic: se sumaron las propuestas del primer lote con 3 apariciones o más. No son series (H 16 dic): programas (Hellmuth's Home Game) ni eventos sueltos (Tres Mundos Místicos, Posada Navideña); si hacen falta, entran como otro tipo.",
   "series": [
-    {"nombre": "WSOP", "alias": ["World Series of Poker", "WSOP Las Vegas"]},
-    {"nombre": "WSOP Circuit", "alias": ["WSOPC", "WSOP Circuit", "World Series of Poker Circuit"]},
-    {"nombre": "WSOP Paradise", "alias": ["WSOP Paradise"]},
-    {"nombre": "WSOP Europe", "alias": ["WSOPE", "WSOP Europe"]},
-    {"nombre": "WSOP Online", "alias": ["WSOP Online", "WSOP.com Online"]},
-    {"nombre": "WPT", "alias": ["World Poker Tour", "WPT Main Tour", "WPT World Championship"]},
-    {"nombre": "WPT Prime", "alias": ["WPT Prime"]},
-    {"nombre": "WPT Global", "alias": ["WPT Global", "WPT Global Spring Festival"]},
-    {"nombre": "EPT", "alias": ["European Poker Tour", "PokerStars EPT"]},
-    {"nombre": "Triton", "alias": ["Triton Poker", "Triton Super High Roller Series", "Triton Invitational"]},
-    {"nombre": "LAPT", "alias": ["Latin American Poker Tour"]},
-    {"nombre": "BSOP", "alias": ["Brazilian Series of Poker", "BSOP Millions"]},
-    {"nombre": "CAP", "alias": ["Circuito Argentino de Poker", "CAP Rosario"]},
-    {"nombre": "Codere Poker Series", "alias": ["Codere Poker Series", "CPS"]},
-    {"nombre": "PokerGO Tour", "alias": ["PGT", "PokerGO Tour", "PGT PLO Series", "PGT Sprint"]},
-    {"nombre": "Poker Masters", "alias": ["Poker Masters"]},
-    {"nombre": "Super High Roller Bowl", "alias": ["SHRB", "Super High Roller Bowl"]},
-    {"nombre": "U.S. Poker Open", "alias": ["USPO", "U.S. Poker Open"]},
-    {"nombre": "WCOOP", "alias": ["World Championship of Online Poker"]},
-    {"nombre": "SCOOP", "alias": ["Spring Championship of Online Poker"]},
-    {"nombre": "GGMillion$", "alias": ["GGMillions", "GGMillion$ High Rollers"]},
-    {"nombre": "Aussie Millions", "alias": ["Aussie Millions"]},
-    {"nombre": "Asian Poker Tour", "alias": ["APT", "Asian Poker Tour"]},
-    {"nombre": "APPT", "alias": ["Asia Pacific Poker Tour"]},
-    {"nombre": "Irish Poker Open", "alias": ["Irish Open"]},
-    {"nombre": "GUKPT", "alias": ["Grosvenor UK Poker Tour"]},
-    {"nombre": "RunGood Poker Series", "alias": ["RGPS"]},
-    {"nombre": "Winner Poker Series", "alias": ["Winner Poker Series"]},
-    {"nombre": "Estrellas Poker Tour", "alias": ["EPT Estrellas", "Estrellas Poker Tour"]},
-    {"nombre": "Merit Poker", "alias": ["Merit Poker", "Global Poker Championship"]},
-    {"nombre": "High Stakes Poker", "alias": ["HSP"]},
-    {"nombre": "Diamond Poker Series", "alias": ["Diamond Poker Series"]}
+    {
+      "nombre": "WSOP",
+      "alias": [
+        "World Series of Poker",
+        "WSOP Las Vegas"
+      ]
+    },
+    {
+      "nombre": "WSOP Circuit",
+      "alias": [
+        "WSOPC",
+        "WSOP Circuit",
+        "World Series of Poker Circuit"
+      ]
+    },
+    {
+      "nombre": "WSOP Paradise",
+      "alias": [
+        "WSOP Paradise"
+      ]
+    },
+    {
+      "nombre": "WSOP Europe",
+      "alias": [
+        "WSOPE",
+        "WSOP Europe"
+      ]
+    },
+    {
+      "nombre": "WSOP Online",
+      "alias": [
+        "WSOP Online",
+        "WSOP.com Online"
+      ]
+    },
+    {
+      "nombre": "WPT",
+      "alias": [
+        "World Poker Tour",
+        "WPT Main Tour",
+        "WPT World Championship"
+      ]
+    },
+    {
+      "nombre": "WPT Prime",
+      "alias": [
+        "WPT Prime"
+      ]
+    },
+    {
+      "nombre": "WPT Global",
+      "alias": [
+        "WPT Global",
+        "WPT Global Spring Festival"
+      ]
+    },
+    {
+      "nombre": "EPT",
+      "alias": [
+        "European Poker Tour",
+        "PokerStars EPT"
+      ]
+    },
+    {
+      "nombre": "Triton",
+      "alias": [
+        "Triton Poker",
+        "Triton Super High Roller Series",
+        "Triton Invitational"
+      ]
+    },
+    {
+      "nombre": "LAPT",
+      "alias": [
+        "Latin American Poker Tour"
+      ]
+    },
+    {
+      "nombre": "BSOP",
+      "alias": [
+        "Brazilian Series of Poker",
+        "BSOP Millions"
+      ]
+    },
+    {
+      "nombre": "CAP",
+      "alias": [
+        "Circuito Argentino de Poker",
+        "CAP Rosario"
+      ]
+    },
+    {
+      "nombre": "Codere Poker Series",
+      "alias": [
+        "Codere Poker Series",
+        "CPS"
+      ]
+    },
+    {
+      "nombre": "PokerGO Tour",
+      "alias": [
+        "PGT",
+        "PokerGO Tour",
+        "PGT PLO Series",
+        "PGT Sprint"
+      ]
+    },
+    {
+      "nombre": "Poker Masters",
+      "alias": [
+        "Poker Masters"
+      ]
+    },
+    {
+      "nombre": "Super High Roller Bowl",
+      "alias": [
+        "SHRB",
+        "Super High Roller Bowl"
+      ]
+    },
+    {
+      "nombre": "U.S. Poker Open",
+      "alias": [
+        "USPO",
+        "U.S. Poker Open"
+      ]
+    },
+    {
+      "nombre": "WCOOP",
+      "alias": [
+        "World Championship of Online Poker"
+      ]
+    },
+    {
+      "nombre": "SCOOP",
+      "alias": [
+        "Spring Championship of Online Poker"
+      ]
+    },
+    {
+      "nombre": "GGMillion$",
+      "alias": [
+        "GGMillions",
+        "GGMillion$ High Rollers"
+      ]
+    },
+    {
+      "nombre": "Aussie Millions",
+      "alias": [
+        "Aussie Millions"
+      ]
+    },
+    {
+      "nombre": "Asian Poker Tour",
+      "alias": [
+        "APT",
+        "Asian Poker Tour"
+      ]
+    },
+    {
+      "nombre": "APPT",
+      "alias": [
+        "Asia Pacific Poker Tour"
+      ]
+    },
+    {
+      "nombre": "Irish Poker Open",
+      "alias": [
+        "Irish Open"
+      ]
+    },
+    {
+      "nombre": "GUKPT",
+      "alias": [
+        "Grosvenor UK Poker Tour"
+      ]
+    },
+    {
+      "nombre": "RunGood Poker Series",
+      "alias": [
+        "RGPS"
+      ]
+    },
+    {
+      "nombre": "Winner Poker Series",
+      "alias": [
+        "Winner Poker Series"
+      ]
+    },
+    {
+      "nombre": "Estrellas Poker Tour",
+      "alias": [
+        "EPT Estrellas",
+        "Estrellas Poker Tour"
+      ]
+    },
+    {
+      "nombre": "Merit Poker",
+      "alias": [
+        "Merit Poker",
+        "Global Poker Championship"
+      ]
+    },
+    {
+      "nombre": "High Stakes Poker",
+      "alias": [
+        "HSP"
+      ]
+    },
+    {
+      "nombre": "Diamond Poker Series",
+      "alias": [
+        "Diamond Poker Series"
+      ]
+    },
+    {
+      "nombre": "CLSOP",
+      "alias": []
+    },
+    {
+      "nombre": "MSPT",
+      "alias": [
+        "Mid-States Poker Tour"
+      ]
+    },
+    {
+      "nombre": "PartyPoker Tour",
+      "alias": [
+        "partypoker Tour"
+      ]
+    },
+    {
+      "nombre": "Borgata Fall Poker Open",
+      "alias": []
+    },
+    {
+      "nombre": "888LIVE",
+      "alias": [
+        "888Live"
+      ]
+    },
+    {
+      "nombre": "Liga Patagónica de Poker",
+      "alias": []
+    },
+    {
+      "nombre": "CEP",
+      "alias": []
+    },
+    {
+      "nombre": "PokerNews Online Championship",
+      "alias": []
+    },
+    {
+      "nombre": "Gran Final Millonaria",
+      "alias": []
+    },
+    {
+      "nombre": "PSOP",
+      "alias": []
+    },
+    {
+      "nombre": "ClubWPT Gold",
+      "alias": []
+    },
+    {
+      "nombre": "GOPC",
+      "alias": [
+        "Global Online Poker Championship"
+      ]
+    },
+    {
+      "nombre": "Dynasty Series",
+      "alias": []
+    },
+    {
+      "nombre": "King's Million European Poker Championship",
+      "alias": [
+        "King's Million"
+      ]
+    },
+    {
+      "nombre": "KPC",
+      "alias": []
+    },
+    {
+      "nombre": "GGMasters",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Super Circuit",
+      "alias": [
+        "WSOP Super Circuit LATAM"
+      ]
+    },
+    {
+      "nombre": "OSOP",
+      "alias": []
+    },
+    {
+      "nombre": "Australian Poker League",
+      "alias": []
+    },
+    {
+      "nombre": "OSS",
+      "alias": [
+        "OSS XL"
+      ]
+    }
   ]
 }

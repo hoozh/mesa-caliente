@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import shutil
 import sys
 from datetime import date, datetime, timedelta
@@ -276,7 +277,41 @@ def cargar_ediciones(raiz: Path) -> dict:
     return (leer_json(Path(raiz) / "data" / "ediciones.json", {}) or {}).get("tarjetas", {})
 
 
-def preparar_tarjeta(t: dict, nid: str, seccion: str, fecha: str, ediciones: dict) -> dict:
+MARCA_NACIONALIDAD = "[nacionalidad a confirmar]"
+
+
+def cargar_base(raiz: Path) -> dict:
+    """data/base/noticias.json por id: los datos con respaldo en la fuente (registro y completado por lote)."""
+    return {n["id"]: n for n in (leer_json(Path(raiz) / "data" / "base" / "noticias.json", {}) or {}).get("noticias", []) if n.get("id")}
+
+
+def aplicar_base(x: dict, b: dict | None) -> dict:
+    """Usa en la tarjeta pública lo que la base sabe con respaldo: cambia «Nombre [nacionalidad a confirmar]» por
+    «Nombre (País)» y arma la línea de datos (serie, país del evento, jugadores con país). Lo que la base no tiene
+    queda como estaba, con su marca."""
+    if not b:
+        return x
+    for j in b.get("jugadores") or []:
+        if not j.get("pais") or not j.get("nombre"):
+            continue
+        patron = re.compile(re.escape(j["nombre"]) + r"\s*" + re.escape(MARCA_NACIONALIDAD))
+        for campo in ("titulo", "resumen", "cuerpo"):
+            if isinstance(x.get(campo), str) and MARCA_NACIONALIDAD in x[campo]:
+                x[campo] = patron.sub(f"{j['nombre']} ({j['pais']})", x[campo])
+    datos = []
+    if b.get("serie"):
+        datos.append(("Serie", b["serie"]))
+    if b.get("pais_evento"):
+        datos.append(("País del evento", b["pais_evento"]))
+    con_pais = [f"{j['nombre']} ({j['pais']})" for j in b.get("jugadores") or [] if j.get("pais") and j.get("nombre")]
+    if con_pais:
+        datos.append(("Jugadores", ", ".join(con_pais[:6])))
+    if datos:
+        x["datos_base"] = datos
+    return x
+
+
+def preparar_tarjeta(t: dict, nid: str, seccion: str, fecha: str, ediciones: dict, base: dict | None = None) -> dict:
     """Copia de la tarjeta con su id, su sección y las ediciones manuales aplicadas (el dato del día no se toca)."""
     x = {**t, "nid": nid, "seccion": seccion, "dia": fecha, "original_titulo": t.get("titulo") or t.get("tema"),
          "original_resumen": t.get("resumen") or "", "original_cuerpo": t.get("cuerpo") or "",
@@ -289,7 +324,7 @@ def preparar_tarjeta(t: dict, nid: str, seccion: str, fecha: str, ediciones: dic
     if "oculta" in ed:
         x["oculta"] = bool(ed["oculta"])
     x["editada"] = bool(ed)
-    return x
+    return aplicar_base(x, (base or {}).get(nid))
 
 
 def contexto(raiz: Path, hoy: date, generado: datetime) -> dict:
@@ -301,6 +336,7 @@ def contexto(raiz: Path, hoy: date, generado: datetime) -> dict:
     abiertos = ajustes.get("dias_abiertos_en_pagina", 3)
 
     ediciones = cargar_ediciones(raiz)
+    base = cargar_base(raiz)
     ocultas = []  # siguen en el administrador (para poder mostrarlas de nuevo), no en la página
     def visibles(lista):
         lista = list(lista)
@@ -313,7 +349,7 @@ def contexto(raiz: Path, hoy: date, generado: datetime) -> dict:
         for c in reversed(d.get("corridas", [])):  # la más reciente primero
             c = {**c, "titulo_mostrar": _titulo_corrida(c)}
             prep = lambda lista, sec: visibles(preparar_tarjeta(t, registro.id_hecho(d["fecha"], c.get("id", ""), t["titulo"]),
-                                                                sec, d["fecha"], ediciones) for t in lista)
+                                                                sec, d["fecha"], ediciones, base) for t in lista)
             c["tarjetas"] = prep(c.get("tarjetas", []), "general")
             if c.get("escena_latam"):
                 c["escena_latam"] = {**c["escena_latam"], "tarjetas": prep(c["escena_latam"].get("tarjetas", []), "latam")}
