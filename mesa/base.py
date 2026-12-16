@@ -191,6 +191,24 @@ def _texto_de(tarjeta: dict, edicion: dict) -> dict:
     return t
 
 
+_SERIES: dict | None = None
+
+
+def serie_de(extra: dict | None) -> str:
+    """Serie completada por lote; si quedó como propuesta y después se sumó al catálogo, la del catálogo."""
+    global _SERIES
+    if not extra:
+        return ""
+    if extra.get("serie"):
+        return extra["serie"]
+    if extra.get("serie_propuesta"):
+        from .completar import _plano, catalogo_series
+        if _SERIES is None:
+            _SERIES = catalogo_series(RAIZ)
+        return _SERIES.get(_plano(extra["serie_propuesta"]), "")
+    return ""
+
+
 def completar_hecho(hecho: dict, extra: dict | None) -> tuple[dict, list[str]]:
     """Suma lo completado por lote (mesa/completar.py) solo donde el registro está vacío. Devuelve el hecho y qué se completó."""
     if not extra:
@@ -253,7 +271,7 @@ def ficha(hecho: dict, tarjeta: dict, edicion: dict, salas: dict, personas: list
          "fuente_principal": fuentes[0]["nombre"] if fuentes else "", "con_texto": bool(texto["cuerpo"].strip()),
          "corregida": bool(edicion.get("historial")), "oculta": bool(edicion.get("oculta") or tarjeta.get("oculta")),
          "revisar": tarjeta.get("revisar") or [],
-         "serie": (extra or {}).get("serie") or "", "premio": (extra or {}).get("premio") or "", "completado": completados}
+         "serie": serie_de(extra), "premio": (extra or {}).get("premio") or "", "completado": completados}
     faltan = []
     if not fuentes:
         faltan.append("fuente")
@@ -359,7 +377,8 @@ def fichas_archivo(archivo: list[dict], salas: dict, personas: list, urls_public
 def _extra_archivo(x: dict | None) -> dict:
     if not x:
         return {}
-    return {k: x[k] for k in ("tipo_nota", "pais_evento", "jugadores", "serie", "festival", "evento", "premio") if x.get(k)} | {"completado": True}
+    d = {k: x[k] for k in ("tipo_nota", "pais_evento", "jugadores", "festival", "evento", "premio") if x.get(k)}
+    return d | ({"serie": serie_de(x)} if serie_de(x) else {}) | {"completado": True}
 
 
 # ---------------------------------------------------------------- generar

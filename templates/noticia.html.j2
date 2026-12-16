@@ -26,6 +26,7 @@
   <p class="sec">{{ seccion }}{% if t.clasificacion and t.clasificacion != 'confirmado' %} · <span class="clas">{{ etiquetas.get(t.clasificacion, t.clasificacion) }}</span>{% endif %}</p>
   <h1>{{ t.titulo }}</h1>
   <p class="fecha">{{ fecha_larga_iso(t.dia) }}</p>
+  {% if t.datos_base %}<p class="datos">{% for k, v in t.datos_base %}<span><b>{{ k }}:</b> {{ v }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
 
   {% set imagenes = t.imagenes or ([{'url': t.imagen, 'fuente': (t.fuentes[0].nombre if t.fuentes else ''), 'enlace': (t.fuentes[0].url if t.fuentes else '')}] if t.imagen else []) %}
   {% macro figura(im) %}

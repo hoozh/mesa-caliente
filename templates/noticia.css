@@ -41,3 +41,6 @@ h2 { font: 700 16px/1 var(--cond); text-transform: uppercase; letter-spacing: .0
 .cuerpo p.bajada { font: 500 19px/1.5 var(--sans); color: var(--ink-2); }
 .cuerpo .foto { margin: 6px 0 18px; }
 .foto figcaption a { color: inherit; }
+
+.nota .datos { font-size: 14px; color: var(--ink-2); margin: -10px 0 18px; }
+.nota .datos b { font-weight: 500; }
