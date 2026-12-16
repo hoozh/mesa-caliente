@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "ventana_dias": 30,
-  "hechos_revisados": 247,
+  "hechos_revisados": 243,
   "personalidades": [
     {
       "texto": "Martin Kabrhel",
@@ -408,29 +408,6 @@
       "nuevo": false
     },
     {
-      "texto": "Jared Bleznick",
-      "clave": "jared bleznick",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-15",
-      "ultima": "2026-11-20",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-20-330c872b",
-          "titulo": "GucciNIKE gana US$ 600.000 en PLO5 contra Jared Bleznick en CoinPoker",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-15-f04a19cb",
-          "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
-          "fecha": "2026-11-15"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Fabiano Kovalski",
       "clave": "fabiano kovalski",
       "apariciones": 2,
@@ -477,29 +454,22 @@
       "nuevo": false
     },
     {
-      "texto": "Santiago Montes",
-      "clave": "santiago montes",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-15",
-      "ultima": "2026-11-17",
-      "paises": [
-        "Colombia"
-      ],
+      "texto": "John Anthony",
+      "clave": "john anthony",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 3,
+      "primera": "2026-12-16",
+      "ultima": "2026-12-16",
+      "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-17-e8f23a86",
-          "titulo": "Santiago Montes remonta en heads-up para ganar Main Event WSOP Circuit Panamá con US$ 223.200",
-          "fecha": "2026-11-17"
-        },
-        {
-          "id": "2026-11-15-d72a736e",
-          "titulo": "Main Event WSOP Circuit Panamá 2026 avanza con nueve finalistas tras duplicar garantía",
-          "fecha": "2026-11-15"
+          "id": "2026-12-16-1aa36a4c",
+          "titulo": "John Anthony gana récord del WPT con 11.043 entradas en Super Gold Million; prize pool de $3.677.319",
+          "fecha": "2026-12-16"
         }
       ],
-      "nuevo": false
+      "nuevo": true
     },
     {
       "texto": "Gabriel Valls",
@@ -548,29 +518,6 @@
       "nuevo": false
     },
     {
-      "texto": "Xuan Liu",
-      "clave": "xuan liu",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-15",
-      "ultima": "2026-12-10",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-10-887379df",
-          "titulo": "Xuan Liu y Jungleman Cates se enfrentan en Season 2 de Hellmuth's Home Game",
-          "fecha": "2026-12-10"
-        },
-        {
-          "id": "2026-11-15-f04a19cb",
-          "titulo": "Nuevo reality show \"Y'All In\" estrena en YouTube con jugadores de poker y celebridades",
-          "fecha": "2026-11-15"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "José Gil Rodriguez",
       "clave": "jose gil rodriguez",
       "apariciones": 1,
@@ -609,6 +556,54 @@
           "id": "2026-11-27-da7d3339",
           "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
           "fecha": "2026-11-27"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Gonzalo López",
+      "clave": "gonzalo lopez",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-27",
+      "ultima": "2026-11-28",
+      "paises": [
+        "Argentina"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-11-28-8a411ccb",
+          "titulo": "Gonzalo López gana el High Roller del CLSOP Poker Festival con $7.260",
+          "fecha": "2026-11-28"
+        },
+        {
+          "id": "2026-11-27-3d0bcb1b",
+          "titulo": "Gonzalo López lidera High Roller del CLSOP Poker Festival con 272.600 fichas en República Dominicana",
+          "fecha": "2026-11-27"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Kevin Hart",
+      "clave": "kevin hart",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-24",
+      "ultima": "2026-11-27",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-27-b1a457d9",
+          "titulo": "Jason Mercier comparte en podcast su historia de ser apuñalado en Italia la noche que ganó EPT Sanremo",
+          "fecha": "2026-11-27"
+        },
+        {
+          "id": "2026-11-24-46b953b1",
+          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
+          "fecha": "2026-11-24"
         }
       ],
       "nuevo": false
@@ -700,34 +695,6 @@
       "nuevo": false
     },
     {
-      "texto": "WSOP Circuit",
-      "clave": "wsop circuit",
-      "apariciones": 4,
-      "dias": 4,
-      "fuentes": 4,
-      "primera": "2026-11-15",
-      "ultima": "2026-11-20",
-      "ejemplos": [
-        {
-          "id": "2026-11-20-049e410f",
-          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-17-e8f8613e",
-          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
-          "fecha": "2026-11-17"
-        },
-        {
-          "id": "2026-11-16-78eb1169",
-          "titulo": "Francis Cruz gana su primer anillo WSOP Circuit en Panamá con High Roller US$ 3.000",
-          "fecha": "2026-11-16"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "EPT Prague 2026",
       "clave": "ept prague 2026",
       "apariciones": 4,
@@ -753,6 +720,34 @@
         }
       ],
       "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "Super Gold Million",
+      "clave": "super gold million",
+      "apariciones": 3,
+      "dias": 3,
+      "fuentes": 4,
+      "primera": "2026-12-13",
+      "ultima": "2026-12-16",
+      "ejemplos": [
+        {
+          "id": "2026-12-16-1aa36a4c",
+          "titulo": "John Anthony gana récord del WPT con 11.043 entradas en Super Gold Million; prize pool de $3.677.319",
+          "fecha": "2026-12-16"
+        },
+        {
+          "id": "2026-12-15-b6f7b99f",
+          "titulo": "Super Gold Million rompe récord del WPT con 11.043 entradas; latino entre favoritos para mesa final",
+          "fecha": "2026-12-15"
+        },
+        {
+          "id": "2026-12-13-cea45318",
+          "titulo": "WPT establece récord: Super Gold Million alcanza 11.043 inscripciones",
+          "fecha": "2026-12-13"
+        }
+      ],
+      "origen": "frase",
       "nuevo": false
     },
     {
@@ -840,31 +835,31 @@
       "nuevo": false
     },
     {
-      "texto": "Borgata Fall Poker Open",
-      "clave": "borgata fall poker open",
+      "texto": "WSOP Circuit",
+      "clave": "wsop circuit",
       "apariciones": 3,
       "dias": 3,
       "fuentes": 3,
-      "primera": "2026-11-15",
+      "primera": "2026-11-16",
       "ultima": "2026-11-20",
       "ejemplos": [
         {
-          "id": "2026-11-20-1cd5262d",
-          "titulo": "Xiang Zou gana el Borgata Fall Poker Open $350 Mini Main Event por US$ 80.000",
+          "id": "2026-11-20-049e410f",
+          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
           "fecha": "2026-11-20"
         },
         {
-          "id": "2026-11-19-99537d20",
-          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open con 482 entradas por US$ 210.500",
-          "fecha": "2026-11-19"
+          "id": "2026-11-17-e8f8613e",
+          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
+          "fecha": "2026-11-17"
         },
         {
-          "id": "2026-11-15-c1421767",
-          "titulo": "Sridhar Sangannagari gana el BetMGM Hybrid $500 del Borgata Fall Poker Open por US$ 22.050",
-          "fecha": "2026-11-15"
+          "id": "2026-11-16-78eb1169",
+          "titulo": "Francis Cruz gana su primer anillo WSOP Circuit en Panamá con High Roller US$ 3.000",
+          "fecha": "2026-11-16"
         }
       ],
-      "origen": "torneo",
+      "origen": "frase",
       "nuevo": false
     },
     {
@@ -896,49 +891,26 @@
       "nuevo": false
     },
     {
-      "texto": "Resorts World NYC",
-      "clave": "resorts world nyc",
+      "texto": "Borgata Fall Poker Open",
+      "clave": "borgata fall poker open",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 3,
-      "primera": "2026-11-15",
+      "primera": "2026-11-19",
       "ultima": "2026-11-20",
       "ejemplos": [
         {
-          "id": "2026-11-20-3ebc5ac3",
-          "titulo": "Resorts World NYC abre sala de poker de 30 mesas en diciembre",
+          "id": "2026-11-20-1cd5262d",
+          "titulo": "Xiang Zou gana el Borgata Fall Poker Open $350 Mini Main Event por US$ 80.000",
           "fecha": "2026-11-20"
         },
         {
-          "id": "2026-11-15-fe22ef52",
-          "titulo": "Resorts World NYC planea abrir sala de poker en diciembre",
-          "fecha": "2026-11-15"
+          "id": "2026-11-19-99537d20",
+          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open con 482 entradas por US$ 210.500",
+          "fecha": "2026-11-19"
         }
       ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Super Gold Million",
-      "clave": "super gold million",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-12-13",
-      "ultima": "2026-12-15",
-      "ejemplos": [
-        {
-          "id": "2026-12-15-b6f7b99f",
-          "titulo": "Super Gold Million rompe récord del WPT con 11.043 entradas; latino entre favoritos para mesa final",
-          "fecha": "2026-12-15"
-        },
-        {
-          "id": "2026-12-13-cea45318",
-          "titulo": "WPT establece récord: Super Gold Million alcanza 11.043 inscripciones",
-          "fecha": "2026-12-13"
-        }
-      ],
-      "origen": "frase",
+      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -1077,7 +1049,7 @@
         }
       ],
       "origen": "frase",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Senior Event",
@@ -1200,29 +1172,6 @@
       "nuevo": false
     },
     {
-      "texto": "Caesars New Orleans",
-      "clave": "caesars new orleans",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-15",
-      "ultima": "2026-11-25",
-      "ejemplos": [
-        {
-          "id": "2026-11-25-09c107b3",
-          "titulo": "Ryan Brown gana su segundo WSOP Circuit Main Event ring en Caesars New Orleans con US$ 110.938",
-          "fecha": "2026-11-25"
-        },
-        {
-          "id": "2026-11-15-20cf2773",
-          "titulo": "WSOP Circuit regresa a Caesars New Orleans con 18 eventos y Main Event de US$ 1.700",
-          "fecha": "2026-11-15"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "High Stakes Poker",
       "clave": "high stakes poker",
       "apariciones": 2,
@@ -1240,6 +1189,29 @@
           "id": "2026-11-24-46b953b1",
           "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
           "fecha": "2026-11-24"
+        }
+      ],
+      "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "Asian Poker Tour Championship",
+      "clave": "asian poker tour championship",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-20",
+      "ultima": "2026-11-22",
+      "ejemplos": [
+        {
+          "id": "2026-11-22-b255bab5",
+          "titulo": "Linda Johnson comenta presencia femenina en campos del poker en Asian Poker Tour Championship",
+          "fecha": "2026-11-22"
+        },
+        {
+          "id": "2026-11-20-da7ab810",
+          "titulo": "Alex Anton en Asian Poker Tour Championship en Taipéi tras breakout 2026",
+          "fecha": "2026-11-20"
         }
       ],
       "origen": "torneo",

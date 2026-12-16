@@ -1,37 +1,37 @@
 {
-  "generado": "2026-12-16 07:41 UTC",
+  "generado": "2026-12-16 12:02 UTC",
   "fecha": "2026-12-16",
   "desde": "2026-09-21",
-  "hasta": "2026-12-15",
-  "noticias": 798,
-  "temas_fuera_de_la_base": 80,
+  "hasta": "2026-12-16",
+  "noticias": 802,
+  "temas_fuera_de_la_base": 82,
   "duplicadas": 7,
-  "completas": 103,
+  "completas": 105,
   "sin_fecha": 0,
   "sin_fuente": 0,
-  "con_una_sola_fuente": 637,
+  "con_una_sola_fuente": 640,
   "sin_texto": 651,
   "fuente_es_portada": 6,
   "faltan": {
     "texto de la noticia": 651,
-    "país del evento": 375,
-    "torneo o serie": 72,
+    "país del evento": 377,
+    "torneo o serie": 74,
     "premio": 30,
     "enlace propio (la fuente es una portada)": 6,
     "jugadores": 4,
     "confirmar el tipo de nota": 3
   },
-  "jugadores": 1301,
+  "jugadores": 1306,
   "jugadores_con_pais": 383,
   "por_seccion": {
-    "general": 570,
+    "general": 574,
     "latam": 215,
     "europa": 6
   },
   "por_tipo_nota": {
-    "A": 171,
+    "A": 173,
     "B": 181,
-    "C": 372,
+    "C": 374,
     "D": 19,
     "E": 9,
     "F": 17,
@@ -41,7 +41,7 @@
   },
   "tipo_nota_a_revisar": 3,
   "por_pais_evento": {
-    "(sin país)": 556,
+    "(sin país)": 560,
     "Panamá": 27,
     "Estados Unidos": 26,
     "Bahamas": 22,
@@ -125,16 +125,17 @@
       "estado": "en_pausa",
       "ultimo_ok": "",
       "noticias": 6
-    },
-    {
-      "nombre": "Circuito Argentino de Poker",
-      "estado": "en_pausa",
-      "ultimo_ok": "2026-12-06",
-      "noticias": 1
     }
   ],
   "fuentes_fuera_de_la_lista": [
     "Búsqueda: proyecto de ley de ludopatía en argentina"
   ],
-  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto."
+  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
+  "archivo_privado": {
+    "lineas": 255,
+    "notas": 306,
+    "repetidas": 103,
+    "sin_titular": 0,
+    "ya_publicadas": 16
+  }
 }

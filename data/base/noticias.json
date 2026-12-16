@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 07:41 UTC",
+  "generado": "2026-12-16 12:02 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,343 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-16-af1dad44",
+      "fecha": "2026-12-16",
+      "semana": "2026-W51",
+      "titulo": "Terelle Tavares gana Grosvenor Behemoth por £59.730; 1.714 entradas en campo récord",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Terelle Tavares",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "£59.730",
+          "valor": 59730.0,
+          "moneda": "£",
+          "campo": "titulo"
+        },
+        {
+          "texto": "1.714 entradas",
+          "valor": 1714.0,
+          "unidad": "entradas",
+          "campo": "titulo"
+        },
+        {
+          "texto": "£17.000",
+          "valor": 17000.0,
+          "moneda": "£",
+          "campo": "resumen"
+        },
+        {
+          "texto": "£400",
+          "valor": 400.0,
+          "moneda": "£",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "£423.350",
+          "valor": 423350.0,
+          "moneda": "£",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "£27.518",
+          "valor": 27518.0,
+          "moneda": "£",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "£600",
+          "valor": 600.0,
+          "moneda": "£",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/terelle-tavares-takes-down-the-grosvenor-behemoth-53024.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-16-6e222deb",
+      "fecha": "2026-12-16",
+      "semana": "2026-W51",
+      "titulo": "Snoop Dogg se une como embajador del World Poker Tour; juega cash con Phil Ivey",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "WPT Global"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Snoop Dogg",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Ivey",
+          "pais": "",
+          "personalidad": "phil-ivey"
+        },
+        {
+          "nombre": "Doug Polk",
+          "pais": "",
+          "personalidad": "doug-polk"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "High Stakes",
+        "Tema: Triton North Cyprus"
+      ],
+      "cifras": [
+        {
+          "texto": "$100.000",
+          "valor": 100000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$3.825",
+          "valor": 3825.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/snoop-dogg-joins-wpt-brand-ambassador",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-16-24d37fbd",
+      "fecha": "2026-12-16",
+      "semana": "2026-W51",
+      "titulo": "Texas podría legalizar casinos bajo nueva gobernadora Gina Hinojosa; exige condiciones laborales",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/governor-elect-gina-hinojosa-lays-out-conditions-for-texas-casino-legalization",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-16-1aa36a4c",
+      "fecha": "2026-12-16",
+      "semana": "2026-W51",
+      "titulo": "John Anthony gana récord del WPT con 11.043 entradas en Super Gold Million; prize pool de $3.677.319",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "John Anthony",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$3.677.319",
+          "valor": 3677319.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "11.043 entradas",
+          "valor": 11043.0,
+          "unidad": "entradas",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$400",
+          "valor": 400.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$303.000",
+          "valor": 303000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$3 millones",
+          "valor": 3000000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$677.000",
+          "valor": 677000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$3.712",
+          "valor": 3712.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$1.2 millones",
+          "valor": 1200000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "11.043 inscripciones",
+          "valor": 11043.0,
+          "unidad": "inscripciones",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "160 jugadores",
+          "valor": 160.0,
+          "unidad": "jugadores",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800809-john-anthony-tops-largest-field-in-world-poker-tour-history",
+          "dominio": "cardplayer.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/john-anthony-gana-303.000-USD-en-un-super-gold-million-de-record",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-super-gold-million-record-historico",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 3,
+      "fuente_principal": "CardPlayer",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [
+        "comillas « » (van comillas rectas dobles)"
+      ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
     {
       "id": "2026-12-15-e4567be6",
       "fecha": "2026-12-15",
@@ -36867,7 +37204,7 @@
           "url": "https://capoker.com.ar/daniel-quintana-el-campeon-del-main-event-de-la-fecha-7/",
           "dominio": "capoker.com.ar",
           "clase": "oficial",
-          "estado": "en_pausa"
+          "estado": "activa"
         }
       ],
       "n_fuentes": 1,
@@ -39223,10 +39560,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "APT Championship 2026",
@@ -39276,10 +39610,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39339,10 +39670,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -39405,9 +39733,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -39450,10 +39776,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker",
         "PokerStars"
@@ -39501,10 +39824,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39556,9 +39876,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {

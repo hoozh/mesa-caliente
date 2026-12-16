@@ -1,0 +1,796 @@
+{
+  "fecha": "2026-12-16",
+  "corridas": [
+    {
+      "id": "2026-12-16T12:00:38Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/chris-hunichen-wins-second-wsop-bracelet-in-26k-high-roller-53035.htm",
+          "titular": "Late Night Run Good Sees Chris Hunichen Win Second WSOP Bracelet",
+          "primera_frase": "Hunichen defeated Rodrigo selouan heads-up to win $1,022,524"
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/inaugural-betrivers-snowfall-series-features-525k/",
+          "titular": "Inaugural BetRivers Snowfall Series Features $525k+ in Guaranteed Prizes",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/rungood-poker-series-returns-tokyo-yearend-49342/",
+          "titular": "RunGood Poker Series Returns to Tokyo for Year-End Colossus Tied to JOPT 2027 Festival",
+          "primera_frase": "The RunGood Poker Series is heading back to Japan for a late-December stop in Tokyo, this time partnering once again with the Japan Open Poker Tour for a Colossus event connected to the JOPT 2027 fest"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/governor-elect-gina-hinojosa-lays-out-conditions-for-texas-casino-legalization",
+          "titular": "Governor-Elect Gina Hinojosa Lays Out Conditions For Texas Casino Legalization",
+          "primera_frase": "Governor-elect Gina Hinojosa has laid out conditions for legalizing Texas casinos, stating it is no foregone conclusion the state moves forward with plans under Democratic control."
+        },
+        {
+          "n": 5,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800856-fatima-nanji-wins-world-poker-tour-ladies-championship",
+          "titular": "Fatima Nanji Wins World Poker Tour Ladies Championship",
+          "primera_frase": "Canadian overcomes 440 entries, denies defending champion Lily Lotfy heads-up to win the 2026 WPT Ladies Championship for $80,515."
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227089-inside-pokerlab-warren-dombowsky-interview",
+          "titular": "Inside PokerLab: A Q&A With Warren Dombowsky on Building a New Poker Platform",
+          "primera_frase": "PokerLab has made its first move into the real money online poker market, replacing IGT as the software provider for the Canada Poker Network ( CPN )."
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/ben-lamb-lidera-un-super-main-event-sin-espanoles-54578.htm",
+          "titular": "Ben Lamb lidera un Super Main Event que se queda sin españoles",
+          "primera_frase": "Sergio Aido se despidió en 48ª posición con un premio de 113.500 $."
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/brasil-domina-888-mystery-bounty-main-event-68463.htm",
+          "titular": "Brasil leva título e maior recompensa no Mystery Bounty Main Event da 888",
+          "primera_frase": "O torneio voltou a atingir a premiação garantida no site"
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/yemel-abu-aiach-gran-final-cap",
+          "titular": "Yemel Abu Aiach consiguió el doblete en la Gran Final del CAP en Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/manu-saavedra-se-mete-en-el-podio-del-cgwc-y-amenaza-el-liderato-de-sunni92",
+          "titular": "Manu Saavedra se mete en el podio del CGWC y amenaza el liderato de Sunni92",
+          "primera_frase": "Cash Game World Championship"
+        },
+        {
+          "n": 11,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/celebrate-the-run-up-to-the-festive-period-888-holiday-sale-53033.htm",
+          "titular": "Celebrate the Run Up to the Festive Period With 888's Holiday Sale",
+          "primera_frase": "888 is slashing the buy-ins of its most popular tournaments during the Holiday Sale."
+        },
+        {
+          "n": 12,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/888-poker-brings-out-special-holiday-sale-week/",
+          "titular": "888 Poker Brings Out Special Holiday Sale This Week",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/snoop-dogg-joins-wpt-brand-ambassador",
+          "titular": "Snoop Dogg Joins World Poker Tour As Ambassador, Adding To Presence In Online Gambling",
+          "primera_frase": "The World Poker Tour (WPT) has announced Snoop Dogg as its new ambassador."
+        },
+        {
+          "n": 14,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800809-john-anthony-tops-largest-field-in-world-poker-tour-history",
+          "titular": "John Anthony Tops Largest Field In World Poker Tour History",
+          "primera_frase": "John Anthony topped a record 11,043-entry field in the $400 ClubWPT Gold Super Gold Million at Wynn Las Vegas to win $303,000."
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227090-888-gets-festive-spirit-two-returning-promotions",
+          "titular": "888 Gets Into the Festive Spirit With Two Returning Promotions",
+          "primera_frase": "888 has brought back two of its recurring promotions for the festive season, with the December Festival freerolls and Happy Holidays Sale tournament series returning in the same formats as last year."
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wpt-global-all-in-or-fold-rakeback-68457.htm",
+          "titular": "WPT Global lança All-In or Fold com jackpots e 100% de rakeback; saiba mais",
+          "primera_frase": "O formato pagará extra por straight flush e royal flush"
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/carlos-pomales-hizo-mesa-final",
+          "titular": "Carlos Pomales hizo mesa final en el histórico torneo de US$400",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/kadabra-vuelve-con-una-segunda-temporada-llena-de-magia",
+          "titular": "Kadabra vuelve con una segunda temporada llena de magia",
+          "primera_frase": "Kadabra"
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/dan-harring-life-saved-by-new-treatment-53030.htm",
+          "titular": "How Controversial Cancer Blood Test Saved Poker HOF'er Dan Harrington's Life",
+          "primera_frase": "Harrington is one of the greatest poker players ever."
+        },
+        {
+          "n": 20,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800730-three-satellite-winners-take-down-big-scores-in-the-coinmillion",
+          "titular": "Three Satellite Winners Take Down Big Scores In The CoinMillion",
+          "primera_frase": "No deal at the final table, which saw three players turn satellite wins into huge scores."
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/benjamin-rolle-infravalorados",
+          "titular": "¿A quién agregarías? Benjamin Rolle dio su Top 10 de jugadores de torneos más infravalorados",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ellistorc-se-toma-la-revancha-en-la-final-de-sixers-y-se-ira-a-las-vegas",
+          "titular": "«ElListoRC» se toma la revancha en La Final de SIXERS y se irá a Las Vegas",
+          "primera_frase": "SIXERS 2026"
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/brazilians-shine-in-the-latest-888-mystery-bounty-main-event-53027.htm",
+          "titular": "Brazilians Shine the Brightest in the latest 888 Mystery Bounty Main Event",
+          "primera_frase": "The $50,000 guarantee was hit again this week in 888's Mystery Bounty Main Event."
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/mark-lacoste-super-high-roller",
+          "titular": "Mark Lacoste triunfó en el Super High Roller de la Gran Final del CAP en Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/john-anthony-gana-303.000-USD-en-un-super-gold-million-de-record",
+          "titular": "John Anthony gana 303.000 $ en un Super Gold Million de récord",
+          "primera_frase": "15/12/26 09:47"
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/rpt-casino-state-championship-preview-53025.htm",
+          "titular": "Can North Dakota's Biggest Poker Tournament Break Its Own Record?",
+          "primera_frase": "The $250 RPT Casino State Championship returns with a $300,000-plus estimated prize pool."
+        },
+        {
+          "n": 27,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/jonathan-luna-consiguio-coronarse-en-la-posada-navidena-de-palace-cancun",
+          "titular": "Jonathan Luna consiguió coronarse en la Posada Navideña de Palace Cancún",
+          "primera_frase": ""
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/hazte-con-tu-entrada-al-main-event-del-el-888live-madrid-2027-por-55-eu",
+          "titular": "Hazte con tu entrada al Main Event del el 888LIVE Madrid 2027 por 55 €",
+          "primera_frase": "888Live"
+        },
+        {
+          "n": 29,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-paradise-super-main-event-day-3-preview-53026.htm",
+          "titular": "Foxen and Deeb Drawn Together for Day 3 of WSOP Super Main Event",
+          "primera_frase": "The Super Main Event is down to 142 players"
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/kevin-martin-salud-mental-wsop-paradise",
+          "titular": "Poker y salud mental: Kevin Martin tuvo que suspender su viaje a Bahamas",
+          "primera_frase": ""
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/rungood-poker-series-returns-to-japan-for-year-end-colossus-53015.htm",
+          "titular": "RunGood Poker Series Returns to Japan for Year-End Colossus",
+          "primera_frase": "RunGood and the Japan Open Poker Tour reunite for a ¥15,000 Colossus in Tokyo."
+        },
+        {
+          "n": 32,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227083-monday-shuffle-december-14-2026",
+          "titular": "The Monday Shuffle: December 14, 2026",
+          "primera_frase": "Regulation and business developments feature prominently in this week’s roundup, with PokerStars preparing to exit Austria ahead of the country’s new licensing system."
+        },
+        {
+          "n": 33,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/rohan-sanganeria-wins-2026-wpt-prime-championship-title-at-wynn-las-vegas/",
+          "titular": "Rohan Sanganeria Wins 2026 WPT Prime Championship title at Wynn Las Vegas",
+          "primera_frase": "The latest World Poker Tour Main Event ended with an outstanding victory for first-time WPT winner Rohan Sanganeria as he outran a field of 8,846 entries to win the $1,100-entry WPT Prime Championship"
+        },
+        {
+          "n": 34,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/maior-torneio-historia-world-poker-tour-68447.htm",
+          "titular": "World Poker Tour bate recorde do circuito com torneio de 11 mil entradas; confira",
+          "primera_frase": "O ritmo está intenso nas mesas do Wynn Las Vegas"
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/ajustes-el-3-bet",
+          "titular": "Cuatro ajustes en el 3-bet para dejar de ser un jugador predecible",
+          "primera_frase": ""
+        },
+        {
+          "n": 36,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/eduardo-sanchez-lleva-el-secreto-y-la-ley-de-la-atraccion-al-episodio-405",
+          "titular": "Eduardo Sánchez lleva \"El Secreto\" y la ley de la atracción al episodio 405",
+          "primera_frase": "MarcaPóker"
+        },
+        {
+          "n": 37,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/terelle-tavares-takes-down-the-grosvenor-behemoth-53024.htm",
+          "titular": "Terelle Tavares Takes Down the Grosvenor Behemoth For a Career-Best £59,730",
+          "primera_frase": "Tavares outlasted 1,713 opponents in the £400 Behemoth Main Event."
+        },
+        {
+          "n": 38,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/jonas-hagstrom-campeao-ept-praga-main-event-68446.htm",
+          "titular": "Jonas Hagstrom é campeão do Main Event do EPT Praga e fatura €870 mil",
+          "primera_frase": "O craque do online garantiu seu melhor resultado no circuito ao vivo"
+        },
+        {
+          "n": 39,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/gus-hansen-el-loco-que-revoluciono-el-poke",
+          "titular": "Gus Hansen: el loco que revolucionó el poker y volvió a conquistar el mundo 16 años después",
+          "primera_frase": ""
+        },
+        {
+          "n": 40,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-gutierrez-de-un-satelite-online-de-6-eu-a-ganar-41.000-eu-en-el-sixers",
+          "titular": "José Gutiérrez: de un satélite online de 6 € a ganar 41.000 € en el SIXERS",
+          "primera_frase": "SIXERS 2026"
+        },
+        {
+          "n": 41,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/bjorn-verbakel-wins-wsop-paradise-double-board-bomb-pot-53021.htm",
+          "titular": "Poker Player Misses His Flight Out of Bahamas but Wins Second WSOP Bracelet",
+          "primera_frase": "\"Now I want to be the first Dutch guy who has three bracelets.\""
+        },
+        {
+          "n": 42,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/dia-mundial-del-otaku-poker",
+          "titular": "Día Mundial del Otaku: cuando el anime demuestra que el poker es mucho más que un juego de cartas",
+          "primera_frase": ""
+        },
+        {
+          "n": 43,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/hagstrom-remonta-y-conquista-el-ept-praga-por-870.632-eu",
+          "titular": "Hagstrom remonta y conquista el EPT Praga por 870.632 €",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 44,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/gran-final-cap-joaquin-piergentile",
+          "titular": "Gran Final del CAP: Joaquín Piergentile venció en el Monster Stack",
+          "primera_frase": ""
+        },
+        {
+          "n": 45,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ramon-fernandez-lidera-a-los-seis-finalistas-de-sixers-que-lucharan-por-el-pack-wsop",
+          "titular": "Ramón Fernández lidera a los seis finalistas de SIXERS que lucharán por el Pack WSOP",
+          "primera_frase": "SIXERS Madrid"
+        },
+        {
+          "n": 46,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-mexico/alina-noriega-se-quedo-con-lo-mejor-de-la-posada-navidena-en-palace-cdmx",
+          "titular": "Alina Noriega se quedó con lo mejor de la Posada Navideña en Palace CDMX",
+          "primera_frase": ""
+        },
+        {
+          "n": 47,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/borja-camara-manda-entre-los-27-clasificados-de-un-main-event-que-cerro-en-592-entradas",
+          "titular": "Borja Cámara manda entre los 27 clasificados de un Main Event que cerró en 592 entradas",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 48,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-super-gold-million-record-historico",
+          "titular": "Un torneo de US$400 rompió un récord de 24 años del WPT",
+          "primera_frase": ""
+        },
+        {
+          "n": 49,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-julio-espina-se-cuela-entre-los-cinco-finalistas-del-main-event",
+          "titular": "José Julio Espina se cuela entre los cinco finalistas del Main Event",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 50,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/12-dias-de-navidad-en-ggpoker",
+          "titular": "12 Días de Navidad en GGPoker: cómo reclamar tus cajas de regalo y tickets gratis cada día (14 al 25 dic)",
+          "primera_frase": ""
+        },
+        {
+          "n": 51,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-cnp-winamax-presenta-su-calendario-para-2027-tras-un-ano-de-records",
+          "titular": "El CNP Winamax presenta su calendario para 2027 tras un año de récords",
+          "primera_frase": "CNP Winamax"
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-16T12:00:38Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/kabrhel-calls-out-challenges-negreanu-jason-mercier-issues-s-13525.htm",
+          "titular": "Kabrhel Calls Out & Challenges Negreanu; Jason Mercier Issues Statement | PokerNews Podcast #1026",
+          "primera_frase": "n the 1026th episode of the PokerNews Podcast, which is sponsored by Solana, Chad Holloway is in The Bahamas for the 2026 World Series of Poker (WSOP) Paradise but is joined remotely by Mike Holtz, wh",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/jennifer-tilly-s-life-in-paradise-hellmuth-vs-tony-g-pokerne-13524.htm",
+          "titular": "Jennifer Tilly’s Life in Paradise & Hellmuth vs. Tony G. | PokerNews Podcast #1025",
+          "primera_frase": "In the 1,025th episode of the PokerNews Podcast, which is sponsored by Solana, Chad Holloway is in The Bahamas for the 2026 World Series of Poker (WSOP) Paradise.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/ben-lamb-leads-into-wsop-paradise-day-4-53032.htm",
+          "titular": "Former POY Ben Lamb Leads Into Day 4 of WSOP Paradise Super Main Event",
+          "primera_frase": "This year's WSOP POY frontrunner, Alex Foxen, also advanced.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-martin-kabrhel-negreanu-jason-mercier-53031.htm",
+          "titular": "Kabrhel Calls Out & Challenges Negreanu; Jason Mercier Issues Statement | PokerNews Podcast #1,026",
+          "primera_frase": "Mike Holtz returns to offer his take on the Kabrhel-Negreanu-Mercier drama.",
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/martin-kabrhel-wsop-vlogger-pass-revoked-53029.htm",
+          "titular": "WSOP Paradise Revokes Kabrhel's Media Passes; Negreanu Blamed",
+          "primera_frase": "This feud is starting to get nasty.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/jason-mercier-natasha-mercier-martin-kabrhel-saga-continues-53028.htm",
+          "titular": "Jason Mercier Weighs In on Kabrhel Controversy: “No Discussion of Financial Compensation”",
+          "primera_frase": "Jason Mercier didn't hold back in his X post about the Natasha Mericer/Martin Kabrhel saga",
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1025-jennifer-tilly-hellmuth-daniel-cates-53022.htm",
+          "titular": "Jennifer Tilly’s Life in Paradise, Hellmuth vs Tony G, & Jungleman on Scammers | PokerNews Podcast #1,025",
+          "primera_frase": "See interviews with Jennifer Tilly, Phil Hellmuth, and Dan \"Jungleman\" Cates from WSOPP.",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 8,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/wsop-paradise-super-main-event-muehloecker-leads-49",
+          "titular": "Muehloecker leads 49 left in $50.8M WSOP Paradise Super Main Event",
+          "primera_frase": "Austria's Thomas Muehloecker held the chip lead with 58,000,000 as 49 players reached the Day 3 dinner break of the $26,000 Super Main Event at WSOP Paradise on Tuesday, December…",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 9,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800863-watch-snoop-dogg-raises-poker-legend-phil-ivey-with-7-2",
+          "titular": "WATCH: Snoop Dogg Raises Poker Legend Phil Ivey With 7-2",
+          "primera_frase": "Snoop Dogg chose 7-2 offsuit to battle against poker legend Phil Ivey in a streaming cash game at the World Poker Tour Championship.",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 10,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800647-bjorn-verbakel-wins-double-board-bomb-pot-plo-bracelet",
+          "titular": "Bjorn Verbakel Wins Double Board Bomb Pot PLO Bracelet",
+          "primera_frase": "Dutch pro tops 401 entries in 2026 WSOP Paradise $2,750 double board bomb pot PLO event to earn $203,875 and his second bracelet.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 11,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-super-main-event-de-las-wsop-paradise-supera-50-millones-54570.htm",
+          "titular": "El Super Main Event de las WSOP Paradise supera los 50 millones garantizados con presencia española en premios",
+          "primera_frase": "El torneo más importante del festival de Bahamas cierra su registro con 2.033 entradas.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/raphael-nogueira-podio-wsop-paradise-68462.htm",
+          "titular": "Raphael Nogueira leva pódio e US$ 90 mil no Double Board Bomb Pot da WSOP Paradise",
+          "primera_frase": "O brasileiro levou seu melhor resultado no circuito ao vivo",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/kabrhel-acusa-negreanu-wsop-paradise",
+          "titular": "La guerra sigue: Kabrhel acusa a Negreanu de querer silenciarlo en la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/blooper-super-main-event-wsop-paradise",
+          "titular": "WSOP Paradise: el insólito blooper en el Super Main Event",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/shaun-deeb-river-record-jugador-wsop",
+          "titular": "El river que puede dejar a Shaun Deeb sin hacer historia",
+          "primera_frase": "",
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-caribbean-colossus",
+          "titular": "WSOP Paradise: la Armada Latina pelea en el Caribbean COLOSSUS",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/la-armada-se-queda-sin-efectivos-en-el-super-main-event",
+          "titular": "La Armada se queda sin efectivos en el Super Main Event",
+          "primera_frase": "WSOP Paradise 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/snoop-dogg-ficha-por-el-wpt-y-se-estrena-ganando-a-phil-ivey-con-72o",
+          "titular": "Snoop Dogg ficha por el WPT y se estrena ganando a Phil Ivey con 72o",
+          "primera_frase": "World Poker Tour",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 19,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jon-ander-vallinas-encabeza-a-la-armada-en-el-dia-3-del-super-main-event",
+          "titular": "Jon Ander Vallinas encabeza a la Armada en el Día 3 del Super Main Event",
+          "primera_frase": "WSOP Paradise 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 20,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/chris-hunichen-wins-second-wsop-bracelet-in-26k-high-roller-53035.htm",
+          "titular": "Late Night Run Good Sees Chris Hunichen Win Second WSOP Bracelet",
+          "primera_frase": "Hunichen defeated Rodrigo selouan heads-up to win $1,022,524",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800856-fatima-nanji-wins-world-poker-tour-ladies-championship",
+          "titular": "Fatima Nanji Wins World Poker Tour Ladies Championship",
+          "primera_frase": "Canadian overcomes 440 entries, denies defending champion Lily Lotfy heads-up to win the 2026 WPT Ladies Championship for $80,515.",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/snoop-dogg-joins-wpt-brand-ambassador",
+          "titular": "Snoop Dogg Joins World Poker Tour As Ambassador, Adding To Presence In Online Gambling",
+          "primera_frase": "The World Poker Tour (WPT) has announced Snoop Dogg as its new ambassador.",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800809-john-anthony-tops-largest-field-in-world-poker-tour-history",
+          "titular": "John Anthony Tops Largest Field In World Poker Tour History",
+          "primera_frase": "John Anthony topped a record 11,043-entry field in the $400 ClubWPT Gold Super Gold Million at Wynn Las Vegas to win $303,000.",
+          "con_extracto": true
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/john-anthony-gana-303.000-USD-en-un-super-gold-million-de-record",
+          "titular": "John Anthony gana 303.000 $ en un Super Gold Million de récord",
+          "primera_frase": "15/12/26 09:47"
+        },
+        {
+          "n": 25,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-super-gold-million-record-historico",
+          "titular": "Un torneo de US$400 rompió un récord de 24 años del WPT",
+          "primera_frase": ""
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/dan-harring-life-saved-by-new-treatment-53030.htm",
+          "titular": "How Controversial Cancer Blood Test Saved Poker HOF'er Dan Harrington's Life",
+          "primera_frase": "Harrington is one of the greatest poker players ever.",
+          "con_extracto": true
+        },
+        {
+          "n": 27,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/rohan-sanganeria-wins-2026-wpt-prime-championship-title-at-wynn-las-vegas/",
+          "titular": "Rohan Sanganeria Wins 2026 WPT Prime Championship title at Wynn Las Vegas",
+          "primera_frase": "The latest World Poker Tour Main Event ended with an outstanding victory for first-time WPT winner Rohan Sanganeria as he outran a field of 8,846 entries to win the $1,100-entry WPT Prime Championship",
+          "con_extracto": true
+        },
+        {
+          "n": 28,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/maior-torneio-historia-world-poker-tour-68447.htm",
+          "titular": "World Poker Tour bate recorde do circuito com torneio de 11 mil entradas; confira",
+          "primera_frase": "O ritmo está intenso nas mesas do Wynn Las Vegas"
+        },
+        {
+          "n": 29,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/terelle-tavares-takes-down-the-grosvenor-behemoth-53024.htm",
+          "titular": "Terelle Tavares Takes Down the Grosvenor Behemoth For a Career-Best £59,730",
+          "primera_frase": "Tavares outlasted 1,713 opponents in the £400 Behemoth Main Event.",
+          "con_extracto": true
+        },
+        {
+          "n": 30,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/jonas-hagstrom-campeao-ept-praga-main-event-68446.htm",
+          "titular": "Jonas Hagstrom é campeão do Main Event do EPT Praga e fatura €870 mil",
+          "primera_frase": "O craque do online garantiu seu melhor resultado no circuito ao vivo",
+          "con_extracto": true
+        },
+        {
+          "n": 31,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/hagstrom-remonta-y-conquista-el-ept-praga-por-870.632-eu",
+          "titular": "Hagstrom remonta y conquista el EPT Praga por 870.632 €",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 32,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-julio-espina-se-cuela-entre-los-cinco-finalistas-del-main-event",
+          "titular": "José Julio Espina se cuela entre los cinco finalistas del Main Event",
+          "primera_frase": "EPT Praga 2026"
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/gus-hansen-el-loco-que-revoluciono-el-poke",
+          "titular": "Gus Hansen: el loco que revolucionó el poker y volvió a conquistar el mundo 16 años después",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 34,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/governor-elect-gina-hinojosa-lays-out-conditions-for-texas-casino-legalization",
+          "titular": "Governor-Elect Gina Hinojosa Lays Out Conditions For Texas Casino Legalization",
+          "primera_frase": "Governor-elect Gina Hinojosa has laid out conditions for legalizing Texas casinos, stating it is no foregone conclusion the state moves forward with plans under Democratic control.",
+          "con_extracto": true
+        },
+        {
+          "n": 35,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227089-inside-pokerlab-warren-dombowsky-interview",
+          "titular": "Inside PokerLab: A Q&A With Warren Dombowsky on Building a New Poker Platform",
+          "primera_frase": "PokerLab has made its first move into the real money online poker market, replacing IGT as the software provider for the Canada Poker Network ( CPN )."
+        },
+        {
+          "n": 36,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227083-monday-shuffle-december-14-2026",
+          "titular": "The Monday Shuffle: December 14, 2026",
+          "primera_frase": "Regulation and business developments feature prominently in this week’s roundup, with PokerStars preparing to exit Austria ahead of the country’s new licensing system."
+        },
+        {
+          "n": 37,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/ben-lamb-lidera-un-super-main-event-sin-espanoles-54578.htm",
+          "titular": "Ben Lamb lidera un Super Main Event que se queda sin españoles",
+          "primera_frase": "Sergio Aido se despidió en 48ª posición con un premio de 113.500 $.",
+          "con_extracto": true
+        },
+        {
+          "n": 38,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/brasil-domina-888-mystery-bounty-main-event-68463.htm",
+          "titular": "Brasil leva título e maior recompensa no Mystery Bounty Main Event da 888",
+          "primera_frase": "O torneio voltou a atingir a premiação garantida no site",
+          "con_extracto": true
+        },
+        {
+          "n": 39,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/brazilians-shine-in-the-latest-888-mystery-bounty-main-event-53027.htm",
+          "titular": "Brazilians Shine the Brightest in the latest 888 Mystery Bounty Main Event",
+          "primera_frase": "The $50,000 guarantee was hit again this week in 888's Mystery Bounty Main Event."
+        },
+        {
+          "n": 40,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/yemel-abu-aiach-gran-final-cap",
+          "titular": "Yemel Abu Aiach consiguió el doblete en la Gran Final del CAP en Rosario",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 41,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/mark-lacoste-super-high-roller",
+          "titular": "Mark Lacoste triunfó en el Super High Roller de la Gran Final del CAP en Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 42,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/gran-final-cap-joaquin-piergentile",
+          "titular": "Gran Final del CAP: Joaquín Piergentile venció en el Monster Stack",
+          "primera_frase": ""
+        },
+        {
+          "n": 43,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/jonathan-luna-consiguio-coronarse-en-la-posada-navidena-de-palace-cancun",
+          "titular": "Jonathan Luna consiguió coronarse en la Posada Navideña de Palace Cancún",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 44,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/kevin-martin-salud-mental-wsop-paradise",
+          "titular": "Poker y salud mental: Kevin Martin tuvo que suspender su viaje a Bahamas",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 45,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/manu-saavedra-se-mete-en-el-podio-del-cgwc-y-amenaza-el-liderato-de-sunni92",
+          "titular": "Manu Saavedra se mete en el podio del CGWC y amenaza el liderato de Sunni92",
+          "primera_frase": "Cash Game World Championship",
+          "con_extracto": true
+        },
+        {
+          "n": 46,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ellistorc-se-toma-la-revancha-en-la-final-de-sixers-y-se-ira-a-las-vegas",
+          "titular": "«ElListoRC» se toma la revancha en La Final de SIXERS y se irá a Las Vegas",
+          "primera_frase": "SIXERS 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 47,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/jose-gutierrez-de-un-satelite-online-de-6-eu-a-ganar-41.000-eu-en-el-sixers",
+          "titular": "José Gutiérrez: de un satélite online de 6 € a ganar 41.000 € en el SIXERS",
+          "primera_frase": "SIXERS 2026"
+        },
+        {
+          "n": 48,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ramon-fernandez-lidera-a-los-seis-finalistas-de-sixers-que-lucharan-por-el-pack-wsop",
+          "titular": "Ramón Fernández lidera a los seis finalistas de SIXERS que lucharán por el Pack WSOP",
+          "primera_frase": "SIXERS Madrid"
+        },
+        {
+          "n": 49,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/borja-camara-manda-entre-los-27-clasificados-de-un-main-event-que-cerro-en-592-entradas",
+          "titular": "Borja Cámara manda entre los 27 clasificados de un Main Event que cerró en 592 entradas",
+          "primera_frase": "sixers madrid 2026"
+        },
+        {
+          "n": 50,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/celebrate-the-run-up-to-the-festive-period-888-holiday-sale-53033.htm",
+          "titular": "Celebrate the Run Up to the Festive Period With 888's Holiday Sale",
+          "primera_frase": "888 is slashing the buy-ins of its most popular tournaments during the Holiday Sale.",
+          "con_extracto": true
+        },
+        {
+          "n": 51,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/888-poker-brings-out-special-holiday-sale-week/",
+          "titular": "888 Poker Brings Out Special Holiday Sale This Week",
+          "primera_frase": ""
+        },
+        {
+          "n": 52,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227090-888-gets-festive-spirit-two-returning-promotions",
+          "titular": "888 Gets Into the Festive Spirit With Two Returning Promotions",
+          "primera_frase": "888 has brought back two of its recurring promotions for the festive season, with the December Festival freerolls and Happy Holidays Sale tournament series returning in the same formats as last year."
+        },
+        {
+          "n": 53,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wpt-global-all-in-or-fold-rakeback-68457.htm",
+          "titular": "WPT Global lança All-In or Fold com jackpots e 100% de rakeback; saiba mais",
+          "primera_frase": "O formato pagará extra por straight flush e royal flush"
+        },
+        {
+          "n": 54,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/12-dias-de-navidad-en-ggpoker",
+          "titular": "12 Días de Navidad en GGPoker: cómo reclamar tus cajas de regalo y tickets gratis cada día (14 al 25 dic)",
+          "primera_frase": ""
+        },
+        {
+          "n": 55,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-cnp-winamax-presenta-su-calendario-para-2027-tras-un-ano-de-records",
+          "titular": "El CNP Winamax presenta su calendario para 2027 tras un año de récords",
+          "primera_frase": "CNP Winamax"
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}
