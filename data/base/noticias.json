@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 06:40 UTC",
+  "generado": "2026-12-16 07:41 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -1316,7 +1316,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Australian Poker League",
       "premio": "",
       "completado": [
         "jugadores"
@@ -1675,7 +1675,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "OSOP",
       "premio": "",
       "completado": [
         "jugadores",
@@ -2455,7 +2455,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Gran Final Millonaria",
       "premio": "US$37.960",
       "completado": [
         "pais de jugador",
@@ -3630,7 +3630,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Australian Poker League",
       "premio": "",
       "completado": [
         "jugadores"
@@ -4031,7 +4031,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Gran Final Millonaria",
       "premio": "$130,270",
       "completado": [
         "pais de jugador",
@@ -4250,7 +4250,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "CEP",
       "premio": "",
       "completado": [
         "torneo"
@@ -4782,7 +4782,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Super Circuit",
       "premio": "",
       "completado": [
         "salas",
@@ -5554,7 +5554,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "CLSOP",
       "premio": "",
       "completado": [
         "pais de jugador",
@@ -6664,7 +6664,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "ClubWPT Gold",
       "premio": "US$1.000.000",
       "completado": [
         "jugadores"
@@ -7000,7 +7000,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "CLSOP",
       "premio": "",
       "completado": [
         "jugadores",
@@ -7243,7 +7243,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PartyPoker Tour",
       "premio": "",
       "completado": [
         "pais_evento",
@@ -7325,7 +7325,7 @@
       "revisar": [
         "comillas « » (van comillas rectas dobles)"
       ],
-      "serie": "",
+      "serie": "CEP",
       "premio": "€42.550",
       "completado": [
         "torneo"
@@ -7414,7 +7414,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PartyPoker Tour",
       "premio": "",
       "completado": [
         "torneo"
@@ -7657,7 +7657,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "CLSOP",
       "premio": "",
       "completado": [
         "jugadores",
@@ -8282,7 +8282,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "CLSOP",
       "premio": "$7.260",
       "completado": [
         "pais de jugador",
@@ -8583,7 +8583,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "CLSOP",
       "premio": "$2.500",
       "completado": [
         "pais_evento",
@@ -8771,7 +8771,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "CLSOP",
       "premio": "US$1.630",
       "completado": [
         "pais de jugador",
@@ -9922,7 +9922,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Liga Patagónica de Poker",
       "premio": "",
       "completado": [
         "tipo de nota"
@@ -10691,7 +10691,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PartyPoker Tour",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -14718,7 +14718,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Borgata Fall Poker Open",
       "premio": "$80,000",
       "completado": [],
       "faltan": [
@@ -15171,7 +15171,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "GGMasters",
       "premio": "US$ 75.435",
       "completado": [
         "pais de jugador"
@@ -16551,7 +16551,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Borgata Fall Poker Open",
       "premio": "$210,500",
       "completado": [
         "pais de jugador"
@@ -17229,7 +17229,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PartyPoker Tour",
       "premio": "€25,500",
       "completado": [
         "pais de jugador",
@@ -18104,7 +18104,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Borgata Fall Poker Open",
       "premio": "$22,050",
       "completado": [],
       "faltan": [
@@ -18576,7 +18576,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "MSPT",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -18884,7 +18884,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Borgata Fall Poker Open",
       "premio": "US$88.315",
       "completado": [],
       "faltan": [
@@ -21725,7 +21725,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Borgata Fall Poker Open",
       "premio": "$20,360",
       "completado": [
         "pais de jugador"
@@ -22318,7 +22318,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "MSPT",
       "premio": "$69,451",
       "completado": [
         "salas",
@@ -22407,7 +22407,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "GGMasters",
       "premio": "US$ 58.305",
       "completado": [
         "pais de jugador"
@@ -26363,7 +26363,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "OSS",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -27618,7 +27618,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PSOP",
       "premio": "MXN$856.000",
       "completado": [
         "pais de jugador",
@@ -27962,7 +27962,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PSOP",
       "premio": "MXN$856.000",
       "completado": [
         "torneo"
@@ -30450,7 +30450,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Borgata Fall Poker Open",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -30740,7 +30740,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PokerNews Online Championship",
       "premio": "$25,522",
       "completado": [],
       "faltan": [
@@ -33093,7 +33093,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "CLSOP",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -33164,7 +33164,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "KPC",
       "premio": "US$43.265",
       "completado": [],
       "faltan": [
@@ -33323,7 +33323,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PSOP",
       "premio": "MXN$150.000",
       "completado": [
         "torneo",
@@ -33943,7 +33943,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PokerNews Online Championship",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -33998,7 +33998,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PSOP",
       "premio": "",
       "completado": [
         "salas"
@@ -34358,7 +34358,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "KPC",
       "premio": "$128,205",
       "completado": [
         "pais de jugador",
@@ -37332,7 +37332,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "MSPT",
       "premio": "$280,290",
       "completado": [],
       "faltan": [
@@ -37402,7 +37402,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PokerNews Online Championship",
       "premio": "$7,614",
       "completado": [
         "pais de jugador"
@@ -38106,7 +38106,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "888LIVE",
       "premio": "£91,170",
       "completado": [],
       "faltan": [
@@ -38227,7 +38227,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "MSPT",
       "premio": "C$175,000",
       "completado": [
         "pais_evento"
@@ -38674,7 +38674,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "KPC",
       "premio": "",
       "completado": [
         "pais de jugador"
@@ -39534,7 +39534,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "888LIVE",
       "premio": "£42,410",
       "completado": [
         "pais de jugador",
@@ -39745,7 +39745,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "888LIVE",
       "premio": "£26,220",
       "completado": [
         "pais de jugador",
@@ -40166,7 +40166,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "888LIVE",
       "premio": "£12,470",
       "completado": [],
       "faltan": [
@@ -40543,7 +40543,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PartyPoker Tour",
       "premio": "30.000 €",
       "completado": [
         "pais de jugador"
@@ -40851,7 +40851,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "888LIVE",
       "premio": "£22,430",
       "completado": [],
       "faltan": [
@@ -41274,7 +41274,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PartyPoker Tour",
       "premio": "",
       "completado": [
         "torneo"
@@ -42078,7 +42078,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PokerNews Online Championship",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -42629,7 +42629,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "GGMasters",
       "premio": "US$153.427",
       "completado": [
         "pais de jugador",
@@ -44991,7 +44991,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Liga Patagónica de Poker",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -46114,7 +46114,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "King's Million European Poker Championship",
       "premio": "€146,800",
       "completado": [
         "pais de jugador"
@@ -46720,7 +46720,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "GOPC",
       "premio": "",
       "completado": [
         "pais de jugador",
@@ -46885,7 +46885,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Dynasty Series",
       "premio": "$59,422",
       "completado": [
         "torneo"
@@ -47277,7 +47277,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "King's Million European Poker Championship",
       "premio": "€87,000",
       "completado": [],
       "faltan": [
@@ -47608,7 +47608,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "OSS",
       "premio": "$214,987",
       "completado": [],
       "faltan": [
@@ -47722,7 +47722,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "PartyPoker Tour",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -47770,7 +47770,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "MSPT",
       "premio": "$253,521",
       "completado": [
         "salas"
@@ -47830,7 +47830,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "King's Million European Poker Championship",
       "premio": "€123,850",
       "completado": [],
       "faltan": [
@@ -49073,7 +49073,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "King's Million European Poker Championship",
       "premio": "€95,000",
       "completado": [
         "torneo"
@@ -49692,7 +49692,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Dynasty Series",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -49768,7 +49768,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "GOPC",
       "premio": "$128,249",
       "completado": [
         "jugadores"
@@ -50047,7 +50047,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "Dynasty Series",
       "premio": "",
       "completado": [
         "salas",
@@ -50231,7 +50231,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "ClubWPT Gold",
       "premio": "$250,000",
       "completado": [],
       "faltan": [
@@ -50654,7 +50654,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "ClubWPT Gold",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -51338,7 +51338,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "King's Million European Poker Championship",
       "premio": "€54,800",
       "completado": [
         "pais de jugador",
@@ -52799,7 +52799,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "GOPC",
       "premio": "$123,979",
       "completado": [
         "tipo de nota"
@@ -52903,7 +52903,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "OSS",
       "premio": "",
       "completado": [],
       "faltan": [
@@ -54057,7 +54057,7 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "GOPC",
       "premio": "",
       "completado": [],
       "faltan": [

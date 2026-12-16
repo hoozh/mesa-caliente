@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 06:40 UTC",
+  "generado": "2026-12-16 07:41 UTC",
   "fecha": "2026-12-16",
   "desde": "2026-09-21",
   "hasta": "2026-12-15",
@@ -87,13 +87,13 @@
     "GUKPT": 10,
     "CAP": 8,
     "WPT Prime": 7,
+    "PartyPoker Tour": 7,
+    "CLSOP": 7,
+    "Borgata Fall Poker Open": 6,
     "High Stakes Poker": 6,
+    "King's Million European Poker Championship": 5,
     "Super High Roller Bowl": 5,
-    "WPT Global": 4,
-    "Irish Poker Open": 3,
-    "Merit Poker": 2,
-    "Aussie Millions": 2,
-    "Codere Poker Series": 2
+    "888LIVE": 5
   },
   "fuentes_caidas": [
     {
@@ -136,12 +136,5 @@
   "fuentes_fuera_de_la_lista": [
     "Búsqueda: proyecto de ley de ludopatía en argentina"
   ],
-  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
-  "archivo_privado": {
-    "lineas": 241,
-    "notas": 288,
-    "repetidas": 103,
-    "sin_titular": 0,
-    "ya_publicadas": 14
-  }
+  "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto."
 }
