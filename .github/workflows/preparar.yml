@@ -37,11 +37,19 @@ jobs:
     env:
       TIENE_PRIVADO: ${{ secrets.MESA_PRIVADO_TOKEN != '' }}
       TIENE_SEI: ${{ secrets.SEI_LECTURA_TOKEN != '' }}
+      TIENE_CLAVE: ${{ secrets.ANTHROPIC_API_KEY_PREPARAR != '' }}
     steps:
       - name: Requisitos
         if: env.TIENE_PRIVADO != 'true'
         run: |
           echo "::error::Falta el secreto MESA_PRIVADO_TOKEN: sin repositorio privado no hay dónde guardar el resultado."
+          exit 1
+
+      # Clave propia de «Preparar» (plan de créditos, 16 dic): el gasto se ve aparte del barrido en la consola.
+      - name: Clave de «Preparar»
+        if: env.TIENE_CLAVE != 'true'
+        run: |
+          echo "::error::Falta el secreto ANTHROPIC_API_KEY_PREPARAR (clave «preparar» de la consola de Claude)."
           exit 1
 
       - uses: actions/checkout@v7
@@ -92,7 +100,7 @@ jobs:
 
       - name: Preparar
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY_PREPARAR }}
           MESA_DIR_PRIVADO: ${{ format('{0}/privado', github.workspace) }}
           PREPARAR_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei', github.workspace) || '' }}
           NID: ${{ inputs.id }}
