@@ -191,10 +191,44 @@ def _texto_de(tarjeta: dict, edicion: dict) -> dict:
     return t
 
 
-def ficha(hecho: dict, tarjeta: dict, edicion: dict, salas: dict, personas: list, fuentes_cfg: dict) -> dict:
+def completar_hecho(hecho: dict, extra: dict | None) -> tuple[dict, list[str]]:
+    """Suma lo completado por lote (mesa/completar.py) solo donde el registro está vacío. Devuelve el hecho y qué se completó."""
+    if not extra:
+        return hecho, []
+    h, usados = dict(hecho), []
+    if not h.get("pais_evento") and extra.get("pais_evento"):
+        h["pais_evento"] = extra["pais_evento"]
+        usados.append("pais_evento")
+    if not h.get("torneo") and (extra.get("festival") or extra.get("serie")):
+        h["torneo"] = extra.get("festival") or extra["serie"]
+        usados.append("torneo")
+    propios = [dict(j) for j in h.get("jugadores") or []]
+    if not propios and extra.get("jugadores"):
+        propios = [dict(j) for j in extra["jugadores"]]
+        usados.append("jugadores")
+    elif propios and extra.get("jugadores"):
+        paises = {_titulo_norm(j["nombre"]): j.get("pais") for j in extra["jugadores"] if j.get("pais")}
+        for j in propios:
+            if not j.get("pais") and paises.get(_titulo_norm(j.get("nombre") or "")):
+                j["pais"] = paises[_titulo_norm(j["nombre"])]
+                usados.append("pais de jugador")
+    h["jugadores"] = propios
+    if extra.get("salas"):
+        nuevas = [x for x in extra["salas"] if x not in (h.get("salas") or [])]
+        if nuevas:
+            h["salas"] = [*(h.get("salas") or []), *nuevas]
+            usados.append("salas")
+    return h, sorted(set(usados))
+
+
+def ficha(hecho: dict, tarjeta: dict, edicion: dict, salas: dict, personas: list, fuentes_cfg: dict, extra: dict | None = None) -> dict:
+    hecho, completados = completar_hecho(hecho, extra)
     texto = _texto_de({**tarjeta, "titulo": tarjeta.get("titulo") or hecho.get("titulo", "")}, edicion)
     todo = " ".join(texto.values())
     letra, motivo = tipo_nota({**hecho, "titulo": texto["titulo"]})
+    if extra and extra.get("tipo_nota") in TIPOS_NOTA and "revisar" in motivo:  # el tipo del registro manda; solo se completa el dudoso
+        letra, motivo = extra["tipo_nota"], "completado por lote"
+        completados.append("tipo de nota")
     jugadores = []
     for j in hecho.get("jugadores") or []:
         nombre = (j.get("nombre") or "").strip()
@@ -218,7 +252,8 @@ def ficha(hecho: dict, tarjeta: dict, edicion: dict, salas: dict, personas: list
          "cifras": _cifras_por_campo(texto), "fuentes": fuentes, "n_fuentes": len(fuentes),
          "fuente_principal": fuentes[0]["nombre"] if fuentes else "", "con_texto": bool(texto["cuerpo"].strip()),
          "corregida": bool(edicion.get("historial")), "oculta": bool(edicion.get("oculta") or tarjeta.get("oculta")),
-         "revisar": tarjeta.get("revisar") or []}
+         "revisar": tarjeta.get("revisar") or [],
+         "serie": (extra or {}).get("serie") or "", "premio": (extra or {}).get("premio") or "", "completado": completados}
     faltan = []
     if not fuentes:
         faltan.append("fuente")
@@ -230,7 +265,7 @@ def ficha(hecho: dict, tarjeta: dict, edicion: dict, salas: dict, personas: list
         faltan.append("torneo o serie")
     if letra in "BCD" and not n["pais_evento"]:
         faltan.append("país del evento")
-    if letra in "CD" and not any(c.get("moneda") for c in n["cifras"]):
+    if letra in "CD" and not any(c.get("moneda") for c in n["cifras"]) and not n["premio"]:
         faltan.append("premio")
     if "revisar" in motivo:
         faltan.append("confirmar el tipo de nota")
@@ -293,7 +328,8 @@ def confiabilidad(noticias: list[dict], fuentes_cfg: dict, hoy: date) -> list[di
 
 # ---------------------------------------------------------------- archivo privado
 
-def fichas_archivo(archivo: list[dict], salas: dict, personas: list, urls_publicadas: set[str]) -> tuple[list[dict], dict]:
+def fichas_archivo(archivo: list[dict], salas: dict, personas: list, urls_publicadas: set[str],
+                   completado: dict | None = None) -> tuple[list[dict], dict]:
     """Una ficha por nota del archivo (una línea del archivo puede traer varias notas sin relación). Sin repetidos por URL."""
     vistas, salida, repetidas = set(), [], 0
     for a in archivo:
@@ -314,9 +350,16 @@ def fichas_archivo(archivo: list[dict], salas: dict, personas: list, urls_public
                            "salas": detectar_salas(texto, salas),
                            "personalidades": [i for i, nombres in personas if any(f" {x} " in plano for x in nombres)],
                            "cifras": cifras(texto), "publicada": url in urls_publicadas,
-                           **({"resumen": a["resumen"]} if a.get("origen") == "redaccion" and a.get("resumen") else {})})
+                           **({"resumen": a["resumen"]} if a.get("origen") == "redaccion" and a.get("resumen") else {}),
+                           **_extra_archivo((completado or {}).get(url))})
     return salida, {"lineas": len(archivo), "notas": len(salida), "repetidas": repetidas,
                     "sin_titular": sum(1 for x in salida if not x["titulo"]), "ya_publicadas": sum(1 for x in salida if x["publicada"])}
+
+
+def _extra_archivo(x: dict | None) -> dict:
+    if not x:
+        return {}
+    return {k: x[k] for k in ("tipo_nota", "pais_evento", "jugadores", "serie", "festival", "evento", "premio") if x.get(k)} | {"completado": True}
 
 
 # ---------------------------------------------------------------- generar
@@ -330,7 +373,9 @@ def calcular(raiz: Path, hoy: date) -> dict:
     ediciones = (leer_json(raiz / "data" / "ediciones.json", {}) or {}).get("tarjetas", {})
     fuentes_cfg = {f["nombre"]: f for f in (leer_json(raiz / "config" / "fuentes.json", {}) or {}).get("fuentes", []) if f.get("nombre")}
     salas, personas = cargar_salas(raiz), _personalidades(raiz)
-    noticias = [ficha(h, tarjetas.get(h["id"], {}), ediciones.get(h["id"], {}), salas, personas, fuentes_cfg) for h in hechos]
+    completado = (leer_json(raiz / "data" / "base" / "completado.json", {}) or {}).get("noticias", {})
+    noticias = [ficha(h, tarjetas.get(h["id"], {}), ediciones.get(h["id"], {}), salas, personas, fuentes_cfg, completado.get(h["id"]))
+                for h in hechos]
     usos = Counter(f["url"] for n in noticias for f in n["fuentes"])
     portada = {u for u, c in usos.items() if c > 3}
     for n in noticias:
@@ -353,6 +398,8 @@ def calcular(raiz: Path, hoy: date) -> dict:
         "por_tipo_nota": dict(sorted(Counter(n["tipo_nota"] for n in unicas).items())),
         "tipo_nota_a_revisar": sum("revisar" in n["tipo_nota_origen"] for n in unicas),
         "por_pais_evento": dict(Counter(n["pais_evento"] or "(sin país)" for n in unicas).most_common(25)),
+        "completadas_por_lote": sum(1 for n in unicas if n["completado"]),
+        "por_serie": dict(Counter(n["serie"] for n in unicas if n["serie"]).most_common(25)),
         "fuentes_caidas": [{"nombre": f["nombre"], "estado": f["estado"], "ultimo_ok": f["ultimo_ok"], "noticias": f["noticias"]} for f in fuentes if f["caida"]],
         "fuentes_fuera_de_la_lista": [f["nombre"] for f in fuentes if not f["en_lista"]],
         "regla_confiabilidad": REGLA_CONFIABILIDAD}
@@ -366,7 +413,8 @@ def generar(raiz: Path, hoy: date, archivo_privado: Path | None = None) -> dict:
     salas, personas, urls = r.pop("_ctx")
     sello = {"generado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}
     if archivo_privado is not None and Path(archivo_privado).exists():
-        fichas, resumen = fichas_archivo(leer_jsonl(Path(archivo_privado)), salas, personas, urls)
+        comp = (leer_json(Path(archivo_privado).parent / "completado_archivo.json", {}) or {}).get("noticias", {})
+        fichas, resumen = fichas_archivo(leer_jsonl(Path(archivo_privado)), salas, personas, urls, {x.get("url"): x for x in comp.values()})
         escribir_json(Path(archivo_privado).parent / "base_archivo.json", {**sello, "resumen": resumen, "notas": fichas})
         r["auditoria"]["archivo_privado"] = resumen  # solo conteos; ningún titular del archivo sale del repositorio privado
     base = raiz / "data" / "base"

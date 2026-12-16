@@ -1,0 +1,111 @@
+name: Completar la base por lotes
+
+# País, jugadores, torneo, sala y tipo de nota de cada noticia (registro y archivo privado), con un modelo chico por la
+# API Batch (mitad de precio). Una corrida «enviar» manda las pendientes hasta el tope; una corrida «recoger» trae los
+# lotes terminados, valida (país y premio solo con evidencia del texto) y regenera data/base/.
+# Todos los días, después del barrido: recoge lo de ayer y envía lo nuevo (tope chico). Costo en data/costos.json
+# (tipo «completar_base»), fuera del tope del barrido. Los registros no imprimen textos: solo conteos y costo.
+on:
+  schedule:
+    - cron: "17 16 * * *"   # 16:17 UTC (13:17 en Argentina), después de los barridos y sus respaldos
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "estimar (sin costo), enviar o recoger"
+        required: true
+        default: "estimar"
+        type: choice
+        options: [estimar, enviar, recoger]
+      tope:
+        description: "Costo máximo del lote en US$"
+        required: false
+        default: "1.00"
+      limite:
+        description: "Máximo de noticias en el lote (vacío = todas las que entren en el tope)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mesa-caliente-barrido   # nunca al mismo tiempo que un barrido (los dos guardan data/)
+  cancel-in-progress: false
+
+jobs:
+  completar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      TIENE_PRIVADO: ${{ secrets.MESA_PRIVADO_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Descargar el repositorio privado
+        if: env.TIENE_PRIVADO == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_PRIVADO || 'hoozh/mesa-caliente-privado' }}
+          token: ${{ secrets.MESA_PRIVADO_TOKEN }}
+          path: privado
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Completar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MESA_DIR_PRIVADO: ${{ env.TIENE_PRIVADO == 'true' && format('{0}/privado', github.workspace) || '' }}
+          ACCION: ${{ inputs.accion || 'diaria' }}
+          TOPE: ${{ inputs.tope || '0.10' }}
+          LIMITE: ${{ inputs.limite }}
+        run: |
+          if [ "$TIENE_PRIVADO" != "true" ] && [ "$ACCION" != "estimar" ]; then
+            echo "::error::Falta MESA_PRIVADO_TOKEN: los textos del lote se guardan en el repositorio privado."
+            exit 1
+          fi
+          EXTRA=""
+          [ -n "$LIMITE" ] && EXTRA="--limite $LIMITE"
+          if [ "$ACCION" = "diaria" ]; then
+            python -m mesa.completar recoger
+            python -m mesa.completar enviar --tope "$TOPE"
+          else
+            python -m mesa.completar "$ACCION" --tope "$TOPE" $EXTRA
+          fi
+          if [ "$ACCION" != "estimar" ]; then python -m mesa.base; fi
+
+      - name: Guardar en el repositorio privado
+        if: ${{ !cancelled() && env.TIENE_PRIVADO == 'true' && inputs.accion != 'estimar' }}
+        working-directory: privado
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A resultados
+          git diff --cached --quiet && exit 0
+          git commit -m "Completar base ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1
+
+      - name: Guardar en main
+        if: ${{ !cancelled() && inputs.accion != 'estimar' }}
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/base data/costos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Completar base ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1
