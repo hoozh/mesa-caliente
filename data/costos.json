@@ -1916,6 +1916,27 @@
       "tokens_salida": 2126,
       "tokens_cache_escritura": 57635,
       "costo_usd": 0.333323
+    },
+    {
+      "fecha": "2026-12-17",
+      "id": "prueba-notas-2026-12-17-16e349fb",
+      "tipo": "prueba_notas_manual",
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 1773,
+      "tokens_salida": 2284,
+      "costo_usd": 0.001319
+    },
+    {
+      "fecha": "2026-12-17",
+      "id": "prueba-notas-2026-12-17-16e349fb",
+      "tipo": "prueba_notas_manual",
+      "paso": "redactar",
+      "modelo": "claude-opus-5-5",
+      "tokens_entrada": 728,
+      "tokens_salida": 1930,
+      "tokens_cache_escritura": 57635,
+      "costo_usd": 0.329687
     }
   ]
 }
