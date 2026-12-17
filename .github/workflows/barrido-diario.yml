@@ -28,7 +28,7 @@ concurrency:
 jobs:
   barrido:
     runs-on: ubuntu-24.04   # versión fija: no cambia sola cuando ubuntu-latest pase a 26.04
-    timeout-minutes: 20
+    timeout-minutes: 45   # 20 antes de la prueba de NOTAS (17 dic): cada tarjeta suma 1 a 2 minutos mientras dure
     env:
       # El archivo de resultados no publicados va al repositorio privado hoozh/mesa-caliente-privado.
       TIENE_PRIVADO: ${{ secrets.MESA_PRIVADO_TOKEN != '' }}
@@ -69,13 +69,33 @@ jobs:
             fi
           done
 
+      # Prueba de NOTAS (17 dic): documentos de voz, estilos por tipo y TOOL para redactar cada tarjeta como nota.
+      # Solo si la prueba está activa en config/ajustes.json; va a sei-completo/, que nunca se guarda en un commit.
+      - name: Ver si la prueba de NOTAS está activa
+        id: prueba
+        run: echo "activa=$(jq -r '.prueba_notas.activa // false' config/ajustes.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Descargar la instalación de SEI para la prueba de NOTAS
+        if: steps.prueba.outputs.activa == 'true' && env.TIENE_SEI == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_SEI || 'hoozh/SEO-Articles' }}
+          token: ${{ secrets.SEI_LECTURA_TOKEN }}
+          path: sei-completo
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/estandares/
+            /Herramientas/tool/
+            /Herramientas/verificador/
+            /Entregas/BIBLIO/pares_traduccion/*/estilo.md
+
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Instalar dependencias
-        run: pip install -r requirements.txt
+        run: pip install -r requirements.txt python-docx lxml   # python-docx: el revisor (TOOL) de la prueba de NOTAS
 
       - name: Contar los costos antes de la corrida
         run: echo "COSTOS_ANTES=$(python -m mesa.aviso_sei --contar)" >> "$GITHUB_ENV"
@@ -89,6 +109,8 @@ jobs:
           MESA_DIR_PRIVADO: ${{ env.TIENE_PRIVADO == 'true' && format('{0}/privado', github.workspace) || '' }}
           MESA_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei', runner.temp) || '' }}
           MESA_MEDIR_SEI: ${{ inputs.medir_sei && '1' || '' }}
+          ANTHROPIC_API_KEY_PRUEBA: ${{ secrets.ANTHROPIC_API_KEY_PREPARAR || secrets.ANTHROPIC_API_KEY }}
+          PREPARAR_DIR_SEI: ${{ steps.prueba.outputs.activa == 'true' && env.TIENE_SEI == 'true' && format('{0}/sei-completo', github.workspace) || '' }}
         # Programadas y externas se omiten si hoy ya hubo una corrida exitosa; las manuales siempre corren.
         run: |
           origen="${ORIGEN_ENTRADA,,}"   # en minúsculas

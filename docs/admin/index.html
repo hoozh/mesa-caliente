@@ -67,6 +67,7 @@ td.titulo { min-width: 220px; }
     <button data-v="personalidades">Personalidades</button>
     <button data-v="bases">Consultar registros</button>
     <button data-v="estadisticas">Estadísticas</button>
+    <button data-v="prueba">Prueba NOTAS</button>
     <button data-v="archivos">Archivos de SEI</button>
     <a href="../historial.html" target="_blank" rel="noopener" style="display:block;padding:9px 20px;color:var(--mc-side-ink);text-decoration:none;font-weight:500">Historial por día ↗</a>
     <div class="grupo">Proyecto</div>
@@ -150,7 +151,7 @@ td.titulo { min-width: 220px; }
   }
   const vista = document.getElementById('vista');
   const VISTAS = {};
-  const TITULOS = { noticias: 'Noticias', claves: 'Palabras clave prioritarias', busquedas: 'Búsquedas activas', barrido: 'Correr el barrido', costos: 'Costos', estadisticas: 'Estadísticas', candidatos: 'Candidatos del día',
+  const TITULOS = { noticias: 'Noticias', claves: 'Palabras clave prioritarias', busquedas: 'Búsquedas activas', barrido: 'Correr el barrido', costos: 'Costos', estadisticas: 'Estadísticas', prueba: 'Prueba NOTAS', candidatos: 'Candidatos del día',
     personalidades: 'Personalidades', bases: 'Consultar registros', archivos: 'Archivos de SEI', conexion: 'Conexión',
     sitio: 'Menú y secciones', instagram: 'Instagram', propuestas: 'Propuestas', videos: 'Videos', marcas: 'Marcas', biblioteca: 'Biblioteca' };
   const slugId = t => norm(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -626,7 +627,7 @@ td.titulo { min-width: 220px; }
     if (!bn.datos) { vista.innerHTML = '<div class="bloque"><div class="bc"><p class="ayuda mb-0">La base todavía no se generó: se arma en el próximo barrido.</p></div></div>'; return; }
     const N = bn.datos.noticias, A = ba.datos || {}, F = bf.datos.fuentes || [];
     const DIMS = { sala: ['Sala', x => x.salas], jugador: ['Jugador', x => x.jugadores.map(j => j.nombre)], pais: ['País', x => x.paises], fuente: ['Fuente', x => [...new Set(x.fuentes.map(f => f.nombre))]],
-      tipo_nota: ['Tipo de nota', x => x.tipo_nota + '. ' + TIPOS_NOTA[x.tipo_nota]], tipo: ['Tipo de noticia', x => x.tipo], seccion: ['Sección', x => x.seccion], torneo: ['Torneo o serie', x => x.torneo || null], clasificacion: ['Clasificación', x => x.clasificacion] };
+      tipo_nota: ['Tipo de nota', x => x.tipo_nota + '. ' + TIPOS_NOTA[x.tipo_nota]], tipo: ['Tipo de noticia', x => x.tipo], seccion: ['Sección', x => x.seccion], torneo: ['Torneo (catálogo)', x => x.torneo_normalizado || x.torneo || null], clasificacion: ['Clasificación', x => x.clasificacion] };
     const TIEMPO = { semana: ['Semana', semana], dia: ['Día', f => f], mes: ['Mes', mes] };
     const op = o => Object.entries(o).map(([v, [t]]) => `<option value="${v}">${t}</option>`).join('');
     const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '–', unicas = (A.noticias || 0) - (A.duplicadas || 0);
@@ -662,9 +663,50 @@ td.titulo { min-width: 220px; }
     pintar();
   };
 
+  // ---------------------------------------------------------------- Prueba NOTAS (17 dic; sin modelo: lee el registro de la prueba)
+  // Registro por tarjeta en el privado (resultados/prueba_notas/registro.jsonl); las dos versiones, en docs/datos/tarjetas.json.
+  VISTAS.prueba = async () => {
+    const [aj, est, tj] = await Promise.all([leerJSON('config/ajustes.json', {}), leerJSON('data/prueba_notas.json', { barridos: [] }), leerJSON('docs/datos/tarjetas.json', { tarjetas: [] })]);
+    const cfg = aj.datos.prueba_notas || {};
+    let filas = [];
+    try { const r = await leer('resultados/prueba_notas/registro.jsonl', true); filas = (r.texto || '').split('\n').filter(Boolean).map(l => JSON.parse(l)); }
+    catch (er) { vista.innerHTML = `<div class="bloque"><div class="bc"><p class="ayuda mb-0">No se pudo leer el registro de la prueba en el repositorio privado: ${esc(er.message)}</p></div></div>`; return; }
+    const porId = {}; tj.datos.tarjetas.forEach(t => { porId[t.id] = t; });
+    const dias = {}; for (const f of filas) { const d = dias[f.fecha] || (dias[f.fecha] = { n: 0, hechas: 0, listas: 0, costo: 0, ent: 0, sal: 0, seg: 0, err: 0, av: 0, saltadas: 0, pal: 0, hech: 0, hcf: 0, comp: 0 });
+      d.n++; if (f.estado === 'saltada' || f.estado === 'fallida') { d.saltadas++; continue; }
+      d.hechas++; d.listas += f.estado === 'lista' ? 1 : 0; d.costo += f.costo_usd || 0; d.ent += (f.tokens || {}).tokens_entrada || 0; d.sal += (f.tokens || {}).tokens_salida || 0;
+      d.seg += f.segundos || 0; d.err += (f.revisor || {}).errores?.length || 0; d.av += (f.revisor || {}).avisos?.length || 0; d.pal += f.palabras_notas || 0; d.hech += f.hechos || 0; d.hcf += f.hechos_con_fuente || 0; d.comp += (f.campos_completados || []).length; }
+    const total = filas.reduce((a, f) => a + (f.costo_usd || 0), 0);
+    const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '–';
+    vista.innerHTML = `<div class="bloque"><div class="bh"><h2>Prueba NOTAS</h2><span class="ayuda">${cfg.activa ? `Activa del ${esc(fechaLarga(cfg.inicio || ''))} al ${esc(fechaLarga(cfg.fin || ''))}, ${cfg.barridos || 3} barridos` : 'Apagada'} · topes ${usd(cfg.tope_usd_dia || 0)} por día y ${usd(cfg.tope_usd_total || 0)} en total · gastado ${usd(total)} · barridos hechos: ${(est.datos.barridos || []).length}</span></div>
+      <div class="bc"><p class="ayuda">Sin modelo: lee el registro de la prueba. La página muestra la versión de NOTAS cuando quedó «lista» (revisor sin errores); si no, la de hoy.</p>
+      <div class="tabla-wrap"><table class="table table-sm align-middle mb-0"><thead><tr><th>Día</th><th class="text-end">Tarjetas</th><th class="text-end">Hechas</th><th class="text-end">Listas</th><th class="text-end">Saltadas</th><th class="text-end">Costo</th><th class="text-end">Tokens entrada / salida</th><th class="text-end">Segundos</th><th class="text-end">Errores / avisos TOOL</th><th class="text-end">Palabras (prom.)</th><th class="text-end">Hechos con fuente</th><th class="text-end">Campos completados</th></tr></thead><tbody>
+      ${Object.entries(dias).sort((a, b) => b[0].localeCompare(a[0])).map(([f, d]) => `<tr><td class="text-nowrap">${esc(fechaLarga(f))}</td><td class="text-end">${d.n}</td><td class="text-end">${d.hechas}</td><td class="text-end">${d.listas}</td><td class="text-end">${d.saltadas || '–'}</td><td class="text-end">${usd(d.costo)}</td><td class="text-end">${d.ent.toLocaleString('es')} / ${d.sal.toLocaleString('es')}</td><td class="text-end">${Math.round(d.seg)}</td><td class="text-end">${d.err} / ${d.av}</td><td class="text-end">${d.hechas ? Math.round(d.pal / d.hechas) : '–'}</td><td class="text-end">${pct(d.hcf, d.hech)}</td><td class="text-end">${d.comp}</td></tr>`).join('') || '<tr><td colspan="12" class="ayuda">Todavía no hay barridos de la prueba.</td></tr>'}
+      </tbody></table></div></div></div>
+      <div class="bloque"><div class="bh"><h2>Por tarjeta</h2></div><div class="bc"><div class="tabla-wrap"><table class="table table-sm align-middle mb-0"><thead><tr><th>Día</th><th>Tarjeta</th><th>Estado</th><th>Tipo</th><th class="text-end">Costo</th><th class="text-end">Tokens</th><th class="text-end">Seg.</th><th>TOOL</th><th class="text-end">Palabras hoy / NOTAS</th><th class="text-end">Fuentes por hecho</th><th>Base</th><th></th></tr></thead><tbody>
+      ${filas.slice().reverse().map((f, i) => { const tk = f.tokens || {}, rv = f.revisor || {};
+        return `<tr><td class="text-nowrap">${esc(f.fecha)}</td><td style="min-width:240px">${esc(f.titulo)}${f.motivo ? `<div class="ayuda">${esc(f.motivo)}</div>` : ''}</td>
+          <td>${esc(f.estado)}${f.mostrada ? ' <span class="badge text-bg-success">en la página</span>' : ''}</td><td>${esc(f.tipo_nota || '')}</td>
+          <td class="text-end">${f.costo_usd != null ? usd(f.costo_usd) : '–'}</td><td class="text-end small">${tk.tokens_entrada != null ? `${tk.tokens_entrada} / ${tk.tokens_salida}${tk.tokens_cache_lectura ? ` · caché ${tk.tokens_cache_lectura}` : ''}` : '–'}</td>
+          <td class="text-end">${f.segundos ?? '–'}</td><td class="small">${(rv.errores || []).length ? `<span class="text-danger">${esc(rv.errores.join(', '))}</span>` : (f.estado === 'lista' || f.estado === 'con_errores' ? '0 errores' : '–')}${(rv.avisos || []).length ? `<div class="ayuda">avisos: ${esc(rv.avisos.join(', '))}</div>` : ''}</td>
+          <td class="text-end">${f.palabras_hoy ?? '–'} / ${f.palabras_notas ?? '–'}</td>
+          <td class="text-end">${f.hechos ? `${f.hechos_con_fuente}/${f.hechos} · ${f.fuentes_distintas_en_hechos} de ${f.fuentes} fuentes` : '–'}</td>
+          <td class="small">${(f.campos_completados || []).map(esc).join(', ') || '–'}${f.citas_con_autor ? ` · ${f.citas_con_autor} citas` : ''}${(f.descartado_por_evidencia || []).length ? `<div class="ayuda">descartado: ${esc(f.descartado_por_evidencia.join('; '))}</div>` : ''}</td>
+          <td>${porId[f.id] && porId[f.id].version_notas ? `<button class="btn btn-sm btn-outline-dark" type="button" data-versiones="${esc(f.id)}">Ver las dos</button>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="12" class="ayuda">Sin tarjetas todavía.</td></tr>'}
+      </tbody></table></div></div></div>`;
+    const html = t => (t || '').split('\n').filter(Boolean).map(p => `<p>${esc(p).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')}</p>`).join('');
+    vista.onclick = ev => { const b = ev.target.closest('[data-versiones]'); if (!b) return; const t = porId[b.dataset.versiones], v = t.version_notas || {};
+      let m = document.getElementById('m-versiones'); if (m) m.remove();
+      document.body.insertAdjacentHTML('beforeend', `<div class="modal fade" id="m-versiones" tabindex="-1"><div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Las dos versiones</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+        <div class="modal-body"><div class="row g-3"><div class="col-md-6"><h6 class="text-uppercase small fw-bold">Hoy${t.version_mostrada === 'hoy' ? ' (en la página)' : ''}</h6><h5>${esc(t.titulo)}</h5><p class="fw-bold">${esc(t.resumen)}</p>${html(t.cuerpo)}</div>
+        <div class="col-md-6"><h6 class="text-uppercase small fw-bold">NOTAS · tipo ${esc(v.tipo_nota || '')} · ${esc(v.estado || '')}${t.version_mostrada === 'notas' ? ' (en la página)' : ''}</h6><h5>${esc(v.titulo)}</h5><p class="fw-bold">${html(v.resumen).replace(/^<p>|<\/p>$/g, '')}</p>${html(v.cuerpo)}${(v.por_confirmar || []).length ? `<p class="ayuda"><b>Por confirmar:</b> ${v.por_confirmar.map(esc).join('; ')}</p>` : ''}</div></div></div></div></div></div>`);
+      new bootstrap.Modal(document.getElementById('m-versiones')).show(); };
+  };
+
   // ---------------------------------------------------------------- Costos (solo lee data/costos.json; no usa el modelo)
   const TIPOS_COSTO = { barrido: ['', 'seleccion', 'redaccion', 'principal', 'recuperacion'], tarjeta: ['tarjeta_registro'], video: ['video'],
-    otros: ['brief', 'historial', 'medicion_sin_documentos'] };
+    otros: ['brief', 'historial', 'medicion_sin_documentos', 'prueba_notas', 'preparar_nota', 'completar_base', 'radar'] };
   const grupoCosto = t => Object.keys(TIPOS_COSTO).find(g => TIPOS_COSTO[g].includes(t || '')) || 'otros';
   const usd = n => 'US$ ' + (+n || 0).toFixed(3).replace('.', ',');
   VISTAS.costos = async () => {
@@ -822,7 +864,7 @@ td.titulo { min-width: 220px; }
       const crea = k === 'hechos' || k === 'archivo';
       const filas = r.slice(0, 300);
       // Gráficos: se recalculan en el navegador con los filtros de la tabla y los controles de arriba.
-      const DIMS = { hechos: { seccion: ['Sección', x => x.seccion], tipo: ['Tipo de noticia', x => x.tipo], sala: ['Sala', x => x.salas], torneo: ['Torneo o serie', x => x.torneo || null],
+      const DIMS = { hechos: { seccion: ['Sección', x => x.seccion], tipo: ['Tipo de noticia', x => x.tipo], sala: ['Sala', x => x.salas], torneo: ['Torneo (catálogo)', x => x.torneo_normalizado || x.torneo || null],
           fuente: ['Fuente', x => (x.fuentes || []).map(f => f.nombre)], jugador: ['Jugador', x => (x.jugadores || []).map(j => j.nombre)], pais: ['País del evento', x => x.pais_evento || null] },
         archivo: { fuente: ['Fuente', x => (x.fuentes || []).map(f => f.nombre)], origen: ['Motivo de archivo', x => x.origen] }, salas: { sala: ['Sala', x => x.sala], tema: ['Tema', x => x.tema] } }[k];
       const TIEMPO = { dia: ['Día', f => f], semana: ['Semana', semana], mes: ['Mes', mes] };

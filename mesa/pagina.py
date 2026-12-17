@@ -14,6 +14,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup, escape
 
 from . import modelo
 from . import registro
@@ -311,12 +312,35 @@ def aplicar_base(x: dict, b: dict | None) -> dict:
     return x
 
 
+_ENLACE_MD = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def enlaces(texto: str) -> Markup:
+    """Texto con enlaces en Markdown ([término](url)) → HTML con el resto escapado. Las tarjetas de la prueba de
+    NOTAS nombran y enlazan las fuentes en el texto, como pide el estándar de notas."""
+    salida, pos = [], 0
+    for m in _ENLACE_MD.finditer(texto or ""):
+        salida.append(str(escape(texto[pos:m.start()])))
+        salida.append(f'<a href="{escape(m.group(2))}" target="_blank" rel="noopener">{escape(m.group(1))}</a>')
+        pos = m.end()
+    salida.append(str(escape((texto or "")[pos:])))
+    return Markup("".join(salida))
+
+
+def sin_enlaces(texto: str) -> str:
+    return _ENLACE_MD.sub(r"\1", texto or "")
+
+
 def preparar_tarjeta(t: dict, nid: str, seccion: str, fecha: str, ediciones: dict, base: dict | None = None) -> dict:
-    """Copia de la tarjeta con su id, su sección y las ediciones manuales aplicadas (el dato del día no se toca)."""
+    """Copia de la tarjeta con su id, su sección y las ediciones manuales aplicadas (el dato del día no se toca).
+    En la prueba de NOTAS, si la versión de NOTAS quedó lista (revisor sin errores), la página muestra esa."""
     x = {**t, "nid": nid, "seccion": seccion, "dia": fecha, "original_titulo": t.get("titulo") or t.get("tema"),
          "original_resumen": t.get("resumen") or "", "original_cuerpo": t.get("cuerpo") or "",
          "original_imagenes": t.get("imagenes") or ([{"url": t["imagen"], "fuente": (t.get("fuentes") or [{}])[0].get("nombre", ""),
                                                       "enlace": (t.get("fuentes") or [{}])[0].get("url", "")}] if t.get("imagen") else [])}
+    vn = t.get("version_notas") or {}
+    if vn.get("estado") == "lista" and vn.get("titulo") and vn.get("resumen"):
+        x.update(titulo=vn["titulo"], resumen=vn["resumen"], cuerpo=vn.get("cuerpo") or "", version_mostrada="notas")
     ed = ediciones.get(nid) or {}
     for campo in CAMPOS_EDITABLES:
         if campo in ed and ed[campo] not in (None, ""):
@@ -395,6 +419,8 @@ def generar(raiz: Path, hoy: date, generado: datetime, plantillas: Path | None =
     entorno = Environment(loader=FileSystemLoader(str(plantillas)),
                           autoescape=select_autoescape(["html", "j2"]),
                           trim_blocks=True, lstrip_blocks=True)
+    entorno.filters["enlaces"] = enlaces
+    entorno.filters["sin_enlaces"] = sin_enlaces
     ctx = contexto(raiz, hoy, generado)
     # historial.html: la vista completa por día (la página de siempre, con salud de fuentes, costos y registro).
     escribir_texto(salida / "historial.html", entorno.get_template("index.html.j2").render(**ctx))
@@ -457,6 +483,7 @@ def escribir_noticias(entorno, ctx: dict, salida: Path, plantillas: Path, seccio
               "cuerpo": t.get("original_cuerpo") or "", "imagenes": t.get("original_imagenes") or [],
               "tipo": t.get("tipo") or "", "secs": (secciones_por_id or {}).get(t["nid"], []),
               "revisar": t.get("revisar") or [],
+              **({"version_notas": t["version_notas"], "version_mostrada": t.get("version_mostrada", "hoy")} if t.get("version_notas") else {}),
               "fuentes": [{"nombre": f.get("nombre"), "url": f.get("url")} for f in t.get("fuentes", [])]
                          or [{"nombre": n.get("fuente"), "url": n.get("url")} for n in t.get("novedades", [])]}
              for t in tarjetas + ctx.get("ocultas", []) if t["dia"] >= limite]

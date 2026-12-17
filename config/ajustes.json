@@ -50,5 +50,26 @@
   "max_hechos_archivo": 40,
   "max_costo_usd_por_dia": 0.21,
   "max_tokens_salida_medicion": 16000,
-  "medicion_semanal_lunes": true
+  "medicion_semanal_lunes": true,
+  "prueba_notas": {
+    "descripcion": "Prueba de NOTAS (H 17 dic 2026): 3 barridos en los que cada tarjeta se redacta también con el camino de Preparar → Nota (Haiku extrae, Opus redacta con los documentos de voz, TOOL revisa con 1 ronda). La página muestra la versión de NOTAS si quedó lista; el administrador, las dos. Se apaga sola fuera de las fechas o después de «barridos». Costo propio (tipo prueba_notas), fuera del tope del barrido.",
+    "activa": true,
+    "inicio": "2026-12-18",
+    "fin": "2026-12-20",
+    "barridos": 3,
+    "tope_usd_dia": 7.0,
+    "tope_usd_total": 21.0,
+    "costo_estimado_primera": 0.4,
+    "esfuerzo": {
+      "claude-haiku-5-5": "low"
+    },
+    "nota": {
+      "modelo_extraer": "claude-haiku-5-5",
+      "modelo_redactar": "claude-opus-5-5",
+      "max_rondas_revisor": 1,
+      "max_costo_usd_por_nota": 0.6,
+      "max_fuentes": 4,
+      "max_caracteres_por_fuente": 10000
+    }
+  }
 }

@@ -266,22 +266,20 @@
     },
     {
       "nombre": "Poker Noticias",
-      "url": "https://pokernoticias.com/noticias/feed/",
+      "url": "https://pokernoticias.com/noticias/",
       "portada": "https://pokernoticias.com/noticias/",
-      "tipo": "rss",
+      "tipo": "html",
       "idioma": "es",
       "region": "latam",
-      "estado": "en_pausa",
-      "fallos_consecutivos": 4,
+      "estado": "activa",
+      "fallos_consecutivos": 0,
       "ultimo_ok": "2026-12-02",
       "ultimo_intento": "2026-12-12",
       "ultimos_titulares": 0,
       "clase": "medio",
       "tematica": "poker",
-      "ultimo_fallo": "2026-12-12",
-      "ultimo_motivo": "la dirección ya no existe (HTTP 404)",
-      "pausada_desde": "2026-12-05",
-      "motivo_pausa": "la dirección ya no existe (HTTP 404)"
+      "excluir": "/(noticias|autor|author|tag|category|page)(/|$)",
+      "nota": "17 dic 2026: el feed /noticias/feed/ ya no existe (404 desde el 2 dic) y el sitio no publica otro; se lee la página de noticias. Las notas están en la raíz del dominio (pokernoticias.com/<nota>/)."
     },
     {
       "nombre": "Código Poker",

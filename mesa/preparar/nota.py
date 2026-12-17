@@ -168,11 +168,11 @@ FORMATO_NOTA = (
 )
 
 
-def sistema_redactar(voz: str, trato: str) -> list[dict]:
+def sistema_redactar(voz: str, trato: str, formato: str = FORMATO_NOTA) -> list[dict]:
     """Bloques de sistema: los documentos de voz van en caché (las rondas de corrección los leen al 5%)."""
     base = (f"Redactas notas de noticias de poker en español con el estándar y la voz de los documentos que siguen. "
             f"Trato al lector: {trato}. Si un documento choca con estas instrucciones (solo datos de los hechos y las "
-            "fuentes recibidas; formato JSON de la respuesta), mandan estas instrucciones. " + FORMATO_NOTA)
+            "fuentes recibidas; formato JSON de la respuesta), mandan estas instrucciones. " + formato)
     bloques = [{"type": "text", "text": base}]
     if voz:
         bloques.append({"type": "text", "text": voz, "cache_control": {"type": "ephemeral"}})
@@ -304,8 +304,10 @@ def _llamar(llamar: Llamador, cuenta: Cuenta, paso: str, sistema, mensaje: str, 
 
 
 def generar(paquete: dict, cfg: dict, precios: dict, dir_sei: Path | None, llamar: Llamador,
-            descargar: Descargador = descargar_texto, carpeta_trabajo: Path | None = None) -> dict:
-    """Arma la nota. Devuelve {'estado', 'nota', 'texto_fuente', 'revision', 'docx', 'cuenta', 'avisos', ...}."""
+            descargar: Descargador = descargar_texto, carpeta_trabajo: Path | None = None,
+            sistema_extraer: str = SISTEMA_EXTRAER, formato: str = FORMATO_NOTA, docx: bool = True) -> dict:
+    """Arma la nota. Devuelve {'estado', 'nota', 'texto_fuente', 'revision', 'docx', 'cuenta', 'avisos', 'extraccion', ...}.
+    Con otro «formato» y docx=False sirve para otras piezas (las tarjetas de la prueba de NOTAS)."""
     nid = paquete.get("id") or paquete.get("noticia", {}).get("id", "")
     cuenta = Cuenta(float(cfg.get("max_costo_usd_por_nota", 0.6)), precios)
     avisos: list[str] = []
@@ -314,7 +316,7 @@ def generar(paquete: dict, cfg: dict, precios: dict, dir_sei: Path | None, llama
     if not fuentes:
         return {"estado": "fallida", "motivo": "El paquete no tiene fuentes.", "cuenta": cuenta, "avisos": avisos}
     if any(f.get("texto") for f in fuentes):
-        extraccion = _llamar(llamar, cuenta, "extraer", SISTEMA_EXTRAER, mensaje_extraer(paquete, fuentes),
+        extraccion = _llamar(llamar, cuenta, "extraer", sistema_extraer, mensaje_extraer(paquete, fuentes),
                              cfg["modelo_extraer"], int(cfg.get("max_tokens_extraer", 4000)))
     else:
         extraccion = hechos_sin_modelo(paquete, fuentes)
@@ -327,7 +329,7 @@ def generar(paquete: dict, cfg: dict, precios: dict, dir_sei: Path | None, llama
     voz, usados, faltan = documentos_voz(dir_sei, cfg, letra)
     if faltan:
         avisos.append("Faltan documentos de voz: " + ", ".join(faltan) + ".")
-    sistema = sistema_redactar(voz, cfg.get("trato", "ustedes"))
+    sistema = sistema_redactar(voz, cfg.get("trato", "ustedes"), formato)
     modelo, tope_salida = cfg["modelo_redactar"], int(cfg.get("max_tokens_redactar", 8000))
     nota = _llamar(llamar, cuenta, "redactar", sistema, mensaje_redactar(paquete, fuentes, extraccion), modelo, tope_salida)
 
@@ -355,12 +357,13 @@ def generar(paquete: dict, cfg: dict, precios: dict, dir_sei: Path | None, llama
     texto = a_texto_fuente(nota)
     escribir_texto(ruta_md, texto)
     ruta_docx = ruta_md.with_suffix(".docx")
-    error_docx = convertir_docx(ruta_md, ruta_docx, dir_sei, cfg)
+    error_docx = convertir_docx(ruta_md, ruta_docx, dir_sei, cfg) if docx else ""
     if error_docx:
         avisos.append(f"Sin .docx: {error_docx}.")
-    estado = "lista" if not problemas and not error_docx else "con_errores"
+    estado = "lista" if not problemas and not error_docx and revision is not None else "con_errores"
     return {"estado": estado, "nota": nota, "tipo_nota": letra, "texto_fuente": texto, "ruta_md": ruta_md,
-            "docx": ruta_docx if not error_docx else None, "por_confirmar": nota.get("por_confirmar", []),
+            "docx": ruta_docx if docx and not error_docx else None, "extraccion": extraccion,
+            "texto_fuentes": "\n".join(f.get("texto", "") for f in fuentes), "por_confirmar": nota.get("por_confirmar", []),
             "revision": revision, "problemas": problemas, "rondas": rondas, "cuenta": cuenta, "avisos": avisos,
             "documentos": usados, "fuentes": [{k: f[k] for k in ("id", "nombre", "url")} | {"respondio": bool(f.get("texto"))} for f in fuentes]}
 

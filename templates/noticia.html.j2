@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ t.titulo }} · Mesa Caliente</title>
-<meta name="description" content="{{ (t.resumen or '')[:160] }}">
+<meta name="description" content="{{ (t.resumen | sin_enlaces)[:160] }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;700&display=swap">
@@ -40,8 +40,8 @@
   {% if t.novedad %}<p class="novedad"><b>Qué cambió:</b> {{ t.novedad }}</p>{% endif %}
   {% set parrafos = (t.cuerpo or t.resumen or '').split('\n') | select('ne', '') | map('trim') | select | list %}
   <div class="cuerpo">
-    {% if t.cuerpo and t.resumen %}<p class="bajada">{{ t.resumen }}</p>{% endif %}
-    {% for parrafo in parrafos %}<p>{{ parrafo }}</p>{% if imagenes[loop.index] is defined %}{{ figura(imagenes[loop.index]) }}{% endif %}{% endfor %}
+    {% if t.cuerpo and t.resumen %}<p class="bajada">{{ t.resumen | enlaces }}</p>{% endif %}
+    {% for parrafo in parrafos %}<p>{{ parrafo | enlaces }}</p>{% if imagenes[loop.index] is defined %}{{ figura(imagenes[loop.index]) }}{% endif %}{% endfor %}
     {% for im in imagenes[parrafos | length + 1:] %}{{ figura(im) }}{% endfor %}
   </div>
 
