@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 23:04 UTC",
+  "generado": "2026-12-17 12:02 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,733 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-17-fb9d7c24",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "WPT World Championship cierra inscripciones con $16.758.000 en bolsa de premios",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "Tema: Triton North Cyprus"
+      ],
+      "cifras": [
+        {
+          "texto": "$16.758.000",
+          "valor": 16758000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$10.400",
+          "valor": 10400.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "1.710 entradas",
+          "valor": 1710.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$5.282.954",
+          "valor": 5282954.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "200 jugadores",
+          "valor": 200.0,
+          "unidad": "jugadores",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "2.960 entradas",
+          "valor": 2960.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "3.835 entradas",
+          "valor": 3835.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "1.865 entradas",
+          "valor": 1865.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-world-championship-registration-closes-53038.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-17-db392395",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "Pavlin Djokov de Playtech habla sobre expansión de iPoker en América del Norte tras ganar premio B2B",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Pavlin Djokov",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227092-q-pavlin-djokov-on-ipokers-growing-north-american",
+          "dominio": "pokerindustrypro.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Industry PRO",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-17-bf26ddfc",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "Rohan Sanganeria [nacionalidad a confirmar] gana WPT Prime Championship con $1.130.580; quinto field del WPT",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Rohan Sanganeria",
+          "pais": ""
+        },
+        {
+          "nombre": "Simon Britton",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$1.130.580",
+          "valor": 1130580.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$1.100",
+          "valor": 1100.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "8.846 entradas",
+          "valor": 8846.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$400",
+          "valor": 400.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "11.043 entradas",
+          "valor": 11043.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/rohan-sanganeria-vence-wpt-prime-championship-68476.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews Brasil",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-17-bc8f25c9",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "Brasil domina Mystery Bounty Main Event de 888 con campeón y mejor mystery bounty",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Earnshaw",
+          "pais": ""
+        },
+        {
+          "nombre": "Protetor77",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$5.000",
+          "valor": 5000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$5.087",
+          "valor": 5087.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$109",
+          "valor": 109.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$50.000",
+          "valor": 50000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$53.300",
+          "valor": 53300.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$5.666",
+          "valor": 5666.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "533 entradas",
+          "valor": 533.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/brasil-domina-888-mystery-bounty-main-event-68463.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews Brasil",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-17-ae29b921",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "CNP Winamax anuncia calendario 2027 con cinco etapas y Gran Final en Madrid",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-cnp-winamax-presenta-su-calendario-2027-con-cinco-etapas-54581.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews en español",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-17-a0d66877",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "Comisión de Juego de California propone aumento de casi $2M en aranceles para salas de poker",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "WSOP Paradise"
+      ],
+      "cifras": [
+        {
+          "texto": "$2M",
+          "valor": 2000000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/cgcc-proposes-2m-fee-increase-cardrooms-tppps/",
+          "dominio": "tightpoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "tightpoker.com",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-17-8a469185",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "Ariel Mantel gana Mixed Triple Draw del WPT Championship en Las Vegas con $35.494",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Ariel Mantel",
+          "pais": "Argentina"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Argentina"
+      ],
+      "temas": [
+        "WSOP Paradise"
+      ],
+      "cifras": [
+        {
+          "texto": "$35.494",
+          "valor": 35494.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$1.100",
+          "valor": 1100.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$132.205",
+          "valor": 132205.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "137 entradas",
+          "valor": 137.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/ariel-mantel-mixed-triple-draw-wpt",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "completa": false
+    },
+    {
+      "id": "2026-12-17-751b69c9",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "Liv Boeree habla sobre IA, teoría de juegos y el futuro en podcast \"The Tough Call\"",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Liv Boeree",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/liv-boeree-talks-ai-game-theory-future-on-latest/",
+          "dominio": "pokerfuse.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/liv-boeree-pokerstars-tough-call-podcast-53044.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "Pokerfuse",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-17-602f7585",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "PokerLab lanza plataforma de póker dinero real, reemplazando a IGT en Canada Poker Network",
+      "tipo": "software",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [
+        "Canada Poker Network"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227089-inside-pokerlab-warren-dombowsky-interview",
+          "dominio": "pokerindustrypro.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Industry PRO",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-17-5bac2156",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "GTO Wizard analiza el hero call de Jeremy Becker contra Adrian Mateos en Poker Masters",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Jeremy Becker",
+          "pais": ""
+        },
+        {
+          "nombre": "Adrian Mateos",
+          "pais": "",
+          "personalidad": "adrian-mateos"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$10,000",
+          "valor": 10000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$229.500",
+          "valor": 229500.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$106.250",
+          "valor": 106250.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/strategy/jeremy-becker-adrian-mateos-hero-call-gto-wizard-53036.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "completa": true
+    },
+    {
+      "id": "2026-12-17-16e349fb",
+      "fecha": "2026-12-17",
+      "semana": "2026-W51",
+      "titulo": "Mark Lacoste [nacionalidad a confirmar] gana Super High Roller de Gran Final del CAP Rosario",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Mark Lacoste",
+          "pais": ""
+        },
+        {
+          "nombre": "Alfonso De Blasis",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/mark-lacoste-super-high-roller",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento",
+        "premio"
+      ],
+      "completa": false
+    },
     {
       "id": "2026-12-16-af1dad44",
       "fecha": "2026-12-16",
@@ -39338,10 +40065,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39355,14 +40079,7 @@
         "Chipre"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$30 millones",
-          "valor": 30000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Código Poker",
@@ -39398,10 +40115,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39437,12 +40151,6 @@
           "valor": 100.0,
           "unidad": "eventos",
           "campo": "titulo"
-        },
-        {
-          "texto": "13 jugadores",
-          "valor": 13.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39482,10 +40190,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {

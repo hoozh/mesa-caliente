@@ -56,7 +56,7 @@
         "Purple Jacket."
       ],
       "alta": "2026-10-18",
-      "ultima_novedad": "2026-11-30",
+      "ultima_novedad": "2026-12-17",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
@@ -559,11 +559,13 @@
       "alta": "2026-11-24",
       "ultima_novedad": "2026-12-16",
       "fuentes": [
+        "cardplayer.com",
         "codigopoker.com",
+        "poker-red.com",
         "pokernews.com",
         "pokernoticias.com"
       ],
-      "estado": "inactivo"
+      "estado": "activo"
     },
     {
       "nombre": "Tema: Player Value",
@@ -648,7 +650,7 @@
         "codigopoker.com",
         "pokernews.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     }
   ]
 }

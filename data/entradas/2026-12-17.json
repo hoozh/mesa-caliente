@@ -1,0 +1,641 @@
+{
+  "fecha": "2026-12-17",
+  "corridas": [
+    {
+      "id": "2026-12-17T12:00:34Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/strategy/jeremy-becker-adrian-mateos-hero-call-gto-wizard-53036.htm",
+          "titular": "Was Jeremy Becker's Tournament-Ending Hero Call GTO Approved?",
+          "primera_frase": "GTO Wizard examines Jeremy Becker's tournament-ending hero call against Adrian Mateos."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/liv-boeree-talks-ai-game-theory-future-on-latest/",
+          "titular": "Liv Boeree Talks AI, Game Theory & Future on the Latest Tough Call Podcast",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/virginia-online-poker-bill-targets-2027-legislative-session",
+          "titular": "Virginia Renews Efforts To Legalize Online Poker in 2027 After Coming Close This Year",
+          "primera_frase": "Lawmakers in Virginia are again pushing forward legislation to legalize online poker and casinos."
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1801663-chahn-jung-wins-wpt-bay-101-shooting-star",
+          "titular": "Chahn Jung Wins WPT Bay 101 Shooting Star",
+          "primera_frase": "Chahn Jung topped 584 entries in the 2026 World Poker Tour Bay 101 Shooting Star Championship for $470,500 and his first title."
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227092-q-pavlin-djokov-on-ipokers-growing-north-american",
+          "titular": "Q&A: Pavlin Djokov on iPoker's Growing North American Business and the Battle for B2B Poker",
+          "primera_frase": "Playtech, the winner of PRO’s Best B2B Poker Supplier , has had a busy year with its poker platform, with several developments and, most importantly, it entered the North American market after PokerSt"
+        },
+        {
+          "n": 6,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/cgcc-proposes-2m-fee-increase-cardrooms-tppps/",
+          "titular": "CGCC Proposes Almost $2M Fee Increase for Cardrooms and TPPPS",
+          "primera_frase": "The California Gambling Control Commission (CGCC) wants California cardrooms and their prop player providers to pay almost $2 million more a year."
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/javi-fernandez-e-ignacio-lopez-firman-un-doblete-espanol-54591.htm",
+          "titular": "Javi Fernández e Ignacio López firman un doblete español en el WPT World Championship",
+          "primera_frase": "Los dos españoles se reparten 277.914 $ tras imponerse en sendos eventos paralelos del festival."
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/rohan-sanganeria-vence-wpt-prime-championship-68476.htm",
+          "titular": "Rohan Sanganeria vence o WPT Prime Championship e leva mais de US$ 1,1 milhão",
+          "primera_frase": "O jogador bateu Simon Britton no heads-up valioso"
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias-generales/kabrhel-vs-negreanu-por-us20m",
+          "titular": "Kabrhel vs. Negreanu por US$20M: ¿dónde quedaría entre los HU más caros de la historia?",
+          "primera_frase": ""
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/liv-boeree-pokerstars-tough-call-podcast-53044.htm",
+          "titular": "Liv Boeree Gives Her Take on the Future of AI on PokerStars' 'The Tough Call' Podcast",
+          "primera_frase": "Boeree is the biggest star thus far on the new podcast."
+        },
+        {
+          "n": 11,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/wpt-global-celebrates-aof-launch-100-rakeback/",
+          "titular": "WPT Global Celebrates AoF Launch with a 100% Rakeback Week",
+          "primera_frase": ""
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-cnp-winamax-presenta-su-calendario-2027-con-cinco-etapas-54581.htm",
+          "titular": "El CNP Winamax presenta su calendario 2027 con cinco etapas y Gran Final en Madrid",
+          "primera_frase": "El circuito mantiene las cinco sedes de 2026 y arrancará en Sevilla el próximo mes de marzo."
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/holiday-sale-888-programacao-68474.htm",
+          "titular": "Holiday Sale da 888 reduz buy-ins de torneios em 50%; confira a programação",
+          "primera_frase": "A promoção vai até o dia 20 de dezembro"
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/chile/daniel-lux-golpea-en-el-oso",
+          "titular": "Daniel Lux golpea en el OSOP Prime y enciende la carrera por el auto cero kilómetro",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-on-fanduel-tournament-schedule-53042.htm",
+          "titular": "PokerStars on FanDuel Announces New Daily Tournament Schedule",
+          "primera_frase": "Even better events are now available."
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/chile/comienza-osop-me-final",
+          "titular": "¡Que vuelen las cartas! Hoy el Main Event de la OSOP Gran Final pone en juego CL$60 millones en Ovalle",
+          "primera_frase": ""
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-world-championship-registration-closes-53038.htm",
+          "titular": "WPT World Championship Registration Closes With $16,758,000 in the Pot",
+          "primera_frase": "It was a big field as expected."
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/campeones-gran-final-cap",
+          "titular": "Big Stack y otros campeones, así están las cosas en la Gran Final del CAP en Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/chahn-jung-wins-wpt-title-53040.htm",
+          "titular": "Chahn Jung Wins WPT Bay 101 Shooting Star Championship",
+          "primera_frase": "Jung is a true Shooting Star."
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/dan-harrington-y-el-polemico-examen",
+          "titular": "La increíble historia de Dan Harrington y el polémico examen que pudo salvarle la vida",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2026-mspt-rock-n-roll-poker-open-rrpo-results-52984.htm",
+          "titular": "Raminder Singh Claims Two Titles During Rock ‘N’ Roll Poker Open; See All the Winners Here!",
+          "primera_frase": "The series catered to a combined 13,005 entrants and awarded $8,695,942 in prize money."
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wai-kiat-lee-colossus-wsop-paradise-latino",
+          "titular": "Wai Kiat Lee festejó en el Colossus de Bahamas con siete cobros latinos",
+          "primera_frase": ""
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/become-the-tennessee-hold-em-british-champion-in-london-53037.htm",
+          "titular": "Will You Become the Tennessee Hold'em British Champion in London?",
+          "primera_frase": "The Tennessee Hold'em British Championship takes place on December 18."
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/tennessee-holdem-campeonato-londres-reglas",
+          "titular": "Tennessee Hold’em, la curiosa variante del poker que tendrá su torneo: ¿cómo se juega?",
+          "primera_frase": ""
+        },
+        {
+          "n": 25,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/poker-dream-27-sri-lanka-regional-cup-53034.htm",
+          "titular": "Fly Your Flag at Poker Dream 27's New Regional Cup",
+          "primera_frase": "Regional bragging rights are on the line at Poker Dream's first Sri Lankan festival."
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/chris-hunichen-wins-second-wsop-bracelet-in-26k-high-roller-53035.htm",
+          "titular": "Late Night Run Good Sees Chris Hunichen Win Second WSOP Bracelet",
+          "primera_frase": "Hunichen defeated Rodrigo selouan heads-up to win $1,022,524"
+        },
+        {
+          "n": 27,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/inaugural-betrivers-snowfall-series-features-525k/",
+          "titular": "Inaugural BetRivers Snowfall Series Features $525k+ in Guaranteed Prizes",
+          "primera_frase": ""
+        },
+        {
+          "n": 28,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/rungood-poker-series-returns-tokyo-yearend-49342/",
+          "titular": "RunGood Poker Series Returns to Tokyo for Year-End Colossus Tied to JOPT 2027 Festival",
+          "primera_frase": "The RunGood Poker Series is heading back to Japan for a late-December stop in Tokyo, this time partnering once again with the Japan Open Poker Tour for a Colossus event connected to the JOPT 2027 fest"
+        },
+        {
+          "n": 29,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800856-fatima-nanji-wins-world-poker-tour-ladies-championship",
+          "titular": "Fatima Nanji Wins World Poker Tour Ladies Championship",
+          "primera_frase": "Canadian overcomes 440 entries, denies defending champion Lily Lotfy heads-up to win the 2026 WPT Ladies Championship for $80,515."
+        },
+        {
+          "n": 30,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227089-inside-pokerlab-warren-dombowsky-interview",
+          "titular": "Inside PokerLab: A Q&A With Warren Dombowsky on Building a New Poker Platform",
+          "primera_frase": "PokerLab has made its first move into the real money online poker market, replacing IGT as the software provider for the Canada Poker Network ( CPN )."
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/ben-lamb-lidera-un-super-main-event-sin-espanoles-54578.htm",
+          "titular": "Ben Lamb lidera un Super Main Event que se queda sin españoles",
+          "primera_frase": "Sergio Aido se despidió en 48ª posición con un premio de 113.500 $."
+        },
+        {
+          "n": 32,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/brasil-domina-888-mystery-bounty-main-event-68463.htm",
+          "titular": "Brasil leva título e maior recompensa no Mystery Bounty Main Event da 888",
+          "primera_frase": "O torneio voltou a atingir a premiação garantida no site"
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/ariel-mantel-mixed-triple-draw-wpt",
+          "titular": "Ariel Mantel salió campeón del WPT Championship en Las Vegas",
+          "primera_frase": ""
+        },
+        {
+          "n": 34,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/celebrate-the-run-up-to-the-festive-period-888-holiday-sale-53033.htm",
+          "titular": "Celebrate the Run Up to the Festive Period With 888's Holiday Sale",
+          "primera_frase": "888 is slashing the buy-ins of its most popular tournaments during the Holiday Sale."
+        },
+        {
+          "n": 35,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/888-poker-brings-out-special-holiday-sale-week/",
+          "titular": "888 Poker Brings Out Special Holiday Sale This Week",
+          "primera_frase": ""
+        },
+        {
+          "n": 36,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227090-888-gets-festive-spirit-two-returning-promotions",
+          "titular": "888 Gets Into the Festive Spirit With Two Returning Promotions",
+          "primera_frase": "888 has brought back two of its recurring promotions for the festive season, with the December Festival freerolls and Happy Holidays Sale tournament series returning in the same formats as last year."
+        },
+        {
+          "n": 37,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wpt-global-all-in-or-fold-rakeback-68457.htm",
+          "titular": "WPT Global lança All-In or Fold com jackpots e 100% de rakeback; saiba mais",
+          "primera_frase": "O formato pagará extra por straight flush e royal flush"
+        },
+        {
+          "n": 38,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/avengers-doomsday-el-all-in-de-marvel",
+          "titular": "Avengers: Doomsday, el all-in de Marvel y el día en que los superhéroes jugaron al poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 39,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/dan-harring-life-saved-by-new-treatment-53030.htm",
+          "titular": "How Controversial Cancer Blood Test Saved Poker HOF'er Dan Harrington's Life",
+          "primera_frase": "Harrington is one of the greatest poker players ever."
+        },
+        {
+          "n": 40,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/estados-unidos/las-vegas-pone",
+          "titular": "Las Vegas pone la lupa sobre el dinero: el poker también estará bajo vigilancia",
+          "primera_frase": ""
+        },
+        {
+          "n": 41,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/yemel-abu-aiach-gran-final-cap",
+          "titular": "Yemel Abu Aiach consiguió el doblete en la Gran Final del CAP en Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 42,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/carlos-pomales-hizo-mesa-final",
+          "titular": "Carlos Pomales hizo mesa final en el histórico torneo de US$400",
+          "primera_frase": ""
+        },
+        {
+          "n": 43,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/benjamin-rolle-infravalorados",
+          "titular": "¿A quién agregarías? Benjamin Rolle dio su Top 10 de jugadores de torneos más infravalorados",
+          "primera_frase": ""
+        },
+        {
+          "n": 44,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/mark-lacoste-super-high-roller",
+          "titular": "Mark Lacoste triunfó en el Super High Roller de la Gran Final del CAP en Rosario",
+          "primera_frase": ""
+        },
+        {
+          "n": 45,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/jonathan-luna-consiguio-coronarse-en-la-posada-navidena-de-palace-cancun",
+          "titular": "Jonathan Luna consiguió coronarse en la Posada Navideña de Palace Cancún",
+          "primera_frase": ""
+        },
+        {
+          "n": 46,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/kevin-martin-salud-mental-wsop-paradise",
+          "titular": "Poker y salud mental: Kevin Martin tuvo que suspender su viaje a Bahamas",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-17T12:00:34Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/gabriel-andrade-wins-wsop-paradise-plossus-53046.htm",
+          "titular": "Ecuadorian Bracelet Winner Hopes to Inspire Hometown with $10k PLOSSUS Victory",
+          "primera_frase": "Andrade showed all sorts of emotions after his WSOP Paradise victory.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wai-kiat-lee-wins-wsop-paradise-caribbean-colossus-53043.htm",
+          "titular": "Wai Kiat Lee's Video Game Fantasy Comes True with WSOP Paradise Victory",
+          "primera_frase": "The Malaysian took down $10,000 Caribbean Colossus for $646,440.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNewsDaily",
+          "url": "https://www.pokernewsdaily.com/chris-hunichen-wins-1022524-second-wsop-49344/",
+          "titular": "Chris Hunichen Wins WSOP Paradise Event #16, Earns $1,022,524 in $26K High Roller Turbo",
+          "primera_frase": "Chris Hunichen has captured Event #16 at WSOP Paradise, taking down the $26,000 high roller no-limit hold’em turbo for a top prize of $1,022,524.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/wsop-paradise-super-main-event-lamb-leads-final-ten",
+          "titular": "Ben Lamb leads final 10 in $50.8M WSOP Paradise Super Main Event",
+          "primera_frase": "The WSOP Paradise $26,000 Super Main Event is down to its last ten players after Day 4 at Baha Mar in Nassau.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 5,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1801720-kiat-lee-wins-first-bracelet-at-wsop-paradise",
+          "titular": "Kiat Lee Wins First Bracelet At WSOP Paradise",
+          "primera_frase": "Malaysian high roller tops 317 entries in the 2026 WSOP Paradise $10,000 Caribbean Colossus to win $646,440 and his first gold bracelet.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1801628-chris-hunichen-speeds-to-second-wsop-bracelet-in-paradise",
+          "titular": "Chris Hunichen Speeds To Second WSOP Bracelet In Paradise",
+          "primera_frase": "American poker pro Chris Hunichen outlasted 172 entries in a $26,000 turbo event at WSOP Paradise to earn $1 million and his second bracelet.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/rodrigo-selouan-vice-high-roller-wsop-paradise-68471.htm",
+          "titular": "Rodrigo Selouan é vice em High Roller da WSOP Paradise e fatura US$ 680 mil",
+          "primera_frase": "O brasileiro foi parado apenas por Chris Hunichen no heads-up",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/bruno-volkmann-dia-4-super-main-event-wsop-paradise-68470.htm",
+          "titular": "Bruno Volkmann lidera trio brasileiro ao Dia 4 do Super Main Event da WSOP Paradise",
+          "primera_frase": "Rafael Correa e Yuri Dzivielevski também estão entre os 24 sobreviventes",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-juan-ignacio-videla",
+          "titular": "WSOP Paradise: Se acabó el sueño de Juan Ignacio Videla en el Main Event",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/alan-raymundo-wsop-paradise",
+          "titular": "Alan Raymundo quedó a un pasito de la gloria en la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/selouan-hunichen-high-roller-wsop-paradise",
+          "titular": "Selouan rozó el brazalete que se llevó Hunichen en un High Roller de la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/strategy/jeremy-becker-adrian-mateos-hero-call-gto-wizard-53036.htm",
+          "titular": "Was Jeremy Becker's Tournament-Ending Hero Call GTO Approved?",
+          "primera_frase": "GTO Wizard examines Jeremy Becker's tournament-ending hero call against Adrian Mateos.",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/liv-boeree-talks-ai-game-theory-future-on-latest/",
+          "titular": "Liv Boeree Talks AI, Game Theory & Future on the Latest Tough Call Podcast",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/liv-boeree-pokerstars-tough-call-podcast-53044.htm",
+          "titular": "Liv Boeree Gives Her Take on the Future of AI on PokerStars' 'The Tough Call' Podcast",
+          "primera_frase": "Boeree is the biggest star thus far on the new podcast."
+        },
+        {
+          "n": 15,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/virginia-online-poker-bill-targets-2027-legislative-session",
+          "titular": "Virginia Renews Efforts To Legalize Online Poker in 2027 After Coming Close This Year",
+          "primera_frase": "Lawmakers in Virginia are again pushing forward legislation to legalize online poker and casinos.",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1801663-chahn-jung-wins-wpt-bay-101-shooting-star",
+          "titular": "Chahn Jung Wins WPT Bay 101 Shooting Star",
+          "primera_frase": "Chahn Jung topped 584 entries in the 2026 World Poker Tour Bay 101 Shooting Star Championship for $470,500 and his first title.",
+          "con_extracto": true
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/chahn-jung-wins-wpt-title-53040.htm",
+          "titular": "Chahn Jung Wins WPT Bay 101 Shooting Star Championship",
+          "primera_frase": "Jung is a true Shooting Star."
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227092-q-pavlin-djokov-on-ipokers-growing-north-american",
+          "titular": "Q&A: Pavlin Djokov on iPoker's Growing North American Business and the Battle for B2B Poker",
+          "primera_frase": "Playtech, the winner of PRO’s Best B2B Poker Supplier , has had a busy year with its poker platform, with several developments and, most importantly, it entered the North American market after PokerSt"
+        },
+        {
+          "n": 19,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/cgcc-proposes-2m-fee-increase-cardrooms-tppps/",
+          "titular": "CGCC Proposes Almost $2M Fee Increase for Cardrooms and TPPPS",
+          "primera_frase": "The California Gambling Control Commission (CGCC) wants California cardrooms and their prop player providers to pay almost $2 million more a year.",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-world-championship-registration-closes-53038.htm",
+          "titular": "WPT World Championship Registration Closes With $16,758,000 in the Pot",
+          "primera_frase": "It was a big field as expected.",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/chris-hunichen-wins-second-wsop-bracelet-in-26k-high-roller-53035.htm",
+          "titular": "Late Night Run Good Sees Chris Hunichen Win Second WSOP Bracelet",
+          "primera_frase": "Hunichen defeated Rodrigo selouan heads-up to win $1,022,524",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1800856-fatima-nanji-wins-world-poker-tour-ladies-championship",
+          "titular": "Fatima Nanji Wins World Poker Tour Ladies Championship",
+          "primera_frase": "Canadian overcomes 440 entries, denies defending champion Lily Lotfy heads-up to win the 2026 WPT Ladies Championship for $80,515.",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227089-inside-pokerlab-warren-dombowsky-interview",
+          "titular": "Inside PokerLab: A Q&A With Warren Dombowsky on Building a New Poker Platform",
+          "primera_frase": "PokerLab has made its first move into the real money online poker market, replacing IGT as the software provider for the Canada Poker Network ( CPN )."
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/dan-harring-life-saved-by-new-treatment-53030.htm",
+          "titular": "How Controversial Cancer Blood Test Saved Poker HOF'er Dan Harrington's Life",
+          "primera_frase": "Harrington is one of the greatest poker players ever.",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/wpt-global-celebrates-aof-launch-100-rakeback/",
+          "titular": "WPT Global Celebrates AoF Launch with a 100% Rakeback Week",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/holiday-sale-888-programacao-68474.htm",
+          "titular": "Holiday Sale da 888 reduz buy-ins de torneios em 50%; confira a programação",
+          "primera_frase": "A promoção vai até o dia 20 de dezembro"
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/celebrate-the-run-up-to-the-festive-period-888-holiday-sale-53033.htm",
+          "titular": "Celebrate the Run Up to the Festive Period With 888's Holiday Sale",
+          "primera_frase": "888 is slashing the buy-ins of its most popular tournaments during the Holiday Sale."
+        },
+        {
+          "n": 28,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/888-poker-brings-out-special-holiday-sale-week/",
+          "titular": "888 Poker Brings Out Special Holiday Sale This Week",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227090-888-gets-festive-spirit-two-returning-promotions",
+          "titular": "888 Gets Into the Festive Spirit With Two Returning Promotions",
+          "primera_frase": "888 has brought back two of its recurring promotions for the festive season, with the December Festival freerolls and Happy Holidays Sale tournament series returning in the same formats as last year."
+        },
+        {
+          "n": 30,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-on-fanduel-tournament-schedule-53042.htm",
+          "titular": "PokerStars on FanDuel Announces New Daily Tournament Schedule",
+          "primera_frase": "Even better events are now available."
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wpt-global-all-in-or-fold-rakeback-68457.htm",
+          "titular": "WPT Global lança All-In or Fold com jackpots e 100% de rakeback; saiba mais",
+          "primera_frase": "O formato pagará extra por straight flush e royal flush"
+        },
+        {
+          "n": 32,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/javi-fernandez-e-ignacio-lopez-firman-un-doblete-espanol-54591.htm",
+          "titular": "Javi Fernández e Ignacio López firman un doblete español en el WPT World Championship",
+          "primera_frase": "Los dos españoles se reparten 277.914 $ tras imponerse en sendos eventos paralelos del festival.",
+          "con_extracto": true
+        },
+        {
+          "n": 33,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/ben-lamb-lidera-un-super-main-event-sin-espanoles-54578.htm",
+          "titular": "Ben Lamb lidera un Super Main Event que se queda sin españoles",
+          "primera_frase": "Sergio Aido se despidió en 48ª posición con un premio de 113.500 $.",
+          "con_extracto": true
+        },
+        {
+          "n": 34,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/rohan-sanganeria-vence-wpt-prime-championship-68476.htm",
+          "titular": "Rohan Sanganeria vence o WPT Prime Championship e leva mais de US$ 1,1 milhão",
+          "primera_frase": "O jogador bateu Simon Britton no heads-up valioso",
+          "con_extracto": true
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/ariel-mantel-mixed-triple-draw-wpt",
+          "titular": "Ariel Mantel salió campeón del WPT Championship en Las Vegas",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 36,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/brasil-domina-888-mystery-bounty-main-event-68463.htm",
+          "titular": "Brasil leva título e maior recompensa no Mystery Bounty Main Event da 888",
+          "primera_frase": "O torneio voltou a atingir a premiação garantida no site",
+          "con_extracto": true
+        },
+        {
+          "n": 37,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/yemel-abu-aiach-gran-final-cap",
+          "titular": "Yemel Abu Aiach consiguió el doblete en la Gran Final del CAP en Rosario",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 38,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/torneos-argentina/mark-lacoste-super-high-roller",
+          "titular": "Mark Lacoste triunfó en el Super High Roller de la Gran Final del CAP en Rosario",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 39,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-cnp-winamax-presenta-su-calendario-2027-con-cinco-etapas-54581.htm",
+          "titular": "El CNP Winamax presenta su calendario 2027 con cinco etapas y Gran Final en Madrid",
+          "primera_frase": "El circuito mantiene las cinco sedes de 2026 y arrancará en Sevilla el próximo mes de marzo.",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "ventana_dias": 30,
-  "hechos_revisados": 243,
+  "hechos_revisados": 247,
   "personalidades": [
     {
       "texto": "Martin Kabrhel",
@@ -27,34 +27,6 @@
           "id": "2026-12-05-c99b5af7",
           "titulo": "Martin Kabrhel, ganador de seis brazaletes WSOP, se une a Stake como embajador global de poker",
           "fecha": "2026-12-05"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Carlos Serrano",
-      "clave": "carlos serrano",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-11-16",
-      "ultima": "2026-11-20",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-20-dad10284",
-          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-19-573be004",
-          "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
-          "fecha": "2026-11-19"
-        },
-        {
-          "id": "2026-11-16-22f4ac05",
-          "titulo": "Gabriel Nóbrega [nacionalidad a confirmar] gana dos torneos en el BSOP Millions 2026",
-          "fecha": "2026-11-16"
         }
       ],
       "nuevo": false
@@ -431,6 +403,29 @@
       "nuevo": false
     },
     {
+      "texto": "Carlos Serrano",
+      "clave": "carlos serrano",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-19",
+      "ultima": "2026-11-20",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-20-dad10284",
+          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-19-573be004",
+          "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
+          "fecha": "2026-11-19"
+        }
+      ],
+      "nuevo": false
+    },
+    {
       "texto": "Gal Yifrach",
       "clave": "gal yifrach",
       "apariciones": 2,
@@ -667,34 +662,6 @@
       "nuevo": false
     },
     {
-      "texto": "BSOP Millions 2026",
-      "clave": "bsop millions 2026",
-      "apariciones": 7,
-      "dias": 5,
-      "fuentes": 3,
-      "primera": "2026-11-16",
-      "ultima": "2026-11-22",
-      "ejemplos": [
-        {
-          "id": "2026-11-22-9c5d6ecd",
-          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-20-dad10284",
-          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-18-5f47713c",
-          "titulo": "Emanuel Maluf [nacionalidad a confirmar] gana el 2-Day High Roller del BSOP Millions 2026 por R$ 265.000",
-          "fecha": "2026-11-18"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
       "texto": "EPT Prague 2026",
       "clave": "ept prague 2026",
       "apariciones": 4,
@@ -717,6 +684,34 @@
           "id": "2026-11-26-0edcfeb8",
           "titulo": "EPT Prague 2026 presenta nuevos formatos de mixed games: Sviten Special y S.O.R.B.E.T.",
           "fecha": "2026-11-26"
+        }
+      ],
+      "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "BSOP Millions 2026",
+      "clave": "bsop millions 2026",
+      "apariciones": 6,
+      "dias": 4,
+      "fuentes": 3,
+      "primera": "2026-11-17",
+      "ultima": "2026-11-22",
+      "ejemplos": [
+        {
+          "id": "2026-11-22-9c5d6ecd",
+          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
+          "fecha": "2026-11-22"
+        },
+        {
+          "id": "2026-11-20-dad10284",
+          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
+          "fecha": "2026-11-20"
+        },
+        {
+          "id": "2026-11-18-5f47713c",
+          "titulo": "Emanuel Maluf [nacionalidad a confirmar] gana el 2-Day High Roller del BSOP Millions 2026 por R$ 265.000",
+          "fecha": "2026-11-18"
         }
       ],
       "origen": "torneo",
@@ -835,34 +830,6 @@
       "nuevo": false
     },
     {
-      "texto": "WSOP Circuit",
-      "clave": "wsop circuit",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-11-16",
-      "ultima": "2026-11-20",
-      "ejemplos": [
-        {
-          "id": "2026-11-20-049e410f",
-          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-17-e8f8613e",
-          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
-          "fecha": "2026-11-17"
-        },
-        {
-          "id": "2026-11-16-78eb1169",
-          "titulo": "Francis Cruz gana su primer anillo WSOP Circuit en Panamá con High Roller US$ 3.000",
-          "fecha": "2026-11-16"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "PartyPoker Tour",
       "clave": "partypoker tour",
       "apariciones": 3,
@@ -891,6 +858,34 @@
       "nuevo": false
     },
     {
+      "texto": "CAP Rosario",
+      "clave": "cap rosario",
+      "apariciones": 3,
+      "dias": 3,
+      "fuentes": 1,
+      "primera": "2026-12-14",
+      "ultima": "2026-12-17",
+      "ejemplos": [
+        {
+          "id": "2026-12-17-16e349fb",
+          "titulo": "Mark Lacoste [nacionalidad a confirmar] gana Super High Roller de Gran Final del CAP Rosario",
+          "fecha": "2026-12-17"
+        },
+        {
+          "id": "2026-12-15-799e1185",
+          "titulo": "Felipe Olivieri [nacionalidad a confirmar] gana High One Day de Gran Final del CAP Rosario con $6.600",
+          "fecha": "2026-12-15"
+        },
+        {
+          "id": "2026-12-14-ac911cff",
+          "titulo": "Yemel Abu Aiach gana Turbo 400 en Gran Final del CAP Rosario y casi repite en Flash",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
       "texto": "Borgata Fall Poker Open",
       "clave": "borgata fall poker open",
       "apariciones": 2,
@@ -911,6 +906,52 @@
         }
       ],
       "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "Tough Call",
+      "clave": "tough call",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-03",
+      "ultima": "2026-12-17",
+      "ejemplos": [
+        {
+          "id": "2026-12-17-751b69c9",
+          "titulo": "Liv Boeree habla sobre IA, teoría de juegos y el futuro en podcast \"The Tough Call\"",
+          "fecha": "2026-12-17"
+        },
+        {
+          "id": "2026-12-03-57dbb546",
+          "titulo": "Elliot Roe, coach de mentalidad y desempeño, se une al podcast Tough Call de PokerStars",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "WPT World Championship",
+      "clave": "wpt world championship",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-10",
+      "ultima": "2026-12-17",
+      "ejemplos": [
+        {
+          "id": "2026-12-17-fb9d7c24",
+          "titulo": "WPT World Championship cierra inscripciones con $16.758.000 en bolsa de premios",
+          "fecha": "2026-12-17"
+        },
+        {
+          "id": "2026-12-10-937687ab",
+          "titulo": "Edgar Moreno [nacionalidad a confirmar] se corona en el NLH Turbo del WPT World Championship en Wynn",
+          "fecha": "2026-12-10"
+        }
+      ],
+      "origen": "frase",
       "nuevo": false
     },
     {
@@ -1029,26 +1070,72 @@
       "nuevo": false
     },
     {
-      "texto": "CAP Rosario",
-      "clave": "cap rosario",
+      "texto": "WSOP Circuit",
+      "clave": "wsop circuit",
       "apariciones": 2,
       "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-12-14",
-      "ultima": "2026-12-15",
+      "fuentes": 2,
+      "primera": "2026-11-17",
+      "ultima": "2026-11-20",
       "ejemplos": [
         {
-          "id": "2026-12-15-799e1185",
-          "titulo": "Felipe Olivieri [nacionalidad a confirmar] gana High One Day de Gran Final del CAP Rosario con $6.600",
-          "fecha": "2026-12-15"
+          "id": "2026-11-20-049e410f",
+          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
+          "fecha": "2026-11-20"
         },
         {
-          "id": "2026-12-14-ac911cff",
-          "titulo": "Yemel Abu Aiach gana Turbo 400 en Gran Final del CAP Rosario y casi repite en Flash",
-          "fecha": "2026-12-14"
+          "id": "2026-11-17-e8f8613e",
+          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
+          "fecha": "2026-11-17"
         }
       ],
       "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "Canada Poker Network",
+      "clave": "canada poker network",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-11",
+      "ultima": "2026-12-17",
+      "ejemplos": [
+        {
+          "id": "2026-12-17-602f7585",
+          "titulo": "PokerLab lanza plataforma de póker dinero real, reemplazando a IGT en Canada Poker Network",
+          "fecha": "2026-12-17"
+        },
+        {
+          "id": "2026-12-11-efe0f551",
+          "titulo": "PokerLab reemplaza a IGT como proveedor de software de Canada Poker Network",
+          "fecha": "2026-12-11"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "WPT Prime Championship",
+      "clave": "wpt prime championship",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-12",
+      "ultima": "2026-12-17",
+      "ejemplos": [
+        {
+          "id": "2026-12-17-bf26ddfc",
+          "titulo": "Rohan Sanganeria [nacionalidad a confirmar] gana WPT Prime Championship con $1.130.580; quinto field del WPT",
+          "fecha": "2026-12-17"
+        },
+        {
+          "id": "2026-12-12-50f0bf43",
+          "titulo": "Bruno Desimoni mantiene la esperanza de Brasil en el Día 3 del WPT Prime Championship",
+          "fecha": "2026-12-12"
+        }
+      ],
+      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -1146,75 +1233,6 @@
         }
       ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Alex Arias La Varianza",
-      "clave": "alex arias la varianza",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-27",
-      "ultima": "2026-11-28",
-      "ejemplos": [
-        {
-          "id": "2026-11-28-0f196134",
-          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-27-da7d3339",
-          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
-          "fecha": "2026-11-27"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "High Stakes Poker",
-      "clave": "high stakes poker",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-24",
-      "ultima": "2026-11-25",
-      "ejemplos": [
-        {
-          "id": "2026-11-25-3fb9c091",
-          "titulo": "Ryan Feldman remonta en High Stakes Poker tras perder US$ 900.000 en dos días",
-          "fecha": "2026-11-25"
-        },
-        {
-          "id": "2026-11-24-46b953b1",
-          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "Asian Poker Tour Championship",
-      "clave": "asian poker tour championship",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-20",
-      "ultima": "2026-11-22",
-      "ejemplos": [
-        {
-          "id": "2026-11-22-b255bab5",
-          "titulo": "Linda Johnson comenta presencia femenina en campos del poker en Asian Poker Tour Championship",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-20-da7ab810",
-          "titulo": "Alex Anton en Asian Poker Tour Championship en Taipéi tras breakout 2026",
-          "fecha": "2026-11-20"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     }
   ]
