@@ -60,7 +60,7 @@ def test_candidatos_y_tope(tmp_path):
     assert [c["id"] for c in cands] == ["2026-12-14-aaaa1111", "2026-12-13-bbbb2222"]  # sin temas; recientes primero
     pedidos, incl, maximo = completar.preparar_lote(cands, r, tope=1.0, limite=None, descargar=lambda u, m: TEXTO_A)
     assert len(pedidos) == 2 and maximo < 0.01 and pedidos[0]["params"]["model"] == completar.MODELO
-    pedidos, incl, maximo = completar.preparar_lote(cands, r, tope=maximo / 2 + 1e-7, limite=None, descargar=lambda u, m: TEXTO_A)
+    pedidos, incl, maximo = completar.preparar_lote(cands, r, tope=maximo * 0.6, limite=None, descargar=lambda u, m: TEXTO_A)
     assert len(pedidos) == 1  # el tope recorta el lote
 
 
