@@ -25,7 +25,7 @@
   {% if t.novedad %}
   <p class="update-note"><b>Qué cambió:</b> {{ t.novedad }}{% if t.actualiza %} <span class="update-prev">(actualiza «{{ t.actualiza }}»)</span>{% endif %}</p>
   {% endif %}
-  <p class="summary">{{ t.resumen }}</p>
+  <p class="summary">{{ t.resumen | sin_enlaces }}</p>
   <div class="card-foot">
   {% if t.fuentes | length == 1 %}
     {% set f = t.fuentes[0] %}
@@ -53,7 +53,7 @@
     <span class="card-date">{{ t.novedades | length }} novedad{{ '' if t.novedades | length == 1 else 'es' }}</span>
   </div>
   <h2><a class="titulo-noticia" href="n/{{ t.nid }}.html">{{ t.titulo }}</a></h2>
-  {% if t.resumen %}<p class="summary">{{ t.resumen }}</p>{% endif %}
+  {% if t.resumen %}<p class="summary">{{ t.resumen | sin_enlaces }}</p>{% endif %}
   <ul class="tema-novedades">
   {% for n in t.novedades %}
     <li>

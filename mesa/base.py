@@ -395,6 +395,15 @@ def calcular(raiz: Path, hoy: date) -> dict:
     completado = (leer_json(raiz / "data" / "base" / "completado.json", {}) or {}).get("noticias", {})
     noticias = [ficha(h, tarjetas.get(h["id"], {}), ediciones.get(h["id"], {}), salas, personas, fuentes_cfg, completado.get(h["id"]))
                 for h in hechos]
+    from .catalogo_torneos import Catalogo
+    cat, propuestos = Catalogo(raiz), Counter()
+    for n in noticias:  # torneo normalizado contra config/torneos.json; lo que falta queda propuesto
+        nombre, serie, propuesta = cat.normalizar(n["torneo"])
+        n["torneo_normalizado"] = nombre
+        if serie and not n["serie"]:
+            n["serie"] = serie
+        if propuesta and not n.get("duplicado_de"):
+            propuestos[propuesta] += 1
     usos = Counter(f["url"] for n in noticias for f in n["fuentes"])
     portada = {u for u, c in usos.items() if c > 3}
     for n in noticias:
@@ -419,6 +428,8 @@ def calcular(raiz: Path, hoy: date) -> dict:
         "por_pais_evento": dict(Counter(n["pais_evento"] or "(sin país)" for n in unicas).most_common(25)),
         "completadas_por_lote": sum(1 for n in unicas if n["completado"]),
         "por_serie": dict(Counter(n["serie"] for n in unicas if n["serie"]).most_common(25)),
+        "por_torneo": dict(Counter(n["torneo_normalizado"] for n in unicas if n["torneo_normalizado"]).most_common(25)),
+        "torneos_propuestos": dict(propuestos.most_common(40)),
         "fuentes_caidas": [{"nombre": f["nombre"], "estado": f["estado"], "ultimo_ok": f["ultimo_ok"], "noticias": f["noticias"]} for f in fuentes if f["caida"]],
         "fuentes_fuera_de_la_lista": [f["nombre"] for f in fuentes if not f["en_lista"]],
         "regla_confiabilidad": REGLA_CONFIABILIDAD}

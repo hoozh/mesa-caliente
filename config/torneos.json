@@ -1,0 +1,560 @@
+{
+  "nota": "Catálogo de torneos (festivales o paradas) para contar estadísticas sin duplicar: «nombre» es como se cuenta; «alias», otras formas (siglas, inglés, con año). Se sembró el 17 dic 2026 con los torneos que aparecían 2 veces o más en el registro y en la base completada; los nuevos quedan como propuesta en data/base/auditoria.json → torneos_propuestos. «ciudades» traduce el nombre de la sede.",
+  "ciudades": {
+    "Prague": "Praga",
+    "London": "Londres",
+    "Seoul": "Seúl",
+    "North Cyprus": "Chipre del Norte",
+    "Panama": "Panamá",
+    "Barcelona": "Barcelona",
+    "Monte Carlo": "Montecarlo",
+    "Paris": "París"
+  },
+  "torneos": [
+    {
+      "nombre": "WSOP Paradise",
+      "serie": "WSOP",
+      "alias": []
+    },
+    {
+      "nombre": "BSOP Millions",
+      "serie": "BSOP",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Circuit Panamá",
+      "serie": "WSOP Circuit",
+      "alias": [
+        "WSOPC Panamá",
+        "World Series of Poker Circuit Panamá"
+      ]
+    },
+    {
+      "nombre": "Poker Masters",
+      "serie": "Poker Masters",
+      "alias": []
+    },
+    {
+      "nombre": "Winner Poker Series Medellín",
+      "serie": "Winner Poker Series",
+      "alias": [
+        "WPS Medellín"
+      ]
+    },
+    {
+      "nombre": "WSOP Online",
+      "serie": "WSOP",
+      "alias": []
+    },
+    {
+      "nombre": "WCOOP",
+      "serie": "WCOOP",
+      "alias": []
+    },
+    {
+      "nombre": "Asian Poker Tour Championship",
+      "serie": "Asian Poker Tour",
+      "alias": [
+        "APT Championship"
+      ]
+    },
+    {
+      "nombre": "EPT Praga",
+      "serie": "EPT",
+      "alias": [
+        "EPT Prague"
+      ]
+    },
+    {
+      "nombre": "PGT PLO Series",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "CLSOP Poker Festival",
+      "serie": "CLSOP",
+      "alias": []
+    },
+    {
+      "nombre": "Borgata Fall Poker Open",
+      "serie": "Borgata Fall Poker Open",
+      "alias": []
+    },
+    {
+      "nombre": "Triton Chipre del Norte",
+      "serie": "Triton",
+      "alias": [
+        "Triton North Cyprus",
+        "Triton Super High Roller Series North Cyprus"
+      ]
+    },
+    {
+      "nombre": "WSOP Circuit Rosario",
+      "serie": "WSOP Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "King's Million European Poker Championship",
+      "serie": "King's Million European Poker Championship",
+      "alias": []
+    },
+    {
+      "nombre": "PGT Sprint",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "PokerNews Online Championship",
+      "serie": "PokerNews Online Championship",
+      "alias": []
+    },
+    {
+      "nombre": "Gran Final Millonaria",
+      "serie": "Gran Final Millonaria",
+      "alias": []
+    },
+    {
+      "nombre": "Triton ONE Chipre del Norte",
+      "serie": "Triton",
+      "alias": [
+        "Triton ONE North Cyprus"
+      ]
+    },
+    {
+      "nombre": "888LIVE Londres",
+      "serie": "888LIVE",
+      "alias": [
+        "888LIVE London"
+      ]
+    },
+    {
+      "nombre": "WSOP Circuit Madrid",
+      "serie": "WSOP Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "Global Online Poker Championship",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "Asian Poker Tour Jeju",
+      "serie": "Asian Poker Tour",
+      "alias": [
+        "APT Jeju"
+      ]
+    },
+    {
+      "nombre": "GGMillion$ Festival",
+      "serie": "GGMillion$",
+      "alias": []
+    },
+    {
+      "nombre": "Super High Roller Bowl XI",
+      "serie": "Super High Roller Bowl",
+      "alias": []
+    },
+    {
+      "nombre": "CAP Buenos Aires",
+      "serie": "CAP",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Seúl",
+      "serie": "WPT",
+      "alias": [
+        "WPT Seoul"
+      ]
+    },
+    {
+      "nombre": "WPT World Championship",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "GUKPT Blackpool",
+      "serie": "GUKPT",
+      "alias": []
+    },
+    {
+      "nombre": "GUKPT Grand Final",
+      "serie": "GUKPT",
+      "alias": []
+    },
+    {
+      "nombre": "Victorian Poker Championship",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP",
+      "serie": "WSOP",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Prime Lodge Championship",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Circuit",
+      "serie": "WSOP Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "GGMillion$ High Roller",
+      "serie": "GGMillion$",
+      "alias": []
+    },
+    {
+      "nombre": "PartyPoker Tour Castellón",
+      "serie": "PartyPoker Tour",
+      "alias": []
+    },
+    {
+      "nombre": "BetRivers Poker Championship",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Super Circuit LATAM",
+      "serie": "WSOP Super Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "Asian Poker Tour Online",
+      "serie": "Asian Poker Tour",
+      "alias": []
+    },
+    {
+      "nombre": "Mediterranean Poker Party",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Venetian Las Vegas Fall Championship",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "Triton Jeju",
+      "serie": "Triton",
+      "alias": [
+        "Triton Poker Jeju"
+      ]
+    },
+    {
+      "nombre": "WPT Bay 101 Shooting Star",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Circuit Grand Victoria",
+      "serie": "WSOP Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Australia Championship",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "Kings of Tallinn Autumn Edition",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Prime Cyprus Championship",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Circuit Sanremo",
+      "serie": "WSOP Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "CoinMillion",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "The One",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "Super High Roller Bowl PLO",
+      "serie": "Super High Roller Bowl",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Circuit Main Event",
+      "serie": "WSOP Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "Ocean KO",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "GGMillion$ High Rollers",
+      "serie": "GGMillion$",
+      "alias": []
+    },
+    {
+      "nombre": "Poker Dream 27 Sri Lanka",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "PokerGO Tour Online",
+      "serie": "PokerGO Tour",
+      "alias": [
+        "PGT Online"
+      ]
+    },
+    {
+      "nombre": "Galactic Series",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "Gran Final del CAP Rosario",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "Cards & Clubs Invitational",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "PokerGO Tour KickOff Online",
+      "serie": "PokerGO Tour",
+      "alias": [
+        "PGT KickOff Online"
+      ]
+    },
+    {
+      "nombre": "Aussie Millions",
+      "serie": "Aussie Millions",
+      "alias": []
+    },
+    {
+      "nombre": "APTO",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "MSPT Canadian Poker Championship",
+      "serie": "MSPT",
+      "alias": []
+    },
+    {
+      "nombre": "MSPT Spade Poker Championship",
+      "serie": "MSPT",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Festival",
+      "serie": "WPT",
+      "alias": [
+        "WPT World Championship Festival"
+      ]
+    },
+    {
+      "nombre": "GGPoker PLO Series",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Prime Taiwan",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "Triton ONE Chipre",
+      "serie": "Triton",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Venetian Las Vegas",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Circuit Middelkerke",
+      "serie": "WSOP Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "Battle of Malta Barcelona Edition",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Circuit Caesars New Orleans",
+      "serie": "WSOP Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "PLO Series",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "RunGood Poker Series Golden Expedition",
+      "serie": "RunGood Poker Series",
+      "alias": [
+        "RGPS Golden Expedition"
+      ]
+    },
+    {
+      "nombre": "PSOP Calaverita",
+      "serie": "PSOP",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Online Fall Bracelet Series",
+      "serie": "WSOP",
+      "alias": []
+    },
+    {
+      "nombre": "September Dynasty Series",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Global Festival con CLSOP",
+      "serie": "WPT Global",
+      "alias": []
+    },
+    {
+      "nombre": "Irish Poker Open",
+      "serie": "Irish Poker Open",
+      "alias": []
+    },
+    {
+      "nombre": "Irish Poker Open Marrakech",
+      "serie": "Irish Poker Open",
+      "alias": [
+        "Irish Open Marrakech"
+      ]
+    },
+    {
+      "nombre": "European Mixed Poker Championship",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "PokerStars Open Aix-en-Provence",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "CNP Winamax",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "EPT Sanremo",
+      "serie": "EPT",
+      "alias": []
+    },
+    {
+      "nombre": "XL Autumn Series",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "WPT Venetian Fall Championship",
+      "serie": "WPT",
+      "alias": []
+    },
+    {
+      "nombre": "WSOP Super Circuit Latam",
+      "serie": "WSOP Super Circuit",
+      "alias": []
+    },
+    {
+      "nombre": "CLSOP Poker Series Festival",
+      "serie": "CLSOP",
+      "alias": []
+    },
+    {
+      "nombre": "Asian Poker Tour Online Series",
+      "serie": "Asian Poker Tour",
+      "alias": [
+        "APT Online Series"
+      ]
+    },
+    {
+      "nombre": "Asian Poker Tour Jeju High Roller",
+      "serie": "Asian Poker Tour",
+      "alias": [
+        "APT Jeju High Roller"
+      ]
+    },
+    {
+      "nombre": "Triton Jeju II",
+      "serie": "Triton",
+      "alias": [
+        "Triton Super High Roller Series Jeju II"
+      ]
+    },
+    {
+      "nombre": "Main Event",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "Poker Champs",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "Liga Patagónica de Poker",
+      "serie": "Liga Patagónica de Poker",
+      "alias": []
+    },
+    {
+      "nombre": "Mystery Bounty Main Event",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "Winner Poker Series",
+      "serie": "Winner Poker Series",
+      "alias": []
+    },
+    {
+      "nombre": "World Series of Poker",
+      "serie": "",
+      "alias": []
+    },
+    {
+      "nombre": "Triton X",
+      "serie": "Triton",
+      "alias": [
+        "Triton Invitational X"
+      ]
+    },
+    {
+      "nombre": "PokerNews Online Championship Mystery Main Event",
+      "serie": "PokerNews Online Championship",
+      "alias": []
+    },
+    {
+      "nombre": "GUKPT Grand Final Midi Main",
+      "serie": "GUKPT",
+      "alias": []
+    },
+    {
+      "nombre": "High Stakes Poker",
+      "serie": "High Stakes Poker",
+      "alias": []
+    }
+  ]
+}

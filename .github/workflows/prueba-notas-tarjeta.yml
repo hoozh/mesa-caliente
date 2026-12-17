@@ -1,0 +1,92 @@
+name: Prueba de NOTAS sobre una tarjeta (a mano)
+
+# Corre el camino de la prueba de NOTAS sobre una tarjeta ya publicada, sin cambiar la página ni la base: el resultado
+# queda en el repositorio privado (resultados/prueba_notas/manual/<id>.json) y el costo en data/costos.json, tipo
+# «prueba_notas_manual» (fuera de los topes de la prueba). El registro de Actions solo muestra números.
+on:
+  workflow_dispatch:
+    inputs:
+      tarjeta:
+        description: "Id de la tarjeta (por ejemplo 2026-12-17-16e349fb)"
+        required: true
+  push:   # también desde un pedido en data/prueba_notas_pedido.json (para probar en una rama antes de fusionar)
+    paths: ["data/prueba_notas_pedido.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mesa-caliente-preparar
+  cancel-in-progress: false
+
+jobs:
+  prueba:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      TIENE_SEI: ${{ secrets.SEI_LECTURA_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Descargar el repositorio privado
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_PRIVADO || 'hoozh/mesa-caliente-privado' }}
+          token: ${{ secrets.MESA_PRIVADO_TOKEN }}
+          path: privado
+
+      - name: Descargar la instalación de SEI
+        if: env.TIENE_SEI == 'true'
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_SEI || 'hoozh/SEO-Articles' }}
+          token: ${{ secrets.SEI_LECTURA_TOKEN }}
+          path: sei-completo
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/estandares/
+            /Herramientas/tool/
+            /Herramientas/verificador/
+            /Entregas/BIBLIO/pares_traduccion/*/estilo.md
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt python-docx lxml
+
+      - name: Prueba
+        env:
+          ANTHROPIC_API_KEY_PRUEBA: ${{ secrets.ANTHROPIC_API_KEY_PREPARAR || secrets.ANTHROPIC_API_KEY }}
+          MESA_DIR_PRIVADO: ${{ format('{0}/privado', github.workspace) }}
+          PREPARAR_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei-completo', github.workspace) || '' }}
+          TARJETA: ${{ inputs.tarjeta }}
+        run: |
+          [ -z "$TARJETA" ] && TARJETA=$(jq -r '.tarjeta' data/prueba_notas_pedido.json)
+          python -m mesa.prueba_notas --tarjeta "$TARJETA"
+
+      - name: Guardar en el repositorio privado
+        if: ${{ !cancelled() }}
+        working-directory: privado
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultados/prueba_notas 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Prueba de NOTAS a mano ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          for intento in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((intento * 5)); done
+          exit 1
+
+      - name: Guardar el costo
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "mesa-caliente-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/costos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Prueba de NOTAS a mano: costo ($(date -u '+%Y-%m-%d %H:%M') UTC)"
+          RAMA="${GITHUB_REF_NAME}"
+          for intento in 1 2 3 4; do git pull --rebase origin "$RAMA" && git push origin "HEAD:$RAMA" && exit 0; sleep $((intento * 5)); done
+          exit 1
