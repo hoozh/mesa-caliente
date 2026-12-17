@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17 12:02 UTC",
+  "generado": "2026-12-17 14:38 UTC",
   "regla": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
   "fuentes": [
     {
@@ -70,9 +70,9 @@
       "clase": "medio",
       "region": "latam",
       "en_lista": true,
-      "estado": "en_pausa",
-      "caida": true,
-      "fallos_consecutivos": 4,
+      "estado": "activa",
+      "caida": false,
+      "fallos_consecutivos": 0,
       "ultimo_ok": "2026-12-02",
       "dias_sin_responder": 15,
       "noticias": 84,
