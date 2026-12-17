@@ -2002,7 +2002,7 @@
     },
     {
       "id": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
-      "estado": "enviado",
+      "estado": "recogido",
       "creado": "2026-12-16 23:04 UTC",
       "noticias": 33,
       "registro": 15,
@@ -2042,6 +2042,55 @@
         "2026-10-22-6311d84b",
         "2026-10-21-9b25770a",
         "2026-10-15-da633199"
+      ],
+      "recogido": "2026-12-17 20:34 UTC",
+      "costo_usd": 0.016265,
+      "errores": 3,
+      "motivos": {
+        "cortado (max_tokens)": 3
+      }
+    },
+    {
+      "id": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "estado": "enviado",
+      "creado": "2026-12-17 20:34 UTC",
+      "noticias": 32,
+      "registro": 14,
+      "archivo": 18,
+      "costo_maximo_usd": 0.019132,
+      "ids": [
+        "2026-12-17-5bac2156",
+        "2026-12-17-751b69c9",
+        "2026-12-17-db392395",
+        "2026-12-17-a0d66877",
+        "2026-12-17-fb9d7c24",
+        "2026-12-17-602f7585",
+        "2026-12-17-bf26ddfc",
+        "2026-12-17-8a469185",
+        "2026-12-17-bc8f25c9",
+        "2026-12-17-16e349fb",
+        "2026-12-17-ae29b921",
+        "a-bc5cdb9803323c4b",
+        "a-01eb8f071ee41c93",
+        "a-996a4ded20eaf8d5",
+        "a-8c4c8d4109ebe5cf",
+        "a-a78ba5196419645c",
+        "a-990df70b3846bf40",
+        "a-87d567560662e47d",
+        "a-a634fa96eabee95b",
+        "a-ed4ecfa994b5ee8d",
+        "a-e0c5257e1128be55",
+        "a-32c92d7a7644c995",
+        "a-397ae0274750509c",
+        "a-a58ce4e2a33109a6",
+        "a-1a2d5998b6be1624",
+        "a-ebf69e599d1e84cc",
+        "a-adce58b1d06ffaf3",
+        "a-b60c87c1adf187ae",
+        "a-5dacf1fe52e8c12c",
+        "2026-11-24-6c338119",
+        "2026-10-22-6311d84b",
+        "2026-10-21-9b25770a"
       ]
     }
   ]

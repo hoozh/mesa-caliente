@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17 14:38 UTC",
+  "generado": "2026-12-17 20:35 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -764,14 +764,16 @@
         "mundial",
         "eventos"
       ],
-      "salas": [],
+      "salas": [
+        "GGPoker"
+      ],
       "jugadores": [
         {
           "nombre": "Terelle Tavares",
           "pais": ""
         }
       ],
-      "torneo": "",
+      "torneo": "Grosvenor Behemoth",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -835,10 +837,12 @@
       "oculta": false,
       "revisar": [],
       "serie": "",
-      "premio": "",
-      "completado": [],
+      "premio": "£59.730",
+      "completado": [
+        "salas",
+        "torneo"
+      ],
       "faltan": [
-        "torneo o serie",
         "país del evento"
       ],
       "torneo_normalizado": "",
@@ -877,7 +881,7 @@
           "personalidad": "doug-polk"
         }
       ],
-      "torneo": "",
+      "torneo": "WPT",
       "pais_evento": "",
       "paises": [],
       "temas": [
@@ -913,9 +917,11 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WPT",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [],
       "torneo_normalizado": "",
       "completa": true
@@ -935,7 +941,12 @@
         "polemicas"
       ],
       "salas": [],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Gina Hinojosa",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -958,7 +969,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [],
       "torneo_normalizado": "",
       "completa": true
@@ -984,7 +997,7 @@
           "pais": ""
         }
       ],
-      "torneo": "",
+      "torneo": "WPT World Championship",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -1081,14 +1094,15 @@
       "revisar": [
         "comillas « » (van comillas rectas dobles)"
       ],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "ClubWPT Gold",
+      "premio": "$303,000",
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
-        "torneo o serie",
         "país del evento"
       ],
-      "torneo_normalizado": "",
+      "torneo_normalizado": "WPT World Championship",
       "completa": false
     },
     {
@@ -10896,8 +10910,8 @@
       "semana": "2026-W48",
       "titulo": "Felipe Boianovsky [nacionalidad a confirmar] suma dos mesas finales valiosas en APT Championship Taipéi; João Victor Menezes gana Millionaire Maker en BSOP Millions",
       "tipo": "resultado",
-      "tipo_nota": "D",
-      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
       "secciones": [
@@ -10908,7 +10922,7 @@
       "jugadores": [
         {
           "nombre": "Felipe Boianovsky",
-          "pais": ""
+          "pais": "Brasil"
         },
         {
           "nombre": "João Victor Menezes",
@@ -10923,9 +10937,10 @@
           "pais": "Corea del Sur"
         }
       ],
-      "torneo": "",
+      "torneo": "APT Championship 2026",
       "pais_evento": "",
       "paises": [
+        "Brasil",
         "Corea del Sur"
       ],
       "temas": [],
@@ -11019,15 +11034,17 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
-      "faltan": [
-        "torneo o serie",
-        "país del evento",
-        "confirmar el tipo de nota"
+      "serie": "Asian Poker Tour",
+      "premio": "US$ 254.415",
+      "completado": [
+        "pais de jugador",
+        "torneo",
+        "tipo de nota"
       ],
-      "torneo_normalizado": "",
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "Asian Poker Tour Championship",
       "completa": false
     },
     {
@@ -12669,12 +12686,12 @@
       "jugadores": [
         {
           "nombre": "Sergio Aido",
-          "pais": "",
+          "pais": "España",
           "personalidad": "sergio-aido"
         },
         {
           "nombre": "Juan Pardo",
-          "pais": "",
+          "pais": "España",
           "personalidad": "juan-pardo"
         },
         {
@@ -12682,10 +12699,12 @@
           "pais": "Bélgica"
         }
       ],
-      "torneo": "",
-      "pais_evento": "",
+      "torneo": "Triton Super High Roller Series de Chipre",
+      "pais_evento": "Chipre",
       "paises": [
-        "Bélgica"
+        "Bélgica",
+        "Chipre",
+        "España"
       ],
       "temas": [],
       "cifras": [
@@ -12735,13 +12754,15 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "Triton",
+      "premio": "US$ 1.434.000",
+      "completado": [
+        "pais de jugador",
+        "pais_evento",
+        "torneo"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "torneo o serie",
-        "país del evento"
+        "texto de la noticia"
       ],
       "torneo_normalizado": "",
       "completa": false
@@ -15219,16 +15240,19 @@
       "jugadores": [
         {
           "nombre": "Carlos Serrano",
-          "pais": ""
+          "pais": "Colombia"
         },
         {
           "nombre": "Sebastián Fonseca",
-          "pais": ""
+          "pais": "Colombia"
         }
       ],
       "torneo": "BSOP Millions 2026",
-      "pais_evento": "",
-      "paises": [],
+      "pais_evento": "Brasil",
+      "paises": [
+        "Brasil",
+        "Colombia"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -15254,11 +15278,13 @@
       "oculta": false,
       "revisar": [],
       "serie": "BSOP",
-      "premio": "",
-      "completado": [],
+      "premio": "R$600.000",
+      "completado": [
+        "pais de jugador",
+        "pais_evento"
+      ],
       "faltan": [
-        "texto de la noticia",
-        "país del evento"
+        "texto de la noticia"
       ],
       "torneo_normalizado": "BSOP Millions",
       "completa": false
@@ -15492,16 +15518,20 @@
         "mundial",
         "eventos"
       ],
-      "salas": [],
+      "salas": [
+        "CoinPoker"
+      ],
       "jugadores": [
         {
           "nombre": "Jonathan Jaffe",
-          "pais": ""
+          "pais": "Estados Unidos"
         }
       ],
-      "torneo": "",
+      "torneo": "Triton North Cyprus 2026",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Estados Unidos"
+      ],
       "temas": [
         "Tema: No-Limit Hold'em"
       ],
@@ -15553,15 +15583,18 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "Triton",
+      "premio": "$1,627,000",
+      "completado": [
+        "pais de jugador",
+        "salas",
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
-      "torneo_normalizado": "",
+      "torneo_normalizado": "Triton Chipre del Norte",
       "completa": false
     },
     {
@@ -16174,16 +16207,20 @@
         "mundial",
         "eventos"
       ],
-      "salas": [],
+      "salas": [
+        "CoinPoker"
+      ],
       "jugadores": [
         {
           "nombre": "Artsiom Lasouski",
-          "pais": ""
+          "pais": "Bielorrusia"
         }
       ],
-      "torneo": "",
+      "torneo": "Triton North Cyprus 2026",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Bielorrusia"
+      ],
       "temas": [
         "Tema: No-Limit Hold'em"
       ],
@@ -16216,15 +16253,18 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "Triton",
+      "premio": "$679,000",
+      "completado": [
+        "pais de jugador",
+        "salas",
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
-      "torneo_normalizado": "",
+      "torneo_normalizado": "Triton Chipre del Norte",
       "completa": false
     },
     {
@@ -23525,8 +23565,8 @@
       "semana": "2026-W46",
       "titulo": "Tobias Schwecht gana el GGMillion$ Pot-Limit Omaha Bounty por US$ 301.000",
       "tipo": "resultado",
-      "tipo_nota": "D",
-      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
       "secciones": [
@@ -23547,16 +23587,19 @@
         },
         {
           "nombre": "Marcus Dieleman",
-          "pais": ""
+          "pais": "Países Bajos"
         },
         {
           "nombre": "Artisom Lasouskii",
-          "pais": ""
+          "pais": "Bielorrusia"
         }
       ],
-      "torneo": "",
+      "torneo": "GGMillion$",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Bielorrusia",
+        "Países Bajos"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -23605,14 +23648,16 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "GGMillion$",
+      "premio": "$301,133",
+      "completado": [
+        "pais de jugador",
+        "torneo",
+        "tipo de nota"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
-        "país del evento",
-        "confirmar el tipo de nota"
+        "país del evento"
       ],
       "torneo_normalizado": "",
       "completa": false
@@ -32654,20 +32699,22 @@
       "jugadores": [
         {
           "nombre": "Jonatas Gomes",
-          "pais": ""
+          "pais": "Brasil"
         },
         {
           "nombre": "Alan Karas",
-          "pais": ""
+          "pais": "Brasil"
         },
         {
           "nombre": "Artur Berg",
           "pais": ""
         }
       ],
-      "torneo": "",
+      "torneo": "GGMasters",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Brasil"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -32728,12 +32775,14 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "GGMasters",
+      "premio": "US$ 157.649",
+      "completado": [
+        "pais de jugador",
+        "torneo"
+      ],
       "faltan": [
         "texto de la noticia",
-        "torneo o serie",
         "país del evento"
       ],
       "torneo_normalizado": "",
@@ -41198,11 +41247,38 @@
       "salas": [
         "GGPoker"
       ],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Jorge",
+          "pais": ""
+        },
+        {
+          "nombre": "Ronald",
+          "pais": ""
+        },
+        {
+          "nombre": "Hertsel",
+          "pais": ""
+        },
+        {
+          "nombre": "Carlos",
+          "pais": "México"
+        },
+        {
+          "nombre": "Alex",
+          "pais": "México"
+        },
+        {
+          "nombre": "Raymond Pérez",
+          "pais": "Venezuela, Panamá"
+        }
+      ],
       "torneo": "WSOPC Panamá",
       "pais_evento": "Panamá",
       "paises": [
-        "Panamá"
+        "México",
+        "Panamá",
+        "Venezuela, Panamá"
       ],
       "temas": [],
       "cifras": [],
@@ -41222,8 +41298,10 @@
       "oculta": false,
       "revisar": [],
       "serie": "WSOP Circuit",
-      "premio": "",
-      "completado": [],
+      "premio": "USD143,600",
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [
         "texto de la noticia"
       ],

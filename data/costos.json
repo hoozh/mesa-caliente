@@ -1937,6 +1937,17 @@
       "tokens_salida": 1930,
       "tokens_cache_escritura": 57635,
       "costo_usd": 0.329687
+    },
+    {
+      "fecha": "2026-12-17",
+      "id": "completar-base-YrYMmDCF",
+      "tipo": "completar_base",
+      "modelo": "claude-haiku-5-5",
+      "lote": true,
+      "tokens_entrada": 97083,
+      "tokens_salida": 45644,
+      "costo_usd": 0.016265,
+      "noticias": 33
     }
   ]
 }

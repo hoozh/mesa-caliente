@@ -16468,6 +16468,362 @@
       "premio": "$23,772",
       "lote": "msgbatch_01Y7vP4xi6TGMvmHyNoLzWyr",
       "fecha": "2026-12-16"
+    },
+    "2026-11-26-a9b98a9b": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Felipe Boianovsky",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "João Victor Menezes",
+          "pais": ""
+        }
+      ],
+      "serie": "Asian Poker Tour",
+      "festival": "APT Championship 2026",
+      "evento": "Superstar Championship",
+      "premio": "US$ 254.415",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-12-16-1aa36a4c": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "John Anthony",
+          "pais": ""
+        },
+        {
+          "nombre": "Sridhar Sangannagari",
+          "pais": ""
+        },
+        {
+          "nombre": "Carlos Pomales Martinez",
+          "pais": ""
+        },
+        {
+          "nombre": "Yoobyung Kim",
+          "pais": ""
+        },
+        {
+          "nombre": "Philip Holmes",
+          "pais": ""
+        },
+        {
+          "nombre": "Jeremy Brown",
+          "pais": ""
+        }
+      ],
+      "serie": "ClubWPT Gold",
+      "festival": "WPT World Championship",
+      "evento": "Super Gold Million",
+      "premio": "$303,000",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-11-20-dad10284": {
+      "tipo_nota": "D",
+      "pais_evento": "Brasil",
+      "jugadores": [
+        {
+          "nombre": "Carlos Serrano",
+          "pais": "Colombia"
+        },
+        {
+          "nombre": "Sebastián Fonseca",
+          "pais": "Colombia"
+        },
+        {
+          "nombre": "Fabiano Kovalski",
+          "pais": ""
+        },
+        {
+          "nombre": "Kaio Camargo",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Patricio Alderete",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Leonardo Rizzo",
+          "pais": ""
+        }
+      ],
+      "serie": "BSOP",
+      "festival": "BSOP Millions 2026",
+      "premio": "R$600.000",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-11-19-a7e3433a": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Artsiom Lasouski",
+          "pais": "Bielorrusia"
+        },
+        {
+          "nombre": "Danilo Velasevic",
+          "pais": "Argentina"
+        }
+      ],
+      "serie": "Triton",
+      "festival": "Triton North Cyprus 2026",
+      "evento": "Mystery Bounty",
+      "salas": [
+        "CoinPoker"
+      ],
+      "premio": "$679,000",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-10-15-da633199": {
+      "tipo_nota": "B",
+      "pais_evento": "Panamá",
+      "jugadores": [
+        {
+          "nombre": "Jorge",
+          "pais": ""
+        },
+        {
+          "nombre": "Ronald",
+          "pais": ""
+        },
+        {
+          "nombre": "Hertsel",
+          "pais": ""
+        },
+        {
+          "nombre": "Carlos",
+          "pais": "México"
+        },
+        {
+          "nombre": "Alex",
+          "pais": "México"
+        },
+        {
+          "nombre": "Raymond Pérez",
+          "pais": "Venezuela, Panamá"
+        }
+      ],
+      "serie": "WSOP Circuit",
+      "festival": "WSOPC Panamá",
+      "evento": "Main Event",
+      "salas": [
+        "GGPoker"
+      ],
+      "premio": "USD143,600",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-12-16-6e222deb": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Snoop Dogg",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Ivey",
+          "pais": ""
+        },
+        {
+          "nombre": "Doug Polk",
+          "pais": ""
+        }
+      ],
+      "serie": "WPT",
+      "salas": [
+        "WPT Global"
+      ],
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-12-16-24d37fbd": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Gina Hinojosa",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-11-20-9dd0852f": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Jonathan Jaffe",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Nikita Kuznetsov",
+          "pais": "Rusia"
+        },
+        {
+          "nombre": "Yannick Schumacher",
+          "pais": "Alemania"
+        },
+        {
+          "nombre": "Juan Pardo",
+          "pais": ""
+        },
+        {
+          "nombre": "Gabriel Tavares",
+          "pais": ""
+        },
+        {
+          "nombre": "Dejan Kaladjurdjevic",
+          "pais": "Montenegro"
+        }
+      ],
+      "serie": "Triton",
+      "festival": "Triton North Cyprus 2026",
+      "evento": "$50,000 No-Limit Hold'em Eight Max",
+      "salas": [
+        "CoinPoker"
+      ],
+      "premio": "$1,627,000",
+      "descartado": [
+        "país de Juan Pardo «España» sin evidencia en el texto",
+        "país de Gabriel Tavares «Brasil» sin evidencia en el texto"
+      ],
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-10-28-55627bdd": {
+      "tipo_nota": "D",
+      "jugadores": [
+        {
+          "nombre": "Jonatas Gomes",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Alan Karas",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Artur Berg",
+          "pais": ""
+        },
+        {
+          "nombre": "monteiro23",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Bruno Claudino",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Gustavo Mastelotto",
+          "pais": "Brasil"
+        }
+      ],
+      "serie": "GGMasters",
+      "salas": [
+        "GGPoker"
+      ],
+      "premio": "US$ 157.649",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-11-24-d0c30cb7": {
+      "tipo_nota": "C",
+      "pais_evento": "Chipre",
+      "jugadores": [
+        {
+          "nombre": "Pieter Aerts",
+          "pais": "Bélgica"
+        },
+        {
+          "nombre": "Sergio Aido",
+          "pais": "España"
+        },
+        {
+          "nombre": "Juan Pardo",
+          "pais": "España"
+        },
+        {
+          "nombre": "Eelis Parssinen",
+          "pais": "Finlandia"
+        },
+        {
+          "nombre": "Sebastian Gaehl",
+          "pais": "Alemania"
+        },
+        {
+          "nombre": "Phil Ivey",
+          "pais": ""
+        }
+      ],
+      "serie": "Triton",
+      "festival": "Triton Super High Roller Series de Chipre",
+      "evento": "Evento #8: 60.000 $ NLH 7-Handed",
+      "premio": "US$ 1.434.000",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-12-16-af1dad44": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Terelle Tavares",
+          "pais": ""
+        },
+        {
+          "nombre": "Scott McGrory",
+          "pais": ""
+        }
+      ],
+      "festival": "Grosvenor Behemoth",
+      "evento": "Main Event",
+      "salas": [
+        "GGPoker"
+      ],
+      "premio": "£59.730",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
+    },
+    "2026-11-10-89aa1396": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Tobias Schwecht",
+          "pais": ""
+        },
+        {
+          "nombre": "Ronnie Kaiser",
+          "pais": "Suiza"
+        },
+        {
+          "nombre": "Eelis Parssinen",
+          "pais": "Finlandia"
+        },
+        {
+          "nombre": "Artisom Lasouskii",
+          "pais": "Bielorrusia"
+        },
+        {
+          "nombre": "\"TripleBarr\"",
+          "pais": "Reino Unido"
+        },
+        {
+          "nombre": "Marcus Dieleman",
+          "pais": "Países Bajos"
+        }
+      ],
+      "serie": "GGMillion$",
+      "evento": "GGMillion$ Pot-Limit Omaha Bounty",
+      "salas": [
+        "GGPoker"
+      ],
+      "premio": "$301,133",
+      "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
+      "fecha": "2026-12-17"
     }
   },
   "series_propuestas": {
