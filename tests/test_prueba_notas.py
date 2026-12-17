@@ -18,7 +18,7 @@ from mesa.registro import id_hecho
 RAIZ = Path(__file__).resolve().parent.parent
 HOY = date(2026, 12, 18)
 AJUSTES = {"prueba_notas": {"activa": True, "inicio": "2026-12-18", "fin": "2026-12-20", "barridos": 3,
-                            "tope_usd_dia": 7.0, "tope_usd_total": 14.0,
+                            "tope_usd_dia": 7.0, "tope_usd_total": 21.0,
                             "nota": {"modelo_extraer": "claude-haiku-5-5", "modelo_redactar": "claude-opus-5-5", "max_rondas_revisor": 1}},
            "precios_usd_por_millon": {}}
 FUENTE = "The Argentine pro Juan Pérez won the WSOP Circuit Panama Main Event in Panama City for $120,000."
@@ -123,3 +123,12 @@ def test_con_tool_real(tmp_path):
     prueba_notas.aplicar(r, HOY, {"id": "c"}, t, {}, {"corridas": []}, AJUSTES, None, Path(os.environ["PREPARAR_DIR_SEI"]),
                          llamar=Modelo(), descargar=lambda u, x: FUENTE)
     assert t[0]["version_notas"]["estado"] in ("lista", "con_errores")
+
+
+def test_gentilicio_regional_es_evidencia():
+    from mesa import completar
+    c = {"titulo": "Mark Lacoste gana", "texto": "El mendocino Mark Lacoste ganó.", "texto_fuente": ""}
+    v = completar.validar(c, {"jugadores": [{"nombre": "Mark Lacoste", "pais": "Argentina", "evidencia": "mendocino"}]},
+                          completar.catalogo_series(RAIZ), set())
+    assert v["jugadores"] == [{"nombre": "Mark Lacoste", "pais": "Argentina"}]
+    assert "mendocino" in prueba_notas.SISTEMA_EXTRAER_DATOS and "mendocino" in completar.SISTEMA

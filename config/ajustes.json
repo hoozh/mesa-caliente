@@ -58,7 +58,7 @@
     "fin": "2026-12-20",
     "barridos": 3,
     "tope_usd_dia": 7.0,
-    "tope_usd_total": 14.0,
+    "tope_usd_total": 21.0,
     "costo_estimado_primera": 0.4,
     "esfuerzo": {
       "claude-haiku-5-5": "low"

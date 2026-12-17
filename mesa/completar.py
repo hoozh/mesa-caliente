@@ -60,7 +60,7 @@ SISTEMA = (
     "copiado tal cual, en el idioma del texto.\n"
     "- jugadores: los protagonistas con nombre (hasta 6). pais, en español, solo si el texto lo dice (nacionalidad o "
     "bandera escrita); evidencia: el fragmento literal que lo dice. Si el texto no lo dice, pais y evidencia vacíos: no "
-    "uses lo que sepas del jugador.\n"
+    "uses lo que sepas del jugador. Un gentilicio de provincia, estado o ciudad cuenta como dicho por la fuente: «mendocino», «rosarino» o «cordobés» es Argentina; «paulista» o «carioca», Brasil; «regiomontano», México (evidencia: ese gentilicio). \n"
     "- serie: el circuito o serie, con el nombre de la lista de series si está ahí; si no está, el nombre más corto con "
     "que la nombra el texto. festival: la edición o parada (\"WSOP Circuit Panamá 2026\"). evento: el torneo dentro del "
     "festival (\"Main Event\", \"High Roller\"). Vacíos si no hay torneo.\n"

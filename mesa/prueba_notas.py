@@ -44,6 +44,7 @@ SISTEMA_EXTRAER_DATOS = (
     "En «datos»: pais_evento es el país donde se juega el evento en vivo, en español, vacío si es online o si no lo dice; "
     "un país (del evento o de un jugador) y el premio solo con «evidencia»: un fragmento literal y breve (hasta 10 "
     "palabras) copiado tal cual de una fuente, en su idioma. Si la fuente no lo dice, vacío: no uses lo que sepas. "
+    "Un gentilicio de provincia, estado o ciudad cuenta como dicho por la fuente: «mendocino», «rosarino» o «cordobés» es Argentina; «paulista» o «carioca», Brasil; «regiomontano», México (evidencia: ese gentilicio). "
     "serie es el circuito («WSOP Circuit»), festival la parada («WSOP Circuit Panamá 2026»), evento el torneo dentro "
     "del festival («Main Event»). premio.monto es el premio principal del ganador tal como lo escribe la fuente."
 )
@@ -166,7 +167,7 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
                  **(cfg.get("nota") or {})}
     precios = {**(leer_json(Path(raiz) / "config" / "preparar.json", {}) or {}).get("precios_usd_por_millon", {}),
                **ajustes.get("precios_usd_por_millon", {})}
-    tope_dia, tope_total = float(cfg.get("tope_usd_dia", 7)), float(cfg.get("tope_usd_total", 14))
+    tope_dia, tope_total = float(cfg.get("tope_usd_dia", 7)), float(cfg.get("tope_usd_total", 21))
     resumen = {"tarjetas": len(tarjetas), "hechas": 0, "listas": 0, "saltadas": {}, "costo_usd": 0.0}
     series, salas = completar.catalogo_series(raiz), {s["nombre"] for s in cargar_salas(raiz)["salas"]}
     base_comp = completar._cargar(Path(raiz) / "data" / "base" / "completado.json")
