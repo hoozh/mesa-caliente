@@ -1948,6 +1948,16 @@
       "tokens_salida": 45644,
       "costo_usd": 0.016265,
       "noticias": 33
+    },
+    {
+      "fecha": "2026-12-18",
+      "id": "perfil-martin-kabrhel-0213",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 1409,
+      "tokens_salida": 187,
+      "costo_usd": 0.002344,
+      "estado": "ok"
     }
   ]
 }
