@@ -1958,6 +1958,16 @@
       "tokens_salida": 187,
       "costo_usd": 0.002344,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-18",
+      "id": "perfil-daniel-dvoress-0214",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 1502,
+      "tokens_salida": 175,
+      "costo_usd": 0.002377,
+      "estado": "ok"
     }
   ]
 }
