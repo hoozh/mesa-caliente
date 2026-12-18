@@ -130,6 +130,14 @@
       ],
       "alta": "2026-12-18",
       "estado": "activo"
+    },
+    {
+      "nombre": "WPT Prime Championship",
+      "palabras_clave": [
+        "WPT Prime Championship"
+      ],
+      "alta": "2026-12-18",
+      "estado": "activo"
     }
   ]
 }
