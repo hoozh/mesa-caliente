@@ -106,6 +106,14 @@
       ],
       "alta": "2026-12-18",
       "estado": "activo"
+    },
+    {
+      "nombre": "WSOP Player",
+      "palabras_clave": [
+        "WSOP Player"
+      ],
+      "alta": "2026-12-18",
+      "estado": "activo"
     }
   ]
 }
