@@ -1,0 +1,76 @@
+{
+  "fecha": "2026-12-18",
+  "titulo": "18 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "registro-20261218T022009",
+      "origen": "registro",
+      "titulo_mostrar": "Tarjeta creada desde el registro",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "2026-12-12",
+          "titulo": "Cómo una racha de bad beats afecta a tus decisiones futuras",
+          "resumen": "Un episodio del podcast de Red Chip Poker analiza cómo las rachas de bad beats alteran el juicio de los jugadores más allá de las matemáticas. Dos mecanismos psicológicos explican por qué el cerebro cambia decisiones sin razón en las cartas.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "",
+              "url": "https://www.poker-red.com/noticias/como-una-racha-de-bad-beats-afecta-a-tus-decisiones-futuras"
+            },
+            {
+              "nombre": "Pokerfuse",
+              "fecha": "2026-12-11",
+              "url": "https://pokerfuse.com/latest-news/2026/12/clubs-poker-brings-out-holiday-spirit-three-part/"
+            },
+            {
+              "nombre": "Código Poker",
+              "fecha": "",
+              "url": "https://codigopoker.com/noticias/rooms-y-plataformas/poker-anonimo-en-ignition-bodog"
+            }
+          ],
+          "cuerpo": "Red Chip Poker publicó el episodio «Bad Poker Math» en su podcast, que revisa las causas comunes de confusión con las matemáticas del poker. Aunque muchos jugadores saben calcular la equity de un proyecto de color en el flop, el problema aparece cuando hay un bote grande delante y una racha de bad beats reciente ha alterado el estado emocional.\n\nDos mecanismos psicológicos explican el cambio de decisiones. El primero es «la ley de los números pequeños», descrita en 1971 por Amos Tversky y Daniel Kahneman: la tendencia a esperar que una muestra corta refleje resultados de una muestra grande. Después de varios bad beats seguidos aparece la sensación de que algo no va bien; después de varias manos ganadas, la contraria. El segundo mecanismo, estudiado en 2001 por Yuval Rottenstreich y Christopher Hsee, muestra que cuando un resultado afecta mucho emocionalmente, el cerebro apenas registra diferencias entre probabilidades intermedias: con un bote pequeño, un 65% y un 85% parecen distintos; con un bote que equivale a una semana de trabajo, los dos se convierten en la misma sensación de «puede salir mal». El error se cuela en detalles: decisiones que resuelves en dos segundos te llevan diez, las apuestas de valor se encogen y los faroles desaparecen, aunque el rival no sabe que llevas cuatro all-ins perdidos y su rango de pago sea el mismo de hace una hora.",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/portada%20articulo%2010-12-2026.png",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/portada%20articulo%2010-12-2026.png",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/como-una-racha-de-bad-beats-afecta-a-tus-decisiones-futuras"
+            },
+            {
+              "url": "https://pokerfuse.com/share/pf/27044/d4f28dec72b8.jpg",
+              "fuente": "Pokerfuse",
+              "enlace": "https://pokerfuse.com/latest-news/2026/12/clubs-poker-brings-out-holiday-spirit-three-part/"
+            },
+            {
+              "url": "https://images.codigopoker.com/wp-content/uploads/2026/11/08143110/jugar-en-Ignition-Poker-principiantes.jpg",
+              "fuente": "Código Poker",
+              "enlace": "https://codigopoker.com/noticias/rooms-y-plataformas/poker-anonimo-en-ignition-bodog"
+            }
+          ],
+          "revisar": [
+            "comillas « » (van comillas rectas dobles)",
+            "tarjeta creada desde el registro"
+          ]
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [],
+        "texto": null
+      },
+      "notas": [
+        "Creada desde archivo (3dd7c9d44a0e), tamaño large."
+      ],
+      "uso": {
+        "tokens_entrada": 3035,
+        "tokens_salida": 519,
+        "tokens_cache_escritura": 44304,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.06101
+      },
+      "controles": []
+    }
+  ]
+}

@@ -45,6 +45,22 @@
       "secciones": [
         "salas-de-poker"
       ]
+    },
+    "2026-12-18-7e101b8b": {
+      "oculta": true,
+      "original": {
+        "titulo": "Cómo una racha de bad beats afecta a tus decisiones futuras",
+        "resumen": "Un episodio del podcast de Red Chip Poker analiza cómo las rachas de bad beats alteran el juicio de los jugadores más allá de las matemáticas. Dos mecanismos psicológicos explican por qué el cerebro cambia decisiones sin razón en las cartas."
+      },
+      "historial": [
+        {
+          "fecha": "2026-12-18 02:20 UTC",
+          "motivo": "Creada desde archivo (large); oculta hasta revisarla.",
+          "campos": [
+            "oculta"
+          ]
+        }
+      ]
     }
   },
   "nota": "Ediciones manuales del administrador por id de tarjeta (el mismo id del registro). Cada una guarda el original y el historial de correcciones: SEI lo usa para aprender."
