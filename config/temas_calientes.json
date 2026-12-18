@@ -138,6 +138,14 @@
       ],
       "alta": "2026-12-18",
       "estado": "activo"
+    },
+    {
+      "nombre": "Big Game",
+      "palabras_clave": [
+        "Big Game"
+      ],
+      "alta": "2026-12-18",
+      "estado": "activo"
     }
   ]
 }
