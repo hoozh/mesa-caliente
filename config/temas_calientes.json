@@ -90,6 +90,14 @@
       ],
       "alta": "2026-12-18",
       "estado": "activo"
+    },
+    {
+      "nombre": "CAP Rosario",
+      "palabras_clave": [
+        "CAP Rosario"
+      ],
+      "alta": "2026-12-18",
+      "estado": "activo"
     }
   ]
 }
