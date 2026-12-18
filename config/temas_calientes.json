@@ -98,6 +98,14 @@
       ],
       "alta": "2026-12-18",
       "estado": "activo"
+    },
+    {
+      "nombre": "WPT World Championship",
+      "palabras_clave": [
+        "WPT World Championship"
+      ],
+      "alta": "2026-12-18",
+      "estado": "activo"
     }
   ]
 }
