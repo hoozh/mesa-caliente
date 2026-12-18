@@ -122,6 +122,14 @@
       ],
       "alta": "2026-12-18",
       "estado": "activo"
+    },
+    {
+      "nombre": "WSOP Circuit",
+      "palabras_clave": [
+        "WSOP Circuit"
+      ],
+      "alta": "2026-12-18",
+      "estado": "activo"
     }
   ]
 }
