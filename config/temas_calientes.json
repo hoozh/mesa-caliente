@@ -50,6 +50,14 @@
       ],
       "alta": "2026-11-27",
       "estado": "activo"
+    },
+    {
+      "nombre": "EPT Praga",
+      "palabras_clave": [
+        "EPT Praga"
+      ],
+      "alta": "2026-12-18",
+      "estado": "activo"
     }
   ]
 }
