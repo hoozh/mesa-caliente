@@ -1990,6 +1990,17 @@
       "costo_usd": 0.06101,
       "estado": "ok",
       "tamano": "large"
+    },
+    {
+      "fecha": "2026-12-18",
+      "id": "completar-base-TQTrP1D8",
+      "tipo": "completar_base",
+      "modelo": "claude-haiku-5-5",
+      "lote": true,
+      "tokens_entrada": 86338,
+      "tokens_salida": 37479,
+      "costo_usd": 0.013687,
+      "noticias": 32
     }
   ]
 }

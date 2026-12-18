@@ -16824,6 +16824,287 @@
       "premio": "$301,133",
       "lote": "msgbatch_018HNJxybQECBNVxYrYMmDCF",
       "fecha": "2026-12-17"
+    },
+    "2026-10-22-6311d84b": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Gustavo Campos",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Aleks Ponakovs",
+          "pais": "Letonia"
+        },
+        {
+          "nombre": "Kelvin Kerber",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Rodrigo Selouan",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Andrii Novak",
+          "pais": "Ucrania"
+        },
+        {
+          "nombre": "BECAUSE-OF-YOU",
+          "pais": "Israel"
+        }
+      ],
+      "serie": "GGMillion$",
+      "evento": "US$ 10.000 GGMillion$ HR",
+      "salas": [
+        "GGPoker"
+      ],
+      "premio": "US$ 405.959",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-fb9d7c24": {
+      "tipo_nota": "B",
+      "jugadores": [
+        {
+          "nombre": "John Hennigan",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Ivey",
+          "pais": ""
+        },
+        {
+          "nombre": "Liv Boeree",
+          "pais": ""
+        },
+        {
+          "nombre": "Scott Stewart",
+          "pais": ""
+        },
+        {
+          "nombre": "Eliot Hudon",
+          "pais": ""
+        },
+        {
+          "nombre": "Dan Sepiol",
+          "pais": ""
+        }
+      ],
+      "serie": "WPT",
+      "festival": "WPT World Championship",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-8a469185": {
+      "tipo_nota": "C",
+      "pais_evento": "Estados Unidos",
+      "jugadores": [
+        {
+          "nombre": "Ariel Mantel",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Frank Menendez",
+          "pais": ""
+        }
+      ],
+      "serie": "WPT",
+      "festival": "WPT Championship",
+      "evento": "Mixed Triple Draw",
+      "premio": "US$35.494",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-ae29b921": {
+      "tipo_nota": "B",
+      "pais_evento": "España",
+      "serie_propuesta": "CNP Winamax",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-751b69c9": {
+      "tipo_nota": "F",
+      "jugadores": [
+        {
+          "nombre": "Liv Boeree",
+          "pais": ""
+        },
+        {
+          "nombre": "James Hartigan",
+          "pais": ""
+        },
+        {
+          "nombre": "Maria Konnikova",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-5bac2156": {
+      "tipo_nota": "H",
+      "jugadores": [
+        {
+          "nombre": "Jeremy Becker",
+          "pais": ""
+        },
+        {
+          "nombre": "Adrian Mateos",
+          "pais": "España"
+        }
+      ],
+      "serie": "Poker Masters",
+      "festival": "Poker Masters 2026",
+      "evento": "Event #5: $10,000 No-Limit Hold'em",
+      "premio": "$229,500",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-a0d66877": {
+      "tipo_nota": "B",
+      "serie": "WSOP Paradise",
+      "festival": "WSOP Paradise 2026",
+      "evento": "Super Main Event",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-16e349fb": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Mark Lacoste",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Alfonso De Blasis",
+          "pais": ""
+        },
+        {
+          "nombre": "Cristian Tucci",
+          "pais": ""
+        },
+        {
+          "nombre": "Francisco Barbero",
+          "pais": ""
+        }
+      ],
+      "serie": "CAP",
+      "festival": "Gran Final del CAP Rosario",
+      "evento": "Super High Roller",
+      "premio": "US$26.238",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-db392395": {
+      "tipo_nota": "F",
+      "jugadores": [
+        {
+          "nombre": "Pavlin Djokov",
+          "pais": ""
+        }
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-602f7585": {
+      "tipo_nota": "A",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-11-24-6c338119": {
+      "tipo_nota": "D",
+      "pais_evento": "Brasil",
+      "jugadores": [
+        {
+          "nombre": "Luis Felipe Correa",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Julio Alfonsín",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Gaspar Fernández",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Guilherme Gomes Do Carmo",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "André Moreira",
+          "pais": "Portugal"
+        },
+        {
+          "nombre": "Neymar Jr.",
+          "pais": ""
+        }
+      ],
+      "serie": "BSOP",
+      "festival": "BSOP Millions 2026",
+      "evento": "Millionaire Maker",
+      "salas": [
+        "PokerStars"
+      ],
+      "premio": "R$ 1 millón",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-12-17-bf26ddfc": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Rohan Sanganeria",
+          "pais": ""
+        },
+        {
+          "nombre": "Simon Britton",
+          "pais": ""
+        },
+        {
+          "nombre": "Mark Seif",
+          "pais": ""
+        },
+        {
+          "nombre": "Nick Pupillo",
+          "pais": ""
+        },
+        {
+          "nombre": "Brandon Sunshine",
+          "pais": ""
+        }
+      ],
+      "serie": "WPT Prime",
+      "evento": "WPT Prime Championship",
+      "premio": "$1.130.580",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
+    },
+    "2026-10-21-9b25770a": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Paulo Brombim",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Jonathan Wolter",
+          "pais": "Brasil"
+        }
+      ],
+      "evento": "US$ 530 Bounty Builder High Roller",
+      "salas": [
+        "PokerStars"
+      ],
+      "premio": "US$ 10.770",
+      "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
+      "fecha": "2026-12-18"
     }
   },
   "series_propuestas": {
@@ -16904,7 +17185,7 @@
     "PokerStars Open": 2,
     "Fall Poker Open": 1,
     "Trident Poker Series": 1,
-    "CNP Winamax": 1,
+    "CNP Winamax": 2,
     "Trailblazer Poker Tour": 1,
     "Spooky Season": 1,
     "Jacked Series": 1,

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17 20:35 UTC",
+  "generado": "2026-12-18 20:32 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -27,8 +27,34 @@
         "eventos"
       ],
       "salas": [],
-      "jugadores": [],
-      "torneo": "",
+      "jugadores": [
+        {
+          "nombre": "John Hennigan",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Ivey",
+          "pais": "",
+          "personalidad": "phil-ivey"
+        },
+        {
+          "nombre": "Liv Boeree",
+          "pais": ""
+        },
+        {
+          "nombre": "Scott Stewart",
+          "pais": ""
+        },
+        {
+          "nombre": "Eliot Hudon",
+          "pais": ""
+        },
+        {
+          "nombre": "Dan Sepiol",
+          "pais": ""
+        }
+      ],
+      "torneo": "WPT World Championship",
       "pais_evento": "",
       "paises": [],
       "temas": [
@@ -99,14 +125,16 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WPT",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores",
+        "torneo"
+      ],
       "faltan": [
-        "torneo o serie",
         "país del evento"
       ],
-      "torneo_normalizado": "",
+      "torneo_normalizado": "WPT World Championship",
       "completa": false
     },
     {
@@ -184,7 +212,7 @@
           "pais": ""
         }
       ],
-      "torneo": "",
+      "torneo": "WPT Prime",
       "pais_evento": "",
       "paises": [],
       "temas": [],
@@ -235,11 +263,12 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "WPT Prime",
+      "premio": "$1.130.580",
+      "completado": [
+        "torneo"
+      ],
       "faltan": [
-        "torneo o serie",
         "país del evento"
       ],
       "torneo_normalizado": "",
@@ -360,8 +389,10 @@
       "salas": [],
       "jugadores": [],
       "torneo": "",
-      "pais_evento": "",
-      "paises": [],
+      "pais_evento": "España",
+      "paises": [
+        "España"
+      ],
       "temas": [],
       "cifras": [],
       "fuentes": [
@@ -381,10 +412,11 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "pais_evento"
+      ],
       "faltan": [
-        "torneo o serie",
-        "país del evento"
+        "torneo o serie"
       ],
       "torneo_normalizado": "",
       "completa": false
@@ -405,7 +437,7 @@
       ],
       "salas": [],
       "jugadores": [],
-      "torneo": "",
+      "torneo": "WSOP Paradise 2026",
       "pais_evento": "",
       "paises": [],
       "temas": [
@@ -434,11 +466,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "WSOP Paradise",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "torneo"
+      ],
       "faltan": [],
-      "torneo_normalizado": "",
+      "torneo_normalizado": "WSOP Paradise",
       "completa": true
     },
     {
@@ -462,10 +496,11 @@
           "pais": "Argentina"
         }
       ],
-      "torneo": "",
-      "pais_evento": "",
+      "torneo": "WPT Championship",
+      "pais_evento": "Estados Unidos",
       "paises": [
-        "Argentina"
+        "Argentina",
+        "Estados Unidos"
       ],
       "temas": [
         "WSOP Paradise"
@@ -511,15 +546,15 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
-      "faltan": [
-        "torneo o serie",
-        "país del evento"
+      "serie": "WPT",
+      "premio": "US$35.494",
+      "completado": [
+        "pais_evento",
+        "torneo"
       ],
+      "faltan": [],
       "torneo_normalizado": "",
-      "completa": false
+      "completa": true
     },
     {
       "id": "2026-12-17-751b69c9",
@@ -644,13 +679,15 @@
         },
         {
           "nombre": "Adrian Mateos",
-          "pais": "",
+          "pais": "España",
           "personalidad": "adrian-mateos"
         }
       ],
-      "torneo": "",
+      "torneo": "Poker Masters 2026",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "España"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -687,11 +724,14 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "Poker Masters",
+      "premio": "$229,500",
+      "completado": [
+        "pais de jugador",
+        "torneo"
+      ],
       "faltan": [],
-      "torneo_normalizado": "",
+      "torneo_normalizado": "Poker Masters",
       "completa": true
     },
     {
@@ -712,16 +752,18 @@
       "jugadores": [
         {
           "nombre": "Mark Lacoste",
-          "pais": ""
+          "pais": "Argentina"
         },
         {
           "nombre": "Alfonso De Blasis",
           "pais": ""
         }
       ],
-      "torneo": "",
+      "torneo": "Gran Final del CAP Rosario",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Argentina"
+      ],
       "temas": [],
       "cifras": [],
       "fuentes": [
@@ -739,15 +781,16 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
-      "faltan": [
-        "torneo o serie",
-        "país del evento",
-        "premio"
+      "serie": "CAP",
+      "premio": "US$26.238",
+      "completado": [
+        "pais de jugador",
+        "torneo"
       ],
-      "torneo_normalizado": "",
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "Gran Final del CAP Rosario",
       "completa": false
     },
     {
@@ -2102,7 +2145,8 @@
         },
         {
           "nombre": "Martin Kabrhel",
-          "pais": "Chequia"
+          "pais": "Chequia",
+          "personalidad": "martin-kabrhel"
         }
       ],
       "torneo": "WSOP Paradise",
@@ -2454,7 +2498,8 @@
       "jugadores": [
         {
           "nombre": "Martin Kabrhel",
-          "pais": "República Checa"
+          "pais": "República Checa",
+          "personalidad": "martin-kabrhel"
         },
         {
           "nombre": "Daniel Negreanu",
@@ -5210,7 +5255,8 @@
       "jugadores": [
         {
           "nombre": "Martin Kabrhel",
-          "pais": "Chequia"
+          "pais": "Chequia",
+          "personalidad": "martin-kabrhel"
         }
       ],
       "torneo": "WSOP $250,000 Pro-Am",
@@ -5590,7 +5636,8 @@
       "jugadores": [
         {
           "nombre": "Martin Kabrhel",
-          "pais": ""
+          "pais": "",
+          "personalidad": "martin-kabrhel"
         }
       ],
       "torneo": "WSOP",
@@ -6595,7 +6642,8 @@
         },
         {
           "nombre": "Martin Kabrhel",
-          "pais": "República Checa"
+          "pais": "República Checa",
+          "personalidad": "martin-kabrhel"
         }
       ],
       "torneo": "WSOP Player of the Year 2026",
@@ -7012,7 +7060,8 @@
       "jugadores": [
         {
           "nombre": "Daniel Dvoress",
-          "pais": "Canadá"
+          "pais": "Canadá",
+          "personalidad": "daniel-dvoress"
         },
         {
           "nombre": "Punnat Punsri",
@@ -10856,7 +10905,8 @@
         },
         {
           "nombre": "Daniel Dvoress",
-          "pais": ""
+          "pais": "",
+          "personalidad": "daniel-dvoress"
         },
         {
           "nombre": "Nikita Kuznetsov",
@@ -12934,20 +12984,50 @@
       "semana": "2026-W48",
       "titulo": "BSOP Millions Millionaire Maker bate récord brasileño con 5.051 entradas",
       "tipo": "resultado",
-      "tipo_nota": "C",
-      "tipo_nota_origen": "tipo del registro",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
       "secciones": [
         "latam",
         "eventos"
       ],
-      "salas": [],
-      "jugadores": [],
-      "torneo": "",
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Luis Felipe Correa",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Julio Alfonsín",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Gaspar Fernández",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Guilherme Gomes Do Carmo",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "André Moreira",
+          "pais": "Portugal"
+        },
+        {
+          "nombre": "Neymar Jr.",
+          "pais": "",
+          "personalidad": "neymar-jr"
+        }
+      ],
+      "torneo": "BSOP Millions 2026",
       "pais_evento": "Brasil",
       "paises": [
-        "Brasil"
+        "Argentina",
+        "Brasil",
+        "Portugal"
       ],
       "temas": [],
       "cifras": [
@@ -13009,15 +13089,18 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
-      "faltan": [
-        "texto de la noticia",
+      "serie": "BSOP",
+      "premio": "R$ 1 millón",
+      "completado": [
         "jugadores",
-        "torneo o serie"
+        "salas",
+        "torneo",
+        "tipo de nota"
       ],
-      "torneo_normalizado": "",
+      "faltan": [
+        "texto de la noticia"
+      ],
+      "torneo_normalizado": "BSOP Millions",
       "completa": false
     },
     {
@@ -13106,7 +13189,8 @@
         },
         {
           "nombre": "Jonathan Jaffe",
-          "pais": "Estados Unidos"
+          "pais": "Estados Unidos",
+          "personalidad": "jonathan-jaffe"
         }
       ],
       "torneo": "Triton Super High Roller Series North Cyprus",
@@ -15524,7 +15608,8 @@
       "jugadores": [
         {
           "nombre": "Jonathan Jaffe",
-          "pais": "Estados Unidos"
+          "pais": "Estados Unidos",
+          "personalidad": "jonathan-jaffe"
         }
       ],
       "torneo": "Triton North Cyprus 2026",
@@ -17765,7 +17850,8 @@
         },
         {
           "nombre": "Daniel Dvoress",
-          "pais": ""
+          "pais": "",
+          "personalidad": "daniel-dvoress"
         }
       ],
       "torneo": "Triton Super High Roller Series North Cyprus $30.000",
@@ -35727,7 +35813,8 @@
         },
         {
           "nombre": "Daniel Dvoress",
-          "pais": ""
+          "pais": "",
+          "personalidad": "daniel-dvoress"
         },
         {
           "nombre": "Joshua Gebissa",
@@ -36941,8 +37028,8 @@
       "semana": "2026-W43",
       "titulo": "Gustavo Campos gana su segundo US$ 10.000 GGMillion$ HR con US$ 405.959",
       "tipo": "resultado",
-      "tipo_nota": "D",
-      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
       "secciones": [
@@ -36955,24 +37042,27 @@
       "jugadores": [
         {
           "nombre": "Gustavo Campos",
-          "pais": ""
+          "pais": "Brasil"
         },
         {
           "nombre": "Aleks Ponakovs",
-          "pais": ""
+          "pais": "Letonia"
         },
         {
           "nombre": "Kelvin Kerber",
-          "pais": ""
+          "pais": "Brasil"
         },
         {
           "nombre": "Rodrigo Selouan",
-          "pais": ""
+          "pais": "Brasil"
         }
       ],
       "torneo": "US$ 10.000 GGMillion$ HR",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Brasil",
+        "Letonia"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -37028,13 +37118,15 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
-      "premio": "",
-      "completado": [],
+      "serie": "GGMillion$",
+      "premio": "US$ 405.959",
+      "completado": [
+        "pais de jugador",
+        "tipo de nota"
+      ],
       "faltan": [
         "texto de la noticia",
-        "país del evento",
-        "confirmar el tipo de nota"
+        "país del evento"
       ],
       "torneo_normalizado": "",
       "completa": false
@@ -37637,16 +37729,18 @@
       "jugadores": [
         {
           "nombre": "Paulo Brombim",
-          "pais": ""
+          "pais": "Brasil"
         },
         {
           "nombre": "Jonathan Wolter",
-          "pais": ""
+          "pais": "Brasil"
         }
       ],
       "torneo": "US$ 530 Bounty Builder HR",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Brasil"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -37684,8 +37778,10 @@
       "oculta": false,
       "revisar": [],
       "serie": "",
-      "premio": "",
-      "completado": [],
+      "premio": "US$ 10.770",
+      "completado": [
+        "pais de jugador"
+      ],
       "faltan": [
         "texto de la noticia",
         "país del evento"
@@ -40277,10 +40373,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -40347,10 +40440,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -40372,14 +40462,7 @@
         "Tema: Adrián Mateos",
         "Tema: No-Limit Hold'em"
       ],
-      "cifras": [
-        {
-          "texto": "$229,500",
-          "valor": 229500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker.org",
@@ -40431,7 +40514,8 @@
       ],
       "faltan": [
         "texto de la noticia",
-        "país del evento"
+        "país del evento",
+        "premio"
       ],
       "torneo_normalizado": "Poker Masters",
       "completa": false
@@ -40446,10 +40530,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -40520,10 +40601,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -40586,10 +40664,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -55644,7 +55719,8 @@
       "jugadores": [
         {
           "nombre": "Daniel Dvoress",
-          "pais": "Canadá"
+          "pais": "Canadá",
+          "personalidad": "daniel-dvoress"
         },
         {
           "nombre": "Danny Tang",

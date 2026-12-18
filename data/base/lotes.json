@@ -2052,7 +2052,7 @@
     },
     {
       "id": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
-      "estado": "enviado",
+      "estado": "recogido",
       "creado": "2026-12-17 20:34 UTC",
       "noticias": 32,
       "registro": 14,
@@ -2091,6 +2091,24 @@
         "2026-11-24-6c338119",
         "2026-10-22-6311d84b",
         "2026-10-21-9b25770a"
+      ],
+      "recogido": "2026-12-18 20:32 UTC",
+      "costo_usd": 0.013687,
+      "errores": 1,
+      "motivos": {
+        "cortado (max_tokens)": 1
+      }
+    },
+    {
+      "id": "msgbatch_01AK6KxHt7yc9Jsraq6s98jB",
+      "estado": "enviado",
+      "creado": "2026-12-18 20:32 UTC",
+      "noticias": 1,
+      "registro": 1,
+      "archivo": 0,
+      "costo_maximo_usd": 0.000614,
+      "ids": [
+        "2026-12-17-bc8f25c9"
       ]
     }
   ]
