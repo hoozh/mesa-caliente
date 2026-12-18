@@ -82,6 +82,14 @@
       ],
       "alta": "2026-12-18",
       "estado": "activo"
+    },
+    {
+      "nombre": "PartyPoker Tour",
+      "palabras_clave": [
+        "PartyPoker Tour"
+      ],
+      "alta": "2026-12-18",
+      "estado": "activo"
     }
   ]
 }
