@@ -1968,6 +1968,16 @@
       "tokens_salida": 175,
       "costo_usd": 0.002377,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-18",
+      "id": "perfil-jonathan-jaffe-0215",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 737,
+      "tokens_salida": 134,
+      "costo_usd": 0.001407,
+      "estado": "ok"
     }
   ]
 }
