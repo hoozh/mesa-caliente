@@ -12,6 +12,11 @@ on:
         type: string
         required: false
         default: ""
+      fecha:
+        description: "Opcional. Barrido de recuperación de un día pasado (AAAA-MM-DD): toma solo lo publicado hasta ese día."
+        type: string
+        required: false
+        default: ""
       medir_sei:
         description: "Medición: redactar dos veces (sin y con los documentos de SEI) y registrar el costo de cada una"
         type: boolean
@@ -106,6 +111,7 @@ jobs:
           MESA_MODELO: ${{ vars.MESA_MODELO }}
           EVENTO: ${{ github.event_name }}
           ORIGEN_ENTRADA: ${{ inputs.origen }}
+          FECHA_RECUPERAR: ${{ inputs.fecha }}
           MESA_DIR_PRIVADO: ${{ env.TIENE_PRIVADO == 'true' && format('{0}/privado', github.workspace) || '' }}
           MESA_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei', runner.temp) || '' }}
           MESA_MEDIR_SEI: ${{ inputs.medir_sei && '1' || '' }}
@@ -134,6 +140,8 @@ jobs:
             python -m mesa.corrida --origen automatica --omitir-si-hubo-exito-hoy
           elif [ "$origen" = "externo" ]; then
             python -m mesa.corrida --origen externo --omitir-si-hubo-exito-hoy
+          elif [ -n "$FECHA_RECUPERAR" ]; then
+            python -m mesa.corrida --origen manual --fecha "$FECHA_RECUPERAR"
           else
             python -m mesa.corrida --origen manual
           fi

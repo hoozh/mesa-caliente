@@ -326,6 +326,11 @@ def modo_de_lectura(items: list[dict]) -> str:
     return "fecha"
 
 
+# Margen para fechas «del futuro» (husos horarios mal declarados). Un barrido de recuperación de un día pasado
+# (corrida --fecha) lo pone en cero, para no tomar lo publicado después de ese día.
+TOLERANCIA_FUTURO = timedelta(days=1)
+
+
 def filtrar_fuente(items: list[dict], vistos: set[str], corte: datetime, ahora: datetime,
                    tope: int, primera_vez: bool, prioridad=None, descartar_dia1=None,
                    tope_prioritarios: int | None = None) -> tuple[list[dict], dict]:
@@ -342,7 +347,7 @@ def filtrar_fuente(items: list[dict], vistos: set[str], corte: datetime, ahora: 
     if modo == "fecha":
         for it in sorted(items, key=lambda i: i["fecha"], reverse=True):
             f = datetime.fromisoformat(it["fecha"])
-            if f < corte or f > ahora + timedelta(days=1):
+            if f < corte or f > ahora + TOLERANCIA_FUTURO:
                 conteo["por_fecha"] += 1
                 continue
             norm = normalizar_url(it["url"])
