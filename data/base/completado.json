@@ -17520,6 +17520,32 @@
       "hechos_con_fuente": 12,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-17-bc8f25c9": {
+      "tipo_nota": "C",
+      "jugadores": [
+        {
+          "nombre": "Protetor77",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Earnshaw",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "DimasThe1st",
+          "pais": ""
+        },
+        {
+          "nombre": "Timchief5",
+          "pais": ""
+        }
+      ],
+      "serie_propuesta": "888",
+      "evento": "Mystery Bounty Main Event",
+      "premio": "$5.666",
+      "lote": "msgbatch_01AK6KxHt7yc9Jsraq6s98jB",
+      "fecha": "2026-12-19"
     }
   },
   "series_propuestas": {
@@ -17615,6 +17641,7 @@
     "The Venom": 1,
     "Winter Giveaway Series": 1,
     "CoinMillion": 1,
-    "Winamax Poker Open": 1
+    "Winamax Poker Open": 1,
+    "888": 1
   }
 }

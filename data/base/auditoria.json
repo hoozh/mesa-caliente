@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19 12:04 UTC",
+  "generado": "2026-12-19 19:51 UTC",
   "fecha": "2026-12-19",
   "desde": "2026-09-21",
   "hasta": "2026-12-19",
@@ -22,7 +22,7 @@
     "jugadores": 3
   },
   "jugadores": 1370,
-  "jugadores_con_pais": 422,
+  "jugadores_con_pais": 424,
   "por_seccion": {
     "general": 587,
     "latam": 229,
@@ -67,7 +67,7 @@
     "República Checa": 2,
     "México": 2
   },
-  "completadas_por_lote": 608,
+  "completadas_por_lote": 609,
   "por_serie": {
     "WSOP Circuit": 74,
     "BSOP": 32,

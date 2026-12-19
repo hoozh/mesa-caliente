@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19 12:04 UTC",
+  "generado": "2026-12-19 19:51 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -1739,16 +1739,18 @@
       "jugadores": [
         {
           "nombre": "Earnshaw",
-          "pais": ""
+          "pais": "Brasil"
         },
         {
           "nombre": "Protetor77",
-          "pais": ""
+          "pais": "Brasil"
         }
       ],
       "torneo": "",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Brasil"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -1810,8 +1812,10 @@
       "oculta": false,
       "revisar": [],
       "serie": "",
-      "premio": "",
-      "completado": [],
+      "premio": "$5.666",
+      "completado": [
+        "pais de jugador"
+      ],
       "faltan": [
         "torneo o serie",
         "país del evento"
