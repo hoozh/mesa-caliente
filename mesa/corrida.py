@@ -37,11 +37,14 @@ TEXTO_LATAM_VACIO = "Sin novedades relevantes de la escena argentina y latinoame
 ESTADOS_EXITOSOS = ("ok", "sin_noticias")
 
 
+ORIGENES_BARRIDO = ("automatica", "externo", "manual")
+
+
 def ultima_corrida_exitosa(raiz: Path, antes_de: datetime) -> datetime | None:
-    """Hora de inicio de la última corrida exitosa (las importadas no cuentan)."""
+    """Hora de inicio del último barrido exitoso (las corridas importadas y las tarjetas del registro no cuentan)."""
     for d in cargar_dias(raiz):  # del día más reciente al más antiguo
         for c in reversed(d.get("corridas", [])):
-            if c.get("origen") == "importada" or c.get("estado") not in ESTADOS_EXITOSOS:
+            if c.get("origen") not in ORIGENES_BARRIDO or c.get("estado") not in ESTADOS_EXITOSOS:
                 continue
             try:
                 momento = datetime.strptime(c["id"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
@@ -169,9 +172,11 @@ def previos_recientes(raiz: Path, hoy: date, dias: int = 5) -> list[dict]:
 
 
 def hubo_corrida_exitosa(raiz: Path, dia: date) -> bool:
-    """¿Ya hubo hoy una corrida exitosa (automática o manual)? Las importadas no cuentan."""
+    """¿Ya hubo hoy un barrido exitoso (automático, externo o manual)? Solo cuentan los barridos: las corridas
+    importadas y las tarjetas creadas a mano desde el registro («registro») no (18 dic: una tarjeta creada desde el
+    registro a las 02:19 UTC hizo que se omitieran todos los barridos del día)."""
     datos = leer_json(ruta_dia(raiz, dia)) or {}
-    return any(c.get("origen") != "importada" and c.get("estado") in ESTADOS_EXITOSOS
+    return any(c.get("origen") in ORIGENES_BARRIDO and c.get("estado") in ESTADOS_EXITOSOS
                for c in datos.get("corridas", []))
 
 
@@ -779,8 +784,22 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--solo-recoleccion", action="store_true")
     p.add_argument("--omitir-si-hubo-exito-hoy", action="store_true",
                    help="Para los horarios programados: no hace nada si hoy ya hubo una corrida exitosa.")
+    p.add_argument("--fecha", default="",
+                   help="Barrido de recuperación de un día pasado (AAAA-MM-DD): corre como si fueran las 23:59 UTC de ese "
+                        "día y no toma lo publicado después (18 dic 2026).")
     args = p.parse_args(argv)
     ahora = ahora_utc()
+    if args.fecha:
+        dia = date.fromisoformat(args.fecha)
+        if dia >= ahora.date():
+            print("La fecha de recuperación tiene que ser un día pasado.")
+            return 2
+        if hubo_corrida_exitosa(RAIZ, dia):
+            print(f"El {dia.isoformat()} ya tiene un barrido exitoso: no se recupera.")
+            return 0
+        ahora = datetime(dia.year, dia.month, dia.day, 23, 59, 59, tzinfo=timezone.utc)
+        recoleccion.TOLERANCIA_FUTURO = timedelta(0)
+        print(f"Barrido de recuperación del {dia.isoformat()} (hasta las 23:59 UTC).")
     if args.solo_recoleccion:
         return probar_recoleccion(RAIZ, ahora)
     if args.omitir_si_hubo_exito_hoy and hubo_corrida_exitosa(RAIZ, ahora.date()):

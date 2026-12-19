@@ -2,7 +2,7 @@
 
 No cambian el texto: si algo aparece, la tarjeta queda marcada para revisión en el administrador
 (campo 'revisar' con los motivos).
-- Comillas angulares « »: en GipsyTeam van comillas rectas dobles.
+- Comillas angulares « »: en el texto publicado van comillas curvas “ ” (reglas comunes de SEI §3).
 - Frases que hablan de la fuente en vez de la noticia ("la fuente no precisa", "según la información disponible").
 - Citas que siguen en inglés.
 """
@@ -50,7 +50,7 @@ def motivos(tarjeta: dict) -> list[str]:
     texto = "\n".join(str(tarjeta.get(k) or "") for k in ("titulo", "resumen", "cuerpo", "novedad"))
     salida = []
     if "«" in texto or "»" in texto:
-        salida.append("comillas « » (van comillas rectas dobles)")
+        salida.append("comillas « » (van comillas curvas “ ”, reglas comunes §3)")
     meta = _META.search(texto)
     if meta:
         salida.append(f"habla de la fuente en vez de la noticia: «{meta.group(0)}»")
