@@ -1,0 +1,984 @@
+{
+  "fecha": "2026-12-19",
+  "titulo": "19 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-19T12:00:36Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "19 dic 2026",
+            "titulo": "Matías Rubiolo [nacionalidad a confirmar] lidera mesa final del Main Event de Gran Final del CAP con 26 finalistas",
+            "resumen": "Matías Rubiolo encabeza el Main Event de la Gran Final del CAP en City Center Rosario con 26 jugadores en lucha por el primer lugar y $58.435 en premios. Rubiolo ganó además el Daily KO y el Flash Poker de la jornada anterior.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-19",
+                "url": "https://codigopoker.com/noticias/rubiolo-gran-final-cap"
+              }
+            ],
+            "cuerpo": "El Main Event de la Gran Final del CAP en City Center Rosario tiene 26 finalistas buscando coronarse campeones. Matías Rubiolo lidera con un stack de 3.400.000 fichas a ciegas de $30.000/$60.000 con ante de $60.000.\n\nRubiolo ha tenido una Gran Final destacada, ganando el Daily KO y el Flash Poker del jueves. Entre los finalistas figuran Patricio Robuschi, bicampeón argentino; Maximiliano Essayán, Rodrigo Córdoba, Matías Cirigliano, Darío Pelle, Enrique Von Meyeren, Facundo Díaz y Octavio Borra. El primer lugar otorga $58.435.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/19061555/Matias-Rubiolo-Gran-Final-CAP-2026-750x422.jpeg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/19061555/Matias-Rubiolo-Gran-Final-CAP-2026-750x422.jpeg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/rubiolo-gran-final-cap"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Matías Rubiolo [nacionalidad a confirmar] lidera mesa final del Main Event de Gran Final del CAP con 26 finalistas",
+              "resumen": "Matías Rubiolo encabeza el Main Event de la Gran Final del CAP en City Center Rosario con 26 jugadores en lucha por el primer lugar y $58.435 en premios. Rubiolo ganó además el Daily KO y el Flash Poker de la jornada anterior.",
+              "cuerpo": "El Main Event de la Gran Final del CAP en City Center Rosario tiene 26 finalistas buscando coronarse campeones. Matías Rubiolo lidera con un stack de 3.400.000 fichas a ciegas de $30.000/$60.000 con ante de $60.000.\n\nRubiolo ha tenido una Gran Final destacada, ganando el Daily KO y el Flash Poker del jueves. Entre los finalistas figuran Patricio Robuschi, bicampeón argentino; Maximiliano Essayán, Rodrigo Córdoba, Matías Cirigliano, Darío Pelle, Enrique Von Meyeren, Facundo Díaz y Octavio Borra. El primer lugar otorga $58.435."
+            },
+            "version_notas": {
+              "titulo": "Matías Rubiolo, campeón del Daily KO, sigue en carrera en el Main Event de la Gran Final del CAP",
+              "resumen": "Al Main Event de la Gran Final del CAP, en el City Center Rosario, le quedan 26 jugadores, entre ellos Matías Rubiolo, que ya ganó el Daily KO de la serie. El campeón se llevará $58,435 y el trofeo.",
+              "cuerpo": "Según informó [Código Poker](https://codigopoker.com/noticias/rubiolo-gran-final-cap), el Main Event de la Gran Final del CAP se juega el sábado en el City Center Rosario con 26 jugadores todavía en carrera. La jornada comienza a las 13:30 y termina cuando se conozca al campeón, que recibirá $58,435 y el trofeo.\nEl torneo tuvo un buy-in de $500 y reunió 827 entradas, con un bote de premios de $334,935. El 26° puesto cobra $1,900, por lo que todos los que siguen con vida ya tienen asegurado al menos ese monto.\nMatías Rubiolo llega a la jornada con un stack de 3.400.000 fichas, con el nivel en 30.000/60.000 y ante de 60.000. En esta Gran Final ya fue campeón del Daily KO y también se quedó con el título del Flash Poker del jueves.\nEntre los que siguen en el torneo está el argentino Patricio Robuschi, que suma dos títulos de Main Event y va por una tercera corona. También tienen asegurados $1,900 Maximiliano Essayán, Rodrigo Córdoba, Matías Cirigliano, Darío Pelle, Enrique Von Meyeren, Facundo Díaz y Octavio Borra.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Tipo: la nota se publica con el torneo en curso. Todavía no hay campeón, así que no es un resultado final. Se usó C como el tipo más cercano.",
+                "El titular de la tarjeta dice que Rubiolo «lidera». La fuente sólo da su stack (3.400.000), sin conteo de fichas del resto. No se escribió que lidere.",
+                "La tarjeta habla de «mesa final», pero quedan 26 jugadores. La bajada da $58.435 como premios totales, pero esa cifra es el premio del primer puesto. El bote total es de $334,935.",
+                "Nacionalidad de Matías Rubiolo y del resto de los jugadores, salvo Robuschi.",
+                "Fecha exacta del sábado: probablemente el 19 de diciembre, según la fecha de la noticia.",
+                "Huso de la hora 13:30: se supone hora local de Rosario (UTC-3).",
+                "Si el Flash Poker del jueves forma parte de la Gran Final del CAP.",
+                "En qué circuito o serie ganó Robuschi sus dos títulos de Main Event.",
+                "Nombre completo del CAP."
+              ],
+              "costo_usd": 0.372456
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "19 dic 2026",
+            "titulo": "Sang Hwa Nam gana High One Day de Gran Final del CAP; otros dos campeones coronados",
+            "resumen": "Sang Hwa Nam se coronó campeón del High One Day en la Gran Final del CAP, parte de las múltiples coronaciones en el evento argentino.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-19",
+                "url": "https://codigopoker.com/noticias/torneos/wsop/gran-final-cap-sang-hwa-nam"
+              }
+            ],
+            "cuerpo": "Sang Hwa Nam ganó el High One Day de la Gran Final del CAP. El evento argentino coronó a varios campeones en su programación.",
+            "version_hoy": {
+              "titulo": "Sang Hwa Nam gana High One Day de Gran Final del CAP; otros dos campeones coronados",
+              "resumen": "Sang Hwa Nam se coronó campeón del High One Day en la Gran Final del CAP, parte de las múltiples coronaciones en el evento argentino.",
+              "cuerpo": "Sang Hwa Nam ganó el High One Day de la Gran Final del CAP. El evento argentino coronó a varios campeones en su programación."
+            },
+            "version_notas": {
+              "titulo": "Gran Final del CAP: Sang Hwa Nam ganó el High One Day KO y Matías Rubiolo sumó su segundo título",
+              "resumen": "Sang Hwa Nam ganó el Evento #17 High One Day KO de $700 de la Gran Final del CAP en Rosario, en una jornada en la que también se consagraron Felipe Manzure y Matías Rubiolo.",
+              "cuerpo": "Sang Hwa Nam se quedó con el Evento #17 High One Day KO de $700 de buy-in de la Gran Final del CAP, que se disputa en el City Center de Rosario, según informó [Código Poker](https://codigopoker.com/noticias/torneos/wsop/gran-final-cap-sang-hwa-nam). El torneo reunió 117 inscripciones y un bote de premios de $67,158.\nNam ganó el heads-up a Joaquín Piergentile, que fue subcampeón y cobró $7,300. El 3° puesto fue para Sergio Lo Valvo, que se llevó $4,850. El premio que recibió Nam como campeón no está confirmado.\nFelipe Manzure ganó el evento de $300 de buy-in y se llevó $5,031 como campeón. Su rival en el mano a mano fue Marcos Rodríguez Grassi, que cobró $3,110.\nMatías Rubiolo ganó el último torneo del jueves y consiguió así su segundo trofeo en la serie, después de su primer título del miércoles en el Daily KO. Con esa victoria igualó la marca de Yemel Abu Aiach, que también tiene dos victorias en la Gran Final del CAP.",
+              "tipo_nota": "D",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Premio que cobró Sang Hwa Nam como campeón del High One Day KO.",
+                "Nacionalidad de Sang Hwa Nam y de los demás jugadores.",
+                "Nombre y número del evento de $300 que ganó Felipe Manzure, y su cantidad de inscripciones y bote.",
+                "Nombre del torneo que ganó Matías Rubiolo el jueves y fechas exactas del miércoles y el jueves mencionados.",
+                "Nombre completo de la sigla CAP y fechas de la Gran Final.",
+                "Si hay sala online vinculada a la serie (no hay dato de sala)."
+              ],
+              "costo_usd": 0.063179
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "19 dic 2026",
+            "titulo": "Costa Rica Poker Festival abre 2027 con Grand Event de $200.000 garantizados",
+            "resumen": "El Costa Rica Poker Festival regresa del 1 al 8 de febrero en Sheraton San José Hotel con ocho días de competencia. El CR Grand Event tendrá $200.000 garantizados, buy-in de $600 y seis vuelos clasificatorios.",
+            "fuentes": [
+              {
+                "nombre": "Poker Noticias",
+                "fecha": "2026-12-19",
+                "url": "https://pokernoticias.com/costa-rica-poker-festival-abre-su-temporada-2027-con-un-gran-ouu4/"
+              }
+            ],
+            "cuerpo": "El Costa Rica Poker Festival 2027 se realizará del 1 al 8 de febrero en las instalaciones del Sheraton San José Hotel – Costa Rica. El festival ofrece una variada programación con eventos para distintos presupuestos.\n\nEl CR Grand Event es el protagonista con $200.000 garantizados. El buy-in es de $600 ($530 + $70) con seis vuelos clasificatorios, dos de ellos en formato Turbo. Los jugadores comenzarán con 50.000 fichas, con niveles de 40 minutos en vuelos regulares y 20 minutos en Turbo, y registro tardío hasta el nivel 10.",
+            "imagen": "https://pokernoticiascolombia.b-cdn.net/redes/nota-1797490922916.jpg",
+            "imagenes": [
+              {
+                "url": "https://pokernoticiascolombia.b-cdn.net/redes/nota-1797490922916.jpg",
+                "fuente": "Poker Noticias",
+                "enlace": "https://pokernoticias.com/costa-rica-poker-festival-abre-su-temporada-2027-con-un-gran-ouu4/"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Costa Rica Poker Festival abre 2027 con Grand Event de $200.000 garantizados",
+              "resumen": "El Costa Rica Poker Festival regresa del 1 al 8 de febrero en Sheraton San José Hotel con ocho días de competencia. El CR Grand Event tendrá $200.000 garantizados, buy-in de $600 y seis vuelos clasificatorios.",
+              "cuerpo": "El Costa Rica Poker Festival 2027 se realizará del 1 al 8 de febrero en las instalaciones del Sheraton San José Hotel – Costa Rica. El festival ofrece una variada programación con eventos para distintos presupuestos.\n\nEl CR Grand Event es el protagonista con $200.000 garantizados. El buy-in es de $600 ($530 + $70) con seis vuelos clasificatorios, dos de ellos en formato Turbo. Los jugadores comenzarán con 50.000 fichas, con niveles de 40 minutos en vuelos regulares y 20 minutos en Turbo, y registro tardío hasta el nivel 10."
+            },
+            "version_notas": {
+              "titulo": "Costa Rica Poker Festival abre la temporada 2027: del 1 al 8 de febrero en el Sheraton San José",
+              "resumen": "El Costa Rica Poker Festival regresa del 1 al 8 de febrero en el Sheraton San José Hotel, con ocho días de competencia y un CR Grand Event de $200,000 garantizados y buy-in de $600.",
+              "cuerpo": "El Costa Rica Poker Festival será la primera parada de la temporada 2027, según informó [Poker Noticias](https://pokernoticias.com/costa-rica-poker-festival-abre-su-temporada-2027-con-un-gran-ouu4/). La serie se disputará del 1 al 8 de febrero en el Sheraton San José Hotel, en Costa Rica, y su evento principal, el CR Grand Event, contará con un garantizado de $200,000.\nEl buy-in del CR Grand Event es de $600 ($530 + $70) y el torneo tendrá seis vuelos clasificatorios, dos de ellos en formato Turbo. Los jugadores comenzarán con un stack de 50.000 puntos, los niveles durarán 40 minutos en los vuelos regulares y 20 minutos en los Turbo, y el registro tardío se extenderá hasta el nivel 10.\nLa acción del evento principal comenzará el miércoles 3 de febrero y se extenderá hasta el domingo 7, cuando se jugará el Día 2, jornada prevista para definir al campeón. Desde el primer día del festival habrá satélites al Grand Event con buy-in de $70, y en total la grilla incluye diez de ellos.\nEl calendario suma otros torneos: el Tico Mystery Bounty, que se disputará durante dos jornadas; el Pura Vida Bounty, en la modalidad Pot Limit Omaha; un evento Seniors, y el LIPS Costa Rica Championship, un evento femenino con Lupe Soto como anfitriona. El CR High Roller tendrá un buy-in de $1,100 y un satélite por $130 el sábado 6 de febrero. Todos los eventos permiten reentradas ilimitadas dentro de sus periodos de registro.\nQuienes no viajen a San José podrán seguir la mesa televisada, que se transmitirá en vivo por el canal oficial de YouTube de Poker Noticias.",
+              "tipo_nota": "B",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Horario del satélite al CR High Roller: la fuente indica las 19:00 sin aclarar el huso. Si es hora de Costa Rica (UTC-6), equivale a las 22:00 en UTC-3.",
+                "De qué circuito o gira es la primera parada de la temporada 2027: la fuente no lo precisa.",
+                "Fechas y horarios de cada uno de los seis vuelos del CR Grand Event y de los diez satélites.",
+                "Fechas, horarios y buy-ins del Tico Mystery Bounty, el Pura Vida Bounty, el evento Seniors y el LIPS Costa Rica Championship.",
+                "Fecha y horario del CR High Roller.",
+                "Enlace al canal oficial de YouTube de Poker Noticias para la transmisión.",
+                "Organizador del festival, para el titular con el formato de anuncio de evento."
+              ],
+              "costo_usd": 0.076774
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "19 dic 2026",
+            "titulo": "Víctor dos Santos lidera apertura del Main Event en BSOP ONE Neymar Jr. Edition",
+            "resumen": "Víctor dos Santos encabezó el primer día del Main Event del BSOP ONE Neymar Jr. Edition. El evento contó con la presencia del futbolista Neymar Jr., quien participó en una ceremonia de gala con figuras del póker brasileño.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-19",
+                "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-one-neymar-edition"
+              }
+            ],
+            "cuerpo": "El BSOP ONE Neymar Jr. Edition montó una ceremonia de gala inaugural para su Main Event, con participación de grandes personalidades del circuito de póker brasileño. Víctor dos Santos lideró la jornada inicial.\n\nNeymar Jr. se hizo presente en el evento junto a su pareja Bruna Biancardi. El futbolista participó en la ceremonia y disfrutó como invitado especial, incluso subiendo al escenario a cantar con el grupo Jeito Moleque.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/18084137/BSOP-2026-Unique-Chip-Leader-rxyz6d5wev18figxk0bx56rw8uyjwih9vtn9nyvjt0.webp",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/18084137/BSOP-2026-Unique-Chip-Leader-rxyz6d5wev18figxk0bx56rw8uyjwih9vtn9nyvjt0.webp",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/bsop/bsop-one-neymar-edition"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Víctor dos Santos lidera apertura del Main Event en BSOP ONE Neymar Jr. Edition",
+              "resumen": "Víctor dos Santos encabezó el primer día del Main Event del BSOP ONE Neymar Jr. Edition. El evento contó con la presencia del futbolista Neymar Jr., quien participó en una ceremonia de gala con figuras del póker brasileño.",
+              "cuerpo": "El BSOP ONE Neymar Jr. Edition montó una ceremonia de gala inaugural para su Main Event, con participación de grandes personalidades del circuito de póker brasileño. Víctor dos Santos lideró la jornada inicial.\n\nNeymar Jr. se hizo presente en el evento junto a su pareja Bruna Biancardi. El futbolista participó en la ceremonia y disfrutó como invitado especial, incluso subiendo al escenario a cantar con el grupo Jeito Moleque."
+            },
+            "version_notas": {
+              "titulo": "Víctor dos Santos lidera el Día 1 del Main Event del BSOP ONE Neymar Jr. Edition",
+              "resumen": "Víctor dos Santos terminó como chipleader del Día 1 del Main Event del BSOP ONE Neymar Jr. Edition, con 1.979.000 fichas. Neymar Jr. también se clasificó para el Día 2.",
+              "cuerpo": "Víctor dos Santos encabezó el Día 1 del Main Event del BSOP ONE Neymar Jr. Edition con un stack de 1.979.000 fichas, según informó [Código Poker](https://codigopoker.com/noticias/torneos/bsop/bsop-one-neymar-edition). El torneo registró 200 entradas de R$25,000 cada una, y el pozo parcial ronda los R$5 millones.\nDespués de 11 niveles de juego, sólo 74 jugadores pasaron al Día 2. Detrás de Víctor dos Santos quedó Leonardo Araujo, con 1.759.000 fichas, y Kaue Souza completó el podio con 1.609.900. Entre los clasificados también está Neymar Jr.\nEl Día 2 comenzará a las 16:00 (UTC-3) en el nivel 12, con ciegas 8.000/16.000. La inscripción seguirá abierta hasta las 17:05, por lo que la cantidad de entradas y el pozo todavía pueden cambiar.\nNeymar Jr. también estuvo en la ceremonia de gala del evento, junto a su pareja Bruna Biancardi, con quien espera un hijo. Durante la noche, el futbolista cantó algunas baladas con el grupo Jeito Moleque.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Tipo de nota: se mantiene C, pero la nota es una crónica del Día 1 y no un resultado final. El ganador y el premio todavía no existen.",
+                "Fechas del Día 1 y del Día 2: la fuente no las da.",
+                "Sede y ciudad del evento: no figuran en la fuente.",
+                "Stack de Neymar Jr. al cierre del Día 1: no figura en la fuente.",
+                "Inscripción: la fuente dice que el registro sigue abierto «hasta el inicio del Día 2» y también «hasta las 17:05», una hora después del inicio de las 16:00. En el texto se tomó 17:05 como cierre. Hay que confirmarlo.",
+                "Huso horario: la fuente dice «16:00 horas de Brasil». Se tomó como hora de Brasilia, que coincide con UTC-3.",
+                "Nacionalidad de Víctor dos Santos, Leonardo Araujo y Kaue Souza: no figura en la fuente, por eso no se escribió.",
+                "La bajada de la tarjeta menciona «figuras del poker brasileño» en la gala. Ese dato no está en los hechos de la fuente y se omitió.",
+                "Kaue Souza: la fuente habla de «1.609.900 puntos». En el texto se interpretó como fichas."
+              ],
+              "costo_usd": 0.076484
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "19 dic 2026",
+            "titulo": "BSOP Summer 2027 anuncia grilla completa con 53 eventos en Costa do Sauípe",
+            "resumen": "El BSOP Summer 2027 se realizará del 22 al 30 de enero en Sauípe Resorts con 53 eventos. La programación incluye el Main Event desde el 24 al 28 de enero, además de High Rollers y torneos de múltiples modalidades.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-19",
+                "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027"
+              }
+            ],
+            "cuerpo": "El Brazilian Series Of Poker (BSOP) confirmó su calendario completo para BSOP Summer 2027. El festival se llevará a cabo del 22 al 30 de enero en Sauípe Resorts, Costa Do Sauípe, con 53 eventos diseñados para diferentes perfiles de jugadores.\n\nLa programación abre con el Start Up Mystery Bounty de R$1.500 con clasificatorios hasta el 24 de enero. El BSOP Invitational de R$25.000 también forma parte de la grilla. El Main Event se desarrollará del 24 al 28 de enero, mientras que el BSOP Championship correrá del 26 al 30. Para jugadores de alto nivel, el R$50.000 Super High Roller comienza el 25 de enero y el R$10.000 Grand High Roller el 24. La grilla incluye torneos de Omaha, PLO5, Pot Limit Omaha PKO y juegos mixtos.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/11/28190420/BSOP-2026-Costa-do-sauipe-area-de-torneio-21.jpg.jpeg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/11/28190420/BSOP-2026-Costa-do-sauipe-area-de-torneio-21.jpg.jpeg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "BSOP Summer 2027 anuncia grilla completa con 53 eventos en Costa do Sauípe",
+              "resumen": "El BSOP Summer 2027 se realizará del 22 al 30 de enero en Sauípe Resorts con 53 eventos. La programación incluye el Main Event desde el 24 al 28 de enero, además de High Rollers y torneos de múltiples modalidades.",
+              "cuerpo": "El Brazilian Series Of Poker (BSOP) confirmó su calendario completo para BSOP Summer 2027. El festival se llevará a cabo del 22 al 30 de enero en Sauípe Resorts, Costa Do Sauípe, con 53 eventos diseñados para diferentes perfiles de jugadores.\n\nLa programación abre con el Start Up Mystery Bounty de R$1.500 con clasificatorios hasta el 24 de enero. El BSOP Invitational de R$25.000 también forma parte de la grilla. El Main Event se desarrollará del 24 al 28 de enero, mientras que el BSOP Championship correrá del 26 al 30. Para jugadores de alto nivel, el R$50.000 Super High Roller comienza el 25 de enero y el R$10.000 Grand High Roller el 24. La grilla incluye torneos de Omaha, PLO5, Pot Limit Omaha PKO y juegos mixtos."
+            },
+            "version_notas": {
+              "titulo": "BSOP Summer 2027 presenta su grilla: 53 eventos del 22 al 30 de enero en Costa do Sauípe",
+              "resumen": "El BSOP Summer 2027 se jugará del 22 al 30 de enero en Sauípe Resorts, en Costa do Sauípe, con 53 eventos. La grilla incluye el Main Event del 24 al 28 de enero, varios High Rollers y torneos de distintas modalidades.",
+              "cuerpo": "El BSOP Summer 2027 se jugará del 22 al 30 de enero en Sauípe Resorts, en Costa do Sauípe, con una grilla de 53 eventos, según informó [Código Poker](https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027). El Main Event se disputará del 24 al 28 de enero, y el BSOP Championship irá del 26 al 30 de enero.\nLos torneos más caros también tienen fecha. El Grand High Roller, con un buy-in de R$ 10,000, se jugará el 24 de enero, y al día siguiente comenzará el Super High Roller de R$ 50,000. El BSOP Invitational tendrá una inscripción de R$ 25,000.\nEl Start Up Mystery Bounty tendrá un buy-in de R$ 1,500 y clasificatorios hasta el 24 de enero. Además del Hold'em, la grilla incluye torneos de Omaha, PLO5, Pot Limit Omaha PKO y juegos mixtos.\nLos satélites para la serie corren en PokerStars desde el domingo 29 de noviembre, una opción para quienes quieran conseguir su lugar sin pagar la inscripción completa.\nEl evento ocupará un área de aproximadamente 3.000 metros cuadrados, preparada para 100 mesas. Fuera de las mesas, el carnaval BSOP tendrá un show de Banda Eva.",
+              "tipo_nota": "B",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 3,
+              "por_confirmar": [
+                "Buy-in del Main Event y del BSOP Championship.",
+                "Fecha del BSOP Invitational.",
+                "Fecha y horario del show de Banda Eva en el carnaval BSOP.",
+                "Cronograma completo de los 53 eventos (fechas y buy-ins de cada uno), para una tabla de cronograma como pide la plantilla B.",
+                "Buy-ins y estructura de los satélites en PokerStars.",
+                "URL verificada de la reseña de PokerStars en latam.gipsyteam.com para enlazar la sala en su primera mención.",
+                "Video oficial o notas de ediciones anteriores del BSOP en latam.gipsyteam.com para los bloques que pide la plantilla B (no se incluyen en la tarjeta)."
+              ],
+              "costo_usd": 0.0735
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 14444,
+        "tokens_cache_escritura": 44304,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 4862,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.094134
+      },
+      "recoleccion": {
+        "corte": "2026-12-18T20:59:59Z",
+        "motivo_corte": "última corrida exitosa (2026-12-18 23:59 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 135,
+            "por_orden": 87,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 4,
+            "por_tematica": 4
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 19,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 11,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 3,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 1,
+              "enviados": 0
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 5,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 2,
+              "por_tematica": 3,
+              "enviados": 0
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 24,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 30,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 232,
+        "titulares_nuevos": 2,
+        "titulares_enviados": 2,
+        "pendientes_enviados": 21,
+        "articulos_abiertos": 13,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 14,
+        "fuentes_con_fallo": 3,
+        "fuentes_en_pausa": 4,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 19,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 11,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "fallo",
+            "motivo": "sin contenido (no se encontraron titulares)"
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 5,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 4,
+            "por_fecha": 3,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 1,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 7,
+            "por_fecha": 5,
+            "por_orden": 0,
+            "ya_vistos": 2,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 3,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "fallo",
+            "motivo": "verificación anti-bots (HTTP 202 sin contenido)"
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 24,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 1,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 30,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "fallo",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 19,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 11,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 3,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 1,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 5,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 2,
+          "por_tematica": 3,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 24,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 30,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "Coalición de loterías canadienses demanda a bet365 por ofrecer póker en línea sin licencia",
+          "motivo": "nombre no presente en las fuentes: Alianza Canadiense",
+          "fuentes": [
+            "PokerListings"
+          ]
+        },
+        {
+          "titulo": "888LIVE Madrid abre la temporada 2027 como primer evento del calendario",
+          "motivo": "sin dato concreto (nombre, monto o evento)",
+          "fuentes": [
+            "Poker Industry PRO"
+          ]
+        },
+        {
+          "titulo": "Snoop Dogg se une como embajador del World Poker Tour",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Noticias"
+          ],
+          "previo": "Snoop Dogg se une como embajador del World Poker Tour; juega cash con Phil Ivey"
+        },
+        {
+          "titulo": "Matías Rubiolo [nacionalidad a confirmar] lidera mesa final del Main Event de Gran Final del CAP con 26 finalistas",
+          "motivo": "marca de nacionalidad agregada",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "WSOP Super Circuit LATAM Punta Cana 2027 abre inscripciones con two caminos de acceso",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "Poker Noticias"
+          ]
+        },
+        {
+          "titulo": "Récord histórico en WPT: Super Gold Million alcanza 11.043 registros; dos latinos en competencia",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Noticias"
+          ],
+          "previo": "Super Gold Million rompe récord del WPT con 11.043 entradas; latino entre favoritos para mesa final"
+        },
+        {
+          "titulo": "Chahn Jung gana WPT High Roller en Wynn Las Vegas; suma $770.525 en una semana",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "motivo": "cambio en sala descartado: el dato o la sala no figuran tal cual en la nota"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 5,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4392,
+        "tokens_salida": 420,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.006492
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 10,
+        "enviadas": 23,
+        "archivo": 3,
+        "rescatada": false,
+        "costo_usd": 0.006492,
+        "salas": 3
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 120796,
+        "aviso": ""
+      },
+      "uso_redaccion": {
+        "tokens_entrada": 10052,
+        "tokens_salida": 4442,
+        "tokens_cache_escritura": 44304,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.087642
+      },
+      "registro": {
+        "hechos": 5,
+        "cambios_salas": 2,
+        "paises_confirmados": 0
+      },
+      "prueba_notas": {
+        "tarjetas": 5,
+        "hechas": 5,
+        "listas": 5,
+        "saltadas": {},
+        "costo_usd": 0.662393
+      }
+    }
+  ]
+}

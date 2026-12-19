@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "ventana_dias": 30,
-  "hechos_revisados": 251,
+  "hechos_revisados": 244,
   "personalidades": [
     {
       "texto": "Renan Bruschi",
@@ -32,36 +32,6 @@
       "nuevo": false
     },
     {
-      "texto": "André Moreira",
-      "clave": "andre moreira",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 2,
-      "primera": "2026-11-18",
-      "ultima": "2026-11-21",
-      "paises": [
-        "Portugal"
-      ],
-      "ejemplos": [
-        {
-          "id": "2026-11-21-e50c1a11",
-          "titulo": "Pedro Cassar gana el 100K Super High Roller del BSOP Millions por R$ 1.475.000",
-          "fecha": "2026-11-21"
-        },
-        {
-          "id": "2026-11-20-27c5906e",
-          "titulo": "Darci Fantin [nacionalidad a confirmar] lidera Día 2 del 100K Super High Roller en BSOP Millions",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-18-d26c3dda",
-          "titulo": "André Moreira gana el 75K Super High Roller del BSOP Millions 2026 por R$ 920.000",
-          "fecha": "2026-11-18"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Eric Wasserson",
       "clave": "eric wasserson",
       "apariciones": 3,
@@ -85,52 +55,6 @@
           "id": "2026-11-26-551089b9",
           "titulo": "Andrew Robl [nacionalidad a confirmar] pierde $1.241.000 (moneda a confirmar) en High Stakes Poker tras dejar decisión clave al azar",
           "fecha": "2026-11-26"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Joe McKeehen",
-      "clave": "joe mckeehen",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-18",
-      "ultima": "2026-11-19",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-19-99537d20",
-          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open con 482 entradas por US$ 210.500",
-          "fecha": "2026-11-19"
-        },
-        {
-          "id": "2026-11-18-0fd89f2e",
-          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open Championship por US$ 210.500",
-          "fecha": "2026-11-18"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Selahaddin Bedir",
-      "clave": "selahaddin bedir",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-18",
-      "ultima": "2026-12-18",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-18-66d1940b",
-          "titulo": "Josh Arieh gana octavo brazalete de WSOP con victoria en PLO Turbo de Paradise",
-          "fecha": "2026-12-18"
-        },
-        {
-          "id": "2026-11-18-78100c2a",
-          "titulo": "Selahaddin Bedir gana el Triton North Cyprus $25.000 Kickoff Event por US$ 1.093.000",
-          "fecha": "2026-11-18"
         }
       ],
       "nuevo": false
@@ -322,6 +246,31 @@
       "nuevo": false
     },
     {
+      "texto": "André Moreira",
+      "clave": "andre moreira",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-20",
+      "ultima": "2026-11-21",
+      "paises": [
+        "Portugal"
+      ],
+      "ejemplos": [
+        {
+          "id": "2026-11-21-e50c1a11",
+          "titulo": "Pedro Cassar gana el 100K Super High Roller del BSOP Millions por R$ 1.475.000",
+          "fecha": "2026-11-21"
+        },
+        {
+          "id": "2026-11-20-27c5906e",
+          "titulo": "Darci Fantin [nacionalidad a confirmar] lidera Día 2 del 100K Super High Roller en BSOP Millions",
+          "fecha": "2026-11-20"
+        }
+      ],
+      "nuevo": false
+    },
+    {
       "texto": "Fabiano Kovalski",
       "clave": "fabiano kovalski",
       "apariciones": 2,
@@ -368,24 +317,24 @@
       "nuevo": false
     },
     {
-      "texto": "Gal Yifrach",
-      "clave": "gal yifrach",
+      "texto": "Octavio Borra",
+      "clave": "octavio borra",
       "apariciones": 2,
       "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-18",
-      "ultima": "2026-11-19",
+      "fuentes": 1,
+      "primera": "2026-11-21",
+      "ultima": "2026-12-19",
       "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-19-fe0a9fcf",
-          "titulo": "Gal Yifrach gana el PokerStars NAPT Main Event por US$ 543.025",
-          "fecha": "2026-11-19"
+          "id": "2026-12-19-13784e7b",
+          "titulo": "Matías Rubiolo [nacionalidad a confirmar] lidera mesa final del Main Event de Gran Final del CAP con 26 finalistas",
+          "fecha": "2026-12-19"
         },
         {
-          "id": "2026-11-18-bd9e434e",
-          "titulo": "Gal Yifrach se declara culpable de juego ilegal y enfrenta deportación de EE.UU.",
-          "fecha": "2026-11-18"
+          "id": "2026-11-21-c70528a7",
+          "titulo": "Octavio Borra (Argentina) gana el R$ 2.500 One Day del BSOP Millions por R$ 128.000",
+          "fecha": "2026-11-21"
         }
       ],
       "nuevo": false
@@ -590,6 +539,42 @@
         }
       ],
       "nuevo": false
+    },
+    {
+      "texto": "Gil Cebola",
+      "clave": "gil cebola",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 3,
+      "primera": "2026-11-22",
+      "ultima": "2026-11-22",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-22-b8d45191",
+          "titulo": "Neymar Jr. gana su primer título en el BSOP Millions, 1-Day High Roller por R$ 380.000",
+          "fecha": "2026-11-22"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Liv Boeree",
+      "clave": "liv boeree",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-17",
+      "ultima": "2026-12-17",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-17-751b69c9",
+          "titulo": "Liv Boeree habla sobre IA, teoría de juegos y el futuro en podcast \"The Tough Call\"",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "nuevo": false
     }
   ],
   "palabras_clave": [
@@ -675,34 +660,6 @@
         }
       ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "BSOP Millions 2026",
-      "clave": "bsop millions 2026",
-      "apariciones": 5,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-11-18",
-      "ultima": "2026-11-22",
-      "ejemplos": [
-        {
-          "id": "2026-11-22-9c5d6ecd",
-          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-20-dad10284",
-          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-18-5f47713c",
-          "titulo": "Emanuel Maluf [nacionalidad a confirmar] gana el 2-Day High Roller del BSOP Millions 2026 por R$ 265.000",
-          "fecha": "2026-11-18"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -838,6 +795,75 @@
           "id": "2026-11-23-ff9ccbc3",
           "titulo": "Bryan Taylor gana su tercer título en el Grosvenor Victoria en 2026",
           "fecha": "2026-11-23"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "BSOP Millions 2026",
+      "clave": "bsop millions 2026",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-20",
+      "ultima": "2026-11-22",
+      "ejemplos": [
+        {
+          "id": "2026-11-22-9c5d6ecd",
+          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
+          "fecha": "2026-11-22"
+        },
+        {
+          "id": "2026-11-20-dad10284",
+          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
+          "fecha": "2026-11-20"
+        }
+      ],
+      "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "BSOP Summer 2027",
+      "clave": "bsop summer 2027",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-30",
+      "ultima": "2026-12-19",
+      "ejemplos": [
+        {
+          "id": "2026-12-19-1564c832",
+          "titulo": "BSOP Summer 2027 anuncia grilla completa con 53 eventos en Costa do Sauípe",
+          "fecha": "2026-12-19"
+        },
+        {
+          "id": "2026-11-30-23f8e396",
+          "titulo": "BSOP Summer 2027 confirmó 53 eventos del 22 al 30 de enero en Costa do Sauípe",
+          "fecha": "2026-11-30"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "High One Day",
+      "clave": "high one day",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-15",
+      "ultima": "2026-12-19",
+      "ejemplos": [
+        {
+          "id": "2026-12-19-82ea4097",
+          "titulo": "Sang Hwa Nam gana High One Day de Gran Final del CAP; otros dos campeones coronados",
+          "fecha": "2026-12-19"
+        },
+        {
+          "id": "2026-12-15-799e1185",
+          "titulo": "Felipe Olivieri [nacionalidad a confirmar] gana High One Day de Gran Final del CAP Rosario con $6.600",
+          "fecha": "2026-12-15"
         }
       ],
       "origen": "frase",

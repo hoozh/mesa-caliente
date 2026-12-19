@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19 07:30 UTC",
+  "generado": "2026-12-19 12:04 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,379 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-19-8c2aeb0c",
+      "fecha": "2026-12-19",
+      "semana": "2026-W51",
+      "titulo": "Costa Rica Poker Festival abre 2027 con Grand Event de $200.000 garantizados",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "Costa Rica Poker Festival 2027",
+      "pais_evento": "Costa Rica",
+      "paises": [
+        "Costa Rica"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$200.000",
+          "valor": 200000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$600",
+          "valor": 600.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$530",
+          "valor": 530.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$70",
+          "valor": 70.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Noticias",
+          "url": "https://pokernoticias.com/costa-rica-poker-festival-abre-su-temporada-2027-con-un-gran-ouu4/",
+          "dominio": "pokernoticias.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Noticias",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-19-82ea4097",
+      "fecha": "2026-12-19",
+      "semana": "2026-W51",
+      "titulo": "Sang Hwa Nam gana High One Day de Gran Final del CAP; otros dos campeones coronados",
+      "tipo": "resultado",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Sang Hwa Nam",
+          "pais": "Corea"
+        }
+      ],
+      "torneo": "Gran Final del CAP",
+      "pais_evento": "Argentina",
+      "paises": [
+        "Argentina",
+        "Corea"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gran-final-cap-sang-hwa-nam",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "CAP",
+      "premio": "US$11.858",
+      "completado": [
+        "pais de jugador",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-19-7dc13c7b",
+      "fecha": "2026-12-19",
+      "semana": "2026-W51",
+      "titulo": "Víctor dos Santos lidera apertura del Main Event en BSOP ONE Neymar Jr. Edition",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Víctor dos Santos",
+          "pais": ""
+        }
+      ],
+      "torneo": "BSOP ONE Neymar Jr. Edition",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-one-neymar-edition",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "BSOP",
+      "premio": "millones de reales",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-19-1564c832",
+      "fecha": "2026-12-19",
+      "semana": "2026-W51",
+      "titulo": "BSOP Summer 2027 anuncia grilla completa con 53 eventos en Costa do Sauípe",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "BSOP Summer 2027",
+      "pais_evento": "Brasil",
+      "paises": [
+        "Brasil"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "53 eventos",
+          "valor": 53.0,
+          "unidad": "eventos",
+          "campo": "titulo"
+        },
+        {
+          "texto": "R$1.500",
+          "valor": 1500.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "R$25.000",
+          "valor": 25000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "R$50.000",
+          "valor": 50000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "R$10.000",
+          "valor": 10000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "BSOP",
+      "premio": "",
+      "completado": [
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-19-13784e7b",
+      "fecha": "2026-12-19",
+      "semana": "2026-W51",
+      "titulo": "Matías Rubiolo [nacionalidad a confirmar] lidera mesa final del Main Event de Gran Final del CAP con 26 finalistas",
+      "tipo": "resultado",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Matías Rubiolo",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Patricio Robuschi",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Maximiliano Essayán",
+          "pais": ""
+        },
+        {
+          "nombre": "Rodrigo Córdoba",
+          "pais": ""
+        },
+        {
+          "nombre": "Matías Cirigliano",
+          "pais": ""
+        },
+        {
+          "nombre": "Darío Pelle",
+          "pais": ""
+        },
+        {
+          "nombre": "Enrique Von Meyeren",
+          "pais": ""
+        },
+        {
+          "nombre": "Facundo Díaz",
+          "pais": ""
+        },
+        {
+          "nombre": "Octavio Borra",
+          "pais": ""
+        }
+      ],
+      "torneo": "Gran Final del CAP",
+      "pais_evento": "Argentina",
+      "paises": [
+        "Argentina"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$58.435",
+          "valor": 58435.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "26 jugadores",
+          "valor": 26.0,
+          "unidad": "jugadores",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$30.000",
+          "valor": 30000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$60.000",
+          "valor": 60000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rubiolo-gran-final-cap",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "CAP",
+      "premio": "US$58.435",
+      "completado": [
+        "pais de jugador",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
     {
       "id": "2026-12-18-dcfd7a11",
       "fecha": "2026-12-18",
@@ -40541,9 +40914,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -40594,10 +40965,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "ACR"
       ],
@@ -40666,10 +41034,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -40691,14 +41056,7 @@
       "temas": [
         "Tema: No-Limit Hold'em"
       ],
-      "cifras": [
-        {
-          "texto": "$10,500",
-          "valor": 10500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews Brasil",
@@ -40742,10 +41100,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -40779,68 +41134,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$525",
-          "valor": 525.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$88,961",
-          "valor": 88961.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$77,007",
-          "valor": 77007.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$25,310",
-          "valor": 25310.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$44,000",
-          "valor": 44000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$44,863",
-          "valor": 44863.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$215",
-          "valor": 215.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$37,887",
-          "valor": 37887.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "3.229 inscritos",
-          "valor": 3229.0,
-          "unidad": "inscritos",
-          "campo": "resumen"
-        },
-        {
-          "texto": "1.467 entradas",
-          "valor": 1467.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews Brasil",
@@ -40879,10 +41173,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -40937,9 +41228,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -40990,10 +41279,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -41017,12 +41303,6 @@
           "valor": 175000.0,
           "moneda": "C$",
           "campo": "titulo"
-        },
-        {
-          "texto": "C$ 124.000",
-          "valor": 124000.0,
-          "moneda": "C$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -41061,10 +41341,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -41082,32 +41359,7 @@
         "Lituania"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "€1.100",
-          "valor": 1100.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€104.310",
-          "valor": 104310.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€564.510",
-          "valor": 564510.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "607 entradas",
-          "valor": 607.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -41146,9 +41398,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -41203,10 +41453,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -41222,20 +41469,7 @@
         "Letonia"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$224,000",
-          "valor": 224000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "80 jugadores",
-          "valor": 80.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "CardPlayer",
@@ -41275,10 +41509,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -41333,10 +41564,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -41391,10 +41619,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {

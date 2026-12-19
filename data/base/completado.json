@@ -17425,6 +17425,101 @@
       "hechos_con_fuente": 13,
       "citas_con_autor": 3,
       "choques": 0
+    },
+    "2026-12-19-13784e7b": {
+      "pais_evento": "Argentina",
+      "jugadores": [
+        {
+          "nombre": "Matías Rubiolo",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Patricio Robuschi",
+          "pais": "Argentina"
+        }
+      ],
+      "serie": "CAP",
+      "festival": "Gran Final del CAP",
+      "evento": "Main Event",
+      "premio": "US$58.435",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-19",
+      "hechos": 16,
+      "hechos_con_fuente": 16,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-19-82ea4097": {
+      "pais_evento": "Argentina",
+      "jugadores": [
+        {
+          "nombre": "Sang Hwa Nam",
+          "pais": "Corea"
+        }
+      ],
+      "serie": "CAP",
+      "festival": "Gran Final del CAP",
+      "evento": "Evento #17 US$700 High One Day KO",
+      "premio": "US$11.858",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-19",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-19-8c2aeb0c": {
+      "pais_evento": "Costa Rica",
+      "festival": "Costa Rica Poker Festival 2027",
+      "evento": "CR Grand Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-19",
+      "hechos": 23,
+      "hechos_con_fuente": 23,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-19-7dc13c7b": {
+      "jugadores": [
+        {
+          "nombre": "Leo Rizzo",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Thiago Crema",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Ax de Castro",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Pedro Cassar",
+          "pais": "Brasil"
+        }
+      ],
+      "serie": "BSOP",
+      "festival": "BSOP ONE Neymar Jr. Edition",
+      "evento": "Main Event",
+      "premio": "millones de reales",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-19",
+      "hechos": 14,
+      "hechos_con_fuente": 14,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-19-1564c832": {
+      "pais_evento": "Brasil",
+      "serie": "BSOP",
+      "festival": "BSOP Summer 2027",
+      "evento": "Main Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-19",
+      "hechos": 12,
+      "hechos_con_fuente": 12,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {

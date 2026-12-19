@@ -1,0 +1,287 @@
+{
+  "fecha": "2026-12-19",
+  "corridas": [
+    {
+      "id": "2026-12-19T12:00:36Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-live-league-2026-winners-2027-changes-53050.htm",
+          "titular": "Hulme and Roiter Scoop €90K in PokerStars Live League Prizes",
+          "primera_frase": "Hulme wins two Live League titles as Roiter takes the €50,000 High League prize."
+        },
+        {
+          "n": 2,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rubiolo-gran-final-cap",
+          "titular": "Matías Rubiolo lidera a los 26 finalistas del Main Event de la Gran Final del CAP",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/yucel-eminoglu-wins-888-ukpl-coventry-opening-voyage-53058.htm",
+          "titular": "\"Mad Turk\" Takes Down 888 UKPL Coventry Opening Voyage",
+          "primera_frase": "Yucel Eminolgu topped a 266-strong field in the 888 UKPL Coventry Opening Voyage"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/bet365-lawsuit-canada-unregulated-gambling",
+          "titular": "bet365 Faces Lawsuit In Canada For Offering Unlicensed Online Poker",
+          "primera_frase": "A coalition of provincial lottery corporations has filed a lawsuit against bet365, alleging the company offers unlicensed online poker, casino games, and sports betting."
+        },
+        {
+          "n": 5,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1804235-chahn-jung-wins-wpt-high-roller-days-after-bay-101-shooting-star-triumph",
+          "titular": "Chahn Jung Wins WPT High Roller Days After Bay 101 Shooting Star Triumph",
+          "primera_frase": "Days after winning the WPT Bay 101 Shooting Star, Chahn Jung topped 44 entries in the $25,800 WPT High Roller at Wynn Las Vegas for $300,025."
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227095-888live-madrid-first-2027-stop",
+          "titular": "888LIVE Madrid Returns as Operator Reveals First Stop of 2027 Schedule",
+          "primera_frase": "888 has confirmed Madrid as the opening stop on its 2027 888LIVE schedule, returning to the Spanish capital for the first festival of the new year."
+        },
+        {
+          "n": 7,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/dos-caminos-un-mismo-destino-asi-puedes-conseguir-tu-paquete-gqwp/",
+          "titular": "Dos caminos, un mismo destino: así puedes conseguir tu paquete para el WSOP Super Circuit LATAM Punta Cana 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/ascenso-y-caida-de-manuel-escalona-de-rozar-un-brazalete-en-rozvadov-a-tocar-fondo-en-bahamas",
+          "titular": "Ascenso y caída de Manuel Escalona: de rozar un brazalete en Rozvadov a tocar fondo en Bahamas",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/zachary-fischer-birthday-poker-mystery-bounty-win-53051.htm",
+          "titular": "Poker Player Keeps Winning Tournaments on His Birthday",
+          "primera_frase": "Two birthdays, two poker trophies and another mystery bounty win for Zachary Fischer."
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227094-pokerstars-france-update-accidentally-closes-some",
+          "titular": "PokerStars France Update Accidentally Closes Some Accounts Following Backend Migration",
+          "primera_frase": "PokerStars France underwent a major platform overhaul on December 15, with the operator taking the site offline for almost a day to complete the work."
+        },
+        {
+          "n": 11,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/costa-rica-poker-festival-abre-su-temporada-2027-con-un-gran-ouu4/",
+          "titular": "Costa Rica Poker Festival abre su temporada 2027 con un Grand Event de US$200.000 garantizados",
+          "primera_frase": "Internacional 17 de diciembre de 2026"
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gran-final-cap-sang-hwa-nam",
+          "titular": "Gran Final del CAP: Sang Hwa Nam ganó el High One Day y hubo otros dos campeones",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/del-rap-al-river-snoop-dogg-ficha-por-el-wpt-y-sorprende-a-p-di15/",
+          "titular": "Del hip-hop a las mesas de poker: Snoop Dogg es el nuevo embajador del World Poker Tour",
+          "primera_frase": "WPT 15 de diciembre de 2026"
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-one-neymar-edition",
+          "titular": "Víctor dos Santos lideró el inicio del Main Event en el BSOP ONE Neymar Jr. Edition",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/record-historico-en-el-wpt-mas-de-11-000-registros-y-dos-lat-lst4/",
+          "titular": "¡Récord histórico en el WPT! Más de 11.000 registros y dos latinos en la lucha por el título",
+          "primera_frase": "WPT 13 de diciembre de 2026"
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027",
+          "titular": "Se confirmó la grilla del BSOP Summer, la primera fecha del BSOP en 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/poker-con-proposito-un-torneo-solidario-que-busca-regalar-so-xr8x/",
+          "titular": "Poker con propósito: un torneo solidario que busca regalar sonrisas esta Navidad",
+          "primera_frase": "Internacional 10 de diciembre de 2026"
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/omar-herrera-lidera-la-posada-navidena-de-palace-puebla",
+          "titular": "Omar Herrera lidera la Posada Navideña de Palace Puebla",
+          "primera_frase": ""
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ignition-poker-holiday-series",
+          "titular": "Ignition Poker pone los regalos sobre las mesas con las Holiday Series: 67 torneos y US$1.27 millones",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-rey-de-corazones",
+          "titular": "BCPoker combina el Rey de corazones con los calcetines navideños por este motivo",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/manuel-escalona-quiebra-historia",
+          "titular": "Pasó de jugar en Las Vegas y Bahamas a la quiebra: la historia de Manuel Escalona",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-championship-wynn-dia-3",
+          "titular": "Julian Manolio lidera a los clasificados del Día 3 en el WPT Championship",
+          "primera_frase": ""
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/chile/daniel-lux-golpea-en-el-oso",
+          "titular": "Daniel Lux golpea en el OSOP Prime y enciende la carrera por el auto cero kilómetro",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-19T12:00:36Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/bet365-lawsuit-canada-unregulated-gambling",
+          "titular": "bet365 Faces Lawsuit In Canada For Offering Unlicensed Online Poker",
+          "primera_frase": "A coalition of provincial lottery corporations has filed a lawsuit against bet365, alleging the company offers unlicensed online poker, casino games, and sports betting.",
+          "con_extracto": true
+        },
+        {
+          "n": 2,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1804235-chahn-jung-wins-wpt-high-roller-days-after-bay-101-shooting-star-triumph",
+          "titular": "Chahn Jung Wins WPT High Roller Days After Bay 101 Shooting Star Triumph",
+          "primera_frase": "Days after winning the WPT Bay 101 Shooting Star, Chahn Jung topped 44 entries in the $25,800 WPT High Roller at Wynn Las Vegas for $300,025.",
+          "con_extracto": true
+        },
+        {
+          "n": 3,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227095-888live-madrid-first-2027-stop",
+          "titular": "888LIVE Madrid Returns as Operator Reveals First Stop of 2027 Schedule",
+          "primera_frase": "888 has confirmed Madrid as the opening stop on its 2027 888LIVE schedule, returning to the Spanish capital for the first festival of the new year."
+        },
+        {
+          "n": 4,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227094-pokerstars-france-update-accidentally-closes-some",
+          "titular": "PokerStars France Update Accidentally Closes Some Accounts Following Backend Migration",
+          "primera_frase": "PokerStars France underwent a major platform overhaul on December 15, with the operator taking the site offline for almost a day to complete the work."
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/del-rap-al-river-snoop-dogg-ficha-por-el-wpt-y-sorprende-a-p-di15/",
+          "titular": "Del hip-hop a las mesas de poker: Snoop Dogg es el nuevo embajador del World Poker Tour",
+          "primera_frase": "WPT 15 de diciembre de 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 6,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rubiolo-gran-final-cap",
+          "titular": "Matías Rubiolo lidera a los 26 finalistas del Main Event de la Gran Final del CAP",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gran-final-cap-sang-hwa-nam",
+          "titular": "Gran Final del CAP: Sang Hwa Nam ganó el High One Day y hubo otros dos campeones",
+          "primera_frase": ""
+        },
+        {
+          "n": 8,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/dos-caminos-un-mismo-destino-asi-puedes-conseguir-tu-paquete-gqwp/",
+          "titular": "Dos caminos, un mismo destino: así puedes conseguir tu paquete para el WSOP Super Circuit LATAM Punta Cana 2027",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 9,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/costa-rica-poker-festival-abre-su-temporada-2027-con-un-gran-ouu4/",
+          "titular": "Costa Rica Poker Festival abre su temporada 2027 con un Grand Event de US$200.000 garantizados",
+          "primera_frase": "Internacional 17 de diciembre de 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-one-neymar-edition",
+          "titular": "Víctor dos Santos lideró el inicio del Main Event en el BSOP ONE Neymar Jr. Edition",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/record-historico-en-el-wpt-mas-de-11-000-registros-y-dos-lat-lst4/",
+          "titular": "¡Récord histórico en el WPT! Más de 11.000 registros y dos latinos en la lucha por el título",
+          "primera_frase": "WPT 13 de diciembre de 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027",
+          "titular": "Se confirmó la grilla del BSOP Summer, la primera fecha del BSOP en 2027",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ignition-poker-holiday-series",
+          "titular": "Ignition Poker pone los regalos sobre las mesas con las Holiday Series: 67 torneos y US$1.27 millones",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-rey-de-corazones",
+          "titular": "BCPoker combina el Rey de corazones con los calcetines navideños por este motivo",
+          "primera_frase": "",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

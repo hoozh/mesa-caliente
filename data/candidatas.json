@@ -228,54 +228,6 @@
   ],
   "menciones": [
     {
-      "dominio": "pokernews.com",
-      "articulo": "https://www.pokernewsdaily.com/joni-liimatta-wins-festival-tallinn-main-49316/",
-      "enlace": "https://www.pokernews.com/news/2026/12/joni-liimatta-wins-the-festival-tallinn-main-event-title-52945.htm",
-      "fecha": "2026-12-05"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1794148-100000-diamond-chain-up-for-grabs-in-wpt-world-championship",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-05"
-    },
-    {
-      "dominio": "chsvegas.com",
-      "articulo": "https://www.pokernews.com/news/2026/12/jamie-gold-hard-rock-partnership-52957.htm",
-      "enlace": "https://www.chsvegas.com/",
-      "fecha": "2026-12-05"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1790331-who-is-the-best-poker-player-without-a-wsop-bracelet",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-05"
-    },
-    {
-      "dominio": "poker.org",
-      "articulo": "https://www.poker-red.com/noticias/shaun-deeb-cuestiona-el-wsop-poy-y-ve-a-foxen-favorito-pese-a-llegar-lider",
-      "enlace": "https://www.poker.org/",
-      "fecha": "2026-12-05"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1795504-acr-poker-2-5-million-25th-anniversary-grand-finale-continues",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-05"
-    },
-    {
-      "dominio": "pokerstake.com",
-      "articulo": "https://www.wsop.com/news/poker-after-dark-returns-to-wsop-paradise-with-new-big-sweat-edition/",
-      "enlace": "https://www.pokerstake.com/",
-      "fecha": "2026-12-05"
-    },
-    {
-      "dominio": "playwsop.com",
-      "articulo": "https://www.wsop.com/news/poker-after-dark-returns-to-wsop-paradise-with-new-big-sweat-edition/",
-      "enlace": "https://www.playwsop.com/",
-      "fecha": "2026-12-05"
-    },
-    {
       "dominio": "globalpokerindex.com",
       "articulo": "https://codigopoker.com/noticias/negreanu-kabrhel-global-poker-awards",
       "enlace": "https://www.globalpokerindex.com/awards/",
@@ -904,6 +856,36 @@
       "articulo": "https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos",
       "enlace": "https://www.pokernews.com/news/2026/09/lucas-archeny-wins-wpo-aix-les-bains-main-event-52479.htm",
       "fecha": "2026-12-18"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1804235-chahn-jung-wins-wpt-high-roller-days-after-bay-101-shooting-star-triumph",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-19"
+    },
+    {
+      "dominio": "capoker.com.ar",
+      "articulo": "https://codigopoker.com/noticias/rubiolo-gran-final-cap",
+      "enlace": "https://capoker.com.ar",
+      "fecha": "2026-12-19"
+    },
+    {
+      "dominio": "bsop.com.br",
+      "articulo": "https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027",
+      "enlace": "https://bsop.com.br/summer/?utm_source=chatgpt.com",
+      "fecha": "2026-12-19"
+    },
+    {
+      "dominio": "ignitionpoker.com",
+      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/ignition-poker-holiday-series",
+      "enlace": "https://www.ignitionpoker.com/es/poker?referral=vMmuEnLGkTgHt2ATjx-ES2Nd7ZgqdRLk&#038;affid=21938&#038;utm_medium=nota&#038;utm_source=21938&#038;m_id=&#038;b_id=21&#038;referrer=&#038;utm_campaign=nota",
+      "fecha": "2026-12-19"
+    },
+    {
+      "dominio": "bc.poker",
+      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-rey-de-corazones",
+      "enlace": "https://bc.poker/a/CODIGOPOKER?ch=null#038;nullnull",
+      "fecha": "2026-12-19"
     }
   ]
 }
