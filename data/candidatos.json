@@ -1,36 +1,8 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "ventana_dias": 30,
-  "hechos_revisados": 247,
+  "hechos_revisados": 251,
   "personalidades": [
-    {
-      "texto": "Martin Kabrhel",
-      "clave": "martin kabrhel",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 4,
-      "primera": "2026-12-05",
-      "ultima": "2026-12-13",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-13-eb2f554e",
-          "titulo": "Daniel Negreanu confronta a Martin Kabrhel en WSOP Paradise por acoso y conducta prohibida",
-          "fecha": "2026-12-13"
-        },
-        {
-          "id": "2026-12-07-941fd980",
-          "titulo": "Martin Kabrhel rechazado en la categoría de invitados del $250K WSOP Pro-Am",
-          "fecha": "2026-12-07"
-        },
-        {
-          "id": "2026-12-05-c99b5af7",
-          "titulo": "Martin Kabrhel, ganador de seis brazaletes WSOP, se une a Stake como embajador global de poker",
-          "fecha": "2026-12-05"
-        }
-      ],
-      "nuevo": false
-    },
     {
       "texto": "Renan Bruschi",
       "clave": "renan bruschi",
@@ -55,36 +27,6 @@
           "id": "2026-11-23-9e0cbb0b",
           "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
           "fecha": "2026-11-23"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Daniel Dvoress",
-      "clave": "daniel dvoress",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 2,
-      "primera": "2026-11-18",
-      "ultima": "2026-12-03",
-      "paises": [
-        "Canadá"
-      ],
-      "ejemplos": [
-        {
-          "id": "2026-12-03-5bf153f7",
-          "titulo": "Daniel Dvoress gana el premio Ivan Leow Player of the Year de Triton 2026 con dominio",
-          "fecha": "2026-12-03"
-        },
-        {
-          "id": "2026-11-26-ac880b9a",
-          "titulo": "Kristen Foxen lidera el $150K NLH 10th Anniversary Special Triton tras remontada",
-          "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-18-15aff767",
-          "titulo": "Rafael Aslanli gana el Triton North Cyprus $30.000 High Roller por US$ 1.149.000",
-          "fecha": "2026-11-18"
         }
       ],
       "nuevo": false
@@ -148,29 +90,6 @@
       "nuevo": false
     },
     {
-      "texto": "Jonathan Jaffe",
-      "clave": "jonathan jaffe",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-20",
-      "ultima": "2026-11-24",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-24-3ca03845",
-          "titulo": "Gabriel Tavares, Brasil, sixth en el Triton $50.000 eight-max de Chipre por US$ 375.000",
-          "fecha": "2026-11-24"
-        },
-        {
-          "id": "2026-11-20-9dd0852f",
-          "titulo": "Jonathan Jaffe gana el Triton North Cyprus $50.000 eight-max por US$ 1.627.000",
-          "fecha": "2026-11-20"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Joe McKeehen",
       "clave": "joe mckeehen",
       "apariciones": 2,
@@ -188,6 +107,29 @@
         {
           "id": "2026-11-18-0fd89f2e",
           "titulo": "Joe McKeehen gana el Borgata Fall Poker Open Championship por US$ 210.500",
+          "fecha": "2026-11-18"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Selahaddin Bedir",
+      "clave": "selahaddin bedir",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-18",
+      "ultima": "2026-12-18",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-18-66d1940b",
+          "titulo": "Josh Arieh gana octavo brazalete de WSOP con victoria en PLO Turbo de Paradise",
+          "fecha": "2026-12-18"
+        },
+        {
+          "id": "2026-11-18-78100c2a",
+          "titulo": "Selahaddin Bedir gana el Triton North Cyprus $25.000 Kickoff Event por US$ 1.093.000",
           "fecha": "2026-11-18"
         }
       ],
@@ -449,6 +391,52 @@
       "nuevo": false
     },
     {
+      "texto": "Josh Arieh",
+      "clave": "josh arieh",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-03",
+      "ultima": "2026-12-18",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-18-66d1940b",
+          "titulo": "Josh Arieh gana octavo brazalete de WSOP con victoria en PLO Turbo de Paradise",
+          "fecha": "2026-12-18"
+        },
+        {
+          "id": "2026-12-03-12382873",
+          "titulo": "Daniel Negreanu busca hacer historia en WSOP Player of the Year tras su octavo brazalete",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Chauncey Billups",
+      "clave": "chauncey billups",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-14",
+      "ultima": "2026-12-18",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-18-b7581799",
+          "titulo": "Damon Jones busca evitar cárcel por participación en juegos de póker amañados y fraude con la NBA",
+          "fecha": "2026-12-18"
+        },
+        {
+          "id": "2026-12-14-b2f6d96c",
+          "titulo": "Louis Apicella busca retrasar sentencia en caso de estafas de póker rigged ligado a Chauncey Billups",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "nuevo": false
+    },
+    {
       "texto": "John Anthony",
       "clave": "john anthony",
       "apariciones": 1,
@@ -464,7 +452,7 @@
           "fecha": "2026-12-16"
         }
       ],
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Gabriel Valls",
@@ -581,58 +569,30 @@
       "nuevo": false
     },
     {
-      "texto": "Kevin Hart",
-      "clave": "kevin hart",
+      "texto": "Gonzalo Almeida",
+      "clave": "gonzalo almeida",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
-      "primera": "2026-11-24",
-      "ultima": "2026-11-27",
+      "primera": "2026-11-19",
+      "ultima": "2026-11-23",
       "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-27-b1a457d9",
-          "titulo": "Jason Mercier comparte en podcast su historia de ser apuñalado en Italia la noche que ganó EPT Sanremo",
-          "fecha": "2026-11-27"
+          "id": "2026-11-23-d40b0d76",
+          "titulo": "Rodrigo Maseda, tercero en el R$ 10.000 Grand High Roller del BSOP Millions",
+          "fecha": "2026-11-23"
         },
         {
-          "id": "2026-11-24-46b953b1",
-          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
-          "fecha": "2026-11-24"
+          "id": "2026-11-19-9f4cf737",
+          "titulo": "Gonzalo Almeida gana el R$ 10.000 2-Day High Roller PKO del BSOP Millions por R$ 243.000",
+          "fecha": "2026-11-19"
         }
       ],
       "nuevo": false
     }
   ],
   "palabras_clave": [
-    {
-      "texto": "BSOP Millions",
-      "clave": "bsop millions",
-      "apariciones": 13,
-      "dias": 8,
-      "fuentes": 4,
-      "primera": "2026-11-19",
-      "ultima": "2026-12-02",
-      "ejemplos": [
-        {
-          "id": "2026-12-02-8fe9470c",
-          "titulo": "Ax de Castro se proclama Campeón Brasileño de Poker 2026 tras BSOP Millions",
-          "fecha": "2026-12-02"
-        },
-        {
-          "id": "2026-11-26-a9b98a9b",
-          "titulo": "Felipe Boianovsky [nacionalidad a confirmar] suma dos mesas finales valiosas en APT Championship Taipéi; João Victor Menezes gana Millionaire Maker en BSOP Millions",
-          "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-24-7f8e6afd",
-          "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
     {
       "texto": "CLSOP Poker Festival",
       "clave": "clsop poker festival",
@@ -690,34 +650,6 @@
       "nuevo": false
     },
     {
-      "texto": "BSOP Millions 2026",
-      "clave": "bsop millions 2026",
-      "apariciones": 6,
-      "dias": 4,
-      "fuentes": 3,
-      "primera": "2026-11-17",
-      "ultima": "2026-11-22",
-      "ejemplos": [
-        {
-          "id": "2026-11-22-9c5d6ecd",
-          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-20-dad10284",
-          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-18-5f47713c",
-          "titulo": "Emanuel Maluf [nacionalidad a confirmar] gana el 2-Day High Roller del BSOP Millions 2026 por R$ 265.000",
-          "fecha": "2026-11-18"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
       "texto": "Super Gold Million",
       "clave": "super gold million",
       "apariciones": 3,
@@ -746,143 +678,31 @@
       "nuevo": false
     },
     {
-      "texto": "EPT Praga",
-      "clave": "ept praga",
-      "apariciones": 3,
+      "texto": "BSOP Millions 2026",
+      "clave": "bsop millions 2026",
+      "apariciones": 5,
       "dias": 3,
       "fuentes": 3,
-      "primera": "2026-12-10",
-      "ultima": "2026-12-14",
+      "primera": "2026-11-18",
+      "ultima": "2026-11-22",
       "ejemplos": [
         {
-          "id": "2026-12-14-cb6a6307",
-          "titulo": "José Espina [nacionalidad a confirmar] llega a mesa final del EPT Praga como short stack con €278.400 ya asegurado",
-          "fecha": "2026-12-14"
+          "id": "2026-11-22-9c5d6ecd",
+          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
+          "fecha": "2026-11-22"
         },
         {
-          "id": "2026-12-13-64eab663",
-          "titulo": "Malte Henniges lidera mesa final del EPT Praga con 203 ciegas grandes",
-          "fecha": "2026-12-13"
+          "id": "2026-11-20-dad10284",
+          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
+          "fecha": "2026-11-20"
         },
         {
-          "id": "2026-12-10-033dbb9c",
-          "titulo": "Léo Rizzo entra en premios del Main Event del EPT Praga; second field",
-          "fecha": "2026-12-10"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Industry PRO Awards 2026",
-      "clave": "industry pro awards 2026",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-12-01",
-      "ultima": "2026-12-07",
-      "ejemplos": [
-        {
-          "id": "2026-12-07-052b6b59",
-          "titulo": "Playtech gana Best B2B Poker Supplier en Poker Industry PRO Awards 2026",
-          "fecha": "2026-12-07"
-        },
-        {
-          "id": "2026-12-02-90f3f19c",
-          "titulo": "888 gana el Player Engagement Award en los Poker Industry PRO Awards 2026",
-          "fecha": "2026-12-02"
-        },
-        {
-          "id": "2026-12-01-1780c4cc",
-          "titulo": "GGPoker gana tres premios en la primera edición de los Poker Industry PRO Awards 2026",
-          "fecha": "2026-12-01"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "GGMillion$ Festival",
-      "clave": "ggmillion$ festival",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-11-23",
-      "ultima": "2026-11-27",
-      "ejemplos": [
-        {
-          "id": "2026-11-27-d925c8be",
-          "titulo": "Iuri Ribeiro cobra US$ 695.597 como cuarto en GGMillion$ Festival de GGPoker; mayor premio online de su carrera",
-          "fecha": "2026-11-27"
-        },
-        {
-          "id": "2026-11-26-bc81dcb9",
-          "titulo": "Julián Pineda cobra US$ 901.995 como tercero en GGMillion$ Festival de GGPoker",
-          "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-23-cacb1988",
-          "titulo": "GGMillion$ Festival ofrece US$ 50 millones garantizados con paquetes a WSOP Paradise",
-          "fecha": "2026-11-23"
+          "id": "2026-11-18-5f47713c",
+          "titulo": "Emanuel Maluf [nacionalidad a confirmar] gana el 2-Day High Roller del BSOP Millions 2026 por R$ 265.000",
+          "fecha": "2026-11-18"
         }
       ],
       "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "PartyPoker Tour",
-      "clave": "partypoker tour",
-      "apariciones": 3,
-      "dias": 2,
-      "fuentes": 4,
-      "primera": "2026-11-25",
-      "ultima": "2026-12-01",
-      "ejemplos": [
-        {
-          "id": "2026-12-01-5c741d10",
-          "titulo": "PartyPoker Tour y PokerStars EPT finalizan 2026 en Londres y Praga",
-          "fecha": "2026-12-01"
-        },
-        {
-          "id": "2026-12-01-268b9489",
-          "titulo": "PartyPoker Tour finaliza su paso por España en Murcia con €150.000 garantizados",
-          "fecha": "2026-12-01"
-        },
-        {
-          "id": "2026-11-25-82e38218",
-          "titulo": "PartyPoker Tour expandirá a Canadá en 2027 con nueve paradas",
-          "fecha": "2026-11-25"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "CAP Rosario",
-      "clave": "cap rosario",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 1,
-      "primera": "2026-12-14",
-      "ultima": "2026-12-17",
-      "ejemplos": [
-        {
-          "id": "2026-12-17-16e349fb",
-          "titulo": "Mark Lacoste [nacionalidad a confirmar] gana Super High Roller de Gran Final del CAP Rosario",
-          "fecha": "2026-12-17"
-        },
-        {
-          "id": "2026-12-15-799e1185",
-          "titulo": "Felipe Olivieri [nacionalidad a confirmar] gana High One Day de Gran Final del CAP Rosario con $6.600",
-          "fecha": "2026-12-15"
-        },
-        {
-          "id": "2026-12-14-ac911cff",
-          "titulo": "Yemel Abu Aiach gana Turbo 400 en Gran Final del CAP Rosario y casi repite en Flash",
-          "fecha": "2026-12-14"
-        }
-      ],
-      "origen": "frase",
       "nuevo": false
     },
     {
@@ -932,46 +752,23 @@
       "nuevo": false
     },
     {
-      "texto": "WPT World Championship",
-      "clave": "wpt world championship",
+      "texto": "Kevin Hart",
+      "clave": "kevin hart",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
-      "primera": "2026-12-10",
-      "ultima": "2026-12-17",
+      "primera": "2026-11-24",
+      "ultima": "2026-12-04",
       "ejemplos": [
         {
-          "id": "2026-12-17-fb9d7c24",
-          "titulo": "WPT World Championship cierra inscripciones con $16.758.000 en bolsa de premios",
-          "fecha": "2026-12-17"
+          "id": "2026-12-04-5465bc2e",
+          "titulo": "Kevin Hart casi pierde $5 millones en mano contra Michael Moncek con cartas descubiertas",
+          "fecha": "2026-12-04"
         },
         {
-          "id": "2026-12-10-937687ab",
-          "titulo": "Edgar Moreno [nacionalidad a confirmar] se corona en el NLH Turbo del WPT World Championship en Wynn",
-          "fecha": "2026-12-10"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "WSOP Player",
-      "clave": "wsop player",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-12-03",
-      "ultima": "2026-12-05",
-      "ejemplos": [
-        {
-          "id": "2026-12-05-ff592d00",
-          "titulo": "Shaun Deeb cuestiona WSOP Player of the Year y da ventaja a Foxen en WSOP Paradise",
-          "fecha": "2026-12-05"
-        },
-        {
-          "id": "2026-12-03-12382873",
-          "titulo": "Daniel Negreanu busca hacer historia en WSOP Player of the Year tras su octavo brazalete",
-          "fecha": "2026-12-03"
+          "id": "2026-11-24-46b953b1",
+          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
+          "fecha": "2026-11-24"
         }
       ],
       "origen": "frase",
@@ -998,29 +795,6 @@
         }
       ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "WSOP Paradise 2026",
-      "clave": "wsop paradise 2026",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-26",
-      "ultima": "2026-11-27",
-      "ejemplos": [
-        {
-          "id": "2026-11-27-c796f869",
-          "titulo": "Alex Foxen y Kristen Foxen se alían con Solana como rostros oficiales para WSOP Paradise",
-          "fecha": "2026-11-27"
-        },
-        {
-          "id": "2026-11-26-e741540e",
-          "titulo": "WSOP anuncia a Stake como socio oficial de WSOP Paradise 2026",
-          "fecha": "2026-11-26"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -1070,29 +844,6 @@
       "nuevo": false
     },
     {
-      "texto": "WSOP Circuit",
-      "clave": "wsop circuit",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-17",
-      "ultima": "2026-11-20",
-      "ejemplos": [
-        {
-          "id": "2026-11-20-049e410f",
-          "titulo": "Maurice Hawkins gana su 27º anillo WSOP Circuit en New Orleans",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-17-e8f8613e",
-          "titulo": "Artsiom Batsian gana su primer anillo WSOP Circuit en Casino Middelkerke por €75.000",
-          "fecha": "2026-11-17"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "Canada Poker Network",
       "clave": "canada poker network",
       "apariciones": 2,
@@ -1113,29 +864,6 @@
         }
       ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "WPT Prime Championship",
-      "clave": "wpt prime championship",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-12-12",
-      "ultima": "2026-12-17",
-      "ejemplos": [
-        {
-          "id": "2026-12-17-bf26ddfc",
-          "titulo": "Rohan Sanganeria [nacionalidad a confirmar] gana WPT Prime Championship con $1.130.580; quinto field del WPT",
-          "fecha": "2026-12-17"
-        },
-        {
-          "id": "2026-12-12-50f0bf43",
-          "titulo": "Bruno Desimoni mantiene la esperanza de Brasil en el Día 3 del WPT Prime Championship",
-          "fecha": "2026-12-12"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -1185,29 +913,6 @@
       "nuevo": false
     },
     {
-      "texto": "Big Game",
-      "clave": "big game",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-12-01",
-      "ultima": "2026-12-08",
-      "ejemplos": [
-        {
-          "id": "2026-12-08-8df07296",
-          "titulo": "Scott Gaughan asegura récord de ganancia en The Big Game on Tour con $79,800",
-          "fecha": "2026-12-08"
-        },
-        {
-          "id": "2026-12-01-7e4172b2",
-          "titulo": "Doug Polk y Antonio Esfandiari juegan el bote de la temporada en The Big Game on Tour",
-          "fecha": "2026-12-01"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "República Dominicana",
       "clave": "republica dominicana",
       "apariciones": 3,
@@ -1233,6 +938,75 @@
         }
       ],
       "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "Alex Arias La Varianza",
+      "clave": "alex arias la varianza",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-27",
+      "ultima": "2026-11-28",
+      "ejemplos": [
+        {
+          "id": "2026-11-28-0f196134",
+          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
+          "fecha": "2026-11-28"
+        },
+        {
+          "id": "2026-11-27-da7d3339",
+          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
+          "fecha": "2026-11-27"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "High Stakes Poker",
+      "clave": "high stakes poker",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-24",
+      "ultima": "2026-11-25",
+      "ejemplos": [
+        {
+          "id": "2026-11-25-3fb9c091",
+          "titulo": "Ryan Feldman remonta en High Stakes Poker tras perder US$ 900.000 en dos días",
+          "fecha": "2026-11-25"
+        },
+        {
+          "id": "2026-11-24-46b953b1",
+          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
+          "fecha": "2026-11-24"
+        }
+      ],
+      "origen": "torneo",
+      "nuevo": false
+    },
+    {
+      "texto": "Asian Poker Tour Championship",
+      "clave": "asian poker tour championship",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-20",
+      "ultima": "2026-11-22",
+      "ejemplos": [
+        {
+          "id": "2026-11-22-b255bab5",
+          "titulo": "Linda Johnson comenta presencia femenina en campos del poker en Asian Poker Tour Championship",
+          "fecha": "2026-11-22"
+        },
+        {
+          "id": "2026-11-20-da7ab810",
+          "titulo": "Alex Anton en Asian Poker Tour Championship en Taipéi tras breakout 2026",
+          "fecha": "2026-11-20"
+        }
+      ],
+      "origen": "torneo",
       "nuevo": false
     }
   ]

@@ -17105,6 +17105,326 @@
       "premio": "US$ 10.770",
       "lote": "msgbatch_01XuZMXKta5GcUsNTQTrP1D8",
       "fecha": "2026-12-18"
+    },
+    "2026-12-18-23ffb9f0": {
+      "pais_evento": "Estados Unidos",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 30,
+      "hechos_con_fuente": 30,
+      "citas_con_autor": 3,
+      "choques": 1
+    },
+    "2026-12-18-b7581799": {
+      "jugadores": [
+        {
+          "nombre": "Damon Jones",
+          "pais": ""
+        },
+        {
+          "nombre": "Chauncey Billups",
+          "pais": ""
+        },
+        {
+          "nombre": "Tony Goodman",
+          "pais": ""
+        },
+        {
+          "nombre": "Ammar Awawdeh",
+          "pais": ""
+        },
+        {
+          "nombre": "Malik Beasley",
+          "pais": ""
+        },
+        {
+          "nombre": "Jontay Porter",
+          "pais": ""
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 17,
+      "hechos_con_fuente": 17,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-18-19487310": {
+      "jugadores": [
+        {
+          "nombre": "Robbi Jade Lew",
+          "pais": ""
+        },
+        {
+          "nombre": "Jacob \"Rip\" Chavez",
+          "pais": ""
+        },
+        {
+          "nombre": "Bryan Sagbigsal",
+          "pais": ""
+        },
+        {
+          "nombre": "Luis Concha",
+          "pais": ""
+        },
+        {
+          "nombre": "Julio Arrendondo",
+          "pais": ""
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-18-66d1940b": {
+      "pais_evento": "Bahamas",
+      "jugadores": [
+        {
+          "nombre": "Josh Arieh",
+          "pais": ""
+        },
+        {
+          "nombre": "Selahaddin Bedir",
+          "pais": "Turquía"
+        }
+      ],
+      "serie": "WSOP",
+      "festival": "WSOP Paradise",
+      "evento": "Event #18: $26,000 High Roller Turbo PLO",
+      "premio": "$725,696",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 10,
+      "hechos_con_fuente": 10,
+      "citas_con_autor": 2,
+      "choques": 0
+    },
+    "2026-12-18-c8294aaa": {
+      "pais_evento": "Bahamas",
+      "jugadores": [
+        {
+          "nombre": "Jamie Dwan",
+          "pais": ""
+        },
+        {
+          "nombre": "Gus Hansen",
+          "pais": ""
+        },
+        {
+          "nombre": "Chris \"Big Huni\" Hunichen",
+          "pais": ""
+        }
+      ],
+      "serie": "WSOP",
+      "festival": "WSOP Paradise 2026",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 7,
+      "hechos_con_fuente": 7,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-18-8d777de5": {
+      "jugadores": [
+        {
+          "nombre": "Juan Pardo",
+          "pais": "España"
+        },
+        {
+          "nombre": "Yuri Dzivielevski",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Ben Heath",
+          "pais": "Reino Unido"
+        },
+        {
+          "nombre": "Andrew Lichtenberger",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Samuel Vousden",
+          "pais": "Finlandia"
+        },
+        {
+          "nombre": "Tomi Brouk",
+          "pais": "Finlandia"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-18-3ea56ecf": {
+      "pais_evento": "Bahamas",
+      "jugadores": [
+        {
+          "nombre": "Martin Kabrhel",
+          "pais": "Chequia"
+        },
+        {
+          "nombre": "Daniel Negreanu",
+          "pais": "Canadá"
+        }
+      ],
+      "serie": "WSOP",
+      "festival": "WSOP Paradise",
+      "evento": "Evento #18: US$26.000 High Roller Turbo PLO",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 11,
+      "hechos_con_fuente": 11,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-18-dcfd7a11": {
+      "jugadores": [
+        {
+          "nombre": "Nick Petrangelo",
+          "pais": ""
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 11,
+      "hechos_con_fuente": 11,
+      "citas_con_autor": 0,
+      "choques": 1
+    },
+    "2026-12-18-3988fb3b": {
+      "evento": "X-Mas Fever",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-18-24885777": {
+      "jugadores": [
+        {
+          "nombre": "Adrián Mateos",
+          "pais": "España"
+        },
+        {
+          "nombre": "Émilien Pitavy",
+          "pais": "Francia"
+        },
+        {
+          "nombre": "Jorge Coello",
+          "pais": "España"
+        },
+        {
+          "nombre": "Lucas Archeny",
+          "pais": "Francia"
+        }
+      ],
+      "serie_propuesta": "CNP Winamax",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 14,
+      "hechos_con_fuente": 14,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-18-0d4036a2": {
+      "pais_evento": "Estados Unidos",
+      "jugadores": [
+        {
+          "nombre": "Chahn Jung",
+          "pais": ""
+        },
+        {
+          "nombre": "Quoc Mai",
+          "pais": ""
+        },
+        {
+          "nombre": "Ziao Guo",
+          "pais": ""
+        },
+        {
+          "nombre": "William Davis",
+          "pais": ""
+        },
+        {
+          "nombre": "Shawn Daniels",
+          "pais": ""
+        },
+        {
+          "nombre": "Eric Zheng",
+          "pais": ""
+        }
+      ],
+      "serie": "WPT",
+      "festival": "WPT Bay 101",
+      "evento": "Shooting Star Championship",
+      "premio": "US$ 470.500",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-18-0a220b95": {
+      "jugadores": [
+        {
+          "nombre": "Carlos Pomales",
+          "pais": "Puerto Rico"
+        }
+      ],
+      "serie": "WPT",
+      "evento": "ClubWPT Gold Super Gold Million",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 16,
+      "hechos_con_fuente": 16,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-18-d03b760d": {
+      "jugadores": [
+        {
+          "nombre": "Elvyn Bello",
+          "pais": "República Dominicana"
+        }
+      ],
+      "festival": "ARIA Poker Open",
+      "evento": "US$600 No Limit Hold’em",
+      "premio": "US$29.881",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 8,
+      "hechos_con_fuente": 8,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-18-db906813": {
+      "jugadores": [
+        {
+          "nombre": "Gabriel Andrade",
+          "pais": "Ecuador"
+        },
+        {
+          "nombre": "Nacho Barbero",
+          "pais": "Argentina"
+        }
+      ],
+      "festival": "WSOP Paradise",
+      "evento": "Evento #17: US$10.000 Paradise PLOSSUS",
+      "premio": "US$515.000",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-18",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 3,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -17185,7 +17505,7 @@
     "PokerStars Open": 2,
     "Fall Poker Open": 1,
     "Trident Poker Series": 1,
-    "CNP Winamax": 2,
+    "CNP Winamax": 3,
     "Trailblazer Poker Tour": 1,
     "Spooky Season": 1,
     "Jacked Series": 1,

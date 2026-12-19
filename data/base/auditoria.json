@@ -1,52 +1,53 @@
 {
-  "generado": "2026-12-18 20:32 UTC",
+  "generado": "2026-12-19 07:30 UTC",
   "fecha": "2026-12-18",
   "desde": "2026-09-21",
-  "hasta": "2026-12-17",
-  "noticias": 813,
-  "temas_fuera_de_la_base": 83,
+  "hasta": "2026-12-18",
+  "noticias": 827,
+  "temas_fuera_de_la_base": 84,
   "duplicadas": 7,
-  "completas": 111,
+  "completas": 116,
   "sin_fecha": 0,
   "sin_fuente": 0,
-  "con_una_sola_fuente": 650,
+  "con_una_sola_fuente": 663,
   "sin_texto": 651,
   "fuente_es_portada": 6,
   "faltan": {
     "texto de la noticia": 651,
-    "país del evento": 379,
+    "país del evento": 382,
     "torneo o serie": 67,
     "premio": 31,
     "enlace propio (la fuente es una portada)": 6,
+    "confirmar el tipo de nota": 6,
     "jugadores": 3
   },
-  "jugadores": 1336,
-  "jugadores_con_pais": 411,
+  "jugadores": 1359,
+  "jugadores_con_pais": 419,
   "por_seccion": {
-    "general": 580,
-    "latam": 220,
-    "europa": 6
+    "general": 587,
+    "latam": 224,
+    "europa": 9
   },
   "por_tipo_nota": {
-    "A": 178,
+    "A": 185,
     "B": 183,
-    "C": 380,
+    "C": 385,
     "D": 17,
     "E": 9,
     "F": 17,
     "G": 2,
     "H": 10,
-    "I": 10
+    "I": 12
   },
-  "tipo_nota_a_revisar": 0,
+  "tipo_nota_a_revisar": 6,
   "por_pais_evento": {
-    "(sin país)": 567,
+    "(sin país)": 574,
+    "Estados Unidos": 29,
     "Panamá": 27,
-    "Estados Unidos": 27,
-    "Bahamas": 22,
+    "Bahamas": 25,
     "Brasil": 19,
     "Chipre": 14,
-    "España": 11,
+    "España": 13,
     "Chipre del Norte": 11,
     "República Dominicana": 11,
     "Corea del Sur": 10,
@@ -66,14 +67,14 @@
     "República Checa": 2,
     "México": 2
   },
-  "completadas_por_lote": 593,
+  "completadas_por_lote": 603,
   "por_serie": {
     "WSOP Circuit": 74,
     "Triton": 30,
     "BSOP": 30,
-    "WPT": 27,
+    "WPT": 29,
+    "WSOP": 26,
     "WSOP Paradise": 22,
-    "WSOP": 22,
     "Asian Poker Tour": 22,
     "WSOP Online": 21,
     "PokerGO Tour": 20,
@@ -95,8 +96,8 @@
     "Super High Roller Bowl": 5
   },
   "por_torneo": {
+    "WSOP Paradise": 28,
     "WSOP Circuit Panamá": 25,
-    "WSOP Paradise": 24,
     "BSOP Millions": 24,
     "WSOP Online": 16,
     "Winner Poker Series Medellín": 16,
@@ -128,6 +129,7 @@
     "RunGood Poker Series": 3,
     "Triton": 3,
     "PokerGO Tour": 2,
+    "WPT Bay 101 Shooting Star Championship": 2,
     "Codere Poker Series": 2,
     "Global Poker Championship": 1,
     "Big Baller": 1,
@@ -160,8 +162,7 @@
     "Evento 3 de la PokerGO Tour PLO Series": 1,
     "Main Event del Winamax Poker Open": 1,
     "PartyPoker Tour": 1,
-    "PLO High Roller de €3.000 del King's Million": 1,
-    "Mystery Bounty de €1.000 del King's Million EPC": 1
+    "PLO High Roller de €3.000 del King's Million": 1
   },
   "fuentes_caidas": [
     {
@@ -194,8 +195,8 @@
   ],
   "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
   "archivo_privado": {
-    "lineas": 271,
-    "notas": 324,
+    "lineas": 287,
+    "notas": 341,
     "repetidas": 103,
     "sin_titular": 0,
     "ya_publicadas": 16

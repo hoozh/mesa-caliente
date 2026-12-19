@@ -71,6 +71,1614 @@
         "costo_usd": 0.06101
       },
       "controles": []
+    },
+    {
+      "id": "2026-12-18T23:59:59Z",
+      "origen": "manual",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "17-19 dic 2026",
+          "titulo": "Nueva York abre su primer casino con sala de póker legal",
+          "resumen": "Resorts World New York City inauguró el 17 de diciembre la primera sala de póker legal de Nueva York, tras décadas de juego clandestino en la ciudad. La sala cuenta con 40 mesas y un mínimo de $2/$5 con buy-in mínimo de $300.",
+          "fuentes": [
+            {
+              "nombre": "GamblingNews",
+              "fecha": "2026-12-18",
+              "url": "https://www.gamblingnews.com/news/resorts-world-new-york-city-opens-big-apples-first-legal-poker-room/",
+              "hora": "18:17"
+            },
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-17",
+              "url": "https://www.pokernews.com/news/2026/12/first-new-york-city-poker-room-grand-opening-53045.htm",
+              "hora": "19:37"
+            },
+            {
+              "nombre": "CardPlayer",
+              "fecha": "2026-12-19",
+              "url": "https://www.cardplayer.com/poker-news/1804143-new-york-citys-first-casino-poker-room-opens",
+              "hora": "04:46"
+            }
+          ],
+          "cuerpo": "Resorts World New York City, propiedad de Genting, se convirtió en el 17 de diciembre en la primera sala de póker legal de Nueva York, marcando un hito para el juego regulado en el estado. La apertura atrajo fuerte demanda de jugadores que, hasta ahora, debían viajar a Atlantic City o participar en partidas ilegales.\n\nLa sala presenta características particulares: a diferencia de muchos casinos estadounidenses que ofrecen juegos $1/$2 o $1/$3, el límite mínimo en Resorts World es $2/$5, con buy-ins de $300 a $1.000. Según PokerNews, la demanda fue tan alta que la sala subestimó la afluencia inicial: contaba solo con un cajero en servicio, lo que generó colas de jugadores esperando cambiar fichas.\n\nLa sala operará 40 mesas, proporcionando a los entusiastas de Nueva York una alternativa legal y regulada después de años de juego clandestino en la ciudad.",
+          "imagen": "https://www.gamblingnews.com/wp-content/uploads/2026/02/poker-player-checks-cards-casino-green-felt-table-game-news.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.gamblingnews.com/wp-content/uploads/2026/02/poker-player-checks-cards-casino-green-felt-table-game-news.jpg",
+              "fuente": "GamblingNews",
+              "enlace": "https://www.gamblingnews.com/news/resorts-world-new-york-city-opens-big-apples-first-legal-poker-room/"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Nueva York abre su primer casino con sala de póker legal",
+            "resumen": "Resorts World New York City inauguró el 17 de diciembre la primera sala de póker legal de Nueva York, tras décadas de juego clandestino en la ciudad. La sala cuenta con 40 mesas y un mínimo de $2/$5 con buy-in mínimo de $300.",
+            "cuerpo": "Resorts World New York City, propiedad de Genting, se convirtió en el 17 de diciembre en la primera sala de póker legal de Nueva York, marcando un hito para el juego regulado en el estado. La apertura atrajo fuerte demanda de jugadores que, hasta ahora, debían viajar a Atlantic City o participar en partidas ilegales.\n\nLa sala presenta características particulares: a diferencia de muchos casinos estadounidenses que ofrecen juegos $1/$2 o $1/$3, el límite mínimo en Resorts World es $2/$5, con buy-ins de $300 a $1.000. Según PokerNews, la demanda fue tan alta que la sala subestimó la afluencia inicial: contaba solo con un cajero en servicio, lo que generó colas de jugadores esperando cambiar fichas.\n\nLa sala operará 40 mesas, proporcionando a los entusiastas de Nueva York una alternativa legal y regulada después de años de juego clandestino en la ciudad."
+          },
+          "version_notas": {
+            "titulo": "Nueva York ya tiene su primera sala de poker legal: Resorts World abrió 40 mesas en Queens",
+            "resumen": "Resorts World New York City inauguró el 17 de diciembre la primera sala de poker legal de la ciudad de Nueva York, con 40 mesas y un límite mínimo de $2/$5. Hasta ahora, el poker en la ciudad se jugaba sólo en partidas clandestinas o había que viajar a Atlantic City.",
+            "cuerpo": "El jueves 17 de diciembre, Resorts World New York City, el casino de Genting en Queens, abrió la primera sala de poker legal de la ciudad. Según [PokerNews](https://www.pokernews.com/news/2026/12/first-new-york-city-poker-room-grand-opening-53045.htm), la sala abrió a las 11 de la mañana, hora local (13:00 UTC-3), con una multitud de jugadores. [CardPlayer](https://www.cardplayer.com/poker-news/1804143-new-york-citys-first-casino-poker-room-opens) informó que ocupa la antigua sala de máquinas, junto al hipódromo Aqueduct. Como recordó [GamblingNews](https://www.gamblingnews.com/news/resorts-world-new-york-city-opens-big-apples-first-legal-poker-room/), hasta ahora los aficionados de Nueva York debían viajar a Atlantic City o jugar en partidas clandestinas.\nLa sala cuenta con 40 mesas, iluminación cuidada y es libre de humo, y el casino planea sumar algunas mesas más. Por ahora sólo ofrece cash games: el límite más bajo es $2/$5 No-Limit Hold'em, con un buy-in de $300 a $1,000, y no hay mesas de $1/$2 ni de $1/$3. Los torneos llegarán en febrero de 2027.\nEl casino cobra un rake del 10% hasta $10 en botes de $100 o más, y $25 cada media hora en los juegos por tiempo. Las fuentes no coinciden en cómo sube ese tope en los botes más grandes, por lo que ese dato todavía no está confirmado. Según PokerNews, el Borgata de Atlantic City cobra un rake más barato.\nLa primera mano de la sala la ganó Tom Wheaton con 9♣ 2♦ contra el A♦ K♦ de su rival. “Te tienes que emocionar, ¿verdad?”, dijo Wheaton después de la mano, según CardPlayer. La apertura también tuvo sus demoras: había un solo cajero de guardia y, para sentarse a las mesas, había que hacer una larga fila en caja.\n“Ha sido parte del tejido de Nueva York desde siempre... era sólo clandestino. Y ahora no lo es”, dijo Meghan Taylor a CardPlayer. Entre los jugadores del primer día estaba Dylan, que juega desde $5/$10 hasta $50/$100 y contó a PokerNews que está “totalmente emocionado por la primera sala de poker de Nueva York, mucho más cerca que lo que he tenido que soportar”.\nResorts World anunció la sala en noviembre, después de recibir su licencia de juego en diciembre de 2025, como parte de una expansión de $5,500 millones. La apertura no cambia la situación del poker online: Nueva Jersey lo tiene regulado, pero en Nueva York sigue sin estar disponible.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 6,
+            "errores": 0,
+            "avisos": 1,
+            "por_confirmar": [
+              "Escala del rake en botes grandes: F1 y F2 indican 10% hasta $10, $11 en botes de más de $200 y $12 en botes de $300 o más. F3 indica 10% hasta $100, $1 más en $200 y $1 más en $300, con un total de $12 por encima de $300.",
+              "Quién es Meghan Taylor (cargo o relación con Resorts World): F3 no lo precisa en los hechos recibidos.",
+              "Apellido de Dylan, el jugador citado por PokerNews.",
+              "Hora de apertura: se tomó las 11 a.m. de PokerNews como hora local de Nueva York (UTC-5) y se convirtió a 13:00 UTC-3.",
+              "Dato de PokerNews sobre las partidas clandestinas que «cobran el doble del pot»: la formulación es ambigua y no se usó en el texto.",
+              "Cantidad de mesas que se sumarán a las 40 actuales."
+            ],
+            "costo_usd": 0.375999
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "18 dic 2026",
+          "titulo": "Damon Jones busca evitar cárcel por participación en juegos de póker amañados y fraude con la NBA",
+          "resumen": "El exjugador y entrenador de la NBA Damon Jones apela por clemencia en su sentencia por participar en juegos de póker amañados y suministrar información de apuestas ilegales sobre la NBA. Fiscales piden 21 meses de prisión; su defensa solicita libertad condicional.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2026-12-18",
+              "url": "https://www.pokerlistings.com/news/damon-jones-sentencing-rigged-poker-nba-betting-scandals",
+              "hora": "12:27"
+            }
+          ],
+          "cuerpo": "Damon Jones, exjugador y entrenador de la NBA, presentó una apelación solicitando evitar prisión por su participación en juegos de póker rigged y fraude de apuestas deportivas. Jones inicialmente se declaró no culpable en ambos casos, pero cambió su declaración a culpable en abril de este año.\n\nSu presencia, junto a la del exentrenador Chauncey Billups, buscaba dar credibilidad a los juegos e incentivar la participación de apostadores de alto riesgo. Billups aún niega su participación y se prepara para un juicio en marzo.\n\nFiscales solicitan una sentencia de 21 meses de cárcel para Jones por dos cargos de fraude por cable: uno relacionado con los juegos de póker amañados y otro vinculado a un esquema de apuestas de la NBA. El abogado de Jones, Kenneth Montgomery, argumenta que su cliente merece libertad condicional en ambos casos.",
+          "imagen": "https://www.pokerlistings.com/wp-content/uploads/2026/12/Damon-Jones-Court.png",
+          "imagenes": [
+            {
+              "url": "https://www.pokerlistings.com/wp-content/uploads/2026/12/Damon-Jones-Court.png",
+              "fuente": "PokerListings",
+              "enlace": "https://www.pokerlistings.com/news/damon-jones-sentencing-rigged-poker-nba-betting-scandals"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Damon Jones busca evitar cárcel por participación en juegos de póker amañados y fraude con la NBA",
+            "resumen": "El exjugador y entrenador de la NBA Damon Jones apela por clemencia en su sentencia por participar en juegos de póker amañados y suministrar información de apuestas ilegales sobre la NBA. Fiscales piden 21 meses de prisión; su defensa solicita libertad condicional.",
+            "cuerpo": "Damon Jones, exjugador y entrenador de la NBA, presentó una apelación solicitando evitar prisión por su participación en juegos de póker rigged y fraude de apuestas deportivas. Jones inicialmente se declaró no culpable en ambos casos, pero cambió su declaración a culpable en abril de este año.\n\nSu presencia, junto a la del exentrenador Chauncey Billups, buscaba dar credibilidad a los juegos e incentivar la participación de apostadores de alto riesgo. Billups aún niega su participación y se prepara para un juicio en marzo.\n\nFiscales solicitan una sentencia de 21 meses de cárcel para Jones por dos cargos de fraude por cable: uno relacionado con los juegos de póker amañados y otro vinculado a un esquema de apuestas de la NBA. El abogado de Jones, Kenneth Montgomery, argumenta que su cliente merece libertad condicional en ambos casos."
+          },
+          "version_notas": {
+            "titulo": "Caso Damon Jones: la fiscalía pide 21 meses de prisión y la defensa, libertad condicional",
+            "resumen": "La fiscalía pide 21 meses de prisión para Damon Jones, exjugador y entrenador de la NBA, por su participación en juegos de poker amañados y por la venta de información de la liga a apostadores. Su defensa solicita libertad condicional.",
+            "cuerpo": "Según informó [PokerListings](https://www.pokerlistings.com/news/damon-jones-sentencing-rigged-poker-nba-betting-scandals), Jones enfrenta sentencia por dos cargos de fraude electrónico. Al principio se declaró no culpable en ambos casos, pero en abril cambió su declaración a culpable. Su abogado, Kenneth Montgomery, pidió en un escrito que reciba libertad condicional en los dos casos.\nEn los juegos de poker amañados, Jones actuó como una de las “face cards” que servían para atraer a las víctimas. Participó en el esquema para pagar deudas de juego que consumieron todas las ganancias de su carrera en la NBA. Montgomery sostiene que, después de los millones que ganó como jugador, Jones “no tiene nada más que deudas”. La defensa también lo presenta como una víctima que puede ayudar a otros con su experiencia sobre los peligros de las apuestas.\nEl segundo caso tiene que ver con las apuestas. Jones vendió a apostadores información interna sobre noticias de los equipos de la NBA. Según la acusación, les pasó datos sobre alineaciones que le había dado Ty Lue, aunque la fiscalía aclara que Lue no participó en el esquema. Jones habría avisado que LeBron James no jugaría contra los Milwaukee Bucks y le pidió a un sindicato de apuestas “hacer una apuesta grande por Milwaukee”. Los Lakers perdieron ante Milwaukee en febrero de 2023 por 115-106.\nEl proceso alcanza a otros acusados. Chauncey Billups sigue sosteniendo su inocencia y será juzgado en marzo. Louis Apicella, presunto asociado de la mafia, pidió que su sentencia se postergue hasta después de ese juicio. En un caso conectado, Malik Beasley y Jontay Porter se declararon culpables de amañar sus actuaciones para apostadores y esperan sentencia.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 4,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Año en que Jones cambió su declaración a culpable (la fuente dice sólo «abril»).",
+              "Fecha de la audiencia de sentencia de Jones.",
+              "Año del juicio de Chauncey Billups (la fuente dice sólo «marzo»).",
+              "Si la derrota de los Lakers por 115-106 en febrero de 2023 corresponde al partido en el que Jones avisó la ausencia de LeBron James.",
+              "Papel de Chauncey Billups en el caso: los hechos no lo detallan."
+            ],
+            "costo_usd": 0.079489
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "18 dic 2026",
+          "titulo": "Garrett Adelstein lanza documental de 4 horas 35 minutos sobre la controversia Jack-Four con Robbi Jade Lew",
+          "resumen": "Garrett Adelstein estrenó el documental \"Did Robbi Cheat?! New Evidence from Poker's Biggest Scandal\", de casi 5 horas, que examina la mano icónica que encendió debates sobre posible trampa en Hustler Casino Live en 2022. El documental presenta 16 manos sospechosas y análisis de videos.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-18",
+              "url": "https://www.pokernews.com/news/2026/12/did-robbi-cheat-garrett-adelstein-jack-four-documentary-53057.htm",
+              "hora": "17:00"
+            }
+          ],
+          "cuerpo": "Garrett Adelstein, autor del bestseller de USA Today \"Beneath the Cards\", lanzó hoy el documental \"Did Robbi Cheat?! New Evidence from Poker's Biggest Scandal\", de 4 horas 35 minutos. El documental, que complementa su libro, profundiza en los alegatos de trampa contra Robbi Jade Lew en un episodio de Hustler Casino Live de 2022.\n\nEl documental está estructurado en 30 capítulos de 5 a 15 minutos cada uno, con títulos que incluyen análisis detallados de la mano de jack-cuatro y otras jugadas sospechosas.\n\nAdelstein narra varias clips y manos del stream de Hustler Casino Live, llevando a la vida los apéndices del libro mediante el metraje original. Para quienes ya han leído o escuchado el audionarrado por Adelstein del libro \"Beneath the Cards\", el documental ofrece una experiencia visual de los eventos previamente descritos.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/5481caca10.png",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/5481caca10.png",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/did-robbi-cheat-garrett-adelstein-jack-four-documentary-53057.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Garrett Adelstein lanza documental de 4 horas 35 minutos sobre la controversia Jack-Four con Robbi Jade Lew",
+            "resumen": "Garrett Adelstein estrenó el documental \"Did Robbi Cheat?! New Evidence from Poker's Biggest Scandal\", de casi 5 horas, que examina la mano icónica que encendió debates sobre posible trampa en Hustler Casino Live en 2022. El documental presenta 16 manos sospechosas y análisis de videos.",
+            "cuerpo": "Garrett Adelstein, autor del bestseller de USA Today \"Beneath the Cards\", lanzó hoy el documental \"Did Robbi Cheat?! New Evidence from Poker's Biggest Scandal\", de 4 horas 35 minutos. El documental, que complementa su libro, profundiza en los alegatos de trampa contra Robbi Jade Lew en un episodio de Hustler Casino Live de 2022.\n\nEl documental está estructurado en 30 capítulos de 5 a 15 minutos cada uno, con títulos que incluyen análisis detallados de la mano de jack-cuatro y otras jugadas sospechosas.\n\nAdelstein narra varias clips y manos del stream de Hustler Casino Live, llevando a la vida los apéndices del libro mediante el metraje original. Para quienes ya han leído o escuchado el audionarrado por Adelstein del libro \"Beneath the Cards\", el documental ofrece una experiencia visual de los eventos previamente descritos."
+          },
+          "version_notas": {
+            "titulo": "Garrett Adelstein lanzó un documental de 4 horas y 35 minutos sobre la mano Jack-Four con Robbi Jade Lew",
+            "resumen": "Garrett Adelstein publicó “Did Robbi Cheat?! New Evidence from Poker's Biggest Scandal”, un documental gratuito de 4 horas y 35 minutos sobre la acusación de trampa contra Robbi Jade Lew en un stream de Hustler Casino Live de 2022.",
+            "cuerpo": "Según informó [PokerNews](https://www.pokernews.com/news/2026/12/did-robbi-cheat-garrett-adelstein-jack-four-documentary-53057.htm), Garrett Adelstein lanzó el documental gratuito “Did Robbi Cheat?! New Evidence from Poker's Biggest Scandal”, que dura 4 horas y 35 minutos y retoma la acusación de trampa Jack-Four contra Robbi Jade Lew en un stream de Hustler Casino Live (HCL) de 2022. Antes del documental, Adelstein había publicado su memoria “Beneath the Cards”, que fue best seller de USA Today.\nEl material se divide en 30 capítulos de entre 5 y 15 minutos cada uno y presenta 16 manos sospechosas. A lo largo de esos capítulos, Adelstein examina la relación entre Robbi y Jacob 'Rip' Chavez, e intenta vincular a Bryan Sagbigsal con el esquema que denuncia.\nAdelstein también señala como posibles involucrados al floorman Luis Concha y al jugador recreativo Julio Arrendondo. “Creo que el floorman Luis Concha probablemente estuvo involucrado en actividades de trampa en varios streams de HCL”, afirmó Adelstein. Rip había dicho en el programa de Joey Ingram que Concha es uno de sus amigos, y en un episodio posterior intentó retractarse.\nNinguna de las personas nombradas fue acusada formalmente de delitos, y todas niegan haber cometido irregularidades. En su evaluación, PokerNews señala que el documental reúne mucha evidencia circunstancial, pero no una prueba concluyente.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 4,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Plataforma en la que se publicó el documental y fecha exacta del estreno (los hechos sólo dicen que es gratuito).",
+              "Grafía del apellido de Julio Arrendondo: se escribió como en la fuente."
+            ],
+            "costo_usd": 0.068734
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "17 dic 2026",
+          "titulo": "Josh Arieh gana octavo brazalete de WSOP con victoria en PLO Turbo de Paradise",
+          "resumen": "Josh Arieh capturó su octavo brazalete de la WSOP al ganar el $26.000 High Roller PLO Turbo en WSOP Paradise, derrotando a Selahaddin Bedir en la final por $725.696. Se convierte en el 12° jugador en la historia con ocho o más brazaletes.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-17",
+              "url": "https://www.pokernews.com/news/2026/12/josh-arieh-wins-eighth-bracelet-wsop-paradise-53053.htm",
+              "hora": "19:30"
+            }
+          ],
+          "cuerpo": "Arieh recibió $725.696 por la victoria.\n\nEl torneo reunió 113 entradas, generando un prize pool de $2.853.250. Arieh ingresó al día final con desventaja de fichas pero con determinación. \"Me decía a mí mismo que he ganado miles y miles de manos de PLO. Solo necesitaba ganar dos\", explicó Arieh a PokerNews. Manifestó el resultado exacto: ganó precisamente dos manos para recuperar el liderato y capturar el último pot del torneo.\n\nCon su octava corona, Arieh se une a Daniel Negreanu y Nick Schulman como jugadores con exactamente ocho brazaletes. Solo 12 jugadores en la historia han ganado ocho o más bracelets.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/439bbcec88.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/439bbcec88.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/josh-arieh-wins-eighth-bracelet-wsop-paradise-53053.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Josh Arieh gana octavo brazalete de WSOP con victoria en PLO Turbo de Paradise",
+            "resumen": "Josh Arieh capturó su octavo brazalete de la WSOP al ganar el $26.000 High Roller PLO Turbo en WSOP Paradise, derrotando a Selahaddin Bedir en la final por $725.696. Se convierte en el 12° jugador en la historia con ocho o más brazaletes.",
+            "cuerpo": "Arieh recibió $725.696 por la victoria.\n\nEl torneo reunió 113 entradas, generando un prize pool de $2.853.250. Arieh ingresó al día final con desventaja de fichas pero con determinación. \"Me decía a mí mismo que he ganado miles y miles de manos de PLO. Solo necesitaba ganar dos\", explicó Arieh a PokerNews. Manifestó el resultado exacto: ganó precisamente dos manos para recuperar el liderato y capturar el último pot del torneo.\n\nCon su octava corona, Arieh se une a Daniel Negreanu y Nick Schulman como jugadores con exactamente ocho brazaletes. Solo 12 jugadores en la historia han ganado ocho o más bracelets."
+          },
+          "version_notas": {
+            "titulo": "Josh Arieh ganó su octavo brazalete en WSOP Paradise y se suma a Negreanu y Schulman",
+            "resumen": "Josh Arieh ganó el $26,000 High Roller Turbo PLO de WSOP Paradise y su octavo brazalete de las WSOP. En la definición venció al turco Selahaddin Bedir y cobró $725,696.",
+            "cuerpo": "Josh Arieh ganó su octavo brazalete de las WSOP en el Event #18: $26,000 High Roller Turbo PLO de WSOP Paradise, según informó [PokerNews](https://www.pokernews.com/news/2026/12/josh-arieh-wins-eighth-bracelet-wsop-paradise-53053.htm). En la definición venció al turco Selahaddin Bedir y se quedó con $725,696.\nEl torneo reunió 113 entradas y una bolsa de premios de $2,853,250. Estaba programado para una sola jornada, pero la burbuja de premios se extendió más de lo previsto y obligó a jugar un Día 2 adicional.\nArieh llegó a la mesa final como el jugador con menos fichas. Al completar el Nivel 26, Bedir tenía una ventaja de 2 a 1 sobre él, pero Arieh revirtió la situación y se quedó con el título.\nCon este triunfo, Arieh se suma a Daniel Negreanu y Nick Schulman como los únicos jugadores con exactamente 8 brazaletes. En toda la historia de la World Series, sólo 12 jugadores ganaron 8 o más.\n“Vengo a la World Series desde 1999”, recordó Arieh, que ya piensa en el próximo objetivo: “Necesito el número nueve”.",
+            "tipo_nota": "C",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 1,
+            "por_confirmar": [
+              "Fecha exacta del final del torneo (sólo se conoce la fecha de la noticia, 18 de diciembre de 2026)",
+              "Nacionalidad de Josh Arieh (no figura en los hechos)",
+              "Premio de Selahaddin Bedir por el 2° puesto",
+              "Composición de la mesa final y resto de los finalistas",
+              "Mano decisiva del heads-up",
+              "Sede y país de WSOP Paradise (no figuran en los hechos)"
+            ],
+            "costo_usd": 0.075362
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "17 dic 2026",
+          "titulo": "Jamie Dwan y Gus Hansen protagonizan últimas coronaciones de WSOP Paradise en episodio del podcast",
+          "resumen": "El podcast de PokerNews #1.027 presenta a Jamie Dwan hablando sobre su año récord y su victoria en el $50K High Roller, mientras Chad Holloway entrevista a ganadores de brazaletes incluidos Gus Hansen y Chris Hunichen. Bruce Buffer y Maria Ho también aparecen en el episodio.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-17",
+              "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
+              "hora": "16:00"
+            }
+          ],
+          "cuerpo": "En el episodio #1.027 del PokerNews Podcast, conducido por Chad Holloway desde WSOP Paradise, se destacan las últimas coronaciones del festival. Jamie Dwan, nominado para Breakout Player of the Year en los Global Poker Awards, habla sobre su año excepcional, que incluyó ganar el $50K High Roller de WSOP 2026 durante el verano.\n\nHolloway entrevista además a ganadores de brazaletes de WSOP Paradise, incluidos Gus Hansen y Chris \"Big Huni\" Hunichen.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/3ff4aa31d1.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/3ff4aa31d1.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Jamie Dwan y Gus Hansen protagonizan últimas coronaciones de WSOP Paradise en episodio del podcast",
+            "resumen": "El podcast de PokerNews #1.027 presenta a Jamie Dwan hablando sobre su año récord y su victoria en el $50K High Roller, mientras Chad Holloway entrevista a ganadores de brazaletes incluidos Gus Hansen y Chris Hunichen. Bruce Buffer y Maria Ho también aparecen en el episodio.",
+            "cuerpo": "En el episodio #1.027 del PokerNews Podcast, conducido por Chad Holloway desde WSOP Paradise, se destacan las últimas coronaciones del festival. Jamie Dwan, nominado para Breakout Player of the Year en los Global Poker Awards, habla sobre su año excepcional, que incluyó ganar el $50K High Roller de WSOP 2026 durante el verano.\n\nHolloway entrevista además a ganadores de brazaletes de WSOP Paradise, incluidos Gus Hansen y Chris \"Big Huni\" Hunichen."
+          },
+          "version_notas": {
+            "titulo": "PokerNews Podcast 1.027: Jamie Dwan, Gus Hansen, Bruce Buffer y Maria Ho",
+            "resumen": "PokerNews publicó el episodio 1.027 de su podcast con Jamie Dwan, ganador del $50K High Roller de las WSOP 2026, y con entrevistas de Chad Holloway a Gus Hansen y Chris 'Big Huni' Hunichen desde las Bahamas.",
+            "cuerpo": "El 18 de diciembre, [PokerNews](https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm) publicó el episodio 1.027 del PokerNews Podcast, patrocinado por Solana. Chad Holloway lo grabó en las Bahamas, donde está para cubrir las WSOP Paradise 2026.\nEl invitado principal es Jamie Dwan, que este verano ganó el $50K High Roller de las WSOP 2026. Dwan también figura entre los nominados de los Global Poker Awards en la categoría “Breakout Player of the Year”.\nDurante el episodio, Holloway entrevista a dos ganadores de brazaletes: Gus Hansen y Chris 'Big Huni' Hunichen.\nOtro de los invitados es Bruce Buffer, locutor de la UFC y aficionado al poker, que llegó directamente desde UFC 335, celebrado en Las Vegas. Maria Ho también participa del episodio. Fue la primera gran serie de poker que jugó desde que se convirtió en madre.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 4,
+            "errores": 0,
+            "avisos": 1,
+            "por_confirmar": [
+              "Si Gus Hansen y Chris Hunichen ganaron sus brazaletes en las WSOP Paradise 2026 y en qué eventos (el titular de la tarjeta habla de «últimas coronaciones de WSOP Paradise», pero los hechos sólo dicen «ganadores de brazaletes»).",
+              "Si la serie que jugó Maria Ho como madre es las WSOP Paradise 2026.",
+              "El «año récord» de Jamie Dwan que menciona la bajada de la tarjeta: no figura en los hechos.",
+              "Nacionalidad de Jamie Dwan (el estándar la pide antes del nombre).",
+              "Si el 18 de diciembre es la fecha de publicación del episodio o sólo la fecha de la tarjeta."
+            ],
+            "costo_usd": 0.066787
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "18 dic 2026",
+          "titulo": "El jugador Juan Pardo figura entre los diez más infravalorados del poker mundial",
+          "resumen": "Benjamin Rolle \"bencb\", fundador de Raise Your Edge, publicó su selección de los diez jugadores de torneos más infravalorados del poker profesional actual.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-18",
+              "url": "https://www.poker-red.com/noticias/juan-pardo-entre-los-diez-jugadores-mas-infravalorados-segun-bencb"
+            }
+          ],
+          "cuerpo": "Benjamin Rolle \"bencb\", fundador de Raise Your Edge, compartió en redes sociales su análisis de los diez jugadores de torneos más infravalorados en la actualidad, considerando tanto el póker online como el presencial.\n\nRolle es conocido por sus análisis penetrantes del juego profesional y sus contribuciones a discusiones estratégicas en la comunidad de póker.",
+          "region": "europa",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/WSOP-Pardo-16x9.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/WSOP-Pardo-16x9.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/juan-pardo-entre-los-diez-jugadores-mas-infravalorados-segun-bencb"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "El jugador Juan Pardo figura entre los diez más infravalorados del poker mundial",
+            "resumen": "Benjamin Rolle \"bencb\", fundador de Raise Your Edge, publicó su selección de los diez jugadores de torneos más infravalorados del poker profesional actual.",
+            "cuerpo": "Benjamin Rolle \"bencb\", fundador de Raise Your Edge, compartió en redes sociales su análisis de los diez jugadores de torneos más infravalorados en la actualidad, considerando tanto el póker online como el presencial.\n\nRolle es conocido por sus análisis penetrantes del juego profesional y sus contribuciones a discusiones estratégicas en la comunidad de póker."
+          },
+          "version_notas": {
+            "titulo": "Los jugadores más subestimados según Benjamin Rolle: Juan Pardo ocupa el cuarto puesto",
+            "resumen": "Benjamin 'bencb' Rolle, fundador de Raise Your Edge, publicó su lista de los diez jugadores de torneos más subestimados del poker profesional actual, y Juan 'Malaka' Pardo aparece en el cuarto puesto.",
+            "cuerpo": "Según informó [Poker Red](https://www.poker-red.com/noticias/juan-pardo-entre-los-diez-jugadores-mas-infravalorados-segun-bencb), la selección de Rolle tiene en cuenta tanto el poker online como el poker en vivo. El propio Rolle aclaró que la lista no es su top 10 real: reúne a los jugadores con la mayor brecha entre la percepción del público y su nivel real.\nJuan 'Malaka' Pardo es habitual en los torneos más caros del mundo desde hace años. De su juego, Rolle destacó la capacidad para elegir los momentos adecuados para jugar con más agresividad. Pardo ingresó en el Hall of Fame del Poker Español junto a David 'Luzago' Cámara.\nEl primer puesto de la lista es para Yuri Dzivielevski, por su regularidad y su versatilidad. También figuran Ben Heath, por sus sólidos fundamentos, y Andrew 'LuckyChewy' Lichtenberger, por su fortaleza mental.\nDel circuito online, Rolle eligió a Samuel '€urop€an' Vousden, a quien considera el mejor jugador de torneos online del mundo, y a Tomi 'elmerixx' Brouk, para él el jugador más subestimado del poker online. La lista incluye además al bielorruso Mikita Badziakouski: según Rolle, la gente todavía no comprende lo extraordinariamente bueno que es.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 4,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha y medio en que Rolle publicó la lista (red social, video, podcast u otro) y enlace a la publicación original.",
+              "Los otros tres jugadores de la lista, que la fuente no nombra.",
+              "Los puestos de Ben Heath, Andrew Lichtenberger, Samuel Vousden, Tomi Brouk y Mikita Badziakouski.",
+              "Texto literal de la declaración de Rolle sobre la brecha entre percepción y nivel real: los hechos la dan como paráfrasis, por eso va en estilo indirecto.",
+              "Año exacto del ingreso de Juan Pardo al Hall of Fame del Poker Español: la fuente dice «el pasado año», sin fecha propia.",
+              "Nacionalidad de Juan Pardo y de los demás jugadores, salvo Badziakouski: no figura en los hechos, por eso no se puso antes del nombre."
+            ],
+            "costo_usd": 0.081756
+          }
+        },
+        {
+          "clasificacion": "discusion",
+          "fecha": "18 dic 2026",
+          "titulo": "Martin Kabrhel contrata dibujante judicial para transmitir partidas tras perder acreditación de prensa en WSOP",
+          "resumen": "Tras la revocación de acreditaciones de prensa de su equipo audiovisual por la WSOP Paradise, Martin Kabrhel tomó una medida inusual: contrató un dibujante judicial para ilustrar su participación en el torneo, similar a los artistas que retratan juicios sin cámaras permitidas.",
+          "fuentes": [
+            {
+              "nombre": "Código Poker",
+              "fecha": "2026-12-18",
+              "url": "https://codigopoker.com/noticias/torneos/wsop/kabrhel-dibujante-sancion-wsop-paradise"
+            }
+          ],
+          "cuerpo": "Martin Kabrhel, el jugador checo con seis brazaletes de WSOP, encontró una solución creativa tras perder la acreditación de prensa de su equipo audiovisual en WSOP Paradise. Con sus camarógrafos oficiales sin credenciales para filmar, Kabrhel contrató a un dibujante judicial —artista especializado en retratar acusados, abogados y testigos en juicios donde las cámaras están prohibidas— para ilustrar su participación en el evento.\n\nKabrhel anunció la iniciativa vía X mientras disputaba el Evento #18: $26.000 High Roller PLO Turbo, escribiendo: \"Estamos jugando el High Roller PLO Turbo de $26.000. ¡Solamente quedan 16 jugadores!\". Explicó que, al perder sus credenciales de prensa, había contratado al dibujante judicial para retratar sus aventuras en el torneo, permitiendo a sus seguidores seguir su participación.\n\nKabrhel finalizó décimo en el evento, embolsando $57.700.",
+          "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/17184334/Kabrhel-dibujado.png",
+          "imagenes": [
+            {
+              "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/17184334/Kabrhel-dibujado.png",
+              "fuente": "Código Poker",
+              "enlace": "https://codigopoker.com/noticias/torneos/wsop/kabrhel-dibujante-sancion-wsop-paradise"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Martin Kabrhel contrata dibujante judicial para transmitir partidas tras perder acreditación de prensa en WSOP",
+            "resumen": "Tras la revocación de acreditaciones de prensa de su equipo audiovisual por la WSOP Paradise, Martin Kabrhel tomó una medida inusual: contrató un dibujante judicial para ilustrar su participación en el torneo, similar a los artistas que retratan juicios sin cámaras permitidas.",
+            "cuerpo": "Martin Kabrhel, el jugador checo con seis brazaletes de WSOP, encontró una solución creativa tras perder la acreditación de prensa de su equipo audiovisual en WSOP Paradise. Con sus camarógrafos oficiales sin credenciales para filmar, Kabrhel contrató a un dibujante judicial —artista especializado en retratar acusados, abogados y testigos en juicios donde las cámaras están prohibidas— para ilustrar su participación en el evento.\n\nKabrhel anunció la iniciativa vía X mientras disputaba el Evento #18: $26.000 High Roller PLO Turbo, escribiendo: \"Estamos jugando el High Roller PLO Turbo de $26.000. ¡Solamente quedan 16 jugadores!\". Explicó que, al perder sus credenciales de prensa, había contratado al dibujante judicial para retratar sus aventuras en el torneo, permitiendo a sus seguidores seguir su participación.\n\nKabrhel finalizó décimo en el evento, embolsando $57.700."
+          },
+          "version_notas": {
+            "titulo": "Martin Kabrhel contrató a un dibujante judicial tras perder las acreditaciones de prensa en las WSOP Paradise",
+            "resumen": "Martin Kabrhel contrató a un dibujante judicial para retratar su participación en las WSOP Paradise, después de que la organización retiró las acreditaciones de prensa a su equipo audiovisual.",
+            "cuerpo": "La organización de las WSOP Paradise retiró las acreditaciones de prensa a los integrantes del equipo audiovisual de Martin Kabrhel, y el jugador respondió con un dibujante judicial que retrata su participación en el torneo, según informó [Código Poker](https://codigopoker.com/noticias/torneos/wsop/kabrhel-dibujante-sancion-wsop-paradise). Kabrhel dio a conocer la iniciativa en su cuenta de X mientras disputaba el Evento #18: $26,000 High Roller Turbo PLO.\n“Estamos jugando el High Roller Turbo PLO de $26,000. ¡Solamente quedan 16 jugadores!”, escribió Kabrhel durante el evento. Finalmente terminó en el 10° puesto y cobró $57,700.\nDos días antes, Kabrhel había responsabilizado públicamente a Daniel Negreanu por la decisión de retirarles las acreditaciones a sus camarógrafos. Negreanu negó haber intervenido en esa determinación, por lo que quién tomó la decisión y por qué todavía no está confirmado.\nEn medio de la disputa, Kabrhel también propuso jugar un heads-up por $20 millones, con $10 millones aportados por cada jugador. Ese enfrentamiento todavía no se concretó.\nKabrhel cuenta con seis brazaletes de las WSOP y es uno de los jugadores más polémicos del circuito de torneos en vivo.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Quién tomó la decisión de retirar las acreditaciones y con qué motivos (Kabrhel culpa a Negreanu y Negreanu lo niega).",
+              "Respuesta oficial de la organización de las WSOP Paradise.",
+              "Fecha exacta de la revocación de las acreditaciones y de la contratación del dibujante.",
+              "Rival al que Kabrhel propuso el heads-up de $20 millones.",
+              "Nombre del dibujante y si se publicaron sus ilustraciones.",
+              "Nacionalidad de Kabrhel para escribirla antes del nombre (no figura en la fuente).",
+              "Respaldo de «uno de los jugadores más polémicos del circuito»: no está en la fuente; quitar la frase si no se confirma."
+            ],
+            "costo_usd": 0.082255
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "18 dic 2026",
+          "titulo": "Nick Petrangelo ofrece bootcamp gratuito sobre turn y river con promoción de GTO Lab Pro",
+          "resumen": "GTO Lab promociona acceso gratuito al bootcamp \"The Streets: Win More on Turns and Rivers\" de Nick Petrangelo para nuevos suscriptores a GTO Lab Pro hasta el 17 de enero, con 20% de descuento mensual pagando $119.20 mensuales.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-18",
+              "url": "https://www.pokernews.com/news/promotions/2026/12/gto-lab-promo-with-nick-petrangelo-53060.htm",
+              "hora": "19:10"
+            }
+          ],
+          "cuerpo": "GTO Lab, plataforma líder de entrenamiento de póker, ofrece una promoción especial desde hoy hasta el 17 de enero de 2027.\n\nEl bootcamp de Petrangelo está diseñado para jugadores que buscan maximizar valor en turn y river, dos calles donde la mayoría comete errores de sizing y de selección de rangos. Petrangelo, con más de $46 millones en ganancias en torneos en vivo, es reconocido por su maestría en estas calles.\n\nLa promoción fija el precio de la membresía Pro en $119.20 mensuales durante 12 meses, equivalente a $30 de descuento mensual. Este valor incluye acceso a todas las herramientas de GTO Lab más el bootcamp de Petrangelo.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/586acdc755.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/586acdc755.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/promotions/2026/12/gto-lab-promo-with-nick-petrangelo-53060.htm"
+            }
+          ],
+          "revisar": [
+            "cita en inglés sin traducir: «The Streets: Win More on Turns and Rivers»"
+          ],
+          "version_hoy": {
+            "titulo": "Nick Petrangelo ofrece bootcamp gratuito sobre turn y river con promoción de GTO Lab Pro",
+            "resumen": "GTO Lab promociona acceso gratuito al bootcamp \"The Streets: Win More on Turns and Rivers\" de Nick Petrangelo para nuevos suscriptores a GTO Lab Pro hasta el 17 de enero, con 20% de descuento mensual pagando $119.20 mensuales.",
+            "cuerpo": "GTO Lab, plataforma líder de entrenamiento de póker, ofrece una promoción especial desde hoy hasta el 17 de enero de 2027.\n\nEl bootcamp de Petrangelo está diseñado para jugadores que buscan maximizar valor en turn y river, dos calles donde la mayoría comete errores de sizing y de selección de rangos. Petrangelo, con más de $46 millones en ganancias en torneos en vivo, es reconocido por su maestría en estas calles.\n\nLa promoción fija el precio de la membresía Pro en $119.20 mensuales durante 12 meses, equivalente a $30 de descuento mensual. Este valor incluye acceso a todas las herramientas de GTO Lab más el bootcamp de Petrangelo."
+          },
+          "version_notas": {
+            "titulo": "GTO Lab: el bootcamp de Nick Petrangelo, gratis con el plan Pro hasta el 17 de enero",
+            "resumen": "GTO Lab lanzó una promoción para su membresía Pro que estará vigente hasta el 17 de enero de 2027: quienes se suscriban recibirán un 20% de descuento en la cuota mensual y acceso gratuito al bootcamp de Nick Petrangelo sobre el juego en el turn y el river.",
+            "cuerpo": "Según informó [PokerNews](https://www.pokernews.com/news/promotions/2026/12/gto-lab-promo-with-nick-petrangelo-53060.htm), la plataforma de entrenamiento GTO Lab ofrece hasta el 17 de enero de 2027 un descuento de $30 mensuales en el plan Pro, equivalente al 20% de la cuota. El plan es por 12 meses y la suscripción puede cancelarse en cualquier momento.\nEl precio final con el descuento no está confirmado. La misma fuente lo indica como $119.20 mensuales en un pasaje y como $119 mensuales en otro.\nAdemás del descuento, los nuevos suscriptores a Pro tendrán acceso gratuito al bootcamp “The Streets: Win More on Turns and Rivers”, que dicta Nick Petrangelo. Está dirigido a los jugadores a los que les cuesta sacarle el máximo valor a sus manos en el turn y el river.\nEl bootcamp incluye un grupo privado de Discord con instrucciones diarias, ejercicios y videos. Petrangelo es campeón de la World Series of Poker (WSOP) y de Triton Poker, y suma más de $46 millones en premios de torneos en vivo.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 4,
+            "errores": 0,
+            "avisos": 1,
+            "por_confirmar": [
+              "Precio mensual del plan Pro con el descuento: PokerNews indica $119.20 en un pasaje y $119 en otro.",
+              "Precio del plan Pro sin descuento (no figura en la fuente).",
+              "Disponibilidad de la promoción para jugadores de Latinoamérica.",
+              "Si el acceso al bootcamp también se limita a quienes se suscriban antes del 17 de enero de 2027 o se mantiene después."
+            ],
+            "costo_usd": 0.335817
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "18 dic 2026",
+          "titulo": "Winamax estrena X-Mas Fever con €1.000.000 garantizados del 19 al 26 de diciembre",
+          "resumen": "Winamax lanzó una nueva promoción X-Mas Fever con un millón de euros garantizados en dos torneos de múltiples vuelos (€400.000 con buy-in €5 y €600.000 con buy-in €20) del 19 al 26 de diciembre, como parte de su programación festiva.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-18",
+              "url": "https://www.poker-red.com/noticias/winamax-estrena-la-x-mas-fever-con-1.000.000-eu-garantizados"
+            }
+          ],
+          "cuerpo": "Winamax anunció el estreno de X-Mas Fever, una promoción especial que distribuye €1.000.000 garantizados entre el 19 y el 26 de diciembre. La promoción incluye dos torneos en formato multi-flight con atractivos premios:\n\nEl primer torneo cuenta con un buy-in de €5 y €400.000 garantizados, mientras que el segundo ofrece buy-in de €20 con €600.000 garantizados. Ambos eventos comienzan con 20.000 fichas de salida y ciegas de 100/200 (equivalente a 100 big blinds iniciales).",
+          "region": "europa",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/20261207_RoadToSeries_FB_twitter_1200x627.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/20261207_RoadToSeries_FB_twitter_1200x627.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/winamax-estrena-la-x-mas-fever-con-1.000.000-eu-garantizados"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Winamax estrena X-Mas Fever con €1.000.000 garantizados del 19 al 26 de diciembre",
+            "resumen": "Winamax lanzó una nueva promoción X-Mas Fever con un millón de euros garantizados en dos torneos de múltiples vuelos (€400.000 con buy-in €5 y €600.000 con buy-in €20) del 19 al 26 de diciembre, como parte de su programación festiva.",
+            "cuerpo": "Winamax anunció el estreno de X-Mas Fever, una promoción especial que distribuye €1.000.000 garantizados entre el 19 y el 26 de diciembre. La promoción incluye dos torneos en formato multi-flight con atractivos premios:\n\nEl primer torneo cuenta con un buy-in de €5 y €400.000 garantizados, mientras que el segundo ofrece buy-in de €20 con €600.000 garantizados. Ambos eventos comienzan con 20.000 fichas de salida y ciegas de 100/200 (equivalente a 100 big blinds iniciales)."
+          },
+          "version_notas": {
+            "titulo": "Winamax estrena la X-Mas Fever: €1,000,000 garantizados del 19 al 26 de diciembre",
+            "resumen": "Winamax lanzó la X-Mas Fever, una promoción con €1,000,000 garantizados en dos torneos de múltiples vuelos que se juegan del 19 al 26 de diciembre.",
+            "cuerpo": "Winamax estrena la X-Mas Fever, una promoción con €1,000,000 garantizados que se disputa entre el 19 y el 26 de diciembre en dos torneos de múltiples vuelos, según informó [Poker Red](https://www.poker-red.com/noticias/winamax-estrena-la-x-mas-fever-con-1.000.000-eu-garantizados). El más económico tiene un buy-in de €5 y €400,000 garantizados, mientras que el otro cuesta €20 y garantiza €600,000.\nLos dos torneos comienzan con 20.000 puntos y ciegas 100/200. Cada jugador cuenta con hasta 39 oportunidades para clasificarse en cada uno de ellos, ya que los vuelos se reparten a lo largo de toda la semana festiva.\nDel 19 al 25 de diciembre se juegan cinco Días 1 por jornada, entre las 13:00 y las 22:30. El sábado 26 de diciembre quedan los cuatro últimos vuelos, entre las 13:00 y las 18:30. Estos horarios corresponden a la grilla publicada y su huso todavía no está confirmado.\nEl Día 2 se juega ese mismo sábado 26 de diciembre a las 21:00, con niveles de 9 minutos, y de esa jornada salen los dos campeones de la X-Mas Fever.\nEn la misma semana, el Sunday Surprise del domingo 20 de diciembre tiene €120,000 garantizados, con una inscripción de €10 y formato 6-max KO. El torneo comienza a las 20:00, también según la grilla publicada.",
+            "tipo_nota": "B",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 2,
+            "por_confirmar": [
+              "Tipo de nota: se eligió B (anuncio de evento) y no I, porque la tarjeta trata una sola promoción de una sola sala.",
+              "Huso horario de todos los horarios (13:00, 22:30, 18:30, 21:00 y 20:00) y su conversión a UTC-3; si la conversión cruza la medianoche, cambia la fecha.",
+              "URL de la reseña de Winamax en latam.gipsyteam.com, para enlazar la sala la primera vez que se nombra.",
+              "Disponibilidad de Winamax y de la X-Mas Fever para jugadores de Latinoamérica.",
+              "Conversión de los montos en euros a dólares, si se quiere el formato «€1,000,000 ($…)».",
+              "Si los «20.000 puntos» iniciales son fichas del stack inicial."
+            ],
+            "costo_usd": 0.079119
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "18 dic 2026",
+          "titulo": "Winamax cierra 2026 con más de €4.268 millones repartidos en sus mesas de póker",
+          "resumen": "Winamax publicó sus cifras finales de 2026 (actualizado al 9 de diciembre): más de €4.268 millones en premios repartidos, con destacadas victorias de Adrián Mateos y récords en sus campeonatos nacionales como el CNP Winamax.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-18",
+              "url": "https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos"
+            }
+          ],
+          "cuerpo": "Winamax recopiló las cifras más destacadas de su actividad en 2026, reflejando un año de crecimiento para la sala francesa.\n\nEntre los highlights del año está Adrián Mateos, miembro del Team Pro Winamax, quien logró los dos mayores premios de su carrera en apenas un mes de diferencia. El primero llegó en mayo cuando ganó el $200.000 Invitational de las Triton Poker Series en Montenegro por $6.370.000, el mayor premio en la historia del póker español. Menos de un mes después, Mateos volvió a ganar, en esta ocasión en Las Vegas tras conquistar su sexto brazalete de WSOP. Además, levantó su tercer trofeo de las Triton Poker Series durante 2026.\n\nEstas cifras reflejan una actividad sólida de la sala en torneos presenciales, retransmisiones de las WSOP a través de Winamax TV y participaciones del equipo profesional en circuitos internacionales.",
+          "region": "europa",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/Imagen%20de%20ChatGPT%2017%20dic%202026%2C%2010_47_26.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/Imagen%20de%20ChatGPT%2017%20dic%202026%2C%2010_47_26.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Winamax cierra 2026 con más de €4.268 millones repartidos en sus mesas de póker",
+            "resumen": "Winamax publicó sus cifras finales de 2026 (actualizado al 9 de diciembre): más de €4.268 millones en premios repartidos, con destacadas victorias de Adrián Mateos y récords en sus campeonatos nacionales como el CNP Winamax.",
+            "cuerpo": "Winamax recopiló las cifras más destacadas de su actividad en 2026, reflejando un año de crecimiento para la sala francesa.\n\nEntre los highlights del año está Adrián Mateos, miembro del Team Pro Winamax, quien logró los dos mayores premios de su carrera en apenas un mes de diferencia. El primero llegó en mayo cuando ganó el $200.000 Invitational de las Triton Poker Series en Montenegro por $6.370.000, el mayor premio en la historia del póker español. Menos de un mes después, Mateos volvió a ganar, en esta ocasión en Las Vegas tras conquistar su sexto brazalete de WSOP. Además, levantó su tercer trofeo de las Triton Poker Series durante 2026.\n\nEstas cifras reflejan una actividad sólida de la sala en torneos presenciales, retransmisiones de las WSOP a través de Winamax TV y participaciones del equipo profesional en circuitos internacionales."
+          },
+          "version_notas": {
+            "titulo": "Winamax cerró 2026 con más de €4,268 millones repartidos en sus mesas virtuales",
+            "resumen": "Winamax repartió más de €4,268 millones en premios en sus mesas virtuales durante 2026, un año con más de 14.000 millones de manos jugadas y récords de participación en sus torneos en vivo.",
+            "cuerpo": "Según el balance anual que publicó [Poker Red](https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos), Winamax repartió más de €4,268,061,583 en premios en sus mesas virtuales durante 2026. En el mismo período se jugaron más de 14.000 millones de manos en la sala.\nEn los torneos en vivo, Adrián Mateos ganó $6,370,000 en el $200,000 Invitational de las Triton de Montenegro. En las WSOP, Amadi se impuso a Bryn Kenney en el Super High Roller de $250,000 y cobró $4,334,411, mientras que Émilien Pitavy terminó 5° en el Invitational de las Triton de Jeju. En total, los integrantes del Team Pro Winamax acumularon más de €15,2 millones en premios en torneos presenciales.\nEn el online, el High Five de las Winamax Series reunió más de 123.000 registros en un mismo torneo.\nLa Gran Final del CNP Winamax se jugó en noviembre en el Gran Madrid Casino Torrelodones. Su Main Event tuvo 2.703 entradas, récord de participación para un torneo de poker en vivo en España. Jorge Coello lo ganó y cobró €136,436 en el torneo con más jugadores en la historia del circuito.\nEn Francia, el Winamax Poker Open de Aix-les-Bains alcanzó 9.210 entradas entre todos sus torneos. Lucas Archeny se quedó con los €150,000 reservados al campeón.\nLa sala también sumó audiencia con su contenido. Las 54 emisiones de las World Series of Poker en Winamax TV acumularon 1.800.000 visualizaciones, y La Winaneta emitió más de 350 programas y superó el millón de visualizaciones.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 6,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha de corte del balance (la tarjeta dice «actualizado al 9 de diciembre», pero no figura en los hechos de la fuente).",
+              "Nacionalidades de Adrián Mateos, Amadi, Émilien Pitavy, Jorge Coello y Lucas Archeny (el estándar las pone antes del nombre).",
+              "Nombre completo de Amadi.",
+              "Si Amadi y Émilien Pitavy forman parte del Team Pro Winamax.",
+              "Fechas exactas de las Triton de Montenegro y Jeju, del Super High Roller de las WSOP y del High Five de las Winamax Series.",
+              "Que el Winamax Poker Open de Aix-les-Bains se jugó en Francia (deducido de la sede, no está en la fuente).",
+              "Enlace a la reseña de Winamax en latam.gipsyteam.com y bloque OVERVIEW (fuera del formato de tarjeta)."
+            ],
+            "costo_usd": 0.088246
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "17 dic 2026",
+            "titulo": "Chahn Jung [nacionalidad a confirmar] gana WPT Bay 101 Shooting Star Championship por $470.500",
+            "resumen": "Chahn Jung conquistó el WPT Bay 101 Shooting Star Championship de $5.300 en Las Vegas, ganando su primer título del World Poker Tour por $470.500 tras derrotar a Quoc Mai en heads-up.",
+            "fuentes": [
+              {
+                "nombre": "PokerNews Brasil",
+                "fecha": "2026-12-17",
+                "url": "https://br.pokernews.com/noticias/2026/12/chahn-jung-vence-wpt-bay-101-shooting-start-championship-68489.htm",
+                "hora": "15:30"
+              }
+            ],
+            "cuerpo": "El torneo, que reunió un prize pool de premios variados, comenzó en octubre en Bay 101 Casino en San Jose, California. Los seis finalistas se trasladaron a Las Vegas para definir al campeón en el Wynn, con todos los finalistas garantizando mínimo $94.000. Jung ingresó a la mesa final con 227 big blinds. William Davis fue eliminado en sexto lugar por $94.000, seguido de Shawn Daniels en quinto por $126.000. Eric Zheng cayó en tercer lugar, dejando a Jung y Mai en heads-up.",
+            "imagen": "https://pnimg.net/w/articles/0/6b2/30984d0fc1.jpeg",
+            "imagenes": [
+              {
+                "url": "https://pnimg.net/w/articles/0/6b2/30984d0fc1.jpeg",
+                "fuente": "PokerNews Brasil",
+                "enlace": "https://br.pokernews.com/noticias/2026/12/chahn-jung-vence-wpt-bay-101-shooting-start-championship-68489.htm"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Chahn Jung [nacionalidad a confirmar] gana WPT Bay 101 Shooting Star Championship por $470.500",
+              "resumen": "Chahn Jung conquistó el WPT Bay 101 Shooting Star Championship de $5.300 en Las Vegas, ganando su primer título del World Poker Tour por $470.500 tras derrotar a Quoc Mai en heads-up.",
+              "cuerpo": "El torneo, que reunió un prize pool de premios variados, comenzó en octubre en Bay 101 Casino en San Jose, California. Los seis finalistas se trasladaron a Las Vegas para definir al campeón en el Wynn, con todos los finalistas garantizando mínimo $94.000. Jung ingresó a la mesa final con 227 big blinds. William Davis fue eliminado en sexto lugar por $94.000, seguido de Shawn Daniels en quinto por $126.000. Eric Zheng cayó en tercer lugar, dejando a Jung y Mai en heads-up."
+            },
+            "version_notas": {
+              "titulo": "Chahn Jung ganó el WPT Bay 101 Shooting Star Championship y su primer título del World Poker Tour: $470,500",
+              "resumen": "Chahn Jung venció a Quoc Mai en el heads-up del WPT Bay 101 Shooting Star Championship de $5,300 y se llevó $470,500, su primer título del World Poker Tour.",
+              "cuerpo": "Chahn Jung ganó el WPT Bay 101 Shooting Star Championship, un torneo con un buy-in de $5,300, después de derrotar a Quoc Mai en el heads-up, según informó [PokerNews Brasil](https://br.pokernews.com/noticias/2026/12/chahn-jung-vence-wpt-bay-101-shooting-start-championship-68489.htm). El premio para el primer puesto fue de $470,500, y con él Jung consiguió su primer título del World Poker Tour.\nEl torneo comenzó en octubre en el Bay 101 Casino de San Jose, California. La mesa final se disputó después en Las Vegas, en el Wynn.\nEn la mesa final, William Davis fue eliminado en el 6° puesto y cobró $94,000. Shawn Daniels terminó 5° con $126,000 y Ziao Guo quedó 3° con $226,000. Quoc Mai se llevó $305,000 por el segundo puesto.\nCon este resultado, Jung suma $2,8 millones en premios en torneos en vivo, según The Hendon Mob. La victoria en el Wynn es la segunda mayor de su carrera en el poker en vivo.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Nacionalidad de Chahn Jung (la tarjeta la marca a confirmar y la fuente no la da).",
+                "Fecha en que se jugó la mesa final en el Wynn.",
+                "Jugador que terminó en el 4° puesto y su premio.",
+                "Cantidad de inscripciones y bolsa de premios total del torneo.",
+                "Mano final del heads-up entre Jung y Mai."
+              ],
+              "costo_usd": 0.058712
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "18 dic 2026",
+            "titulo": "Carlos Pomales cobra $155.000 en mesa final del ClubWPT Gold Super Gold Million",
+            "resumen": "El puertorriqueño Carlos Pomales terminó quinto en el ClubWPT Gold Super Gold Million del WPT con $80.000, además de capturar un bounty de $75.000, totalizando $155.000 en la mesa final disputada en el Wynn Las Vegas.",
+            "fuentes": [
+              {
+                "nombre": "Poker Noticias",
+                "fecha": "2026-12-18",
+                "url": "https://pokernoticias.com/carlos-pomales-lidera-la-historica-mesa-final-del-wpt-super--cmp7/"
+              }
+            ],
+            "cuerpo": "Carlos Pomales Martínez, jugador de Puerto Rico, cobró $155.000 en la mesa final del ClubWPT Gold Super Gold Million del World Poker Tour celebrada en el Wynn Las Vegas. Pomales terminó quinto del torneo con $80.000, y capturó un bounty adicional de $75.000, el más alto disponible en ese momento.\n\nPomales ingresó a la mesa final como líder con 97.100.000 fichas. Durante el juego, eliminó a Lee Haikal cuando este apostó sus últimas 15.000.000 fichas con A♠ K♦ desde la ciega pequeña. Pomales pagó desde la pequeña ciega con 6♠ 6♥. El flop K♥ 9♦ 2♣ favoreció a Haikal, pero el 6♦ del turn le dio set a Pomales. El 3♣ del river selló la victoria de Pomales, quien abrió la caja dorada de bounty y encontró los $75.000. Pomales llegó a acumular 159.900.000 fichas en su punto máximo durante la final.",
+            "imagen": "https://pokernoticiascolombia.b-cdn.net/redes/nota-1797293131703-pomales-bounty.jpg",
+            "imagenes": [
+              {
+                "url": "https://pokernoticiascolombia.b-cdn.net/redes/nota-1797293131703-pomales-bounty.jpg",
+                "fuente": "Poker Noticias",
+                "enlace": "https://pokernoticias.com/carlos-pomales-lidera-la-historica-mesa-final-del-wpt-super--cmp7/"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Carlos Pomales cobra $155.000 en mesa final del ClubWPT Gold Super Gold Million",
+              "resumen": "El puertorriqueño Carlos Pomales terminó quinto en el ClubWPT Gold Super Gold Million del WPT con $80.000, además de capturar un bounty de $75.000, totalizando $155.000 en la mesa final disputada en el Wynn Las Vegas.",
+              "cuerpo": "Carlos Pomales Martínez, jugador de Puerto Rico, cobró $155.000 en la mesa final del ClubWPT Gold Super Gold Million del World Poker Tour celebrada en el Wynn Las Vegas. Pomales terminó quinto del torneo con $80.000, y capturó un bounty adicional de $75.000, el más alto disponible en ese momento.\n\nPomales ingresó a la mesa final como líder con 97.100.000 fichas. Durante el juego, eliminó a Lee Haikal cuando este apostó sus últimas 15.000.000 fichas con A♠ K♦ desde la ciega pequeña. Pomales pagó desde la pequeña ciega con 6♠ 6♥. El flop K♥ 9♦ 2♣ favoreció a Haikal, pero el 6♦ del turn le dio set a Pomales. El 3♣ del river selló la victoria de Pomales, quien abrió la caja dorada de bounty y encontró los $75.000. Pomales llegó a acumular 159.900.000 fichas en su punto máximo durante la final."
+            },
+            "version_notas": {
+              "titulo": "Carlos Pomales cobró $155,000 y quedó 5° en el ClubWPT Gold Super Gold Million",
+              "resumen": "El puertorriqueño Carlos Pomales terminó 5° en el ClubWPT Gold Super Gold Million del World Poker Tour y sumó $155,000 en la mesa final del Wynn Las Vegas: $80,000 por el puesto y un bounty de $75,000.",
+              "cuerpo": "Según informó [Poker Noticias](https://pokernoticias.com/carlos-pomales-lidera-la-historica-mesa-final-del-wpt-super--cmp7/), el ClubWPT Gold Super Gold Million tuvo un buy-in de $400 y reunió 11.043 entradas, con una bolsa de premios de $3,677,319. El medio lo presenta como el torneo con más asistencia en la historia del World Poker Tour, y con el resultado de Pomales, Puerto Rico quedó entre los cinco primeros.\nPomales llegó a la mesa final del Wynn Las Vegas como líder, con 97.100.000 fichas. Lee Haikal fue el primero en despedirse y cobró $62,500 por el 6° puesto. Tras esa eliminación, Pomales abrió la “caja dorada” y encontró un bounty de $75,000.\nEl puertorriqueño llegó a tener 159.900.000 fichas, pero Sri Sangannagari lo eliminó con una reina en el turn. Por el 5° puesto cobró $80,000, que con el bounty suman $155,000.\nSegún la última actualización del WPT que recoge Poker Noticias, Sangannagari lidera con 160.800.000 fichas. Lo siguen Philip Holmes, con 78.700.000, John Anthony, con 54.400.000, y Yoobyung Kim, con 34.800.000. El ganador del torneo todavía no está confirmado.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Fecha en que se jugó la mesa final.",
+                "Ganador del torneo y premio del 1° puesto.",
+                "Cartas de Pomales y de Sangannagari en la mano de la eliminación.",
+                "Si fue Pomales quien eliminó a Lee Haikal (la fuente sólo dice que abrió la caja dorada tras esa eliminación).",
+                "Resultado de la mano 34 de la mesa final, en la que Yoobyung Kim fue all-in por 38.000.000 desde el botón.",
+                "Nacionalidades de Lee Haikal y de los demás finalistas."
+              ],
+              "costo_usd": 0.084644
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "18 dic 2026",
+            "titulo": "Elvyn Bello cobra $29.881 en ARIA Poker Open; suma segundo resultado importante en 2026",
+            "resumen": "El dominicano Elvyn Bello ganó $29.881 en el evento $600 No Limit Hold'em del ARIA Poker Open en Las Vegas, un resultado que continúa su exitosa carrera internacional tras ganar $54.449 en el Wynn Signature Series en agosto.",
+            "fuentes": [
+              {
+                "nombre": "Poker Noticias",
+                "fecha": "2026-12-18",
+                "url": "https://pokernoticias.com/el-poker-dominicano-sigue-brillando-elvyn-bello-cobra-us-29--pc01/"
+              }
+            ],
+            "cuerpo": "Elvyn Bello, representante de República Dominicana, obtuvo un destacado resultado en el ARIA Poker Open celebrado en Las Vegas. Bello participó en el evento $600 No Limit Hold'em que reunió 255 registros y cobró $29.881 por su actuación.\n\nEste resultado se suma a un positivo 2026 para Bello, quien en agosto anterior también fue protagonista en Las Vegas al consagrarse campeón de uno de los eventos del Wynn Signature Series, donde obtuvo un premio de $54.449. Con una trayectoria que incluye importantes resultados en el circuito internacional, Elvyn Bello continúa consolidándose como uno de los grandes referentes del poker dominicano en escenarios de alto nivel competitivo.",
+            "imagen": "https://pokernoticiascolombia.b-cdn.net/redes/nota-1797044165736.jpg",
+            "imagenes": [
+              {
+                "url": "https://pokernoticiascolombia.b-cdn.net/redes/nota-1797044165736.jpg",
+                "fuente": "Poker Noticias",
+                "enlace": "https://pokernoticias.com/el-poker-dominicano-sigue-brillando-elvyn-bello-cobra-us-29--pc01/"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Elvyn Bello cobra $29.881 en ARIA Poker Open; suma segundo resultado importante en 2026",
+              "resumen": "El dominicano Elvyn Bello ganó $29.881 en el evento $600 No Limit Hold'em del ARIA Poker Open en Las Vegas, un resultado que continúa su exitosa carrera internacional tras ganar $54.449 en el Wynn Signature Series en agosto.",
+              "cuerpo": "Elvyn Bello, representante de República Dominicana, obtuvo un destacado resultado en el ARIA Poker Open celebrado en Las Vegas. Bello participó en el evento $600 No Limit Hold'em que reunió 255 registros y cobró $29.881 por su actuación.\n\nEste resultado se suma a un positivo 2026 para Bello, quien en agosto anterior también fue protagonista en Las Vegas al consagrarse campeón de uno de los eventos del Wynn Signature Series, donde obtuvo un premio de $54.449. Con una trayectoria que incluye importantes resultados en el circuito internacional, Elvyn Bello continúa consolidándose como uno de los grandes referentes del poker dominicano en escenarios de alto nivel competitivo."
+            },
+            "version_notas": {
+              "titulo": "Elvyn Bello cobró $29,881 en el ARIA Poker Open tras su título en el Wynn Signature Series",
+              "resumen": "El dominicano Elvyn Bello cobró $29,881 en el evento $600 No Limit Hold'em del ARIA Poker Open, en Las Vegas. En agosto ya había ganado un evento del Wynn Signature Series.",
+              "cuerpo": "El dominicano Elvyn Bello cobró $29,881 en el evento $600 No Limit Hold'em del ARIA Poker Open, la serie que se juega en el ARIA Resort & Casino de Las Vegas, según informó [Poker Noticias](https://pokernoticias.com/el-poker-dominicano-sigue-brillando-elvyn-bello-cobra-us-29--pc01/). La fecha del torneo no está confirmada.\nEl evento reunió 255 registros. Todavía no está confirmado en qué puesto terminó Bello ni quiénes completaron la mesa final.\nEste resultado llega después de su mejor momento del año. En agosto, Bello se consagró campeón de uno de los eventos del Wynn Signature Series y se llevó $54,449. Entre ese título y el cobro en el ARIA, suma $84,330 en premios.\nPoker Noticias lo presenta como uno de los referentes del poker dominicano.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Fecha del evento $600 No Limit Hold'em del ARIA Poker Open",
+                "Puesto final de Elvyn Bello en el evento",
+                "Campeón y composición de la mesa final",
+                "Cantidad de jugadores que cobraron (ITM)",
+                "Nombre y buy-in del evento que Bello ganó en el Wynn Signature Series",
+                "Enlaces internos verificados para el jugador (/hall/ o /tag/) y notas anteriores en /news/"
+              ],
+              "costo_usd": 0.05862
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "18 dic 2026",
+            "titulo": "Gabriel Andrade conquista primer brazalete de WSOP para Ecuador en PLOSSUS Paradise",
+            "resumen": "El torneo reunió 254 entradas con participantes internacionales de alto nivel incluido Nacho Barbero (Argentina) quien terminó 14° por $27.500.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-18",
+                "url": "https://codigopoker.com/noticias/torneos/wsop/gabriel-andrade-campeon-wsop-paradise"
+              }
+            ],
+            "cuerpo": "Gabriel Andrade, jugador de Ecuador, escribió historia al conquistar su primer brazalete de WSOP al ganar el Evento #17 $10.000 Paradise PLOSSUS en WSOP Paradise. El torneo, que reunió 254 entradas de algunos de los mejores jugadores de Pot-Limit Omaha del mundo, generó un prize pool de $2.438.400 distribuido entre los 39 mejores lugares.\n\nEntre los participantes figuraron reconocidas figuras del circuito internacional como Daniel Negreanu, Eelis Parssinen, Benny Glaser, Biao Ding, Chance Kornuth y Shaun Deeb. El argentino Nacho Barbero también participó, terminando 14° por $27.500.\n\nAndrade derrotó en heads-up al húngaro Laszlo Bujtas para asegurar el título. Otros finalistas incluyen Dylan Weisman (3°), que quedó fuera en tercera posición. Este logro marca el primer brazalete de WSOP en la historia de Ecuador, consolidando la presencia ecuatoriana en el poker internacional.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/17100934/gabriel-andrade-campeon-wsopp.webp",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/17100934/gabriel-andrade-campeon-wsopp.webp",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/wsop/gabriel-andrade-campeon-wsop-paradise"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Gabriel Andrade conquista primer brazalete de WSOP para Ecuador en PLOSSUS Paradise",
+              "resumen": "El torneo reunió 254 entradas con participantes internacionales de alto nivel incluido Nacho Barbero (Argentina) quien terminó 14° por $27.500.",
+              "cuerpo": "Gabriel Andrade, jugador de Ecuador, escribió historia al conquistar su primer brazalete de WSOP al ganar el Evento #17 $10.000 Paradise PLOSSUS en WSOP Paradise. El torneo, que reunió 254 entradas de algunos de los mejores jugadores de Pot-Limit Omaha del mundo, generó un prize pool de $2.438.400 distribuido entre los 39 mejores lugares.\n\nEntre los participantes figuraron reconocidas figuras del circuito internacional como Daniel Negreanu, Eelis Parssinen, Benny Glaser, Biao Ding, Chance Kornuth y Shaun Deeb. El argentino Nacho Barbero también participó, terminando 14° por $27.500.\n\nAndrade derrotó en heads-up al húngaro Laszlo Bujtas para asegurar el título. Otros finalistas incluyen Dylan Weisman (3°), que quedó fuera en tercera posición. Este logro marca el primer brazalete de WSOP en la historia de Ecuador, consolidando la presencia ecuatoriana en el poker internacional."
+            },
+            "version_notas": {
+              "titulo": "Gabriel Andrade ganó el PLOSSUS de la WSOP Paradise y le dio a Ecuador su primer brazalete",
+              "resumen": "El ecuatoriano Gabriel Andrade ganó el Evento #17: $10,000 Paradise PLOSSUS de la WSOP Paradise, cobró $515,000 y consiguió el primer brazalete de WSOP para Ecuador.",
+              "cuerpo": "Según informó [Código Poker](https://codigopoker.com/noticias/torneos/wsop/gabriel-andrade-campeon-wsop-paradise), el ecuatoriano Gabriel Andrade se quedó con el Evento #17: $10,000 Paradise PLOSSUS de la WSOP Paradise. El torneo reunió 254 entradas y repartió un pozo de $2,438,400 entre los 39 mejores puestos.\nEl argentino Nacho Barbero fue uno de los jugadores que entraron en premios y terminó 14° por $27,500. Renan Bruschi fue el primer eliminado de la mesa final y se llevó $41,380 por el 9° puesto.\nDylan Weisman quedó eliminado en el 3° puesto, y el húngaro Laszlo Bujtas llegó al heads-up con ventaja en fichas. Andrade dio vuelta el duelo y, en la última mano, completó una escalera en el river que le dio todas las fichas y el título.\nDespués de la victoria, Andrade recordó las veces que estuvo cerca de ganar un brazalete: “17°, 15°, 12°, 11°, 2° y 2°”. Sobre la forma en que llegó el título, agregó: “Pero prefiero que haya sido de esta manera, así nadie puede negar mi talento”.\nEl campeón también habló de su historia personal: “Hay gente que no tiene sueños. Yo vengo de un pueblito muy pequeño. Y tal vez fui más afortunado que otros, porque mi madre pudo enviarme a estudiar aquí y terminé viviendo en Estados Unidos. Pero ellos también pueden soñar. Hoy me convertí en campeón mundial en lo que amo, y nadie me va a poder quitar eso”, dijo Gabriel Andrade.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Fecha exacta en que se jugó la mesa final.",
+                "Sede de la WSOP Paradise: no figura en los hechos.",
+                "Premio de Laszlo Bujtas como subcampeón.",
+                "Nacionalidad de Renan Bruschi y Dylan Weisman.",
+                "Premio de Dylan Weisman por el 3° puesto.",
+                "Mano con la que Laszlo Bujtas perdió la última mano.",
+                "Que «dio vuelta el duelo» se infiere de que Bujtas llegó con ventaja al heads-up y Andrade ganó; la fuente no detalla cómo cambió el conteo de fichas antes de la última mano."
+              ],
+              "costo_usd": 0.064367
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 22176,
+        "tokens_cache_escritura": 44304,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 10057,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.127841
+      },
+      "recoleccion": {
+        "corte": "2026-12-17T09:00:34Z",
+        "motivo_corte": "última corrida exitosa (2026-12-17 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 114,
+            "por_orden": 66,
+            "por_tope": 0,
+            "por_dia1": 1,
+            "ya_vistos": 2,
+            "por_tematica": 13
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 2,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 2,
+              "por_tematica": 0,
+              "enviados": 16
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "GamblingNews": {
+              "modo": "fecha",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 9,
+              "enviados": 1
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 1,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 1,
+              "enviados": 3
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 3,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 3,
+              "enviados": 4
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 8,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 17,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 3
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 16,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 4
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 24
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 21,
+              "por_tope": 0,
+              "por_dia1": 1,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 9
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 12,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 12
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 276,
+        "titulares_nuevos": 80,
+        "titulares_enviados": 80,
+        "pendientes_enviados": 16,
+        "articulos_abiertos": 20,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 17,
+        "fuentes_con_fallo": 1,
+        "fuentes_en_pausa": 3,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 16,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 2,
+            "por_orden": 0,
+            "ya_vistos": 2,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 8,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 16
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 1,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 9,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 5,
+            "nuevos": 3,
+            "modo": "fecha",
+            "leidos": 4,
+            "por_fecha": 1,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 1,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 4,
+            "modo": "fecha",
+            "leidos": 7,
+            "por_fecha": 3,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 4,
+            "por_tematica": 3,
+            "por_tope_total": 0,
+            "enviados": 4
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "fallo",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 8,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 2,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 3,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 17,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 3,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 4,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 16,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 3,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 4
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 24,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 17,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 24
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 9,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 21,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 1,
+            "primera_vez": false,
+            "prioritarios": 5,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 9
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 12,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 12,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 5,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 12
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 2,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 2,
+          "por_tematica": 0,
+          "enviados": 16
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "fecha",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 9,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 1,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 1,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 3,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 3,
+          "enviados": 4
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 8,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 17,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 16,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 4
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 24
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 21,
+          "por_tope": 0,
+          "por_dia1": 1,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 9
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 12,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 12
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "fuente": "Código Poker",
+          "titulo": "[EN VIVO] Sigue el Día 1B de la Gran Final del OSOP Ovalle",
+          "url": "https://codigopoker.com/noticias/en-vivo-sigue-el-dia-1b-de-la-gran-final-del-osop-ovalle",
+          "torneo": "EN VIVO",
+          "motivo": "avance de día 1 de un torneo que no está en config/torneos_relevantes.json"
+        },
+        {
+          "motivo": "salida cortada por el tope de tokens: se conservaron las tarjetas completas; 1 tarjeta perdida",
+          "perdidas": 1
+        },
+        {
+          "titulo": "Coalición canadiense demanda a bet365 por operar póker online sin licencia en provincias",
+          "motivo": "nombre no presente en las fuentes: Alianza Canadiense",
+          "fuentes": [
+            "PokerListings"
+          ]
+        },
+        {
+          "titulo": "888LIVE Madrid reabre en enero 2027 como primer evento del calendario renovado",
+          "motivo": "título con datos que no están en la fuente (fecha «enero»)",
+          "fuentes": [
+            "Poker Industry PRO"
+          ]
+        },
+        {
+          "titulo": "Snoop Dogg se une como embajador oficial del World Poker Tour",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Noticias"
+          ],
+          "previo": "Snoop Dogg se une como embajador del World Poker Tour; juega cash con Phil Ivey"
+        },
+        {
+          "titulo": "El jugador Juan Pardo figura entre los diez más infravalorados del poker mundial",
+          "motivo": "oración quitada (lugar «espana»): «Juan Pardo (España) fue incluido en la lista, reconocido por»",
+          "fuentes": [
+            "Poker Red"
+          ]
+        },
+        {
+          "titulo": "Chahn Jung gana WPT Bay 101 Shooting Star Championship por $470.500",
+          "motivo": "oración quitada (fecha «diciembre»): «El torneo se desarrolló en dos fases: octubre en San Jose, C»",
+          "fuentes": [
+            "PokerNews Brasil"
+          ]
+        },
+        {
+          "titulo": "Chahn Jung [nacionalidad a confirmar] gana WPT Bay 101 Shooting Star Championship por $470.500",
+          "motivo": "marca de nacionalidad agregada",
+          "fuentes": [
+            "PokerNews Brasil"
+          ]
+        },
+        {
+          "titulo": "Chahn Jung [nacionalidad a confirmar] gana WPT Bay 101 Shooting Star Championship por $470.500",
+          "motivo": "párrafo del cuerpo sin respaldo en la fuente (quitado)",
+          "fuentes": [
+            "PokerNews Brasil"
+          ]
+        },
+        {
+          "titulo": "Récord histórico: Super Gold Million alcanza 11.043 inscripciones y rompe marca del WPT",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Noticias"
+          ],
+          "previo": "Super Gold Million rompe récord del WPT con 11.043 entradas; latino entre favoritos para mesa final"
+        },
+        {
+          "titulo": "Gabriel Andrade conquista primer brazalete de WSOP para Ecuador en PLOSSUS Paradise",
+          "motivo": "oración quitada (cifra «515.000»): «El ecuatoriano Gabriel Andrade ganó el Evento #17 $10.000 PL»",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "tema": "WSOP Paradise",
+          "url": "https://www.pokernews.com/news/2026/12/alex-foxen-wins-wsop-paradise-super-main-53054.htm",
+          "motivo": "oración quitada (nombre propio «Player», nombre propio «Ben», nombre propio «Lamb»): «Alex Foxen gana el Super Main Event por $8.000.000 y se coro»"
+        },
+        {
+          "tema": "WSOP Paradise",
+          "url": "https://www.pokernews.com/news/2026/12/alex-foxen-wins-wsop-paradise-super-main-53054.htm",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "tema": "WSOP Paradise",
+          "url": "https://pokernoticias.com/brasil-sigue-haciendo-historia-yuri-dzivielevski-conquista-s-nmzx/",
+          "motivo": "repetida: no aporta ningún dato nuevo al tema"
+        },
+        {
+          "tema": "WSOP Paradise",
+          "motivo": "línea principal: oración quitada (cifra «725.696»): «Alex Foxen ganó el Super Main Event por $8.000.000 y el títu»"
+        },
+        {
+          "titulo": "Nick Petrangelo ofrece bootcamp gratuito sobre turn y river con promoción de GTO Lab Pro",
+          "motivo": "para revisar: cita en inglés sin traducir: «The Streets: Win More on Turns and Rivers»"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 1,
+        "publicadas": 16,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 5618,
+        "tokens_salida": 1057,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.010903
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 19,
+        "enviadas": 48,
+        "archivo": 20,
+        "rescatada": false,
+        "costo_usd": 0.010903,
+        "salas": 3
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 120796,
+        "aviso": ""
+      },
+      "temas": [
+        {
+          "tema": "WSOP Paradise",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "Julien Sitbon gana The Closer ($5.300) por $261.345, derrotando a Daniel Rezaei; segundo brazalete",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-18",
+              "url": "https://www.pokernews.com/news/2026/12/julien-sitbon-wins-wsop-paradise-closer-53055.htm",
+              "hora": "04:02",
+              "fuente": "PokerNews"
+            },
+            {
+              "aporta": "Gabriel Andrade, ecuatoriano, gana el $10.000 PLOSSUS por $515.000; primer brazalete de WSOP para Ecuador",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-17",
+              "url": "https://www.cardplayer.com/poker-news/1803811-gabriel-andrade-wins-wsop-paradise-plossus-bracelet",
+              "hora": "16:25",
+              "fuente": "CardPlayer"
+            },
+            {
+              "aporta": "Daisuke Ogita captura su segundo brazalete con $690.500",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-18",
+              "url": "https://www.cardplayer.com/poker-news/1804141-wsop-paradise-julien-sitbon-and-daisuke-ogita-capture-second-bracelets",
+              "hora": "17:17",
+              "fuente": "CardPlayer"
+            },
+            {
+              "aporta": "Gus Hansen gana un brazalete de WSOP después de 16 años sin lograrlo",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-18",
+              "url": "https://pokernoticias.com/las-leyendas-no-se-retiran-gus-hansen-vuelve-a-conquistar-un-w5ap/",
+              "fuente": "Poker Noticias"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 16558,
+        "tokens_salida": 9000,
+        "tokens_cache_escritura": 44304,
+        "truncado": true,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.116938
+      },
+      "salida_cortada": {
+        "perdidas": 1
+      },
+      "registro": {
+        "hechos": 15,
+        "cambios_salas": 0,
+        "paises_confirmados": 1
+      },
+      "prueba_notas": {
+        "tarjetas": 14,
+        "hechas": 14,
+        "listas": 14,
+        "saltadas": {},
+        "costo_usd": 1.599907
+      }
     }
   ]
 }

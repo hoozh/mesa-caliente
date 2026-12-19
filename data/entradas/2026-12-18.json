@@ -1,0 +1,930 @@
+{
+  "fecha": "2026-12-18",
+  "corridas": [
+    {
+      "id": "2026-12-18T23:59:59Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/gto-lab-promo-with-nick-petrangelo-53060.htm",
+          "titular": "Become a Pro in 2027: Nick Petrangelo's Turn and River Bootcamp Is Free With GTO LAB Pro",
+          "primera_frase": "Petrangelo is one of the best in the world to learn from."
+        },
+        {
+          "n": 2,
+          "fuente": "GamblingNews",
+          "url": "https://www.gamblingnews.com/news/resorts-world-new-york-city-opens-big-apples-first-legal-poker-room/",
+          "titular": "Resorts World New York City Opens Big Apple’s First Legal Poker Room",
+          "primera_frase": "New York City once became famous for its underground poker games."
+        },
+        {
+          "n": 3,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/damon-jones-sentencing-rigged-poker-nba-betting-scandals",
+          "titular": "Damon Jones Appeals For No Jail Time In Rigged Poker and NBA Gambling Scandal",
+          "primera_frase": "Damon Jones has appealed for a lenient sentence for his participation in rigged poker games and feeding inside information on NBA matches to gamblers."
+        },
+        {
+          "n": 4,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227095-888live-madrid-first-2027-stop",
+          "titular": "888LIVE Madrid Returns as Operator Reveals First Stop of 2027 Schedule",
+          "primera_frase": "888 has confirmed Madrid as the opening stop on its 2027 888LIVE schedule, returning to the Spanish capital for the first festival of the new year."
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/chahn-jung-vence-wpt-bay-101-shooting-start-championship-68489.htm",
+          "titular": "Chahn Jung é campeão e leva US$ 470 mil no WPT Bay 101 Shooting Star Championship",
+          "primera_frase": "O torneio foi iniciado em novembro, na Califórnia"
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/dos-caminos-un-mismo-destino-asi-puedes-conseguir-tu-paquete-gqwp/",
+          "titular": "Dos caminos, un mismo destino: así puedes conseguir tu paquete para el WSOP Super Circuit LATAM Punta Cana 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-one-neymar-edition",
+          "titular": "Víctor dos Santos lideró el inicio del Main Event en el BSOP ONE Neymar Jr. Edition",
+          "primera_frase": ""
+        },
+        {
+          "n": 8,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/como-defendernos-fuera-de-posicion-cuando-un-rival-apuesta-de-mas-tras-nuestro-check",
+          "titular": "¿Cómo defendernos fuera de posición cuando un rival apuesta de más tras nuestro check?",
+          "primera_frase": "EducaPoker"
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/did-robbi-cheat-garrett-adelstein-jack-four-documentary-53057.htm",
+          "titular": "Did Robbi Cheat? What to Expect from Garrett Adelstein’s Nearly 5-Hour Jack-Four Documentary",
+          "primera_frase": "Here's what to expect in Garrett Adelstein's new documentary examining jack-four."
+        },
+        {
+          "n": 10,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/bet365-lawsuit-canada-unregulated-gambling",
+          "titular": "bet365 Faces Lawsuit In Canada For Offering Unlicensed Online Poker",
+          "primera_frase": "A coalition of provincial lottery corporations has filed a lawsuit against bet365, alleging the company offers unlicensed online poker, casino games, and sports betting."
+        },
+        {
+          "n": 11,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227094-pokerstars-france-update-accidentally-closes-some",
+          "titular": "PokerStars France Update Accidentally Closes Some Accounts Following Backend Migration",
+          "primera_frase": "PokerStars France underwent a major platform overhaul on December 15, with the operator taking the site offline for almost a day to complete the work."
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/costa-rica-poker-festival-abre-su-temporada-2027-con-un-gran-ouu4/",
+          "titular": "Costa Rica Poker Festival abre su temporada 2027 con un Grand Event de US$200.000 garantizados",
+          "primera_frase": "Internacional 17 de diciembre de 2026"
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/ascenso-y-caida-de-manuel-escalona-de-rozar-un-brazalete-en-rozvadov-a-tocar-fondo-en-bahamas",
+          "titular": "Ascenso y caída de Manuel Escalona: de rozar un brazalete en Rozvadov a tocar fondo en Bahamas",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-estrena-la-x-mas-fever-con-1.000.000-eu-garantizados",
+          "titular": "Winamax estrena la X-Mas Fever con 1.000.000 € garantizados",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 15,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/yucel-eminoglu-wins-888-ukpl-coventry-opening-voyage-53058.htm",
+          "titular": "\"Mad Turk\" Takes Down 888 UKPL Coventry Opening Voyage",
+          "primera_frase": "Yucel Eminolgu topped a 266-strong field in the 888 UKPL Coventry Opening Voyage"
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/del-rap-al-river-snoop-dogg-ficha-por-el-wpt-y-sorprende-a-p-di15/",
+          "titular": "Del hip-hop a las mesas de poker: Snoop Dogg es el nuevo embajador del World Poker Tour",
+          "primera_frase": "WPT 15 de diciembre de 2026"
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gran-final-cap-sang-hwa-nam",
+          "titular": "Gran Final del CAP: Sang Hwa Nam ganó el High One Day y hubo otros dos campeones",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/kevin-martin-se-aleja-temporalmente-del-poker-para-cuidar-su-salud-mental",
+          "titular": "Kevin Martin se aleja temporalmente del poker para cuidar su salud mental",
+          "primera_frase": "Salud Mental"
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/first-new-york-city-poker-room-grand-opening-53045.htm",
+          "titular": "First Legal Poker Room in New York City History Opens to Packed House",
+          "primera_frase": "What a day for poker in New York."
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/carlos-pomales-lidera-la-historica-mesa-final-del-wpt-super--cmp7/",
+          "titular": "Carlos Pomales se lleva US$155.000 y termina quinto en el WPT Super Gold Million",
+          "primera_frase": "WPT 14 de diciembre de 2026"
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/omar-herrera-lidera-la-posada-navidena-de-palace-puebla",
+          "titular": "Omar Herrera lidera la Posada Navideña de Palace Puebla",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/la-accidentada-sesion-de-sergi-reixach-en-un-torneo-de-10.000-USD",
+          "titular": "La accidentada sesión de Sergi Reixach en un torneo de 10.000 $",
+          "primera_frase": "Sergi Reixach"
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/josh-arieh-wins-eighth-bracelet-wsop-paradise-53053.htm",
+          "titular": "Josh Arieh Becomes 13th Player in History with 8+ Bracelets After \"Awesome Day\" in Paradise",
+          "primera_frase": "Josh Arieh became just the 12th player in history to have eight or more gold bracelets!"
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/record-historico-en-el-wpt-mas-de-11-000-registros-y-dos-lat-lst4/",
+          "titular": "¡Récord histórico en el WPT! Más de 11.000 registros y dos latinos en la lucha por el título",
+          "primera_frase": "WPT 13 de diciembre de 2026"
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/subiste-de-stake-y-sigues-esperando-la-prueba-de-que-mereces-estar-ahi",
+          "titular": "Subiste de stake y sigues esperando la prueba de que mereces estar ahí",
+          "primera_frase": "ASSES"
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/zachary-fischer-birthday-poker-mystery-bounty-win-53051.htm",
+          "titular": "Poker Player Keeps Winning Tournaments on His Birthday",
+          "primera_frase": "Two birthdays, two poker trophies and another mystery bounty win for Zachary Fischer."
+        },
+        {
+          "n": 27,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/el-poker-dominicano-sigue-brillando-elvyn-bello-cobra-us-29--pc01/",
+          "titular": "¡El poker dominicano sigue brillando! Elvyn Bello cobra US$29.881 en el ARIA Poker Open",
+          "primera_frase": "Internacional 12 de diciembre de 2026"
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos",
+          "titular": "Winamax despide 2026 con más de 4.268 millones de euros repartidos",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 29,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
+          "titular": "Bracelets for Big Huni + Gus; Interviews w/ Dwan, Bruce Buffer & Maria Ho | PokerNews Podcast #1,027",
+          "primera_frase": "Jamie Dwan talks about his breakout bracelet win from the 2026 WSOP $50K High Roller."
+        },
+        {
+          "n": 30,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/poker-con-proposito-un-torneo-solidario-que-busca-regalar-so-xr8x/",
+          "titular": "Poker con propósito: un torneo solidario que busca regalar sonrisas esta Navidad",
+          "primera_frase": "Internacional 10 de diciembre de 2026"
+        },
+        {
+          "n": 31,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-entre-los-diez-jugadores-mas-infravalorados-segun-bencb",
+          "titular": "Juan Pardo, entre los diez jugadores más infravalorados según bencb",
+          "primera_frase": "Actualidad"
+        },
+        {
+          "n": 32,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/casino/news/2026/12/london-trocadero-set-to-open-new-casino-53017.htm",
+          "titular": "London's Iconic Trocadero Set to Open New Casino and Entertainment Venue",
+          "primera_frase": "Genting Group is set to open a new casino in the heart of London"
+        },
+        {
+          "n": 33,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1804143-new-york-citys-first-casino-poker-room-opens",
+          "titular": "New York City’s First Casino Poker Room Opens",
+          "primera_frase": "Resorts World has officially opened the first casino poker room in New York City, featuring 40 tables and a reportedly high rake."
+        },
+        {
+          "n": 34,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027",
+          "titular": "Se confirmó la grilla del BSOP Summer, la primera fecha del BSOP en 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 35,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/manu-saavedra-se-mete-en-el-podio-del-cgwc-y-amenaza-el-liderato-de-sunni92",
+          "titular": "Manu Saavedra se mete en el podio del CGWC y amenaza el liderato de Sunni92",
+          "primera_frase": "Cash Game World Championship"
+        },
+        {
+          "n": 36,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1804235-chahn-jung-wins-wpt-high-roller-days-after-bay-101-shooting-star-triumph",
+          "titular": "Chahn Jung Wins WPT High Roller Days After Bay 101 Shooting Star Triumph",
+          "primera_frase": "Days after winning the WPT Bay 101 Shooting Star, Chahn Jung topped 44 entries in the $25,800 WPT High Roller at Wynn Las Vegas for $300,025."
+        },
+        {
+          "n": 37,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ignition-poker-holiday-series",
+          "titular": "Ignition Poker pone los regalos sobre las mesas con las Holiday Series: 67 torneos y US$1.27 millones",
+          "primera_frase": ""
+        },
+        {
+          "n": 38,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/kadabra-vuelve-con-una-segunda-temporada-llena-de-magia",
+          "titular": "Kadabra vuelve con una segunda temporada llena de magia",
+          "primera_frase": "Kadabra"
+        },
+        {
+          "n": 39,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/kabrhel-dibujante-sancion-wsop-paradise",
+          "titular": "Insólito: Kabrhel contrató a un dibujante tras la sanción de la WSOP a sus camarógrafos",
+          "primera_frase": ""
+        },
+        {
+          "n": 40,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ellistorc-se-toma-la-revancha-en-la-final-de-sixers-y-se-ira-a-las-vegas",
+          "titular": "«ElListoRC» se toma la revancha en La Final de SIXERS y se irá a Las Vegas",
+          "primera_frase": "SIXERS 2026"
+        },
+        {
+          "n": 41,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-rey-de-corazones",
+          "titular": "BCPoker combina el Rey de corazones con los calcetines navideños por este motivo",
+          "primera_frase": ""
+        },
+        {
+          "n": 42,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/hazte-con-tu-entrada-al-main-event-del-el-888live-madrid-2027-por-55-eu",
+          "titular": "Hazte con tu entrada al Main Event del el 888LIVE Madrid 2027 por 55 €",
+          "primera_frase": "888Live"
+        },
+        {
+          "n": 43,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/manuel-escalona-quiebra-historia",
+          "titular": "Pasó de jugar en Las Vegas y Bahamas a la quiebra: la historia de Manuel Escalona",
+          "primera_frase": ""
+        },
+        {
+          "n": 44,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-championship-wynn-dia-3",
+          "titular": "Julian Manolio lidera a los clasificados del Día 3 en el WPT Championship",
+          "primera_frase": ""
+        },
+        {
+          "n": 45,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gabriel-andrade-campeon-wsop-paradise",
+          "titular": "¡Histórico! Gabriel Andrade salió campeón y ganó el primer brazalete de la WSOP para Ecuador",
+          "primera_frase": ""
+        },
+        {
+          "n": 46,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/chile/daniel-lux-golpea-en-el-oso",
+          "titular": "Daniel Lux golpea en el OSOP Prime y enciende la carrera por el auto cero kilómetro",
+          "primera_frase": ""
+        },
+        {
+          "n": 47,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/chile/comienza-osop-me-final",
+          "titular": "¡Que vuelen las cartas! Hoy el Main Event de la OSOP Gran Final pone en juego CL$60 millones en Ovalle",
+          "primera_frase": ""
+        },
+        {
+          "n": 48,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/argentina/cap/campeones-gran-final-cap",
+          "titular": "Big Stack y otros campeones: así están las cosas en la Gran Final del CAP en Rosario",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-18T23:59:59Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/alex-foxen-just-did-something-incredible-at-wsop-paradise-po-13527.htm",
+          "titular": "Alex Foxen Just Did Something Incredible at WSOP Paradise | PokerNews Podcast #1028",
+          "primera_frase": "In the 1,028th episode of the PokerNews Podcast, which is sponsored by Solana, Chad Holloway is in the Bahamas for one last episode from the 2026 World Series of Poker (WSOP) Paradise.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1028-wsop-paradise-alex-foxen-53056.htm",
+          "titular": "Alex Foxen Just Did Something Incredible at WSOP Paradise; Arieh Claims No. 8 | PokerNews Podcast #1,028",
+          "primera_frase": "Plus, interviews with Kristen Foxen, Shaun Deeb, Josh Arieh, and Julien Sitbon.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/partypoker-tour-announces-2027-schedule-with-five-new-stops-53059.htm",
+          "titular": "PartyPoker Tour Announces 2027 Schedule With Five New Locations",
+          "primera_frase": "The PartyPoker Tour will drop anchor in five new locations during 2027.",
+          "tema": "PartyPoker Tour"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/julien-sitbon-wins-wsop-paradise-closer-53055.htm",
+          "titular": "French Pro Julien Sitbon Wins WSOP Paradise $5,300 Closer for Second Bracelet",
+          "primera_frase": "Sitbon defeated Daniel Rezaei to win $261,345.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/alex-foxen-wins-wsop-paradise-super-main-53054.htm",
+          "titular": "Newly Crowned POY Alex Foxen Wins WSOP Paradise Super Main Event for $8M",
+          "primera_frase": "The American pro capped off a career year with two major accomplishments.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-paradise-yuval-bronshtein-53052.htm",
+          "titular": "“This Trip Has Changed My Life” Says Yuval Bronshtein After Fairy Tale WSOP Paradise",
+          "primera_frase": "It's been a great end of the year for Yuval Bronshtein, who shares his WSOPP experience.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/video/latest-bracelet-wins-interviews-from-wsop-paradise-pokernews-13526.htm",
+          "titular": "LATEST Bracelet WINS & Interviews From WSOP Paradise | PokerNews Podcast #1027",
+          "primera_frase": "Welcome to episode #1027 of the PokerNews Podcast!",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/thomas-eychenne-leads-final-seven-wsop-paradise-53047.htm",
+          "titular": "Thomas Eychenne Leads Final Seven in WSOP Paradise Super Main Event",
+          "primera_frase": "Alex Foxen also remains in contention.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 9,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/alex-foxen-wins-wsop-paradise-super-main-event",
+          "titular": "Alex Foxen wins WSOP Paradise Super Main Event for $8M",
+          "primera_frase": "Alex Foxen beat Ben Lamb heads-up to win the $26,000 Super Main Event at WSOP Paradise, taking $8,000,000 and the fifth bracelet of his career.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 10,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1804141-wsop-paradise-julien-sitbon-and-daisuke-ogita-capture-second-bracelets",
+          "titular": "WSOP Paradise: Julien Sitbon And Daisuke Ogita Capture Second Bracelets",
+          "primera_frase": "Julien Sitbon ($261,345) and Daisuke Ogita ($690,500) each captured their second WSOP bracelet as the 2026 WSOP Paradise festival wrapped up.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 11,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1803900-alex-foxen-wins-wsop-paradise-super-main-event-for-8-million",
+          "titular": "Alex Foxen Wins WSOP Paradise Super Main Event For $8 Million",
+          "primera_frase": "Alex Foxen won the 2026 WSOP Paradise $26,000 super main event, locking up bracelet no.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 12,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1803863-josh-arieh-wins-eighth-world-series-of-poker-bracelet",
+          "titular": "Josh Arieh Wins Eighth World Series Of Poker Bracelet",
+          "primera_frase": "Josh Arieh took down the $26,000 PLO turbo event at WSOP Paradise, becoming the 12th player in history with eight or more WSOP bracelets.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 13,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1803811-gabriel-andrade-wins-wsop-paradise-plossus-bracelet",
+          "titular": "Gabriel Andrade Wins WSOP Paradise PLOSSUS Bracelet",
+          "primera_frase": "Ecuadorian native Gabriel Andrade topped 254 entries in the 2026 WSOP Paradise $10,000 PLOSSUS to earn $515,000 and his first gold bracelet.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 14,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/wsop-super-main-event-won-by-wsop-player-of-the-year-alex-foxen/",
+          "titular": "WSOP Super Main Event Won by WSOP Player of the Year Alex Foxen",
+          "primera_frase": "The American tournament poker legend Alex Foxen won the 2026 $26,000 Super Main Event last night in The Bahamas as the WSOP Paradise series saw him win the title of WSOP Player of the Year.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 15,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/john-anthony-wins-record-wpt-super-gold-million/",
+          "titular": "John Anthony Wins Record WPT Super Gold Million for $303,000",
+          "primera_frase": "John Anthony is the first-ever champion of the $400 ClubWPT Gold Super Gold Million at Wynn Las Vegas.",
+          "tema": "Tema: ClubWPT"
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/julien-sitbon-suma-un-nuevo-brazalete-para-el-team-winamax-54604.htm",
+          "titular": "Julien Sitbon suma un nuevo brazalete para el Team Winamax en las WSOP Paradise",
+          "primera_frase": "El jugador francés conquista The Closer por 261.345 $ y estrena su palmarés de brazaletes en vivo.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/alex-foxen-conquista-super-main-event-wsop-paradise-54603.htm",
+          "titular": "Alex Foxen conquista el Super Main Event de las WSOP Paradise y pone el broche de oro a un año histórico",
+          "primera_frase": "El estadounidense consigue su quinto brazalete, 8.000.000 $ y el WSOP Player of the Year.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/thomas-eychenne-lidera-la-lucha-por-los-8-millones-super-mai-54594.htm",
+          "titular": "Thomas Eychenne lidera la lucha por los 8 millones del Super Main Event de las WSOP Paradise",
+          "primera_frase": "Siete jugadores optan al título, con Ben Lamb y Alex Foxen entre los grandes protagonistas.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/alex-foxen-campeao-super-main-event-wsop-paradise-68500.htm",
+          "titular": "Alex Foxen vence o Super Main Event da WSOP Paradise e se torna o Jogador do Ano",
+          "primera_frase": "O craque encerrou um ano marcante da melhor maneira possível",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 20,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/brasil-super-main-event-mesas-finais-wsop-paradise-68487.htm",
+          "titular": "Brasil cai no Super Main Event, mas anota mais duas mesas finais na WSOP Paradise",
+          "primera_frase": "O dia foi de bons prêmios para o país nas Bahamas",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wpt-world-championship-16-7-milhoes-premios-68486.htm",
+          "titular": "WPT World Championship distribuirá US$ 16,7 milhões em prêmios; veja os números",
+          "primera_frase": "O campeão levará mais de US$ 2,4 milhões no Wynn Las Vegas",
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 22,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/alex-foxen-un-cierre-de-ano-inolvidable-campeon-del-super-ma-ww7j/",
+          "titular": "Alex Foxen, un cierre de año inolvidable: campeón del Super Main Event por US$8 millones y Jugador del Año de la WSOP 2026",
+          "primera_frase": "",
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 23,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/mas-de-us-17-7-millones-en-juego-el-wpt-world-championship-e-8cn3/",
+          "titular": "¡Más de US$17,7 millones en juego! El WPT World Championship entra en una etapa decisiva",
+          "primera_frase": "",
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 24,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/esto-ya-es-personal-martin-kabrhel-desafia-a-daniel-negreanu-3b2w/",
+          "titular": "¡Esto ya es personal! Martin Kabrhel desafía a Daniel Negreanu a un heads-up de US$20 millones",
+          "primera_frase": "Internacional 17 de diciembre de 2026",
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/ecuador-celebra-gabriel-andrade-conquista-su-primer-brazalet-epgk/",
+          "titular": "¡Ecuador celebra! Gabriel Andrade conquista su primer brazalete de la WSOP Paradise y US$515.000",
+          "primera_frase": "WSOP Paradise 17 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 26,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/us-8-millones-esperan-al-campeon-del-super-main-event-de-la--bnf4/",
+          "titular": "US$8 millones esperan al campeón del Super Main Event de la WSOP Paradise 2026",
+          "primera_frase": "WSOP Paradise 17 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 27,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/andion-chia-perez-pardo-y-mateos-avanzan-al-dia-2-del-caribb-wfno/",
+          "titular": "Andión, Chia, Pérez, Pardo y Mateos avanzan al Día 2 del Caribbean Colossus de la WSOP Paradise",
+          "primera_frase": "Latinoamérica 15 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/wsop-paradise-el-super-main-event-supera-los-us-50-millones--b6qm/",
+          "titular": "WSOP Paradise: el Super Main Event supera los US$50 millones garantizados y los hispanos siguen en carrera",
+          "primera_frase": "Latinoamérica 15 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 29,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/las-leyendas-no-se-retiran-gus-hansen-vuelve-a-conquistar-un-w5ap/",
+          "titular": "¡Las leyendas no se retiran! Gus Hansen vuelve a conquistar un brazalete de la WSOP después de 16 años",
+          "primera_frase": "WSOP Paradise 14 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 30,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/rohan-sanganeria-gana-el-wpt-prime-championship-y-cobra-us-1-637d/",
+          "titular": "Rohan Sanganeria gana el WPT Prime Championship y cobra US$1.130.580",
+          "primera_frase": "WPT 13 de diciembre de 2026",
+          "tema": "WPT Prime Championship"
+        },
+        {
+          "n": 31,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/adrian-mateos-quinto-en-el-super-high-roller-de-100-000-de-l-zr74/",
+          "titular": "Adrián Mateos, quinto en el Super High Roller de $100.000 de la WSOP Paradise por $800.000",
+          "primera_frase": "WSOP 12 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 32,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/siete-hispanos-cobran-en-el-baha-monster-stack-de-la-wsop-pa-lsi6/",
+          "titular": "Siete hispanos cobran en el Baha-Monster Stack de la WSOP Paradise y se reparten US$454.370",
+          "primera_frase": "Latinoamérica 11 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 33,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/brasil-sigue-haciendo-historia-yuri-dzivielevski-conquista-s-nmzx/",
+          "titular": "¡Brasil sigue haciendo historia! Yuri Dzivielevski conquista su séptimo brazalete en la WSOP Paradise",
+          "primera_frase": "WSOP Paradise 11 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 34,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/colombia-celebra-en-bahamas-farid-jattin-conquista-el-monste-vqkh/",
+          "titular": "¡Colombia celebra en Bahamas! Farid Jattin conquista el Monster Stack PLO de la WSOP Paradise",
+          "primera_frase": "WSOP Paradise 11 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 35,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/un-brazalete-que-valio-la-espera-ignacio-moron-conquista-el--7oz8/",
+          "titular": "¡Un brazalete que valió la espera! Ignacio Morón conquista el GGMillion$ de la WSOP Paradise por US$2.700.000",
+          "primera_frase": "WSOP Paradise 11 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 36,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/santiago-montes-brilla-en-el-ggmillion-de-la-wsop-paradise-p-ldvd/",
+          "titular": "Santiago Montes brilla en el GGMillion$ de la WSOP Paradise: puesto 28 y US$95.000 en Bahamas",
+          "primera_frase": "WSOP Paradise 10 de diciembre de 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 37,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/orgullo-dominicano-hector-ortiz-conquista-su-primer-anillo-d-q2xl/",
+          "titular": "¡Orgullo dominicano! Héctor Ortiz conquista su primer anillo de la WSOP Circuit y US$103.830",
+          "primera_frase": "WSOP 10 de diciembre de 2026",
+          "tema": "WSOP Circuit"
+        },
+        {
+          "n": 38,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/el-wpt-prime-championship-desborda-las-expectativas-y-supera-mfgg/",
+          "titular": "El WPT Prime Championship desborda las expectativas y supera los US$8,5 millones en premios",
+          "primera_frase": "WPT 10 de diciembre de 2026",
+          "tema": "WPT Prime Championship"
+        },
+        {
+          "n": 39,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/alex-foxen-mejor-del-mundo",
+          "titular": "Los profesionales terminan con el debate: ¿Alex Foxen es el mejor jugador del mundo?",
+          "primera_frase": "",
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 40,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/wsop-paradise-series-saver",
+          "titular": "Caio Ozawa fue runner-up en el Series Saver de WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 41,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/julian-pineda-pedro-padilha-wsop-paradise",
+          "titular": "Julián Pineda y Pedro Padilha se despidieron de la WSOP Paradise con una mesa final",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 42,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-last-chance",
+          "titular": "WSOP Paradise: Daisuke Ogita ganó el Last Chance in Paradise de Bahamas",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 43,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/alex-foxen-wsop-paradise",
+          "titular": "Alex Foxen es el gran campeón del Super Main Event de la WSOP Paradise",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 44,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/yuval-bronshtein-aterriza-en-bahamas-con-15.000-USD-y-se-va-con-mas-de-250.000-USD",
+          "titular": "Yuval Bronshtein aterriza en Bahamas con 15.000 $ y se va con más de 250.000 $",
+          "primera_frase": "WSOP Paradise 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 45,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/julien-sitbon-se-quita-la-espinita-y-conquista-su-primer-brazalete-en-vivo",
+          "titular": "Julien Sitbon se quita la espinita y conquista su primer brazalete en vivo",
+          "primera_frase": "WSOP Paradise 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 46,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/alex-foxen-completa-un-ano-para-enmarcar-ganando-el-super-main-event",
+          "titular": "Alex Foxen completa un año para enmarcar ganando el Super Main Event",
+          "primera_frase": "WSOP Paradise 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 47,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/thomas-eychenne-lidera-a-los-7-aspirantes-al-titulo-en-el-super-main-event",
+          "titular": "Thomas Eychenne lidera a los 7 aspirantes al título en el Super Main Event",
+          "primera_frase": "WSOP Paradise 2026",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 48,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/vixuki-conquista-el-800-USD-nlh-del-wpt-world-championship-por-188.052-USD",
+          "titular": "«Vixuki» conquista el 800 $ NLH del WPT World Championship por 188.052 $",
+          "primera_frase": "WPT World Championship",
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 49,
+          "fuente": "GamblingNews",
+          "url": "https://www.gamblingnews.com/news/resorts-world-new-york-city-opens-big-apples-first-legal-poker-room/",
+          "titular": "Resorts World New York City Opens Big Apple’s First Legal Poker Room",
+          "primera_frase": "New York City once became famous for its underground poker games.",
+          "con_extracto": true
+        },
+        {
+          "n": 50,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/first-new-york-city-poker-room-grand-opening-53045.htm",
+          "titular": "First Legal Poker Room in New York City History Opens to Packed House",
+          "primera_frase": "What a day for poker in New York."
+        },
+        {
+          "n": 51,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1804143-new-york-citys-first-casino-poker-room-opens",
+          "titular": "New York City’s First Casino Poker Room Opens",
+          "primera_frase": "Resorts World has officially opened the first casino poker room in New York City, featuring 40 tables and a reportedly high rake."
+        },
+        {
+          "n": 52,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/damon-jones-sentencing-rigged-poker-nba-betting-scandals",
+          "titular": "Damon Jones Appeals For No Jail Time In Rigged Poker and NBA Gambling Scandal",
+          "primera_frase": "Damon Jones has appealed for a lenient sentence for his participation in rigged poker games and feeding inside information on NBA matches to gamblers.",
+          "con_extracto": true
+        },
+        {
+          "n": 53,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/did-robbi-cheat-garrett-adelstein-jack-four-documentary-53057.htm",
+          "titular": "Did Robbi Cheat? What to Expect from Garrett Adelstein’s Nearly 5-Hour Jack-Four Documentary",
+          "primera_frase": "Here's what to expect in Garrett Adelstein's new documentary examining jack-four.",
+          "con_extracto": true
+        },
+        {
+          "n": 54,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/bet365-lawsuit-canada-unregulated-gambling",
+          "titular": "bet365 Faces Lawsuit In Canada For Offering Unlicensed Online Poker",
+          "primera_frase": "A coalition of provincial lottery corporations has filed a lawsuit against bet365, alleging the company offers unlicensed online poker, casino games, and sports betting.",
+          "con_extracto": true
+        },
+        {
+          "n": 55,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227094-pokerstars-france-update-accidentally-closes-some",
+          "titular": "PokerStars France Update Accidentally Closes Some Accounts Following Backend Migration",
+          "primera_frase": "PokerStars France underwent a major platform overhaul on December 15, with the operator taking the site offline for almost a day to complete the work."
+        },
+        {
+          "n": 56,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/josh-arieh-wins-eighth-bracelet-wsop-paradise-53053.htm",
+          "titular": "Josh Arieh Becomes 13th Player in History with 8+ Bracelets After \"Awesome Day\" in Paradise",
+          "primera_frase": "Josh Arieh became just the 12th player in history to have eight or more gold bracelets!",
+          "con_extracto": true
+        },
+        {
+          "n": 57,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
+          "titular": "Bracelets for Big Huni + Gus; Interviews w/ Dwan, Bruce Buffer & Maria Ho | PokerNews Podcast #1,027",
+          "primera_frase": "Jamie Dwan talks about his breakout bracelet win from the 2026 WSOP $50K High Roller.",
+          "con_extracto": true
+        },
+        {
+          "n": 58,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227095-888live-madrid-first-2027-stop",
+          "titular": "888LIVE Madrid Returns as Operator Reveals First Stop of 2027 Schedule",
+          "primera_frase": "888 has confirmed Madrid as the opening stop on its 2027 888LIVE schedule, returning to the Spanish capital for the first festival of the new year."
+        },
+        {
+          "n": 59,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/chahn-jung-vence-wpt-bay-101-shooting-start-championship-68489.htm",
+          "titular": "Chahn Jung é campeão e leva US$ 470 mil no WPT Bay 101 Shooting Star Championship",
+          "primera_frase": "O torneio foi iniciado em novembro, na Califórnia",
+          "con_extracto": true
+        },
+        {
+          "n": 60,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1804235-chahn-jung-wins-wpt-high-roller-days-after-bay-101-shooting-star-triumph",
+          "titular": "Chahn Jung Wins WPT High Roller Days After Bay 101 Shooting Star Triumph",
+          "primera_frase": "Days after winning the WPT Bay 101 Shooting Star, Chahn Jung topped 44 entries in the $25,800 WPT High Roller at Wynn Las Vegas for $300,025."
+        },
+        {
+          "n": 61,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/del-rap-al-river-snoop-dogg-ficha-por-el-wpt-y-sorprende-a-p-di15/",
+          "titular": "Del hip-hop a las mesas de poker: Snoop Dogg es el nuevo embajador del World Poker Tour",
+          "primera_frase": "WPT 15 de diciembre de 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 62,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/carlos-pomales-lidera-la-historica-mesa-final-del-wpt-super--cmp7/",
+          "titular": "Carlos Pomales se lleva US$155.000 y termina quinto en el WPT Super Gold Million",
+          "primera_frase": "WPT 14 de diciembre de 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 63,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/record-historico-en-el-wpt-mas-de-11-000-registros-y-dos-lat-lst4/",
+          "titular": "¡Récord histórico en el WPT! Más de 11.000 registros y dos latinos en la lucha por el título",
+          "primera_frase": "WPT 13 de diciembre de 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 64,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/el-poker-dominicano-sigue-brillando-elvyn-bello-cobra-us-29--pc01/",
+          "titular": "¡El poker dominicano sigue brillando! Elvyn Bello cobra US$29.881 en el ARIA Poker Open",
+          "primera_frase": "Internacional 12 de diciembre de 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 65,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-entre-los-diez-jugadores-mas-infravalorados-segun-bencb",
+          "titular": "Juan Pardo, entre los diez jugadores más infravalorados según bencb",
+          "primera_frase": "Actualidad",
+          "con_extracto": true
+        },
+        {
+          "n": 66,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/kabrhel-dibujante-sancion-wsop-paradise",
+          "titular": "Insólito: Kabrhel contrató a un dibujante tras la sanción de la WSOP a sus camarógrafos",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 67,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gabriel-andrade-campeon-wsop-paradise",
+          "titular": "¡Histórico! Gabriel Andrade salió campeón y ganó el primer brazalete de la WSOP para Ecuador",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 68,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/gto-lab-promo-with-nick-petrangelo-53060.htm",
+          "titular": "Become a Pro in 2027: Nick Petrangelo's Turn and River Bootcamp Is Free With GTO LAB Pro",
+          "primera_frase": "Petrangelo is one of the best in the world to learn from.",
+          "con_extracto": true
+        },
+        {
+          "n": 69,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/dos-caminos-un-mismo-destino-asi-puedes-conseguir-tu-paquete-gqwp/",
+          "titular": "Dos caminos, un mismo destino: así puedes conseguir tu paquete para el WSOP Super Circuit LATAM Punta Cana 2027",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 70,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-estrena-la-x-mas-fever-con-1.000.000-eu-garantizados",
+          "titular": "Winamax estrena la X-Mas Fever con 1.000.000 € garantizados",
+          "primera_frase": "Winamax España",
+          "con_extracto": true
+        },
+        {
+          "n": 71,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos",
+          "titular": "Winamax despide 2026 con más de 4.268 millones de euros repartidos",
+          "primera_frase": "Winamax España",
+          "con_extracto": true
+        },
+        {
+          "n": 72,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/ignition-poker-holiday-series",
+          "titular": "Ignition Poker pone los regalos sobre las mesas con las Holiday Series: 67 torneos y US$1.27 millones",
+          "primera_frase": ""
+        },
+        {
+          "n": 73,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/hazte-con-tu-entrada-al-main-event-del-el-888live-madrid-2027-por-55-eu",
+          "titular": "Hazte con tu entrada al Main Event del el 888LIVE Madrid 2027 por 55 €",
+          "primera_frase": "888Live"
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

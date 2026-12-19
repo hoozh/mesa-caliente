@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18 20:32 UTC",
+  "generado": "2026-12-19 07:30 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,1080 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-18-dcfd7a11",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Nick Petrangelo ofrece bootcamp gratuito sobre turn y river con promoción de GTO Lab Pro",
+      "tipo": "oferta",
+      "tipo_nota": "I",
+      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "ofertas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Nick Petrangelo",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$119.20",
+          "valor": 119.2,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$46 millones",
+          "valor": 46000000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$30",
+          "valor": 30.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/promotions/2026/12/gto-lab-promo-with-nick-petrangelo-53060.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [
+        "cita en inglés sin traducir: «The Streets: Win More on Turns and Rivers»"
+      ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-18-db906813",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Gabriel Andrade conquista primer brazalete de WSOP para Ecuador en PLOSSUS Paradise",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Gabriel Andrade",
+          "pais": "Ecuador"
+        },
+        {
+          "nombre": "Nacho Barbero",
+          "pais": "Argentina",
+          "personalidad": "nacho-barbero"
+        },
+        {
+          "nombre": "Laszlo Bujtas",
+          "pais": ""
+        }
+      ],
+      "torneo": "WSOP Paradise",
+      "pais_evento": "",
+      "paises": [
+        "Argentina",
+        "Ecuador"
+      ],
+      "temas": [
+        "WSOP Paradise",
+        "Tema: Lucas Jumalon"
+      ],
+      "cifras": [
+        {
+          "texto": "$27.500",
+          "valor": 27500.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "254 entradas",
+          "valor": 254.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$10.000",
+          "valor": 10000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$2.438.400",
+          "valor": 2438400.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/gabriel-andrade-campeon-wsop-paradise",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP",
+      "premio": "US$515.000",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "WSOP Paradise",
+      "completa": false
+    },
+    {
+      "id": "2026-12-18-d03b760d",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Elvyn Bello cobra $29.881 en ARIA Poker Open; suma segundo resultado importante en 2026",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Elvyn Bello",
+          "pais": "República Dominicana"
+        }
+      ],
+      "torneo": "ARIA Poker Open",
+      "pais_evento": "",
+      "paises": [
+        "República Dominicana"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$29.881",
+          "valor": 29881.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$600",
+          "valor": 600.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$54.449",
+          "valor": 54449.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Noticias",
+          "url": "https://pokernoticias.com/el-poker-dominicano-sigue-brillando-elvyn-bello-cobra-us-29--pc01/",
+          "dominio": "pokernoticias.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Noticias",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "US$29.881",
+      "completado": [
+        "pais de jugador",
+        "torneo"
+      ],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-18-c8294aaa",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Jamie Dwan y Gus Hansen protagonizan últimas coronaciones de WSOP Paradise en episodio del podcast",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Jamie Dwan",
+          "pais": ""
+        },
+        {
+          "nombre": "Gus Hansen",
+          "pais": ""
+        },
+        {
+          "nombre": "Bruce Buffer",
+          "pais": ""
+        },
+        {
+          "nombre": "Maria Ho",
+          "pais": ""
+        }
+      ],
+      "torneo": "WSOP Paradise 2026",
+      "pais_evento": "Bahamas",
+      "paises": [
+        "Bahamas"
+      ],
+      "temas": [
+        "WSOP Paradise"
+      ],
+      "cifras": [
+        {
+          "texto": "$50K",
+          "valor": 50000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP",
+      "premio": "",
+      "completado": [
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "WSOP Paradise",
+      "completa": false
+    },
+    {
+      "id": "2026-12-18-b7581799",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Damon Jones busca evitar cárcel por participación en juegos de póker amañados y fraude con la NBA",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Damon Jones",
+          "pais": ""
+        },
+        {
+          "nombre": "Chauncey Billups",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/damon-jones-sentencing-rigged-poker-nba-betting-scandals",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-18-8d777de5",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "El jugador Juan Pardo figura entre los diez más infravalorados del poker mundial",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Juan Pardo",
+          "pais": "España",
+          "personalidad": "juan-pardo"
+        },
+        {
+          "nombre": "Benjamin Rolle\", \"bencb",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "España"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-entre-los-diez-jugadores-mas-infravalorados-segun-bencb",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-18-66d1940b",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Josh Arieh gana octavo brazalete de WSOP con victoria en PLO Turbo de Paradise",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Josh Arieh",
+          "pais": ""
+        },
+        {
+          "nombre": "Selahaddin Bedir",
+          "pais": "Turquía"
+        }
+      ],
+      "torneo": "WSOP Paradise",
+      "pais_evento": "Bahamas",
+      "paises": [
+        "Bahamas",
+        "Turquía"
+      ],
+      "temas": [
+        "WSOP Paradise",
+        "Tema: Lucas Jumalon"
+      ],
+      "cifras": [
+        {
+          "texto": "$26.000",
+          "valor": 26000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$725.696",
+          "valor": 725696.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$2.853.250",
+          "valor": 2853250.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "113 entradas",
+          "valor": 113.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "12 jugadores",
+          "valor": 12.0,
+          "unidad": "jugadores",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/josh-arieh-wins-eighth-bracelet-wsop-paradise-53053.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP",
+      "premio": "$725,696",
+      "completado": [
+        "pais de jugador",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "WSOP Paradise",
+      "completa": true
+    },
+    {
+      "id": "2026-12-18-3ea56ecf",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Martin Kabrhel contrata dibujante judicial para transmitir partidas tras perder acreditación de prensa en WSOP",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Martin Kabrhel",
+          "pais": "Chequia",
+          "personalidad": "martin-kabrhel"
+        }
+      ],
+      "torneo": "WSOP Paradise",
+      "pais_evento": "Bahamas",
+      "paises": [
+        "Bahamas",
+        "Chequia"
+      ],
+      "temas": [
+        "WSOP Paradise",
+        "Tema: Lucas Jumalon",
+        "Tema: Martin Kabrhel"
+      ],
+      "cifras": [
+        {
+          "texto": "$26.000",
+          "valor": 26000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$57.700",
+          "valor": 57700.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "16 jugadores",
+          "valor": 16.0,
+          "unidad": "jugadores",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/kabrhel-dibujante-sancion-wsop-paradise",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP",
+      "premio": "",
+      "completado": [
+        "pais de jugador",
+        "torneo"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "WSOP Paradise",
+      "completa": false
+    },
+    {
+      "id": "2026-12-18-3988fb3b",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Winamax estrena X-Mas Fever con €1.000.000 garantizados del 19 al 26 de diciembre",
+      "tipo": "oferta",
+      "tipo_nota": "I",
+      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa",
+        "ofertas"
+      ],
+      "salas": [
+        "Winamax"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "España",
+      "paises": [
+        "España"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€1.000.000",
+          "valor": 1000000.0,
+          "moneda": "€",
+          "campo": "titulo"
+        },
+        {
+          "texto": "€400.000",
+          "valor": 400000.0,
+          "moneda": "€",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€5",
+          "valor": 5.0,
+          "moneda": "€",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€600.000",
+          "valor": 600000.0,
+          "moneda": "€",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€20",
+          "valor": 20.0,
+          "moneda": "€",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-estrena-la-x-mas-fever-con-1.000.000-eu-garantizados",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-18-24885777",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Winamax cierra 2026 con más de €4.268 millones repartidos en sus mesas de póker",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa",
+        "polemicas"
+      ],
+      "salas": [
+        "Winamax"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Adrián Mateos",
+          "pais": "España",
+          "personalidad": "adrian-mateos"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "España",
+      "paises": [
+        "España"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€4.268 millones",
+          "valor": 4268000.0,
+          "moneda": "€",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$200.000",
+          "valor": 200000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$6.370.000",
+          "valor": 6370000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-18-23ffb9f0",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Nueva York abre su primer casino con sala de póker legal",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "Resorts World New York City"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "Estados Unidos",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$2",
+          "valor": 2.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$5",
+          "valor": 5.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$300",
+          "valor": 300.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$1",
+          "valor": 1.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$3",
+          "valor": 3.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$1.000",
+          "valor": 1000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "GamblingNews",
+          "url": "https://www.gamblingnews.com/news/resorts-world-new-york-city-opens-big-apples-first-legal-poker-room/",
+          "dominio": "gamblingnews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/first-new-york-city-poker-room-grand-opening-53045.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1804143-new-york-citys-first-casino-poker-room-opens",
+          "dominio": "cardplayer.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 3,
+      "fuente_principal": "GamblingNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais_evento"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-18-19487310",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Garrett Adelstein lanza documental de 4 horas 35 minutos sobre la controversia Jack-Four con Robbi Jade Lew",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Garrett Adelstein",
+          "pais": "",
+          "personalidad": "garrett-adelstein"
+        },
+        {
+          "nombre": "Robbi Jade Lew",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "Hustler Casino Live"
+      ],
+      "cifras": [
+        {
+          "texto": "16 manos",
+          "valor": 16.0,
+          "unidad": "manos",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/did-robbi-cheat-garrett-adelstein-jack-four-documentary-53057.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-18-0d4036a2",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Chahn Jung [nacionalidad a confirmar] gana WPT Bay 101 Shooting Star Championship por $470.500",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Chahn Jung",
+          "pais": ""
+        },
+        {
+          "nombre": "Quoc Mai",
+          "pais": ""
+        }
+      ],
+      "torneo": "WPT Bay 101 Shooting Star Championship",
+      "pais_evento": "Estados Unidos",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$470.500",
+          "valor": 470500.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$5.300",
+          "valor": 5300.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$94.000",
+          "valor": 94000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$126.000",
+          "valor": 126000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/chahn-jung-vence-wpt-bay-101-shooting-start-championship-68489.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews Brasil",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WPT",
+      "premio": "US$ 470.500",
+      "completado": [
+        "pais_evento"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-18-0a220b95",
+      "fecha": "2026-12-18",
+      "semana": "2026-W51",
+      "titulo": "Carlos Pomales cobra $155.000 en mesa final del ClubWPT Gold Super Gold Million",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Carlos Pomales",
+          "pais": "Puerto Rico"
+        },
+        {
+          "nombre": "Lee Haikal",
+          "pais": ""
+        }
+      ],
+      "torneo": "ClubWPT Gold Super Gold Million",
+      "pais_evento": "",
+      "paises": [
+        "Puerto Rico"
+      ],
+      "temas": [
+        "Tema: ClubWPT",
+        "Tema: ClubWPT Gold"
+      ],
+      "cifras": [
+        {
+          "texto": "$155.000",
+          "valor": 155000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$80.000",
+          "valor": 80000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$75.000",
+          "valor": 75000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Noticias",
+          "url": "https://pokernoticias.com/carlos-pomales-lidera-la-historica-mesa-final-del-wpt-super--cmp7/",
+          "dominio": "pokernoticias.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Noticias",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WPT",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
     {
       "id": "2026-12-17-fb9d7c24",
       "fecha": "2026-12-17",
