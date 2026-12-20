@@ -228,24 +228,6 @@
   ],
   "menciones": [
     {
-      "dominio": "globalpokerindex.com",
-      "articulo": "https://codigopoker.com/noticias/negreanu-kabrhel-global-poker-awards",
-      "enlace": "https://www.globalpokerindex.com/awards/",
-      "fecha": "2026-12-06"
-    },
-    {
-      "dominio": "ggpoker.com",
-      "articulo": "https://codigopoker.com/noticias/torneos/punta-cana/wsop-latam-last-longer",
-      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
-      "fecha": "2026-12-06"
-    },
-    {
-      "dominio": "winamax.es",
-      "articulo": "https://www.poker-red.com/noticias/winamax-pone-rumbo-a-tulum-y-encara-la-recta-final-del-trilogy",
-      "enlace": "https://www.winamax.es/torneos_todos-los-torneos_sunday-surprise",
-      "fecha": "2026-12-06"
-    },
-    {
       "dominio": "pokernews.com",
       "articulo": "https://www.pokernewsdaily.com/martin-kabrhel-denied-entry-invitee-side-49320/",
       "enlace": "https://www.pokernews.com/news/2026/12/martin-kabrhel-denied-entry-to-250k-buy-in-wsop-tournament-52965.htm",
@@ -886,6 +868,12 @@
       "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-rey-de-corazones",
       "enlace": "https://bc.poker/a/CODIGOPOKER?ch=null#038;nullnull",
       "fecha": "2026-12-19"
+    },
+    {
+      "dominio": "bsop.com.br",
+      "articulo": "https://codigopoker.com/noticias/torneos/bsop/fernando-romano-mesa-final-bsop-one-neymar",
+      "enlace": "https://bsop.com.br/",
+      "fecha": "2026-12-20"
     }
   ]
 }

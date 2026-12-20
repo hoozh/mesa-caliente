@@ -2456,6 +2456,112 @@
       "tokens_salida": 1616,
       "costo_usd": 0.000571,
       "noticias": 1
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "prueba-notas-2026-12-20-dc0700bc",
+      "tipo": "prueba_notas",
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 2138,
+      "tokens_salida": 2555,
+      "costo_usd": 0.001491
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "prueba-notas-2026-12-20-dc0700bc",
+      "tipo": "prueba_notas",
+      "paso": "redactar",
+      "modelo": "claude-opus-5-5",
+      "tokens_entrada": 945,
+      "tokens_salida": 3050,
+      "tokens_cache_escritura": 57635,
+      "costo_usd": 0.352955
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "prueba-notas-2026-12-20-79298e3c",
+      "tipo": "prueba_notas",
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 1983,
+      "tokens_salida": 1665,
+      "costo_usd": 0.001031
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "prueba-notas-2026-12-20-79298e3c",
+      "tipo": "prueba_notas",
+      "paso": "redactar",
+      "modelo": "claude-opus-5-5",
+      "tokens_entrada": 668,
+      "tokens_salida": 2843,
+      "tokens_cache_lectura": 57635,
+      "costo_usd": 0.071059
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "prueba-notas-2026-12-20-6537aa16",
+      "tipo": "prueba_notas",
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 1394,
+      "tokens_salida": 1541,
+      "costo_usd": 0.00091
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "prueba-notas-2026-12-20-6537aa16",
+      "tipo": "prueba_notas",
+      "paso": "redactar",
+      "modelo": "claude-opus-5-5",
+      "tokens_entrada": 670,
+      "tokens_salida": 2949,
+      "tokens_cache_lectura": 57635,
+      "costo_usd": 0.073187
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "prueba-notas-2026-12-20-82d1a7fa",
+      "tipo": "prueba_notas",
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 2108,
+      "tokens_salida": 2526,
+      "costo_usd": 0.001474
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "prueba-notas-2026-12-20-82d1a7fa",
+      "tipo": "prueba_notas",
+      "paso": "redactar",
+      "modelo": "claude-opus-5-5",
+      "tokens_entrada": 997,
+      "tokens_salida": 3354,
+      "tokens_cache_lectura": 57635,
+      "costo_usd": 0.082595
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "2026-12-20T12:00:33Z",
+      "tipo": "seleccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 4518,
+      "tokens_salida": 403,
+      "costo_usd": 0.006533,
+      "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "2026-12-20T12:00:33Z",
+      "tipo": "redaccion",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 10896,
+      "tokens_salida": 4499,
+      "costo_usd": 0.088771,
+      "estado": "ok",
+      "tokens_cache_escritura": 44304,
+      "documentos_sei": "completos"
     }
   ]
 }

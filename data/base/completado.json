@@ -17546,6 +17546,96 @@
       "premio": "$5.666",
       "lote": "msgbatch_01AK6KxHt7yc9Jsraq6s98jB",
       "fecha": "2026-12-19"
+    },
+    "2026-12-20-dc0700bc": {
+      "pais_evento": "Bahamas",
+      "jugadores": [
+        {
+          "nombre": "Kevin Martin",
+          "pais": "Canadá"
+        }
+      ],
+      "festival": "WSOP Paradise",
+      "evento": "Super Main Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-20",
+      "hechos": 12,
+      "hechos_con_fuente": 12,
+      "citas_con_autor": 5,
+      "choques": 0
+    },
+    "2026-12-20-79298e3c": {
+      "jugadores": [
+        {
+          "nombre": "Fernando Romano",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Martín Romero",
+          "pais": "Colombia"
+        },
+        {
+          "nombre": "Marcos \"Sketch\" Da Silva",
+          "pais": "Brasil"
+        }
+      ],
+      "serie": "BSOP",
+      "festival": "BSOP ONE Neymar Jr. Edition",
+      "evento": "10K",
+      "premio": "R$320.000",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-20",
+      "hechos": 10,
+      "hechos_con_fuente": 10,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-20-6537aa16": {
+      "jugadores": [
+        {
+          "nombre": "Edgard Moreau",
+          "pais": ""
+        },
+        {
+          "nombre": "Felipe Vergara",
+          "pais": ""
+        },
+        {
+          "nombre": "Gustavo Balza",
+          "pais": ""
+        }
+      ],
+      "festival": "Gran Final del OSOP Ovalle",
+      "evento": "Main Event",
+      "premio": "CL$14.187.618",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-20",
+      "hechos": 7,
+      "hechos_con_fuente": 7,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-20-82d1a7fa": {
+      "jugadores": [
+        {
+          "nombre": "Luis Yépez Carmona",
+          "pais": "Venezuela"
+        },
+        {
+          "nombre": "Carlos Pomales",
+          "pais": "Puerto Rico"
+        }
+      ],
+      "serie": "WPT",
+      "festival": "WPT World Championship 2026",
+      "evento": "Super Gold Million",
+      "premio": "US$303.000",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-20",
+      "hechos": 17,
+      "hechos_con_fuente": 17,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {

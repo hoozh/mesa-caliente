@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "ventana_dias": 30,
-  "hechos_revisados": 244,
+  "hechos_revisados": 237,
   "personalidades": [
     {
       "texto": "Renan Bruschi",
@@ -271,47 +271,24 @@
       "nuevo": false
     },
     {
-      "texto": "Fabiano Kovalski",
-      "clave": "fabiano kovalski",
+      "texto": "Carlos Pomales",
+      "clave": "carlos pomales",
       "apariciones": 2,
       "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-19",
-      "ultima": "2026-11-20",
+      "fuentes": 1,
+      "primera": "2026-12-18",
+      "ultima": "2026-12-20",
       "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-20-27c5906e",
-          "titulo": "Darci Fantin [nacionalidad a confirmar] lidera Día 2 del 100K Super High Roller en BSOP Millions",
-          "fecha": "2026-11-20"
+          "id": "2026-12-20-82d1a7fa",
+          "titulo": "Luis Yépez Carmona y Carlos Pomales representan Latinoamérica en lucha por Super Gold Million del WPT",
+          "fecha": "2026-12-20"
         },
         {
-          "id": "2026-11-19-573be004",
-          "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
-          "fecha": "2026-11-19"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Carlos Serrano",
-      "clave": "carlos serrano",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-19",
-      "ultima": "2026-11-20",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-20-dad10284",
-          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-19-573be004",
-          "titulo": "Fabiano Kovalski y Carlos Serrano destacados en BSOP Millions con dos títulos y mesa final",
-          "fecha": "2026-11-19"
+          "id": "2026-12-18-0a220b95",
+          "titulo": "Carlos Pomales cobra $155.000 en mesa final del ClubWPT Gold Super Gold Million",
+          "fecha": "2026-12-18"
         }
       ],
       "nuevo": false
@@ -518,29 +495,6 @@
       "nuevo": false
     },
     {
-      "texto": "Gonzalo Almeida",
-      "clave": "gonzalo almeida",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-19",
-      "ultima": "2026-11-23",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-23-d40b0d76",
-          "titulo": "Rodrigo Maseda, tercero en el R$ 10.000 Grand High Roller del BSOP Millions",
-          "fecha": "2026-11-23"
-        },
-        {
-          "id": "2026-11-19-9f4cf737",
-          "titulo": "Gonzalo Almeida gana el R$ 10.000 2-Day High Roller PKO del BSOP Millions por R$ 243.000",
-          "fecha": "2026-11-19"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Gil Cebola",
       "clave": "gil cebola",
       "apariciones": 1,
@@ -575,9 +529,73 @@
         }
       ],
       "nuevo": false
+    },
+    {
+      "texto": "Iago Botelho",
+      "clave": "iago botelho",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-01",
+      "ultima": "2026-12-01",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-01-69227041",
+          "titulo": "Iago Botelho gana BSOP Millions Championship con $540.000, su mayor premio en vivo",
+          "fecha": "2026-12-01"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Paulius Plausinaitis",
+      "clave": "paulius plausinaitis",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-11-23",
+      "ultima": "2026-11-23",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-11-23-a90d99e9",
+          "titulo": "Paulius Plausinaitis gana el Triton Invitational X por US$ 5.380.000",
+          "fecha": "2026-11-23"
+        }
+      ],
+      "nuevo": false
     }
   ],
   "palabras_clave": [
+    {
+      "texto": "Super Gold Million",
+      "clave": "super gold million",
+      "apariciones": 4,
+      "dias": 4,
+      "fuentes": 5,
+      "primera": "2026-12-13",
+      "ultima": "2026-12-20",
+      "ejemplos": [
+        {
+          "id": "2026-12-20-82d1a7fa",
+          "titulo": "Luis Yépez Carmona y Carlos Pomales representan Latinoamérica en lucha por Super Gold Million del WPT",
+          "fecha": "2026-12-20"
+        },
+        {
+          "id": "2026-12-16-1aa36a4c",
+          "titulo": "John Anthony gana récord del WPT con 11.043 entradas en Super Gold Million; prize pool de $3.677.319",
+          "fecha": "2026-12-16"
+        },
+        {
+          "id": "2026-12-15-b6f7b99f",
+          "titulo": "Super Gold Million rompe récord del WPT con 11.043 entradas; latino entre favoritos para mesa final",
+          "fecha": "2026-12-15"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
     {
       "texto": "CLSOP Poker Festival",
       "clave": "clsop poker festival",
@@ -609,10 +627,10 @@
     {
       "texto": "EPT Prague 2026",
       "clave": "ept prague 2026",
-      "apariciones": 4,
-      "dias": 4,
+      "apariciones": 3,
+      "dias": 3,
       "fuentes": 3,
-      "primera": "2026-11-19",
+      "primera": "2026-11-26",
       "ultima": "2026-12-02",
       "ejemplos": [
         {
@@ -631,58 +649,7 @@
           "fecha": "2026-11-26"
         }
       ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "Super Gold Million",
-      "clave": "super gold million",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 4,
-      "primera": "2026-12-13",
-      "ultima": "2026-12-16",
-      "ejemplos": [
-        {
-          "id": "2026-12-16-1aa36a4c",
-          "titulo": "John Anthony gana récord del WPT con 11.043 entradas en Super Gold Million; prize pool de $3.677.319",
-          "fecha": "2026-12-16"
-        },
-        {
-          "id": "2026-12-15-b6f7b99f",
-          "titulo": "Super Gold Million rompe récord del WPT con 11.043 entradas; latino entre favoritos para mesa final",
-          "fecha": "2026-12-15"
-        },
-        {
-          "id": "2026-12-13-cea45318",
-          "titulo": "WPT establece récord: Super Gold Million alcanza 11.043 inscripciones",
-          "fecha": "2026-12-13"
-        }
-      ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Borgata Fall Poker Open",
-      "clave": "borgata fall poker open",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-19",
-      "ultima": "2026-11-20",
-      "ejemplos": [
-        {
-          "id": "2026-11-20-1cd5262d",
-          "titulo": "Xiang Zou gana el Borgata Fall Poker Open $350 Mini Main Event por US$ 80.000",
-          "fecha": "2026-11-20"
-        },
-        {
-          "id": "2026-11-19-99537d20",
-          "titulo": "Joe McKeehen gana el Borgata Fall Poker Open con 482 entradas por US$ 210.500",
-          "fecha": "2026-11-19"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     },
     {

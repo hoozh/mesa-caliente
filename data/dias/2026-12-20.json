@@ -1,0 +1,1117 @@
+{
+  "fecha": "2026-12-20",
+  "titulo": "20 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-20T12:00:33Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "20 dic 2026",
+          "titulo": "Kevin Martin se retira temporalmente del poker para cuidar su salud mental",
+          "resumen": "Kevin Martin, streamer y embajador de GGPoker, anunció a través de redes sociales que se aparta temporalmente de su carrera en poker para priorizar su salud mental. El canadiense ingresará en un centro de bienestar sin fecha definida de retorno.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-20",
+              "url": "https://www.poker-red.com/noticias/kevin-martin-se-aleja-temporalmente-del-poker-para-cuidar-su-salud-mental"
+            }
+          ],
+          "cuerpo": "Kevin Martin anunció su retiro temporal de las mesas de poker para enfocarse en su salud mental. A través de un mensaje publicado en X, el jugador canadiense expresó su necesidad de poner prioridad en su bienestar personal, indicando que ingresará en un centro de atención especializado sin haber establecido una fecha para su regreso.\n\n\"Estoy destrozado por tener que cerrar mi carrera en el poker a corto plazo, pero el futuro es tan prometedor que ahora mismo necesito dar prioridad a ponerme mejor\", escribió Martin. El jugador agregó que sus problemas de salud mental han sufrido \"muchos altibajos\" durante el tiempo.\n\nTres días antes del anuncio, Martin había compartido un video confesando haber estado hospitalizado por motivos de salud mental después de dos semanas \"terriblemente duras\". A pesar de esos problemas, el embajador de GGPoker había mantenido inicialmente su intención de viajar a WSOP Paradise en las Bahamas, aunque finalmente optó por priorizar su recuperación.",
+          "region": "europa",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/Kevin-Martin-16x9.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/Kevin-Martin-16x9.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/kevin-martin-se-aleja-temporalmente-del-poker-para-cuidar-su-salud-mental"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Kevin Martin se retira temporalmente del poker para cuidar su salud mental",
+            "resumen": "Kevin Martin, streamer y embajador de GGPoker, anunció a través de redes sociales que se aparta temporalmente de su carrera en poker para priorizar su salud mental. El canadiense ingresará en un centro de bienestar sin fecha definida de retorno.",
+            "cuerpo": "Kevin Martin anunció su retiro temporal de las mesas de poker para enfocarse en su salud mental. A través de un mensaje publicado en X, el jugador canadiense expresó su necesidad de poner prioridad en su bienestar personal, indicando que ingresará en un centro de atención especializado sin haber establecido una fecha para su regreso.\n\n\"Estoy destrozado por tener que cerrar mi carrera en el poker a corto plazo, pero el futuro es tan prometedor que ahora mismo necesito dar prioridad a ponerme mejor\", escribió Martin. El jugador agregó que sus problemas de salud mental han sufrido \"muchos altibajos\" durante el tiempo.\n\nTres días antes del anuncio, Martin había compartido un video confesando haber estado hospitalizado por motivos de salud mental después de dos semanas \"terriblemente duras\". A pesar de esos problemas, el embajador de GGPoker había mantenido inicialmente su intención de viajar a WSOP Paradise en las Bahamas, aunque finalmente optó por priorizar su recuperación."
+          },
+          "version_notas": {
+            "titulo": "Kevin Martin se aleja temporalmente del poker para cuidar su salud mental",
+            "resumen": "El canadiense Kevin Martin, streamer y embajador de GGPoker, anunció que deja temporalmente el poker para priorizar su salud mental. Ingresará en un centro de bienestar y no tiene fecha de regreso.",
+            "cuerpo": "El canadiense Kevin Martin, streamer y embajador de GGPoker, anunció en sus redes sociales que aparta temporalmente su carrera en el poker para priorizar su salud mental, según informó [Poker Red](https://www.poker-red.com/noticias/kevin-martin-se-aleja-temporalmente-del-poker-para-cuidar-su-salud-mental) el 20 de diciembre. Martin ingresará en un centro de bienestar y no puso fecha a su regreso a las mesas.\nEn su mensaje, Martin dijo que está destrozado por tener que cerrar su carrera en el poker a corto plazo, pero que necesita dar prioridad a ponerse mejor. También contó que su salud mental tuvo muchos altibajos y agradeció el apoyo de sus hermanos y seres queridos.\nTres días antes del anuncio, Martin había compartido un video en el que contaba que estuvo unos días hospitalizado por motivos de salud mental. Además, decidió renunciar a su viaje a Bahamas.\nLa noticia llega poco después de que Martin anunciara, a finales de noviembre, la firma de un contrato de larga duración con GGPoker, sala a la que representa desde 2020. Martin es también el ganador de la quinta edición de Big Brother Canada.\nEl anuncio recibió mensajes de apoyo de la comunidad. Jeff Platt dijo que la valentía de Martin al hablar de su situación ayudará a mucha gente que lo está pasando mal, y Rob Kuhn le recordó que “el mundo del poker te apoya”.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha exacta del anuncio de Martin: el 20 de diciembre se toma como fecha de la nota de Poker Red, no necesariamente del anuncio.",
+              "Red social en la que publicó el anuncio y enlace al post o al video, para incrustarlos con [BLOQUE: <enlace>].",
+              "Evento o motivo del viaje a Bahamas al que renunció.",
+              "URL verificada de la reseña de GGPoker en latam.gipsyteam.com (/salas-de-poker/<sala>) para enlazar la sala la primera vez y ubicar [BLOQUE OVERVIEW: GGPOKER].",
+              "Descriptor de Jeff Platt y Rob Kuhn (la fuente no lo da)."
+            ],
+            "costo_usd": 0.354446
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "20 dic 2026",
+            "titulo": "Fernando Romano finalista argentino en 10K del BSOP ONE Neymar Jr. Edition",
+            "resumen": "Marcos \"Sketch\" Da Silva ganó el torneo con pozo de casi R$1,4 millones, llevándose R$320.000; Romano cobró R$48.000.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-20",
+                "url": "https://codigopoker.com/noticias/torneos/bsop/fernando-romano-mesa-final-bsop-one-neymar"
+              }
+            ],
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/19113013/Captura-de-pantalla-2026-12-19-112926.png",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/19113013/Captura-de-pantalla-2026-12-19-112926.png",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/bsop/fernando-romano-mesa-final-bsop-one-neymar"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Fernando Romano finalista argentino en 10K del BSOP ONE Neymar Jr. Edition",
+              "resumen": "Marcos \"Sketch\" Da Silva ganó el torneo con pozo de casi R$1,4 millones, llevándose R$320.000; Romano cobró R$48.000.",
+              "cuerpo": ""
+            },
+            "version_notas": {
+              "titulo": "Fernando Romano terminó 7° en el 10K del BSOP ONE Neymar Jr. Edition y cobró R$48,000",
+              "resumen": "Fernando Romano terminó en el 7° puesto del 10K del BSOP ONE Neymar Jr. Edition y cobró R$48,000. El título fue para Marcos 'Sketch' Da Silva, que se llevó R$320,000.",
+              "cuerpo": "Según informó [Código Poker](https://codigopoker.com/noticias/torneos/bsop/fernando-romano-mesa-final-bsop-one-neymar), Fernando Romano terminó 7° en el 10K del BSOP ONE Neymar Jr. Edition y cobró R$48,000. El torneo registró 176 entradas y su pozo superó los R$1,4 millones.\nRomano llegó a este resultado después de una mala experiencia en el Main Event del mismo festival, del que había quedado eliminado tras perder un cooler.\nMarcos 'Sketch' Da Silva se quedó con el título y con el premio de R$320,000 al derrotar a Mateus Fraiz en el heads-up. Fraiz recibió R$210,000 por el 2° puesto, y Martín Romero terminó 3° y cobró R$140,000.\nEsta edición del BSOP ONE tuvo como anfitrión al futbolista Neymar, que le dio nombre al festival.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Nacionalidad de Fernando Romano: el titular de la tarjeta dice que es argentino, pero el dato no figura en los hechos de la fuente. Tampoco hay datos sobre la nacionalidad de Da Silva, Fraiz y Romero.",
+                "Pozo del 10K: la bajada de la tarjeta dice «casi R$1,4 millones» y el hecho de Código Poker dice que superó esa cifra. La nota usa el dato de la fuente.",
+                "Sede y fechas del BSOP ONE Neymar Jr. Edition y fecha de la mesa final del 10K.",
+                "Conversión de los premios a dólares: el estándar pide indicarla, pero no hay tipo de cambio en las fuentes.",
+                "Si el 7° puesto corresponde a la mesa final (el enlace de la fuente lo sugiere, pero no figura en los hechos).",
+                "Buy-in exacto del 10K y cantidad de jugadores que cobraron."
+              ],
+              "costo_usd": 0.07209
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "20 dic 2026",
+            "titulo": "Edgard Moreau [nacionalidad a confirmar] gana Main Event de Gran Final del OSOP Ovalle con CL$14.187.618",
+            "resumen": "Edgard Moreau se coronó campeón del Main Event de la Gran Final del OSOP Ovalle, ganando CL$14.187.618 sobre 151 inscripciones. Felipe Vergara fue segundo con CL$11.187.618 y Gustavo Balza tercero con CL$11.187.618 tras un acuerdo entre los tres finalistas.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-20",
+                "url": "https://codigopoker.com/noticias/en-vivo-sigue-el-dia-1b-de-la-gran-final-del-osop-ovalle"
+              }
+            ],
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2025/12/02193705/placeholder.png",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2025/12/02193705/placeholder.png",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/en-vivo-sigue-el-dia-1b-de-la-gran-final-del-osop-ovalle"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Edgard Moreau [nacionalidad a confirmar] gana Main Event de Gran Final del OSOP Ovalle con CL$14.187.618",
+              "resumen": "Edgard Moreau se coronó campeón del Main Event de la Gran Final del OSOP Ovalle, ganando CL$14.187.618 sobre 151 inscripciones. Felipe Vergara fue segundo con CL$11.187.618 y Gustavo Balza tercero con CL$11.187.618 tras un acuerdo entre los tres finalistas.",
+              "cuerpo": ""
+            },
+            "version_notas": {
+              "titulo": "Edgard Moreau ganó el Main Event de la Gran Final del OSOP Ovalle tras un acuerdo a tres",
+              "resumen": "Edgard Moreau ganó el Main Event de la Gran Final del OSOP Ovalle y se llevó CL$14,187,618 en un torneo de 151 inscripciones. El título se definió con un acuerdo entre los tres finalistas.",
+              "cuerpo": "Edgard Moreau se consagró campeón del Main Event de la Gran Final del OSOP Ovalle, según informó [Código Poker](https://codigopoker.com/noticias/en-vivo-sigue-el-dia-1b-de-la-gran-final-del-osop-ovalle) en su cobertura en vivo. El torneo reunió 151 inscripciones, y el primer puesto pagó CL$14,187,618.\nEn la mesa final, los tres últimos jugadores llegaron a un acuerdo. Felipe Vergara terminó segundo con CL$11,187,618 y Gustavo Balza quedó tercero con la misma cifra.\nEl acuerdo reservó CL$3,000,000 adicionales para el campeón. Esa es la diferencia exacta entre el premio de Moreau y los de Vergara y Balza. Entre los tres finalistas sumaron CL$36,562,854.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 3,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Nacionalidad de Edgard Moreau, Felipe Vergara y Gustavo Balza.",
+                "Fecha de la mesa final (la fecha de la noticia es el 20 de diciembre de 2026, pero no consta que sea la del cierre del torneo).",
+                "Nombre oficial del evento: «Main Event» figura en la tarjeta, pero no en los hechos de la fuente.",
+                "Buy-in, pozo total y cantidad de jugadores que cobraron.",
+                "Sede o casino del OSOP Ovalle.",
+                "Conversión a dólares de los premios en pesos chilenos.",
+                "Cómo se jugó el título después del acuerdo (heads-up o reparto final)."
+              ],
+              "costo_usd": 0.074097
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "20 dic 2026",
+            "titulo": "Luis Yépez Carmona y Carlos Pomales representan Latinoamérica en lucha por Super Gold Million del WPT",
+            "resumen": "El venezolano Luis Yépez Carmona y el puertorriqueño Carlos Pomales avanzan en el WPT Super Gold Million, evento récord con 11.043 registros en la historia del World Poker Tour. El torneo de $400 conformó bolsa de $3.677.319 con 826 avanzados al Día 2 y 160 al Día 3.",
+            "fuentes": [
+              {
+                "nombre": "Poker Noticias",
+                "fecha": "2026-12-20",
+                "url": "https://pokernoticias.com/record-historico-en-el-wpt-mas-de-11-000-registros-y-dos-lat-lst4/"
+              }
+            ],
+            "imagen": "https://pokernoticiascolombia.b-cdn.net/redes/nota-1797186760839.jpg",
+            "imagenes": [
+              {
+                "url": "https://pokernoticiascolombia.b-cdn.net/redes/nota-1797186760839.jpg",
+                "fuente": "Poker Noticias",
+                "enlace": "https://pokernoticias.com/record-historico-en-el-wpt-mas-de-11-000-registros-y-dos-lat-lst4/"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Luis Yépez Carmona y Carlos Pomales representan Latinoamérica en lucha por Super Gold Million del WPT",
+              "resumen": "El venezolano Luis Yépez Carmona y el puertorriqueño Carlos Pomales avanzan en el WPT Super Gold Million, evento récord con 11.043 registros en la historia del World Poker Tour. El torneo de $400 conformó bolsa de $3.677.319 con 826 avanzados al Día 2 y 160 al Día 3.",
+              "cuerpo": ""
+            },
+            "version_notas": {
+              "titulo": "WPT Super Gold Million: récord de 11.043 registros, con Luis Yépez Carmona y Carlos Pomales en el Día 3",
+              "resumen": "El WPT Super Gold Million reunió 11.043 registros y se convirtió en el evento más concurrido de la historia del World Poker Tour. El venezolano Luis Yépez Carmona y el puertorriqueño Carlos Pomales llegaron al Día 3 entre los 160 jugadores que seguían en carrera.",
+              "cuerpo": "Según informó [Poker Noticias](https://pokernoticias.com/record-historico-en-el-wpt-mas-de-11-000-registros-y-dos-lat-lst4/), el WPT Super Gold Million sumó 11.043 registros en sus cuatro vuelos clasificatorios y pasó a ser el evento con mayor participación en la historia del World Poker Tour. El torneo, con un buy-in de $400 y un garantizado de $3,000,000, formó una bolsa de premios de $3,677,319.\nEl récord anterior pertenecía al WPT Prime Championship de 2023, que tuvo 10.512 entradas y que ganó el estadounidense Calvin Anderson.\nDespués de los vuelos, 826 jugadores avanzaron al Día 2 y 160 se clasificaron para el Día 3. Entre ellos estaba el venezolano Luis Yépez Carmona, 8° con 4.860.000 fichas (60bb), y el puertorriqueño Carlos Pomales, 39° con 2.705.000 fichas (33bb).\nAdemás de los premios por puesto, los Mystery Bounties del torneo reparten $1,200,000, con un premio máximo de $100,000. El campeón se lleva $303,000, sin contar lo que cobre en recompensas.\nLa acción se reanudaba el domingo 13 de diciembre y la final estaba prevista para el lunes 14 de diciembre. El resultado de la mesa final y la ubicación en la que terminaron Yépez Carmona y Pomales todavía no están confirmados.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "La fecha de la nota (20 de diciembre) es posterior a la final prevista para el 14 de diciembre. La fuente sólo llega al inicio del Día 3: falta el resultado final del torneo, el campeón y los puestos y premios de Yépez Carmona y Pomales. Con ese dato la nota sería un tipo C completo. Por ahora es un parcial de la jornada, que no tiene plantilla propia.",
+                "Sala o plataforma donde se juega el torneo (online o en vivo) y sede, para enlazar la reseña y agregar el bloque de la sala.",
+                "Fechas de los cuatro vuelos clasificatorios y del Día 2.",
+                "La fuente habla de «puntos». Se interpretaron como fichas del conteo del torneo.",
+                "Horario de reanudación y de la final (para darlo en UTC-3)."
+              ],
+              "costo_usd": 0.084069
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 15414,
+        "tokens_cache_escritura": 44304,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 4902,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.095304
+      },
+      "recoleccion": {
+        "corte": "2026-12-19T09:00:36Z",
+        "motivo_corte": "última corrida exitosa (2026-12-19 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 145,
+            "por_orden": 103,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 0,
+            "por_tematica": 10
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 18,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 11,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "GamblingNews": {
+              "modo": "fecha",
+              "por_fecha": 1,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 7,
+              "enviados": 2
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 2,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 6,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 3,
+              "enviados": 1
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 23,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 23,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 8
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 24,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 274,
+        "titulares_nuevos": 16,
+        "titulares_enviados": 16,
+        "pendientes_enviados": 18,
+        "articulos_abiertos": 13,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 17,
+        "fuentes_con_fallo": 0,
+        "fuentes_en_pausa": 4,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 18,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 11,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 3,
+            "por_fecha": 1,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 2,
+            "por_tematica": 7,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 3,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 3,
+            "por_fecha": 2,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 7,
+            "por_fecha": 6,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 3,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 1,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 23,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 8,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 23,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 8
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 24,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 18,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 11,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "fecha",
+          "por_fecha": 1,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 7,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 2,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 6,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 3,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 23,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 23,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 8
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 24,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "Chahn Jung gana WPT High Roller de Wynn Las Vegas; suma título tras Bay 101 Shooting Star",
+          "motivo": "repetida",
+          "fuentes": [
+            "CardPlayer"
+          ],
+          "previo": "Chahn Jung [nacionalidad a confirmar] gana WPT Bay 101 Shooting Star Championship por $470.500"
+        },
+        {
+          "titulo": "Snoop Dogg se suma como embajador del World Poker Tour",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Noticias"
+          ],
+          "previo": "Snoop Dogg se une como embajador del World Poker Tour; juega cash con Phil Ivey"
+        },
+        {
+          "titulo": "Sergi Reixach juega torneo de $10.000 con dengue tras ingresar satélites de $1.000",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "Poker Red"
+          ]
+        },
+        {
+          "titulo": "Iguazú Poker Tour 2027 anuncia cinco torneos con $200.000 garantizados durante Carnaval",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Fernando Romano finalista argentino en 10K del BSOP ONE Neymar Jr. Edition",
+          "motivo": "cargo no indicado por la fuente quitado (director, 1 oración/es)",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "WSOP Super Circuit LATAM Punta Cana 2027 abre inscripciones con Main Event de $2 millones garantizados",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "Poker Noticias"
+          ]
+        },
+        {
+          "titulo": "Edgard Moreau [nacionalidad a confirmar] gana Main Event de Gran Final del OSOP Ovalle con CL$14.187.618",
+          "motivo": "marca de nacionalidad agregada",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Andrew Hulme gana dos títulos del PokerStars Live League; Klemens Roiter se lleva el High League",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://pokernoticias.com/el-wpt-world-championship-entra-en-su-recta-final-28-rjws/",
+          "motivo": "oración quitada (cifra «5», cifra «1»): «Día 5 comenzó con 28 jugadores de 100 que iniciaron esa jorn»"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://pokernoticias.com/el-wpt-world-championship-entra-en-su-recta-final-28-rjws/",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "tema": "WSOP Paradise",
+          "motivo": "línea principal: oración quitada (nombre propio «Binion»): «Alex Foxen (ACR Poker) gana el título de 2026 WSOP Player of»"
+        },
+        {
+          "motivo": "cambio en sala descartado: el dato o la sala no figuran tal cual en la nota"
+        },
+        {
+          "motivo": "cambio en sala descartado: el dato o la sala no figuran tal cual en la nota"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 7,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4518,
+        "tokens_salida": 403,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.006533
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 9,
+        "enviadas": 29,
+        "archivo": 5,
+        "rescatada": false,
+        "costo_usd": 0.006533,
+        "salas": 2
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 120796,
+        "aviso": ""
+      },
+      "temas": [
+        {
+          "tema": "WPT World Championship",
+          "linea": "El WPT World Championship 2026 llega a su mesa final con seis jugadores en disputa por $2.420.000, tras eliminar a Richard Bai en séptima posición; Chenxiang Miao lidera con la mayor cantidad de fichas.",
+          "novedades": [
+            {
+              "aporta": "Mesa final de seis jugadores confirmada; Richard Bai eliminado en séptima posición por $370.000; Chenxiang Miao con chip lead; JC Tran (27°, $92.000), Ryan Tosoc (20°, $122.000), Kitty Kuo (15°, $157.000) bustearon antes de la final.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-20",
+              "url": "https://www.pokernews.com/news/2026/12/wpt-world-championship-nearing-final-table-53061.htm",
+              "hora": "10:18",
+              "fuente": "PokerNews"
+            }
+          ]
+        },
+        {
+          "tema": "WSOP Paradise",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "Alex Foxen gana WSOP Player of the Year 2026; gana Super Main Event de WSOP Paradise por $8 millones; obtiene su quinto brazalete de WSOP.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-20",
+              "url": "https://www.gamblingnews.com/news/acr-poker-pro-alex-foxen-wins-2026-wsop-player-of-the-year-title/",
+              "hora": "09:09",
+              "fuente": "GamblingNews"
+            },
+            {
+              "aporta": "Alex Foxen vence a Ben Lamb en Super Main Event de WSOP Paradise; victoria le entrega su quinto brazalete de WSOP y es un career-best score.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-20",
+              "url": "https://www.gamblingnews.com/news/acr-poker-pro-alex-foxen-wins-wsop-paradise-super-main-event-for-8-million/",
+              "hora": "09:06",
+              "fuente": "GamblingNews"
+            }
+          ]
+        },
+        {
+          "tema": "WSOP Player",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "Alex Foxen clinchea WSOP Player of the Year 2026 el 17 de diciembre; se convierte en el primer nombre grabado en el nuevo Binion Cup.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-20",
+              "url": "https://www.pokerlistings.com/news/foxen-wsop-player-of-the-year-binion-cup",
+              "hora": "05:40",
+              "fuente": "PokerListings"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 10896,
+        "tokens_salida": 4499,
+        "tokens_cache_escritura": 44304,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.088771
+      },
+      "registro": {
+        "hechos": 7,
+        "cambios_salas": 0,
+        "paises_confirmados": 0
+      },
+      "prueba_notas": {
+        "tarjetas": 4,
+        "hechas": 4,
+        "listas": 4,
+        "saltadas": {},
+        "costo_usd": 0.584702
+      }
+    }
+  ]
+}
