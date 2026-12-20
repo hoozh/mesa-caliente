@@ -2562,6 +2562,17 @@
       "estado": "ok",
       "tokens_cache_escritura": 44304,
       "documentos_sei": "completos"
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "completar-base-4i4AFS3G",
+      "tipo": "completar_base",
+      "modelo": "claude-haiku-5-5",
+      "lote": true,
+      "tokens_entrada": 49479,
+      "tokens_salida": 21623,
+      "costo_usd": 0.00788,
+      "noticias": 19
     }
   ]
 }

@@ -2117,7 +2117,7 @@
     },
     {
       "id": "msgbatch_017easZz85J74WRN4i4AFS3G",
-      "estado": "enviado",
+      "estado": "recogido",
       "creado": "2026-12-19 19:51 UTC",
       "noticias": 19,
       "registro": 0,
@@ -2143,6 +2143,23 @@
         "a-33f60d90513fee4c",
         "a-33bb1a4fbb67bd7f",
         "a-7a8442e37d653f3f"
+      ],
+      "recogido": "2026-12-20 20:06 UTC",
+      "costo_usd": 0.00788,
+      "errores": 0,
+      "motivos": {}
+    },
+    {
+      "id": "msgbatch_015dRz41YLMS3GkRe7WVJNPw",
+      "estado": "enviado",
+      "creado": "2026-12-20 20:06 UTC",
+      "noticias": 2,
+      "registro": 0,
+      "archivo": 2,
+      "costo_maximo_usd": 0.001148,
+      "ids": [
+        "a-917bc53d4644389c",
+        "a-df910e7590d5bcf6"
       ]
     }
   ]
