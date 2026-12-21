@@ -75,6 +75,21 @@
       "max_costo_usd_por_nota": 0.6,
       "max_fuentes": 4,
       "max_caracteres_por_fuente": 10000
+    },
+    "investigacion": {
+      "descripcion": "Investigación de pago (aprobada el 20 dic 2026): búsqueda web, fuente oficial y fuentes hermanas para las 3 tarjetas con más puntaje. Tope propio por día, aparte del de redacción.",
+      "activa": true,
+      "tarjetas": 3,
+      "tope_usd_dia": 0.3,
+      "tipo_costo": "investigacion_tarjetas",
+      "modelo": "claude-haiku-5-5",
+      "esfuerzo": "low",
+      "busquedas": 2,
+      "lecturas": 2,
+      "max_tokens": 3000,
+      "max_hermanas": 3,
+      "usd_por_busqueda": 0.01,
+      "costo_estimado": 0.08
     }
   }
 }

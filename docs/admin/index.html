@@ -706,7 +706,7 @@ td.titulo { min-width: 220px; }
 
   // ---------------------------------------------------------------- Costos (solo lee data/costos.json; no usa el modelo)
   const TIPOS_COSTO = { barrido: ['', 'seleccion', 'redaccion', 'principal', 'recuperacion'], tarjeta: ['tarjeta_registro'], video: ['video'],
-    otros: ['brief', 'historial', 'medicion_sin_documentos', 'prueba_notas', 'notas_tarjetas', 'preparar_nota', 'completar_base', 'radar'] };
+    otros: ['brief', 'historial', 'medicion_sin_documentos', 'prueba_notas', 'notas_tarjetas', 'investigacion_tarjetas', 'preparar_nota', 'completar_base', 'radar'] };
   const grupoCosto = t => Object.keys(TIPOS_COSTO).find(g => TIPOS_COSTO[g].includes(t || '')) || 'otros';
   const usd = n => 'US$ ' + (+n || 0).toFixed(3).replace('.', ',');
   VISTAS.costos = async () => {

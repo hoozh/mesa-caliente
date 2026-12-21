@@ -680,9 +680,11 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                         priv = os.environ.get("MESA_DIR_PRIVADO", "").strip()
                         corrida["notas_tarjetas"] = prueba_mod.aplicar(
                             raiz, hoy, corrida, resultado["tarjetas"] + resultado["escena_latam"], hechos_hoy, costos, ajustes,
-                            Path(priv) if priv and Path(priv).is_dir() else None, Path(sei_dir) if sei_dir else None)
+                            Path(priv) if priv and Path(priv).is_dir() else None, Path(sei_dir) if sei_dir else None,
+                            latam=resultado["escena_latam"])
                         print(f"Tarjetas con NOTAS: {corrida['notas_tarjetas']['hechas']} de {corrida['notas_tarjetas']['tarjetas']} "
-                              f"tarjetas, US$ {corrida['notas_tarjetas']['costo_usd']:.3f}")
+                              f"tarjetas, US$ {corrida['notas_tarjetas']['costo_usd']:.3f}; investigación US$ "
+                              f"{corrida['notas_tarjetas'].get('investigacion_usd', 0):.3f}")
                     elif prueba_mod.configuracion(ajustes).get("activa"):
                         corrida["notas_tarjetas"] = {"inactiva": motivo_prueba}
                 except Exception as e:
