@@ -70,6 +70,9 @@ FORMATO_TARJETA = (
     "5. Si hay tarjetas anteriores del mismo torneo, se cuenta lo nuevo y lo anterior va en una oración de contexto.\n"
     "6. Los antecedentes y perfiles recibidos se usan solo si aportan (una o dos oraciones, con su fecha); nunca se "
     "inventa un antecedente.\n"
+    "7. Una cita traducida va en español neutro, como pide la Guía de traducción, aunque la fuente en español la traiga "
+    "con formas de España: «Los quiero a todos», no «Os quiero a todos»; ustedes y no vosotros, también en el "
+    "imperativo y los pronombres (vuestro, os). Se traduce el sentido; la cita sigue atribuida a su autor.\n"
     "Una cita va dentro de un párrafo, con comillas curvas y su autor. Lo que no está en los hechos, en las fuentes ni "
     "en los antecedentes no se escribe; si hace falta, va en «por_confirmar»."
 )
@@ -171,7 +174,8 @@ def _palabras(*textos: str) -> int:
 
 def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_por_id: dict, costos: dict, ajustes: dict,
             privado: Path | None, dir_sei: Path | None, llamar=None, descargar=None, reloj=time.monotonic,
-            manual: bool = False) -> dict:
+            manual: bool = False, llamar_busqueda=None, investigar_forzado: bool | None = None,
+            latam: list | None = None) -> dict:
     """Corre la prueba sobre las tarjetas del barrido (en el lugar). Devuelve el resumen para la corrida.
     manual=True (prueba de una tarjeta ya publicada): no toca la base pública ni el contador de barridos, y el costo va
     con tipo «prueba_notas_manual», fuera de los topes de la prueba."""
@@ -198,8 +202,27 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
     registro = []
     llamar = llamar or llamador(cfg)
     ultimo = float(cfg.get("costo_estimado_primera", 0.4))
-    for t in tarjetas:
-        nid = t.get("_nid") or id_hecho(hoy.isoformat(), corrida["id"], t.get("titulo", ""))
+    # Investigación de pago (20 dic): las 3 tarjetas con más puntaje, con tope propio por día.
+    from . import investigacion as inv_mod
+    inv_cfg = cfg.get("investigacion") or {}
+    inv_activa = bool(inv_cfg.get("activa")) if investigar_forzado is None else investigar_forzado
+    inv_tipo = inv_cfg.get("tipo_costo", "investigacion_tarjetas") + ("_manual" if manual else "")
+    inv_tope = float(inv_cfg.get("tope_usd_dia", 0.3))
+    inv_gasto, inv_ultimo = 0.0, float(inv_cfg.get("costo_estimado", 0.08))
+    nids = [t.get("_nid") or id_hecho(hoy.isoformat(), corrida["id"], t.get("titulo", "")) for t in tarjetas]
+    elegidas: set = set()
+    noticias_base: list = []
+    registro_inv: dict = {}
+    if inv_activa:
+        latam_ids = {id(x) for x in latam or []}
+        vistas = [{**t, "_nid": n, "_latam": id(t) in latam_ids or "latam" in (t.get("secs") or [])}
+                  for t, n in zip(tarjetas, nids)]
+        letras = {n: paquete_de(t, n, hoy.isoformat(), hechos_por_id.get(n))["tipo_nota"]["letra"] for t, n in zip(tarjetas, nids)}
+        elegidas = inv_mod.elegir(vistas, letras, int(inv_cfg.get("tarjetas", 3)))
+        b_ = leer_json(Path(raiz) / "data" / "base" / "noticias.json", {}) or {}
+        noticias_base = b_ if isinstance(b_, list) else b_.get("noticias", [])
+        llamar_busqueda = llamar_busqueda or inv_mod.llamador_busqueda(inv_cfg)
+    for t, nid in zip(tarjetas, nids):
         fila = {"fecha": hoy.isoformat(), "corrida": corrida["id"], "id": nid, "titulo": t.get("titulo", "")}
         if t.get("clasificacion") == "rumor":
             resumen["saltadas"]["rumor"] = resumen["saltadas"].get("rumor", 0) + 1
@@ -236,9 +259,36 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
                 registro.append({**fila, "estado": "saltada", "motivo": f"{motivo}: sale con la redacción anterior y queda para revisar"})
                 continue
             paq["contexto_lineas"] = lineas_contexto(datos_ctx)
+        investigada = None
+        conf_esta = conf_nota
+        if nid in elegidas:
+            hoy_inv = gastado(costos, hoy, inv_tipo) + inv_gasto
+            if not manual and hoy_inv + inv_ultimo > inv_tope:
+                fila["investigacion"] = "tope del día: se redacta sin investigación"
+            else:
+                try:
+                    investigada = inv_mod.investigar(t, paq["fuentes"], inv_cfg, precios, llamar_busqueda)
+                except Exception as e:  # noqa: BLE001 — sin investigación, la tarjeta sale igual
+                    fila["investigacion"] = f"falló ({type(e).__name__}): se redacta sin investigación"
+                if investigada:
+                    inv_gasto = round(inv_gasto + investigada["costo_usd"], 6)
+                    inv_ultimo = max(investigada["costo_usd"], 0.02)
+                    costos.setdefault("corridas", []).append(
+                        {"fecha": hoy.isoformat(), "id": f"investigacion-{nid}", "tipo": inv_tipo, "paso": "investigar",
+                         "modelo": inv_cfg.get("modelo", "claude-haiku-5-5"), **investigada["uso"],
+                         "costo_usd": investigada["costo_usd"]})
+                    extra = inv_mod.hermanas(t, nid, noticias_base, int(inv_cfg.get("max_hermanas", 3)))
+                    if investigada.get("oficial"):
+                        extra.insert(0, {**investigada["oficial"], "clase": "oficial"})
+                    paq["fuentes"] = paq["fuentes"] + extra
+                    conf_esta = {**conf_nota, "max_fuentes": int(conf_nota.get("max_fuentes", 4)) + len(extra)}
+                    paq["contexto_lineas"] = (paq.get("contexto_lineas") or []) + inv_mod.lineas(investigada)
+                    investigada["fuentes_extra"] = extra
+                    registro_inv[nid] = {k: investigada[k] for k in ("oficial", "reacciones", "contexto", "fuentes_extra", "costo_usd")}
+                    resumen["investigacion_usd"] = round(resumen.get("investigacion_usd", 0) + investigada["costo_usd"], 6)
         try:
             with tempfile.TemporaryDirectory(prefix="prueba-") as tmp:
-                r = nota_mod.generar(paq, conf_nota, precios, dir_sei, llamar,
+                r = nota_mod.generar(paq, conf_esta, precios, dir_sei, llamar,
                                      descargar or nota_mod.descargar_texto, carpeta_trabajo=Path(tmp),
                                      sistema_extraer=SISTEMA_EXTRAER_DATOS, formato=FORMATO_TARJETA, docx=False)
         except Exception as e:  # noqa: BLE001 — una tarjeta que falla sale como hoy
@@ -283,7 +333,8 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
         if privado:
             escribir_json(Path(privado) / "resultados" / "prueba_notas" / "extraccion" / f"{nid}.json",
                           {"id": nid, "fecha": hoy.isoformat(), "titulo": t.get("titulo", ""), "hechos": hechos,
-                           "choques": ext.get("choques") or [], "datos": datos, "fuentes": r.get("fuentes", [])})
+                           "choques": ext.get("choques") or [], "datos": datos, "fuentes": r.get("fuentes", []),
+                           "investigacion": registro_inv.get(nid)})
         fuentes_hecho = len({h.get("fuente") for h in con_fuente})
         rev = r.get("revision") or {}
         registro.append({**fila, "estado": v["estado"], "mostrada": v["estado"] == "lista", "tipo_nota": v["tipo_nota"],
@@ -302,12 +353,20 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
                          "descartado_por_evidencia": datos.get("descartado", []), "por_confirmar": len(v["por_confirmar"]),
                          "avisos_proceso": r.get("avisos", []),
                          "contexto": {k: len(datos_ctx.get(k) or []) for k in ("hilo", "antecedentes", "perfiles", "notas_sitio")},
-                         "fecha_evento": fecha_ev, "resultado_viejo": viejo})
+                         "fecha_evento": fecha_ev, "resultado_viejo": viejo,
+                         "investigacion": ({"costo_usd": investigada["costo_usd"], "busquedas": investigada["uso"].get("busquedas", 0),
+                                            "lecturas": investigada["uso"].get("lecturas", 0),
+                                            "reacciones": len(investigada["reacciones"]), "contexto": len(investigada["contexto"]),
+                                            "oficial": bool(investigada.get("oficial")),
+                                            "hermanas": sum(1 for f in investigada["fuentes_extra"] if f.get("clase") == "hermana")}
+                                           if investigada else fila.get("investigacion"))})
     if manual:
         if privado:
+            sufijo = "" if investigar_forzado is None else ("-con-investigacion" if investigar_forzado else "-sin-investigacion")
             for fila, tj in zip([f for f in registro], tarjetas):
-                escribir_json(Path(privado) / "resultados" / "prueba_notas" / "manual" / f"{fila['id']}.json",
-                              {"registro": fila, "version_notas": tj.get("version_notas"), "version_hoy": tj.get("version_hoy")})
+                escribir_json(Path(privado) / "resultados" / "prueba_notas" / "manual" / f"{fila['id']}{sufijo}.json",
+                              {"registro": fila, "version_notas": tj.get("version_notas"), "version_hoy": tj.get("version_hoy"),
+                               "investigacion": (registro_inv.get(fila["id"]))})
         return {**resumen, "registro": registro}
     escribir_json(Path(raiz) / "data" / "base" / "completado.json", base_comp)
     if privado:
@@ -334,24 +393,29 @@ def main() -> None:
 
     ap = argparse.ArgumentParser(description="Prueba de NOTAS sobre una tarjeta publicada.")
     ap.add_argument("--tarjeta", required=True, help="Id de la tarjeta (docs/datos/tarjetas.json)")
+    ap.add_argument("--comparar", action="store_true", help="Redacta dos veces: sin y con la investigación de pago")
     a = ap.parse_args()
     t = next((x for x in (leer_json(RAIZ / "docs" / "datos" / "tarjetas.json", {}) or {}).get("tarjetas", []) if x.get("id") == a.tarjeta), None)
     if not t:
         raise SystemExit("No existe esa tarjeta.")
-    tarjeta = {"_nid": t["id"], **{k: t.get(k) for k in ("titulo", "resumen", "cuerpo", "clasificacion", "fuentes")}}
+    campos = ("titulo", "resumen", "cuerpo", "clasificacion", "fuentes", "region")
+    base_t = t.get("version_hoy") or {}  # si ya tiene versión de NOTAS, la prueba parte del texto anterior
+    tarjeta = {"_nid": t["id"], **{k: t.get(k) for k in campos}, **{k: v for k, v in base_t.items() if v}}
     hechos = {h["id"]: h for h in __import__("mesa.registro", fromlist=["leer_jsonl"]).leer_jsonl(RAIZ / "data" / "registro" / "hechos.jsonl")}
     ajustes = leer_json(RAIZ / "config" / "ajustes.json", {}) or {}
     costos = leer_json(RAIZ / "data" / "costos.json", {"corridas": []}) or {"corridas": []}
     priv, sei = os.environ.get("MESA_DIR_PRIVADO", "").strip(), os.environ.get("PREPARAR_DIR_SEI", "").strip()
     hoy = datetime.now(timezone.utc).date()
-    r = aplicar(RAIZ, hoy, {"id": "manual"}, [tarjeta], {t["id"]: hechos.get(t["id"], {})}, costos, ajustes,
-                Path(priv) if priv else None, Path(sei) if sei else None, manual=True)
-    escribir_json(RAIZ / "data" / "costos.json", costos)
-    f = (r.get("registro") or [{}])[0]
-    # Solo números: el texto queda en el privado.
-    print(json.dumps({k: f.get(k) for k in ("estado", "tipo_nota", "costo_usd", "segundos", "rondas", "tokens", "llamadas",
-                                             "revisor", "palabras_hoy", "palabras_notas", "parrafos", "hechos", "hechos_con_fuente",
-                                             "citas_con_autor", "campos_completados", "jugadores_con_pais", "motivo")}, ensure_ascii=False))
+    for forzado in ((False, True) if a.comparar else (None,)):
+        r = aplicar(RAIZ, hoy, {"id": "manual"}, [dict(tarjeta)], {t["id"]: hechos.get(t["id"], {})}, costos, ajustes,
+                    Path(priv) if priv else None, Path(sei) if sei else None, manual=True, investigar_forzado=forzado)
+        escribir_json(RAIZ / "data" / "costos.json", costos)
+        f = (r.get("registro") or [{}])[0]
+        # Solo números: el texto queda en el privado.
+        print(json.dumps({"investigacion_activa": forzado, **{k: f.get(k) for k in (
+            "estado", "tipo_nota", "costo_usd", "segundos", "rondas", "llamadas", "revisor", "palabras_hoy", "palabras_notas",
+            "parrafos", "fuentes", "fuentes_respondieron", "hechos", "citas_con_autor", "investigacion", "motivo")}},
+            ensure_ascii=False))
 
 
 if __name__ == "__main__":

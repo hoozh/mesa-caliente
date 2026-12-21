@@ -9,6 +9,10 @@ on:
       tarjeta:
         description: "Id de la tarjeta (por ejemplo 2026-12-17-16e349fb)"
         required: true
+      comparar:
+        description: "Redactar dos veces: sin y con la investigación de pago"
+        type: boolean
+        default: false
   push:   # también desde un pedido en data/prueba_notas_pedido.json (para probar en una rama antes de fusionar)
     paths: ["data/prueba_notas_pedido.json"]
 
@@ -22,7 +26,7 @@ concurrency:
 jobs:
   prueba:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       TIENE_SEI: ${{ secrets.SEI_LECTURA_TOKEN != '' }}
     steps:
@@ -63,9 +67,16 @@ jobs:
           MESA_DIR_PRIVADO: ${{ format('{0}/privado', github.workspace) }}
           PREPARAR_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei-completo', github.workspace) || '' }}
           TARJETA: ${{ inputs.tarjeta }}
+          COMPARAR: ${{ inputs.comparar }}
         run: |
-          [ -z "$TARJETA" ] && TARJETA=$(jq -r '.tarjeta' data/prueba_notas_pedido.json)
-          python -m mesa.prueba_notas --tarjeta "$TARJETA"
+          if [ -z "$TARJETA" ]; then
+            TARJETA=$(jq -r '.tarjeta' data/prueba_notas_pedido.json)
+            COMPARAR=$(jq -r '.comparar // false' data/prueba_notas_pedido.json)
+          fi
+          for T in $TARJETA; do
+            if [ "$COMPARAR" = "true" ]; then python -m mesa.prueba_notas --tarjeta "$T" --comparar
+            else python -m mesa.prueba_notas --tarjeta "$T"; fi
+          done
 
       - name: Guardar en el repositorio privado
         if: ${{ !cancelled() }}
