@@ -33,7 +33,7 @@ concurrency:
 jobs:
   barrido:
     runs-on: ubuntu-24.04   # versión fija: no cambia sola cuando ubuntu-latest pase a 26.04
-    timeout-minutes: 45   # 20 antes de la prueba de NOTAS (17 dic): cada tarjeta suma 1 a 2 minutos mientras dure
+    timeout-minutes: 45   # 20 antes de las tarjetas con NOTAS (17 dic): cada tarjeta suma unos 35 segundos
     env:
       # El archivo de resultados no publicados va al repositorio privado hoozh/mesa-caliente-privado.
       TIENE_PRIVADO: ${{ secrets.MESA_PRIVADO_TOKEN != '' }}
@@ -74,11 +74,11 @@ jobs:
             fi
           done
 
-      # Prueba de NOTAS (17 dic): documentos de voz, estilos por tipo y TOOL para redactar cada tarjeta como nota.
+      # Tarjetas con NOTAS (prueba 17 dic; fija desde el 20 dic): documentos de voz, estilos por tipo, TOOL e índice de URLs.
       # Solo si la prueba está activa en config/ajustes.json; va a sei-completo/, que nunca se guarda en un commit.
       - name: Ver si la prueba de NOTAS está activa
         id: prueba
-        run: echo "activa=$(jq -r '.prueba_notas.activa // false' config/ajustes.json)" >> "$GITHUB_OUTPUT"
+        run: echo "activa=$(jq -r '(.notas_tarjetas.activa // .prueba_notas.activa) // false' config/ajustes.json)" >> "$GITHUB_OUTPUT"
 
       - name: Descargar la instalación de SEI para la prueba de NOTAS
         if: steps.prueba.outputs.activa == 'true' && env.TIENE_SEI == 'true'
