@@ -224,27 +224,18 @@
       "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
       "ejemplo": "https://www.stitcher.com/podcast/ibus-media/pokernews-podcast",
       "origen": "automatica"
+    },
+    {
+      "nombre": "poker.pro",
+      "dominio": "poker.pro",
+      "detectada": "2026-12-21",
+      "detectada_texto": "detectada el 21 de diciembre de 2026",
+      "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
+      "ejemplo": "https://www.poker.pro/poker-news/ept/ept-prague-2026-henniges-final-five-kohmann-wins-mystery-bounty/",
+      "origen": "automatica"
     }
   ],
   "menciones": [
-    {
-      "dominio": "pokernews.com",
-      "articulo": "https://www.pokernewsdaily.com/martin-kabrhel-denied-entry-invitee-side-49320/",
-      "enlace": "https://www.pokernews.com/news/2026/12/martin-kabrhel-denied-entry-to-250k-buy-in-wsop-tournament-52965.htm",
-      "fecha": "2026-12-07"
-    },
-    {
-      "dominio": "pokerindustrypro.com",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/playtech-company-behind-ipoker-wins-best-b2b/",
-      "enlace": "https://pokerindustrypro.com/news/article/223295-entain-completes-italy-migration-giocodigitale",
-      "fecha": "2026-12-07"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1795649-jackpoker-offers-500000-in-winter-windfall-giveaways",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-07"
-    },
     {
       "dominio": "pokercoaching.com",
       "articulo": "https://www.cardplayer.com/poker-news/1791956-australia-poker-tournament-robbery-found-to-be-inside-job",
@@ -874,6 +865,54 @@
       "articulo": "https://codigopoker.com/noticias/torneos/bsop/fernando-romano-mesa-final-bsop-one-neymar",
       "enlace": "https://bsop.com.br/",
       "fecha": "2026-12-20"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.pokerlistings.com/news/resorts-world-nyc-first-legal-poker-room",
+      "enlace": "https://www.pokernews.com/news/2026/12/first-new-york-city-poker-room-grand-opening-53045.htm",
+      "fecha": "2026-12-21"
+    },
+    {
+      "dominio": "poker.pro",
+      "articulo": "https://www.pokerlistings.com/news/resorts-world-nyc-first-legal-poker-room",
+      "enlace": "https://poker.pro/poker-news/resorts-world-nyc-poker-room-opening-day-tom-wheaton-first-hand",
+      "fecha": "2026-12-21"
+    },
+    {
+      "dominio": "spadepoker.com",
+      "articulo": "https://www.pokerlistings.com/news/resorts-world-nyc-first-legal-poker-room",
+      "enlace": "https://www.spadepoker.com/en/news/new-york-opens-its-first-legal-poker-room-in-resorts-world-queens/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "dominio": "chsvegas.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/jamie-gold-wsop-circuit-interview-53063.htm",
+      "enlace": "https://www.chsvegas.com/",
+      "fecha": "2026-12-21"
+    },
+    {
+      "dominio": "capoker.com.ar",
+      "articulo": "https://codigopoker.com/noticias/torneos/rolando-soria-gran-final-del-cap",
+      "enlace": "https://capoker.com.ar",
+      "fecha": "2026-12-21"
+    },
+    {
+      "dominio": "capoker.com.ar",
+      "articulo": "https://codigopoker.com/noticias/torneos/gran-final-cap-matias-cirigliano",
+      "enlace": "https://capoker.com.ar",
+      "fecha": "2026-12-21"
+    },
+    {
+      "dominio": "ecosec.co.uk",
+      "articulo": "https://codigopoker.com/noticias/invento-trampas-camaras-poker-en-vivo",
+      "enlace": "https://www.ecosec.co.uk/fr/slidedealerbox?utm_source=chatgpt.com",
+      "fecha": "2026-12-21"
+    },
+    {
+      "dominio": "pokerindustrypro.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/betrivers-poker-wins-player-value-award-53039.htm",
+      "enlace": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-winners",
+      "fecha": "2026-12-21"
     }
   ]
 }

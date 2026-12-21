@@ -17636,6 +17636,125 @@
       "hechos_con_fuente": 17,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-21-bc72dffe": {
+      "jugadores": [
+        {
+          "nombre": "Víctor Aubeso «Sebi»",
+          "pais": "España"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-21",
+      "hechos": 15,
+      "hechos_con_fuente": 15,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-21-74360388": {
+      "pais_evento": "República Dominicana",
+      "jugadores": [
+        {
+          "nombre": "Jamie Gold",
+          "pais": ""
+        }
+      ],
+      "serie": "WSOP Super Circuit",
+      "festival": "WSOP Super Circuit Latin America",
+      "evento": "WSOP Super Circuit Main Event",
+      "premio": "$2 millones",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-21",
+      "hechos": 14,
+      "hechos_con_fuente": 14,
+      "citas_con_autor": 2,
+      "choques": 0
+    },
+    "2026-12-21-92acf60d": {
+      "festival": "IPT Carnaval 2027",
+      "evento": "High Roller",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-21",
+      "hechos": 14,
+      "hechos_con_fuente": 14,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-21-f1c06887": {
+      "jugadores": [
+        {
+          "nombre": "Kfir Nahum",
+          "pais": ""
+        },
+        {
+          "nombre": "Michal Nahum",
+          "pais": ""
+        },
+        {
+          "nombre": "William Grant",
+          "pais": ""
+        },
+        {
+          "nombre": "Caio Sobral",
+          "pais": ""
+        }
+      ],
+      "festival": "Aria Poker Open",
+      "evento": "BetMGM Poker Open Championship",
+      "premio": "US$52.849",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-21",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 2,
+      "choques": 0
+    },
+    "2026-12-21-0f3be89b": {
+      "jugadores": [
+        {
+          "nombre": "José Picans",
+          "pais": "Argentina"
+        }
+      ],
+      "serie": "CAP",
+      "festival": "Gran Final del CAP",
+      "evento": "High Roller",
+      "premio": "US$51.110",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-21",
+      "hechos": 12,
+      "hechos_con_fuente": 12,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-21-10ae14ff": {
+      "jugadores": [
+        {
+          "nombre": "Matías Cirigliano",
+          "pais": ""
+        },
+        {
+          "nombre": "Cristian Oficialdeguy",
+          "pais": ""
+        },
+        {
+          "nombre": "Pablo Aveldaño",
+          "pais": ""
+        },
+        {
+          "nombre": "Valentín Escola",
+          "pais": ""
+        }
+      ],
+      "festival": "Gran Final del CAP",
+      "evento": "Main Event",
+      "premio": "US$58.435",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-21",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {

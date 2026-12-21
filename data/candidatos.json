@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "ventana_dias": 30,
-  "hechos_revisados": 237,
+  "hechos_revisados": 232,
   "personalidades": [
     {
       "texto": "Renan Bruschi",
@@ -246,26 +246,47 @@
       "nuevo": false
     },
     {
-      "texto": "André Moreira",
-      "clave": "andre moreira",
+      "texto": "Jamie Gold",
+      "clave": "jamie gold",
       "apariciones": 2,
       "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-20",
-      "ultima": "2026-11-21",
-      "paises": [
-        "Portugal"
-      ],
+      "fuentes": 1,
+      "primera": "2026-12-05",
+      "ultima": "2026-12-21",
+      "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-21-e50c1a11",
-          "titulo": "Pedro Cassar gana el 100K Super High Roller del BSOP Millions por R$ 1.475.000",
-          "fecha": "2026-11-21"
+          "id": "2026-12-21-74360388",
+          "titulo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500",
+          "fecha": "2026-12-21"
         },
         {
-          "id": "2026-11-20-27c5906e",
-          "titulo": "Darci Fantin [nacionalidad a confirmar] lidera Día 2 del 100K Super High Roller en BSOP Millions",
-          "fecha": "2026-11-20"
+          "id": "2026-12-05-596f0079",
+          "titulo": "Jamie Gold será embajador del WSOP Super Circuit en Hard Rock Punta Cana enero 2027",
+          "fecha": "2026-12-05"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Matías Cirigliano",
+      "clave": "matias cirigliano",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-19",
+      "ultima": "2026-12-21",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-21-10ae14ff",
+          "titulo": "Matías Cirigliano [nacionalidad a confirmar] gana Main Event de Gran Final del CAP Rosario por $58.435; primer título",
+          "fecha": "2026-12-21"
+        },
+        {
+          "id": "2026-12-19-13784e7b",
+          "titulo": "Matías Rubiolo [nacionalidad a confirmar] lidera mesa final del Main Event de Gran Final del CAP con 26 finalistas",
+          "fecha": "2026-12-19"
         }
       ],
       "nuevo": false
@@ -513,58 +534,40 @@
       "nuevo": false
     },
     {
-      "texto": "Liv Boeree",
-      "clave": "liv boeree",
+      "texto": "Tom Wheaton",
+      "clave": "tom wheaton",
       "apariciones": 1,
       "dias": 1,
       "fuentes": 2,
-      "primera": "2026-12-17",
-      "ultima": "2026-12-17",
+      "primera": "2026-12-21",
+      "ultima": "2026-12-21",
       "paises": [],
       "ejemplos": [
         {
-          "id": "2026-12-17-751b69c9",
-          "titulo": "Liv Boeree habla sobre IA, teoría de juegos y el futuro en podcast \"The Tough Call\"",
-          "fecha": "2026-12-17"
+          "id": "2026-12-21-58a8d89c",
+          "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
+          "fecha": "2026-12-21"
         }
       ],
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "texto": "Iago Botelho",
-      "clave": "iago botelho",
+      "texto": "Will Gross",
+      "clave": "will gross",
       "apariciones": 1,
       "dias": 1,
       "fuentes": 2,
-      "primera": "2026-12-01",
-      "ultima": "2026-12-01",
+      "primera": "2026-12-21",
+      "ultima": "2026-12-21",
       "paises": [],
       "ejemplos": [
         {
-          "id": "2026-12-01-69227041",
-          "titulo": "Iago Botelho gana BSOP Millions Championship con $540.000, su mayor premio en vivo",
-          "fecha": "2026-12-01"
+          "id": "2026-12-21-58a8d89c",
+          "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
+          "fecha": "2026-12-21"
         }
       ],
-      "nuevo": false
-    },
-    {
-      "texto": "Paulius Plausinaitis",
-      "clave": "paulius plausinaitis",
-      "apariciones": 1,
-      "dias": 1,
-      "fuentes": 2,
-      "primera": "2026-11-23",
-      "ultima": "2026-11-23",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-23-a90d99e9",
-          "titulo": "Paulius Plausinaitis gana el Triton Invitational X por US$ 5.380.000",
-          "fecha": "2026-11-23"
-        }
-      ],
-      "nuevo": false
+      "nuevo": true
     }
   ],
   "palabras_clave": [
@@ -647,6 +650,52 @@
           "id": "2026-11-26-0edcfeb8",
           "titulo": "EPT Prague 2026 presenta nuevos formatos de mixed games: Sviten Special y S.O.R.B.E.T.",
           "fecha": "2026-11-26"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "Punta Cana",
+      "clave": "punta cana",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-03",
+      "ultima": "2026-12-21",
+      "ejemplos": [
+        {
+          "id": "2026-12-21-74360388",
+          "titulo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500",
+          "fecha": "2026-12-21"
+        },
+        {
+          "id": "2026-12-03-83ec5879",
+          "titulo": "WSOP Super Circuit Latam 2027 confirma Main Event en Punta Cana del 28 al 31 de enero con US$2 millones garantizados",
+          "fecha": "2026-12-03"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "ARIA Poker Open",
+      "clave": "aria poker open",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-18",
+      "ultima": "2026-12-21",
+      "ejemplos": [
+        {
+          "id": "2026-12-21-f1c06887",
+          "titulo": "Kfir Nahum [nacionalidad a confirmar] gana BetMGM Poker Open Championship del Aria Poker Open; su esposa Michal tercera",
+          "fecha": "2026-12-21"
+        },
+        {
+          "id": "2026-12-18-d03b760d",
+          "titulo": "Elvyn Bello cobra $29.881 en ARIA Poker Open; suma segundo resultado importante en 2026",
+          "fecha": "2026-12-18"
         }
       ],
       "origen": "frase",
@@ -765,29 +814,6 @@
         }
       ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "BSOP Millions 2026",
-      "clave": "bsop millions 2026",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-20",
-      "ultima": "2026-11-22",
-      "ejemplos": [
-        {
-          "id": "2026-11-22-9c5d6ecd",
-          "titulo": "BSOP Millions 2026: finalistas del 250K Super High Roller y desarrollo del Main Event",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-20-dad10284",
-          "titulo": "Carlos Serrano y Sebastián Fonseca destacan en BSOP Millions 2026 en São Paulo",
-          "fecha": "2026-11-20"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     },
     {
@@ -974,29 +1000,6 @@
           "id": "2026-11-24-46b953b1",
           "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
           "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "torneo",
-      "nuevo": false
-    },
-    {
-      "texto": "Asian Poker Tour Championship",
-      "clave": "asian poker tour championship",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-20",
-      "ultima": "2026-11-22",
-      "ejemplos": [
-        {
-          "id": "2026-11-22-b255bab5",
-          "titulo": "Linda Johnson comenta presencia femenina en campos del poker en Asian Poker Tour Championship",
-          "fecha": "2026-11-22"
-        },
-        {
-          "id": "2026-11-20-da7ab810",
-          "titulo": "Alex Anton en Asian Poker Tour Championship en Taipéi tras breakout 2026",
-          "fecha": "2026-11-20"
         }
       ],
       "origen": "torneo",

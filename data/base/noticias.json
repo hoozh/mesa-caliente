@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20 20:06 UTC",
+  "generado": "2026-12-21 12:06 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,559 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-21-f1c06887",
+      "fecha": "2026-12-21",
+      "semana": "2026-W52",
+      "titulo": "Kfir Nahum [nacionalidad a confirmar] gana BetMGM Poker Open Championship del Aria Poker Open; su esposa Michal tercera",
+      "tipo": "resultado",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Kfir Nahum",
+          "pais": ""
+        },
+        {
+          "nombre": "Michal Nahum",
+          "pais": ""
+        },
+        {
+          "nombre": "William Grant",
+          "pais": ""
+        },
+        {
+          "nombre": "Caio Sobral",
+          "pais": ""
+        }
+      ],
+      "torneo": "BetMGM Poker Open Championship",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$1.100",
+          "valor": 1100.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$306.870",
+          "valor": 306870.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "318 entradas",
+          "valor": 318.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$19.075",
+          "valor": 19075.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$41.343",
+          "valor": 41343.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$49.008",
+          "valor": 49008.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kfir-nahum-y-esposa-torneo",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "US$52.849",
+      "completado": [],
+      "faltan": [
+        "país del evento",
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-21-bc72dffe",
+      "fecha": "2026-12-21",
+      "semana": "2026-W52",
+      "titulo": "MarcaPóker debate rake de torneos en vivo españoles en episodio 406 con Víctor Aubeso",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Víctor Aubeso",
+          "pais": ""
+        },
+        {
+          "nombre": "Francisco Fernández",
+          "pais": ""
+        },
+        {
+          "nombre": "Nacho Cuesta",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-calendario-y-rake-de-los-torneos-en-vivo-a-debate-en-el-episodio-406",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-21-92acf60d",
+      "fecha": "2026-12-21",
+      "semana": "2026-W52",
+      "titulo": "Iguazú Poker Tour 2027 se disputa del 4 al 7 de febrero con $200.000 garantizados en City Center Iguazú",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "IPT Carnaval 2027",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$200.000",
+          "valor": 200000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$2.000",
+          "valor": 2000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$160.000",
+          "valor": 160000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/ipt-carnaval-2027-iguazu-200k-garantizados",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": false,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [
+        "texto de la noticia",
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-21-74360388",
+      "fecha": "2026-12-21",
+      "semana": "2026-W52",
+      "titulo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Jamie Gold",
+          "pais": ""
+        }
+      ],
+      "torneo": "WSOP Super Circuit Latin America",
+      "pais_evento": "República Dominicana",
+      "paises": [
+        "República Dominicana"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$7,500",
+          "valor": 7500.0,
+          "moneda": "$",
+          "campo": "titulo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/jamie-gold-wsop-circuit-interview-53063.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": false,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP Super Circuit",
+      "premio": "$2 millones",
+      "completado": [
+        "pais_evento"
+      ],
+      "faltan": [
+        "texto de la noticia"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-21-58a8d89c",
+      "fecha": "2026-12-21",
+      "semana": "2026-W52",
+      "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Tom Wheaton",
+          "pais": ""
+        },
+        {
+          "nombre": "Will Gross",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$2",
+          "valor": 2.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$5",
+          "valor": 5.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$1,000",
+          "valor": 1000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/resorts-world-nyc-first-legal-poker-room",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/nueva-york-primera-sala-legal-poker",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-21-10ae14ff",
+      "fecha": "2026-12-21",
+      "semana": "2026-W52",
+      "titulo": "Matías Cirigliano [nacionalidad a confirmar] gana Main Event de Gran Final del CAP Rosario por $58.435; primer título",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Matías Cirigliano",
+          "pais": ""
+        },
+        {
+          "nombre": "Pablo Aveldaño",
+          "pais": ""
+        }
+      ],
+      "torneo": "Gran Final del CAP",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "CAP Rosario"
+      ],
+      "cifras": [
+        {
+          "texto": "$58.435",
+          "valor": 58435.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$334.935",
+          "valor": 334935.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "827 inscripciones",
+          "valor": 827.0,
+          "unidad": "inscripciones",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$38.900",
+          "valor": 38900.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$27.150",
+          "valor": 27150.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "26 participantes",
+          "valor": 26.0,
+          "unidad": "participantes",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/gran-final-cap-matias-cirigliano",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "US$58.435",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-21-0f3be89b",
+      "fecha": "2026-12-21",
+      "semana": "2026-W52",
+      "titulo": "Rolando Soria [nacionalidad a confirmar] cierra Gran Final del CAP Rosario ganando High Roller por $51.110",
+      "tipo": "resultado",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Rolando Soria",
+          "pais": ""
+        },
+        {
+          "nombre": "Ricardo Saldías",
+          "pais": ""
+        },
+        {
+          "nombre": "Cristian Fernández",
+          "pais": ""
+        }
+      ],
+      "torneo": "Gran Final del CAP",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "CAP Rosario"
+      ],
+      "cifras": [
+        {
+          "texto": "$51.110",
+          "valor": 51110.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$233.160",
+          "valor": 233160.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "268 inscripciones",
+          "valor": 268.0,
+          "unidad": "inscripciones",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$34.100",
+          "valor": 34100.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$23.560",
+          "valor": 23560.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/rolando-soria-gran-final-del-cap",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "CAP",
+      "premio": "US$51.110",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [
+        "país del evento",
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
     {
       "id": "2026-12-20-dc0700bc",
       "fecha": "2026-12-20",
@@ -38964,9 +39517,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [
         "888 Poker"
       ],
@@ -39010,10 +39561,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -39037,12 +39585,6 @@
           "valor": 120500.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$25,000",
-          "valor": 25000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39087,10 +39629,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "ACR"
       ],
@@ -39106,14 +39645,7 @@
         "España"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$34,052",
-          "valor": 34052.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Código Poker",
@@ -39151,10 +39683,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "ACR"
       ],
@@ -39174,18 +39703,6 @@
           "valor": 81552.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$2,650",
-          "valor": 2650.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$800,000",
-          "valor": 800000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39223,9 +39740,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39241,14 +39756,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$1,000",
-          "valor": 1000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker.org",
@@ -39285,10 +39793,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39314,14 +39819,7 @@
       "temas": [
         "Tema: No-Limit Hold'em"
       ],
-      "cifras": [
-        {
-          "texto": "$10,500",
-          "valor": 10500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews en español",
@@ -39358,10 +39856,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39387,24 +39882,6 @@
           "valor": 278400.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$15,700",
-          "valor": 15700.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$870.000",
-          "valor": 870000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "58 entradas",
-          "valor": 58.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39451,10 +39928,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -39480,18 +39954,6 @@
           "valor": 530.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$16,862",
-          "valor": 16862.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "59 entradas",
-          "valor": 59.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39531,10 +39993,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39558,18 +40017,6 @@
           "valor": 5739591.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$293,454",
-          "valor": 293454.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "2.904 entradas",
-          "valor": 2904.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39610,10 +40057,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39639,12 +40083,6 @@
           "valor": 192000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$10,500",
-          "valor": 10500.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39686,10 +40124,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39748,24 +40183,14 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$57 millones",
-          "valor": 57000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Industry PRO",
