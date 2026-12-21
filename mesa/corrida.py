@@ -668,7 +668,8 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                 except Exception as e:
                     corrida["registro"] = {"error": f"{type(e).__name__}: {e}"}
                     traceback.print_exc()
-                # Prueba de NOTAS (17 dic): cada tarjeta también por el camino de Preparar → Nota, con topes propios.
+                # Tarjetas con NOTAS (prueba 17 dic; fijo desde el 20 dic): cada tarjeta también por el camino de
+                # Preparar → Nota, con contexto de la base y tope diario propio.
                 # Un error nunca afecta la corrida: las tarjetas salen como hoy.
                 try:
                     en_prueba, motivo_prueba = prueba_mod.activa(raiz, ajustes, hoy)
@@ -677,15 +678,15 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                                       if h.get("fecha") == hoy.isoformat()}
                         sei_dir = os.environ.get("PREPARAR_DIR_SEI", "").strip()
                         priv = os.environ.get("MESA_DIR_PRIVADO", "").strip()
-                        corrida["prueba_notas"] = prueba_mod.aplicar(
+                        corrida["notas_tarjetas"] = prueba_mod.aplicar(
                             raiz, hoy, corrida, resultado["tarjetas"] + resultado["escena_latam"], hechos_hoy, costos, ajustes,
                             Path(priv) if priv and Path(priv).is_dir() else None, Path(sei_dir) if sei_dir else None)
-                        print(f"Prueba de NOTAS: {corrida['prueba_notas']['hechas']} de {corrida['prueba_notas']['tarjetas']} "
-                              f"tarjetas, US$ {corrida['prueba_notas']['costo_usd']:.3f}")
+                        print(f"Tarjetas con NOTAS: {corrida['notas_tarjetas']['hechas']} de {corrida['notas_tarjetas']['tarjetas']} "
+                              f"tarjetas, US$ {corrida['notas_tarjetas']['costo_usd']:.3f}")
                     elif prueba_mod.configuracion(ajustes).get("activa"):
-                        corrida["prueba_notas"] = {"inactiva": motivo_prueba}
+                        corrida["notas_tarjetas"] = {"inactiva": motivo_prueba}
                 except Exception as e:
-                    corrida["prueba_notas"] = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
+                    corrida["notas_tarjetas"] = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
                     traceback.print_exc()
             corrida["uso"] = sumar_uso(corrida.get("uso_seleccion"), corrida.get("uso_medicion"), corrida.get("uso_redaccion"))
         corrida["meta"]["publicadas"] = tarjetas_publicadas_hoy(raiz, hoy, corrida)

@@ -67,7 +67,7 @@ td.titulo { min-width: 220px; }
     <button data-v="personalidades">Personalidades</button>
     <button data-v="bases">Consultar registros</button>
     <button data-v="estadisticas">Estadísticas</button>
-    <button data-v="prueba">Prueba NOTAS</button>
+    <button data-v="prueba">Tarjetas con NOTAS</button>
     <button data-v="archivos">Archivos de SEI</button>
     <a href="../historial.html" target="_blank" rel="noopener" style="display:block;padding:9px 20px;color:var(--mc-side-ink);text-decoration:none;font-weight:500">Historial por día ↗</a>
     <div class="grupo">Proyecto</div>
@@ -151,7 +151,7 @@ td.titulo { min-width: 220px; }
   }
   const vista = document.getElementById('vista');
   const VISTAS = {};
-  const TITULOS = { noticias: 'Noticias', claves: 'Palabras clave prioritarias', busquedas: 'Búsquedas activas', barrido: 'Correr el barrido', costos: 'Costos', estadisticas: 'Estadísticas', prueba: 'Prueba NOTAS', candidatos: 'Candidatos del día',
+  const TITULOS = { noticias: 'Noticias', claves: 'Palabras clave prioritarias', busquedas: 'Búsquedas activas', barrido: 'Correr el barrido', costos: 'Costos', estadisticas: 'Estadísticas', prueba: 'Tarjetas con NOTAS', candidatos: 'Candidatos del día',
     personalidades: 'Personalidades', bases: 'Consultar registros', archivos: 'Archivos de SEI', conexion: 'Conexión',
     sitio: 'Menú y secciones', instagram: 'Instagram', propuestas: 'Propuestas', videos: 'Videos', marcas: 'Marcas', biblioteca: 'Biblioteca' };
   const slugId = t => norm(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -667,7 +667,7 @@ td.titulo { min-width: 220px; }
   // Registro por tarjeta en el privado (resultados/prueba_notas/registro.jsonl); las dos versiones, en docs/datos/tarjetas.json.
   VISTAS.prueba = async () => {
     const [aj, est, tj] = await Promise.all([leerJSON('config/ajustes.json', {}), leerJSON('data/prueba_notas.json', { barridos: [] }), leerJSON('docs/datos/tarjetas.json', { tarjetas: [] })]);
-    const cfg = aj.datos.prueba_notas || {};
+    const cfg = aj.datos.notas_tarjetas || aj.datos.prueba_notas || {};
     let filas = [];
     try { const r = await leer('resultados/prueba_notas/registro.jsonl', true); filas = (r.texto || '').split('\n').filter(Boolean).map(l => JSON.parse(l)); }
     catch (er) { vista.innerHTML = `<div class="bloque"><div class="bc"><p class="ayuda mb-0">No se pudo leer el registro de la prueba en el repositorio privado: ${esc(er.message)}</p></div></div>`; return; }
@@ -678,7 +678,7 @@ td.titulo { min-width: 220px; }
       d.seg += f.segundos || 0; d.err += (f.revisor || {}).errores?.length || 0; d.av += (f.revisor || {}).avisos?.length || 0; d.pal += f.palabras_notas || 0; d.hech += f.hechos || 0; d.hcf += f.hechos_con_fuente || 0; d.comp += (f.campos_completados || []).length; }
     const total = filas.reduce((a, f) => a + (f.costo_usd || 0), 0);
     const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '–';
-    vista.innerHTML = `<div class="bloque"><div class="bh"><h2>Prueba NOTAS</h2><span class="ayuda">${cfg.activa ? `Activa del ${esc(fechaLarga(cfg.inicio || ''))} al ${esc(fechaLarga(cfg.fin || ''))}, ${cfg.barridos || 3} barridos` : 'Apagada'} · topes ${usd(cfg.tope_usd_dia || 0)} por día y ${usd(cfg.tope_usd_total || 0)} en total · gastado ${usd(total)} · barridos hechos: ${(est.datos.barridos || []).length}</span></div>
+    vista.innerHTML = `<div class="bloque"><div class="bh"><h2>Tarjetas con NOTAS</h2><span class="ayuda">${cfg.activa ? (cfg.fin ? `Activa hasta el ${esc(fechaLarga(cfg.fin))}` : 'Activa, sin fecha de fin') : 'Apagada'} · tope ${usd(cfg.tope_usd_dia || 0)} por día${cfg.tope_usd_total ? ` y ${usd(cfg.tope_usd_total)} en total` : ''} · gastado ${usd(total)} · barridos hechos: ${(est.datos.barridos || []).length}</span></div>
       <div class="bc"><p class="ayuda">Sin modelo: lee el registro de la prueba. La página muestra la versión de NOTAS cuando quedó «lista» (revisor sin errores); si no, la de hoy.</p>
       <div class="tabla-wrap"><table class="table table-sm align-middle mb-0"><thead><tr><th>Día</th><th class="text-end">Tarjetas</th><th class="text-end">Hechas</th><th class="text-end">Listas</th><th class="text-end">Saltadas</th><th class="text-end">Costo</th><th class="text-end">Tokens entrada / salida</th><th class="text-end">Segundos</th><th class="text-end">Errores / avisos TOOL</th><th class="text-end">Palabras (prom.)</th><th class="text-end">Hechos con fuente</th><th class="text-end">Campos completados</th></tr></thead><tbody>
       ${Object.entries(dias).sort((a, b) => b[0].localeCompare(a[0])).map(([f, d]) => `<tr><td class="text-nowrap">${esc(fechaLarga(f))}</td><td class="text-end">${d.n}</td><td class="text-end">${d.hechas}</td><td class="text-end">${d.listas}</td><td class="text-end">${d.saltadas || '–'}</td><td class="text-end">${usd(d.costo)}</td><td class="text-end">${d.ent.toLocaleString('es')} / ${d.sal.toLocaleString('es')}</td><td class="text-end">${Math.round(d.seg)}</td><td class="text-end">${d.err} / ${d.av}</td><td class="text-end">${d.hechas ? Math.round(d.pal / d.hechas) : '–'}</td><td class="text-end">${pct(d.hcf, d.hech)}</td><td class="text-end">${d.comp}</td></tr>`).join('') || '<tr><td colspan="12" class="ayuda">Todavía no hay barridos de la prueba.</td></tr>'}
@@ -706,7 +706,7 @@ td.titulo { min-width: 220px; }
 
   // ---------------------------------------------------------------- Costos (solo lee data/costos.json; no usa el modelo)
   const TIPOS_COSTO = { barrido: ['', 'seleccion', 'redaccion', 'principal', 'recuperacion'], tarjeta: ['tarjeta_registro'], video: ['video'],
-    otros: ['brief', 'historial', 'medicion_sin_documentos', 'prueba_notas', 'preparar_nota', 'completar_base', 'radar'] };
+    otros: ['brief', 'historial', 'medicion_sin_documentos', 'prueba_notas', 'notas_tarjetas', 'preparar_nota', 'completar_base', 'radar'] };
   const grupoCosto = t => Object.keys(TIPOS_COSTO).find(g => TIPOS_COSTO[g].includes(t || '')) || 'otros';
   const usd = n => 'US$ ' + (+n || 0).toFixed(3).replace('.', ',');
   VISTAS.costos = async () => {

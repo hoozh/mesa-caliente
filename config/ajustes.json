@@ -51,21 +51,26 @@
   "max_costo_usd_por_dia": 0.21,
   "max_tokens_salida_medicion": 16000,
   "medicion_semanal_lunes": true,
-  "prueba_notas": {
-    "descripcion": "Prueba de NOTAS (H 17 dic 2026): 3 barridos en los que cada tarjeta se redacta también con el camino de Preparar → Nota (Haiku extrae, Opus redacta con los documentos de voz, TOOL revisa con 1 ronda). La página muestra la versión de NOTAS si quedó lista; el administrador, las dos. Se apaga sola fuera de las fechas o después de «barridos». Costo propio (tipo prueba_notas), fuera del tope del barrido.",
+  "notas_tarjetas": {
+    "descripcion": "Tarjetas con el flujo de NOTAS (H 20 dic 2026, opción a con Sonnet, después de la prueba del 18 al 20 dic): Haiku extrae, Sonnet 5.5 redacta con los documentos de voz, el contexto de la base y de Personalidades, y las reglas de tarjeta de Mesa Caliente; TOOL revisa con 1 ronda. La página muestra la versión de NOTAS si quedó lista; el administrador, las dos. Sin fecha de fin. Tope diario propio (tipo notas_tarjetas), fuera del tope del barrido: si se alcanza, las tarjetas que faltan salen con la redacción anterior y queda anotado.",
     "activa": true,
-    "inicio": "2026-12-18",
-    "fin": "2026-12-20",
-    "barridos": 3,
-    "tope_usd_dia": 7.0,
-    "tope_usd_total": 21.0,
-    "costo_estimado_primera": 0.4,
+    "tope_usd_dia": 1.0,
+    "tipo_costo": "notas_tarjetas",
+    "costo_estimado_primera": 0.2,
     "esfuerzo": {
-      "claude-haiku-5-5": "low"
+      "claude-haiku-5-5": "low",
+      "claude-sonnet-5-5": "medium"
     },
+    "contexto": {
+      "dias_atras": 120,
+      "max_antecedentes": 6,
+      "max_notas_sitio": 3
+    },
+    "resultado_viejo_dias": 3,
+    "repetida_dias": 7,
     "nota": {
       "modelo_extraer": "claude-haiku-5-5",
-      "modelo_redactar": "claude-opus-5-5",
+      "modelo_redactar": "claude-sonnet-5-5",
       "max_rondas_revisor": 1,
       "max_costo_usd_por_nota": 0.6,
       "max_fuentes": 4,

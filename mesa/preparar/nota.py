@@ -218,6 +218,7 @@ def mensaje_redactar(paquete: dict, fuentes: list[dict], extraccion: dict) -> st
                    *[f"- {c.get('tema', '')}: {c.get('detalle', '')} [{', '.join(c.get('fuentes', []))}]" for c in extraccion["choques"]]]
     if paquete.get("falta"):
         lineas += ["", "Falta en la base: " + "; ".join(paquete["falta"])]
+    lineas += paquete.get("contexto_lineas") or []  # antecedentes, hilo y perfiles (mesa/contexto.py), si los hay
     return "\n".join(lineas)
 
 

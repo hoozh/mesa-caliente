@@ -331,6 +331,14 @@ def modo_de_lectura(items: list[dict]) -> str:
 TOLERANCIA_FUTURO = timedelta(days=1)
 
 
+def _posterior(it: dict, ahora: datetime) -> bool:
+    """¿El titular tiene fecha posterior a «ahora» más el margen? Sin fecha: no."""
+    try:
+        return bool(it.get("fecha")) and datetime.fromisoformat(it["fecha"]) > ahora + TOLERANCIA_FUTURO
+    except (TypeError, ValueError):
+        return False
+
+
 def filtrar_fuente(items: list[dict], vistos: set[str], corte: datetime, ahora: datetime,
                    tope: int, primera_vez: bool, prioridad=None, descartar_dia1=None,
                    tope_prioritarios: int | None = None) -> tuple[list[dict], dict]:
@@ -421,7 +429,10 @@ def recolectar(fuentes: list[dict], hoy: date, ahora: datetime, vistos: set[str]
             informe.append({"fuente": fuente["nombre"], "resultado": "fallo", "motivo": motivo})
             continue
         salud.registrar_exito(fuente, hoy, len(items))
-        recogidos.extend(it["url"] for it in items)
+        # Cuenta como recogido (y después como visto) solo lo publicado hasta «ahora» más el margen: en un barrido de
+        # recuperación de un día pasado (margen cero) lo del día siguiente queda para su barrido (arreglo del 20 dic:
+        # la recuperación del 18 dic marcó como vistos titulares del 19 que no tomó).
+        recogidos.extend(it["url"] for it in items if not _posterior(it, ahora))
         # Tope propio de la fuente: las de descubrimiento (Reddit) aportan pocas notas y sus enlaces.
         tope = fuente.get("max_titulares", tope_fuente)
         descubrimiento = fuente.get("uso") == "descubrimiento"

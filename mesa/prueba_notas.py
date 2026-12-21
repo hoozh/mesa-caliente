@@ -25,7 +25,7 @@ import os
 import re
 import tempfile
 import time
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from .util import escribir_json, leer_json
@@ -36,7 +36,7 @@ SISTEMA_EXTRAER_DATOS = (
     '{"hechos":[{"texto":"…","fuente":"F1","clase":"dato|cita|contexto","autor":""}],'
     '"choques":[{"tema":"…","fuentes":["F1","F2"],"detalle":"…"}],'
     '"datos":{"pais_evento":"","pais_evento_evidencia":"","jugadores":[{"nombre":"","pais":"","evidencia":""}],'
-    '"serie":"","festival":"","evento":"","premio":{"monto":"","evidencia":""}}}\n'
+    '"serie":"","festival":"","evento":"","premio":{"monto":"","evidencia":""},"fecha_evento":""}}\n'
     "Cada hecho es una oración breve en español con un solo dato, y su fuente es la que lo dice. Las cifras, fechas, "
     "nombres y apodos van exactamente como en la fuente. Una cita textual va traducida con fidelidad, clase «cita» y su "
     "autor. No agregues nada que no esté en las fuentes; no opines sobre ellas. Si dos fuentes dan datos distintos sobre "
@@ -46,17 +46,32 @@ SISTEMA_EXTRAER_DATOS = (
     "palabras) copiado tal cual de una fuente, en su idioma. Si la fuente no lo dice, vacío: no uses lo que sepas. "
     "Un gentilicio de provincia, estado o ciudad cuenta como dicho por la fuente: «mendocino», «rosarino» o «cordobés» es Argentina; «paulista» o «carioca», Brasil; «regiomontano», México (evidencia: ese gentilicio). "
     "serie es el circuito («WSOP Circuit»), festival la parada («WSOP Circuit Panamá 2026»), evento el torneo dentro "
-    "del festival («Main Event»). premio.monto es el premio principal del ganador tal como lo escribe la fuente."
+    "del festival («Main Event»). premio.monto es el premio principal del ganador tal como lo escribe la fuente. "
+    "fecha_evento: AAAA-MM-DD del hecho principal (la mesa final, el anuncio) solo si la fuente la da; si no, vacío."
 )
 
 FORMATO_TARJETA = (
     'Responde solo con JSON: {"tipo_nota":"A","categoria":"…","h1":"…","lead":"…","bloques":[…],'
-    '"etiquetas":["…"],"por_confirmar":["…"]}. Es una tarjeta de noticias del sitio, no una nota larga: el «lead» '
-    "(una o dos oraciones con el hecho principal) y de 3 a 6 bloques, todos {\"tipo\":\"parrafo\",\"texto\":\"…\"}: "
-    "sin subtítulos, listas, citas aparte ni bloques del CMS. Una cita va dentro de un párrafo, con comillas curvas y su "
-    "autor. Las fuentes se nombran y se enlazan en el texto como pide el estándar de notas (solo las de la lista "
-    "recibida); los enlaces van en Markdown, con el término como ancla. Lo que no está en los hechos ni en las fuentes "
-    "no se escribe; si hace falta, va en «por_confirmar» y, si es importante, se dice en el texto que no está confirmado."
+    '"etiquetas":["…"],"por_confirmar":["…"]}. Reglas de tarjeta de Mesa Caliente (de la prueba del 18 al 20 dic '
+    "2026; mandan sobre la plantilla del tipo):\n"
+    "1. Tarjeta corta: el «lead» (una o dos oraciones con el hecho principal) y de 3 a 6 bloques, todos "
+    '{"tipo":"parrafo","texto":"…"}: sin subtítulos, listas, citas aparte ni bloques del CMS. No se usa la plantilla '
+    "de secciones del tipo (A a I): el tipo solo ordena los datos (en un resultado, puesto y premio en el lead; en un "
+    "anuncio, fechas y sede en el lead).\n"
+    "2. La fuente se nombra donde aporta, nunca como fórmula: ningún párrafo empieza con «Según informó», «Según "
+    "publicó» ni parecidos; el medio se nombra en medio o al final de la oración. Se enlaza con el término como ancla, "
+    "en Markdown, y solo a fuentes recibidas (las de la noticia o las URL de los antecedentes).\n"
+    "3. Nacionalidad y fecha solo si la fuente las da: si no, no se escriben ni se marcan en el texto y van a "
+    "«por_confirmar». Un gentilicio regional de la fuente vale como país (mendocino es argentino; paulista, "
+    "brasileño). La fecha de la noticia no es la fecha del evento.\n"
+    "4. Jornada en vivo (torneo en curso: Día 1, quedan N jugadores): el titular dice el estado («lidera el Día 1», "
+    "«sigue en carrera»), los stacks van como dato y el premio del primero como «se llevará». «Lidera» solo con el "
+    "conteo de fichas que lo muestre. No se llama «mesa final» a lo que no lo es.\n"
+    "5. Si hay tarjetas anteriores del mismo torneo, se cuenta lo nuevo y lo anterior va en una oración de contexto.\n"
+    "6. Los antecedentes y perfiles recibidos se usan solo si aportan (una o dos oraciones, con su fecha); nunca se "
+    "inventa un antecedente.\n"
+    "Una cita va dentro de un párrafo, con comillas curvas y su autor. Lo que no está en los hechos, en las fuentes ni "
+    "en los antecedentes no se escribe; si hace falta, va en «por_confirmar»."
 )
 
 
@@ -64,7 +79,8 @@ FORMATO_TARJETA = (
 
 
 def configuracion(ajustes: dict) -> dict:
-    return ajustes.get("prueba_notas") or {}
+    """Tarjetas con NOTAS: «notas_tarjetas» (fijo desde el 20 dic); «prueba_notas» era la prueba del 18 al 20 dic."""
+    return ajustes.get("notas_tarjetas") or ajustes.get("prueba_notas") or {}
 
 
 def ruta_estado(raiz: Path) -> Path:
@@ -79,15 +95,16 @@ def activa(raiz: Path, ajustes: dict, hoy: date) -> tuple[bool, str]:
         return False, f"empieza el {cfg['inicio']}"
     if cfg.get("fin") and hoy.isoformat() > cfg["fin"]:
         return False, f"terminó el {cfg['fin']}"
-    estado = leer_json(ruta_estado(raiz), {}) or {}
-    if len(estado.get("barridos", [])) >= int(cfg.get("barridos", 3)):
-        return False, f"ya corrió en {len(estado['barridos'])} barridos"
+    if cfg.get("barridos"):
+        estado = leer_json(ruta_estado(raiz), {}) or {}
+        if len(estado.get("barridos", [])) >= int(cfg["barridos"]):
+            return False, f"ya corrió en {len(estado['barridos'])} barridos"
     return True, ""
 
 
-def gastado(costos: dict, hoy: date | None = None) -> float:
+def gastado(costos: dict, hoy: date | None = None, tipo: str = "prueba_notas") -> float:
     return round(sum(x.get("costo_usd", 0) for x in costos.get("corridas", [])
-                     if x.get("tipo") == "prueba_notas" and (hoy is None or x.get("fecha") == hoy.isoformat())), 6)
+                     if x.get("tipo") == tipo and (hoy is None or x.get("fecha") == hoy.isoformat())), 6)
 
 
 # ---------------------------------------------------------------- llamada (clave propia, esfuerzo por paso)
@@ -167,7 +184,14 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
                  **(cfg.get("nota") or {})}
     precios = {**(leer_json(Path(raiz) / "config" / "preparar.json", {}) or {}).get("precios_usd_por_millon", {}),
                **ajustes.get("precios_usd_por_millon", {})}
-    tope_dia, tope_total = float(cfg.get("tope_usd_dia", 7)), float(cfg.get("tope_usd_total", 21))
+    tope_dia = float(cfg.get("tope_usd_dia", 1))
+    tope_total = float(cfg["tope_usd_total"]) if cfg.get("tope_usd_total") else float("inf")
+    tipo_costo = cfg.get("tipo_costo", "prueba_notas")
+    from .catalogo_torneos import Catalogo
+    from .contexto import Contexto, lineas as lineas_contexto
+    ctx_cfg = cfg.get("contexto") or {}
+    ctx = Contexto(raiz, dir_sei) if cfg.get("contexto") is not False else None
+    cat_torneos = Catalogo(raiz)
     resumen = {"tarjetas": len(tarjetas), "hechas": 0, "listas": 0, "saltadas": {}, "costo_usd": 0.0}
     series, salas = completar.catalogo_series(raiz), {s["nombre"] for s in cargar_salas(raiz)["salas"]}
     base_comp = completar._cargar(Path(raiz) / "data" / "base" / "completado.json")
@@ -184,14 +208,34 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
         if not t.get("fuentes"):
             registro.append({**fila, "estado": "saltada", "motivo": "sin fuentes"})
             continue
-        dia, total = gastado(costos, hoy) + resumen["costo_usd"], gastado(costos) + resumen["costo_usd"]
+        dia = gastado(costos, hoy, tipo_costo) + resumen["costo_usd"]
+        total = gastado(costos, None, tipo_costo) + resumen["costo_usd"]
         if not manual and (dia + ultimo > tope_dia or total + ultimo > tope_total):
-            motivo = "tope del día" if dia + ultimo > tope_dia else "tope total de la prueba"
+            motivo = "tope del día" if dia + ultimo > tope_dia else "tope total"
             resumen["saltadas"][motivo] = resumen["saltadas"].get(motivo, 0) + 1
-            registro.append({**fila, "estado": "saltada", "motivo": f"{motivo}: sale como hoy"})
+            registro.append({**fila, "estado": "saltada", "motivo": f"{motivo}: sale con la redacción anterior"})
             continue
         inicio = reloj()
         paq = paquete_de(t, nid, hoy.isoformat(), hechos_por_id.get(nid))
+        nombre_t, _, propuesta_t = cat_torneos.normalizar(paq["torneo"]) if paq.get("torneo") else ("", "", "")
+        torneo_norm = nombre_t or propuesta_t
+        datos_ctx: dict = {}
+        if ctx:
+            datos_ctx = ctx.para(nid, hoy, [j.get("nombre", "") for j in paq["jugadores"]], torneo_norm, "", paq["salas"],
+                                 paq["tipo_nota"]["letra"], int(ctx_cfg.get("dias_atras", 120)),
+                                 int(ctx_cfg.get("max_antecedentes", 6)), int(ctx_cfg.get("max_notas_sitio", 3)),
+                                 titulo=paq["noticia"]["titulo"])
+            # Regla de tarjeta: un resultado que repite un torneo ya publicado en los últimos días no se redacta de nuevo.
+            limite = (hoy - timedelta(days=int(cfg.get("repetida_dias", 7)))).isoformat()
+            repetida = next((a for a in datos_ctx.get("hilo", []) if paq["tipo_nota"]["letra"] in ("C", "D")
+                             and a["fecha"] >= limite), None)
+            if repetida:
+                motivo = f"repite el torneo de la tarjeta del {repetida['fecha']} («{repetida['titulo'][:80]}»)"
+                t["revisar"] = list(dict.fromkeys([*(t.get("revisar") or []), motivo]))
+                resumen["saltadas"]["repetida"] = resumen["saltadas"].get("repetida", 0) + 1
+                registro.append({**fila, "estado": "saltada", "motivo": f"{motivo}: sale con la redacción anterior y queda para revisar"})
+                continue
+            paq["contexto_lineas"] = lineas_contexto(datos_ctx)
         try:
             with tempfile.TemporaryDirectory(prefix="prueba-") as tmp:
                 r = nota_mod.generar(paq, conf_nota, precios, dir_sei, llamar,
@@ -202,13 +246,19 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
             continue
         segundos = round(reloj() - inicio, 1)
         for x in r["cuenta"].llamadas:
-            costos.setdefault("corridas", []).append({"fecha": hoy.isoformat(), "id": f"prueba-notas-{nid}",
-                                                      "tipo": "prueba_notas_manual" if manual else "prueba_notas", **x})
+            costos.setdefault("corridas", []).append({"fecha": hoy.isoformat(), "id": f"notas-tarjeta-{nid}",
+                                                      "tipo": f"{tipo_costo}_manual" if manual else tipo_costo, **x})
         resumen["costo_usd"] = round(resumen["costo_usd"] + r["cuenta"].total, 6)
         ultimo = max(r["cuenta"].total, 0.1)
         if r.get("estado") == "fallida":
             registro.append({**fila, "estado": "fallida", "motivo": r.get("motivo", ""), "segundos": segundos, "costo_usd": r["cuenta"].total})
             continue
+        fecha_ev = str(((r.get("extraccion") or {}).get("datos") or {}).get("fecha_evento") or "")[:10]
+        viejo = (bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", fecha_ev)) and paq["tipo_nota"]["letra"] in ("C", "D")
+                 and fecha_ev < (hoy - timedelta(days=int(cfg.get("resultado_viejo_dias", 3)))).isoformat())
+        if viejo:  # regla de tarjeta: un resultado viejo no se muestra como noticia del día; queda para revisar
+            t["revisar"] = list(dict.fromkeys([*(t.get("revisar") or []), f"resultado viejo: el evento fue el {fecha_ev}"]))
+            r["estado"] = "con_errores"
         v = version_de(r)
         t["version_hoy"] = {k: t.get(k) or "" for k in ("titulo", "resumen", "cuerpo")}
         t["version_notas"] = v
@@ -250,7 +300,9 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
                          "citas_con_autor": len(citas), "choques": len(ext.get("choques") or []),
                          "campos_completados": campos, "jugadores_con_pais": jug_pais,
                          "descartado_por_evidencia": datos.get("descartado", []), "por_confirmar": len(v["por_confirmar"]),
-                         "avisos_proceso": r.get("avisos", [])})
+                         "avisos_proceso": r.get("avisos", []),
+                         "contexto": {k: len(datos_ctx.get(k) or []) for k in ("hilo", "antecedentes", "perfiles", "notas_sitio")},
+                         "fecha_evento": fecha_ev, "resultado_viejo": viejo})
     if manual:
         if privado:
             for fila, tj in zip([f for f in registro], tarjetas):
@@ -268,6 +320,7 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
     estado.setdefault("barridos", []).append({"fecha": hoy.isoformat(), "corrida": corrida["id"], "tarjetas": resumen["tarjetas"],
                                                "hechas": resumen["hechas"], "listas": resumen["listas"],
                                                "saltadas": resumen["saltadas"], "costo_usd": resumen["costo_usd"]})
+    estado["barridos"] = estado["barridos"][-90:]
     escribir_json(ruta_estado(raiz), estado)
     return resumen
 
