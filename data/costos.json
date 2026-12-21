@@ -2707,6 +2707,62 @@
       "tokens_salida": 1300,
       "tokens_cache_lectura": 58142,
       "costo_usd": 0.021682
+    },
+    {
+      "fecha": "2026-12-21",
+      "id": "notas-tarjeta-2026-12-20-dc0700bc",
+      "tipo": "notas_tarjetas_manual",
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 2200,
+      "tokens_salida": 2292,
+      "costo_usd": 0.001366
+    },
+    {
+      "fecha": "2026-12-21",
+      "id": "notas-tarjeta-2026-12-20-dc0700bc",
+      "tipo": "notas_tarjetas_manual",
+      "paso": "redactar",
+      "modelo": "claude-sonnet-5-5",
+      "tokens_entrada": 1776,
+      "tokens_salida": 2477,
+      "tokens_cache_escritura": 58269,
+      "costo_usd": 0.173994
+    },
+    {
+      "fecha": "2026-12-21",
+      "id": "investigacion-2026-12-20-dc0700bc",
+      "tipo": "investigacion_tarjetas_manual",
+      "paso": "investigar",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 23848,
+      "tokens_salida": 2003,
+      "tokens_cache_escritura": 0,
+      "tokens_cache_lectura": 0,
+      "busquedas": 2,
+      "lecturas": 0,
+      "costo_usd": 0.023386
+    },
+    {
+      "fecha": "2026-12-21",
+      "id": "notas-tarjeta-2026-12-20-dc0700bc",
+      "tipo": "notas_tarjetas_manual",
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5",
+      "tokens_entrada": 2200,
+      "tokens_salida": 2060,
+      "costo_usd": 0.00125
+    },
+    {
+      "fecha": "2026-12-21",
+      "id": "notas-tarjeta-2026-12-20-dc0700bc",
+      "tipo": "notas_tarjetas_manual",
+      "paso": "redactar",
+      "modelo": "claude-sonnet-5-5",
+      "tokens_entrada": 1834,
+      "tokens_salida": 2435,
+      "tokens_cache_lectura": 58269,
+      "costo_usd": 0.033845
     }
   ]
 }
