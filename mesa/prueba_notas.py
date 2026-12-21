@@ -70,9 +70,11 @@ FORMATO_TARJETA = (
     "5. Si hay tarjetas anteriores del mismo torneo, se cuenta lo nuevo y lo anterior va en una oración de contexto.\n"
     "6. Los antecedentes y perfiles recibidos se usan solo si aportan (una o dos oraciones, con su fecha); nunca se "
     "inventa un antecedente.\n"
-    "7. Una cita traducida va en español neutro, como pide la Guía de traducción, aunque la fuente en español la traiga "
-    "con formas de España: «Los quiero a todos», no «Os quiero a todos»; ustedes y no vosotros, también en el "
-    "imperativo y los pronombres (vuestro, os). Se traduce el sentido; la cita sigue atribuida a su autor.\n"
+    "7. Todo el texto en español neutro (reglas comunes §2), también cuando la fuente en español usa formas de España "
+    "o del Río de la Plata: nada de vosotros, os ni vuestro; nada de voseo ni «acá», «chequear», «recién»; vocabulario "
+    "general: «deja en pausa» y no «aparca», «pausa» y no «parón», «computadora» y no «ordenador». Una cita traducida "
+    "también va en español neutro, como pide la Guía de traducción («Los quiero a todos», no «Os quiero a todos»): se "
+    "traduce el sentido y la cita sigue atribuida a su autor.\n"
     "Una cita va dentro de un párrafo, con comillas curvas y su autor. Lo que no está en los hechos, en las fuentes ni "
     "en los antecedentes no se escribe; si hace falta, va en «por_confirmar»."
 )
@@ -354,7 +356,10 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
                          "avisos_proceso": r.get("avisos", []),
                          "contexto": {k: len(datos_ctx.get(k) or []) for k in ("hilo", "antecedentes", "perfiles", "notas_sitio")},
                          "fecha_evento": fecha_ev, "resultado_viejo": viejo,
-                         "investigacion": ({"costo_usd": investigada["costo_usd"], "busquedas": investigada["uso"].get("busquedas", 0),
+                         "investigacion": ({"costo_usd": investigada["costo_usd"],
+                                            "urls_usadas": sum(1 for u in {x["url"] for x in investigada["reacciones"] + investigada["contexto"]}
+                                                               if u in f"{v['resumen']}\n{v['cuerpo']}"),
+                                            "urls_ofrecidas": len({x["url"] for x in investigada["reacciones"] + investigada["contexto"]}), "busquedas": investigada["uso"].get("busquedas", 0),
                                             "lecturas": investigada["uso"].get("lecturas", 0),
                                             "reacciones": len(investigada["reacciones"]), "contexto": len(investigada["contexto"]),
                                             "oficial": bool(investigada.get("oficial")),
