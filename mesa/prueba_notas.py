@@ -70,6 +70,9 @@ FORMATO_TARJETA = (
     "5. Si hay tarjetas anteriores del mismo torneo, se cuenta lo nuevo y lo anterior va en una oración de contexto.\n"
     "6. Los antecedentes y perfiles recibidos se usan solo si aportan (una o dos oraciones, con su fecha); nunca se "
     "inventa un antecedente.\n"
+    "7. Una cita traducida va en español neutro, como pide la Guía de traducción, aunque la fuente en español la traiga "
+    "con formas de España: «Los quiero a todos», no «Os quiero a todos»; ustedes y no vosotros, también en el "
+    "imperativo y los pronombres (vuestro, os). Se traduce el sentido; la cita sigue atribuida a su autor.\n"
     "Una cita va dentro de un párrafo, con comillas curvas y su autor. Lo que no está en los hechos, en las fuentes ni "
     "en los antecedentes no se escribe; si hace falta, va en «por_confirmar»."
 )

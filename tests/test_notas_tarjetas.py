@@ -55,7 +55,7 @@ def test_contexto_antecedentes_hilo_y_perfil(tmp_path):
 def test_reglas_de_tarjeta_en_las_instrucciones():
     f = prueba_notas.FORMATO_TARJETA
     for regla in ("Tarjeta corta", "Según informó", "Nacionalidad y fecha solo si la fuente las da", "Jornada en vivo",
-                  "tarjetas anteriores del mismo torneo"):
+                  "tarjetas anteriores del mismo torneo", "Los quiero a todos"):
         assert regla in f, regla
     assert "fecha_evento" in prueba_notas.SISTEMA_EXTRAER_DATOS
 
