@@ -71,10 +71,12 @@ SISTEMA = """Usted investiga para la redacción de una noticia breve de poker en
 Con la herramienta de búsqueda (como máximo {busquedas} búsquedas) y la de lectura de páginas, encuentre:
 1. La fuente oficial: el comunicado, blog, sitio o publicación en redes de la parte protagonista (sala, organizador,
    jugador). Solo si existe y es de la parte; no un medio que la cita.
-2. Reacciones y otras voces: jugadores, organizadores u otros medios que opinen o aporten algo que las fuentes dadas no
-   tienen. Cada una con quién es y lo que dice (cita literal de hasta 25 palabras si la hay) y la URL donde aparece.
+2. Reacciones y otras voces: jugadores, organizadores u otros medios, distintos del protagonista, que opinen o aporten
+   algo que las fuentes dadas no tienen. Cada una con quién es y lo que dice y la URL donde aparece. «cita_literal» es
+   verdadero solo si «dice» copia palabra por palabra lo que la persona dijo (hasta 25 palabras, en su idioma original);
+   si lo resume o lo traduce, es falso.
 3. Contexto: causas, antecedentes o consecuencias para los jugadores que expliquen el hecho, con su URL.
-Reglas: solo lo que leyó en los resultados, con su URL exacta; nada de memoria. No repita lo que ya dicen las fuentes
+Reglas: solo lo que leyó en los resultados, con la URL exacta de la página (no la portada de un sitio); nada de memoria. No repita lo que ya dicen las fuentes
 dadas. Si no encuentra nada útil, devuelva listas vacías. Fechas en formato AAAA-MM-DD si la página las da.
 Responda únicamente con un objeto JSON:
 {{"oficial": {{"nombre": "...", "url": "..."}} o null,
@@ -152,10 +154,19 @@ def investigar(t: dict, fuentes: list[dict], cfg: dict, precios: dict, llamar) -
     oficial = datos.get("oficial") if isinstance(datos.get("oficial"), dict) else None
     if oficial and (not str(oficial.get("url", "")).startswith("http") or oficial["url"] in vistas):
         oficial = None
-    reacciones = [x for x in datos.get("reacciones") or [] if isinstance(x, dict) and str(x.get("url", "")).startswith("http")]
-    contexto = [x for x in datos.get("contexto") or [] if isinstance(x, dict) and str(x.get("url", "")).startswith("http")]
+    titulo = (t.get("titulo") or "").lower()
+    # Otras voces: no el protagonista repitiendo lo que ya dijo en la fuente (prueba del 20 dic, Kevin Martin).
+    reacciones = [x for x in datos.get("reacciones") or [] if isinstance(x, dict) and _url_util(x.get("url"))
+                  and not (x.get("quien") and str(x["quien"]).lower() in titulo)]
+    contexto = [x for x in datos.get("contexto") or [] if isinstance(x, dict) and _url_util(x.get("url"))]
     return {"oficial": oficial, "reacciones": reacciones[:4], "contexto": contexto[:3], "uso": uso,
             "costo_usd": costo(uso, modelo, precios, float(cfg.get("usd_por_busqueda", 0.01)))}
+
+
+def _url_util(url) -> bool:
+    """Una página concreta: con ruta (no la portada de un sitio)."""
+    m = re.match(r"https?://[^/]+(/.*)?$", str(url or ""))
+    return bool(m and m.group(1) and m.group(1).strip("/"))
 
 
 def lineas(inv: dict) -> list[str]:

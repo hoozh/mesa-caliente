@@ -79,3 +79,13 @@ def test_configuracion_real():
     aj = json.loads((_raiz.__globals__["RAIZ"] / "config" / "ajustes.json").read_text(encoding="utf-8"))
     inv = prueba_notas.configuracion(aj)["investigacion"]
     assert inv["activa"] and inv["tarjetas"] == 3 and inv["tope_usd_dia"] == 0.3 and inv["tipo_costo"] == "investigacion_tarjetas"
+
+
+def test_filtra_portadas_y_al_protagonista():
+    def llamar(*a):
+        return json.dumps({"oficial": None, "reacciones": [
+            {"quien": "Kevin Martin", "dice": "x", "url": "https://p.example/nota"},
+            {"quien": "Jeff Platt", "dice": "y", "url": "https://x.example/post/1"}],
+            "contexto": [{"dato": "z", "url": "https://www.gipsyteam.com/"}]}), {"tokens_entrada": 10, "tokens_salida": 1}
+    r = investigacion.investigar({"titulo": "Kevin Martin se retira"}, [], {}, {"claude-haiku-5-5": {"entrada": 0.1, "salida": 0.5}}, llamar)
+    assert [x["quien"] for x in r["reacciones"]] == ["Jeff Platt"] and r["contexto"] == []
