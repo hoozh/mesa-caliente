@@ -26,7 +26,7 @@ class Buscador:
         return json.dumps({"oficial": {"nombre": "Blog de la sala", "url": "https://sala.example/blog"},
                            "reacciones": [{"quien": "Jugador X", "quien_es": "profesional", "dice": "Es un cambio enorme",
                                            "cita_literal": True, "url": "https://x.example/1"}],
-                           "contexto": [{"dato": "El impuesto subió", "url": "https://c.example"}]}), \
+                           "contexto": [{"dato": "El impuesto subió", "url": "https://c.example/impuesto"}]}), \
             {"tokens_entrada": 20000, "tokens_salida": 500, "busquedas": 2, "lecturas": 1}
 
 
