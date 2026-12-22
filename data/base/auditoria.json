@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22 12:05 UTC",
+  "generado": "2026-12-22 21:29 UTC",
   "fecha": "2026-12-22",
   "desde": "2026-09-21",
   "hasta": "2026-12-22",
@@ -22,7 +22,7 @@
     "jugadores": 3
   },
   "jugadores": 1402,
-  "jugadores_con_pais": 429,
+  "jugadores_con_pais": 430,
   "por_seccion": {
     "general": 590,
     "latam": 239,
@@ -41,8 +41,8 @@
   },
   "tipo_nota_a_revisar": 13,
   "por_pais_evento": {
-    "(sin país)": 586,
-    "Estados Unidos": 29,
+    "(sin país)": 585,
+    "Estados Unidos": 30,
     "Panamá": 27,
     "Bahamas": 26,
     "Brasil": 21,
@@ -67,7 +67,7 @@
     "República Checa": 2,
     "México": 2
   },
-  "completadas_por_lote": 619,
+  "completadas_por_lote": 620,
   "por_serie": {
     "WSOP Circuit": 74,
     "BSOP": 33,

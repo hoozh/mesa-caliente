@@ -17809,6 +17809,23 @@
       "hechos_con_fuente": 9,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-21-58a8d89c": {
+      "tipo_nota": "I",
+      "pais_evento": "Estados Unidos",
+      "jugadores": [
+        {
+          "nombre": "Tom Wheaton",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Will Gross",
+          "pais": ""
+        }
+      ],
+      "premio": "$1,000",
+      "lote": "msgbatch_01UiLWJsUR8KwkREXjjmah3j",
+      "fecha": "2026-12-22"
     }
   },
   "series_propuestas": {

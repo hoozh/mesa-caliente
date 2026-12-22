@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22 12:05 UTC",
+  "generado": "2026-12-22 21:29 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -599,7 +599,7 @@
       "jugadores": [
         {
           "nombre": "Tom Wheaton",
-          "pais": ""
+          "pais": "Estados Unidos"
         },
         {
           "nombre": "Will Gross",
@@ -607,8 +607,10 @@
         }
       ],
       "torneo": "",
-      "pais_evento": "",
-      "paises": [],
+      "pais_evento": "Estados Unidos",
+      "paises": [
+        "Estados Unidos"
+      ],
       "temas": [],
       "cifras": [
         {
@@ -653,8 +655,11 @@
       "oculta": false,
       "revisar": [],
       "serie": "",
-      "premio": "",
-      "completado": [],
+      "premio": "$1,000",
+      "completado": [
+        "pais de jugador",
+        "pais_evento"
+      ],
       "faltan": [],
       "torneo_normalizado": "",
       "completa": true
