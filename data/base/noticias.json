@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21 23:02 UTC",
+  "generado": "2026-12-22 12:05 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,289 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-22-c4c4ac60",
+      "fecha": "2026-12-22",
+      "semana": "2026-W52",
+      "titulo": "Gabriel Medeiros [nacionalidad a confirmar] gana Main Event récord del BSOP ONE Neymar Jr. Edition por R$ 875.000",
+      "tipo": "resultado",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Gabriel Medeiros",
+          "pais": ""
+        },
+        {
+          "nombre": "José Carlos Barbosa",
+          "pais": ""
+        },
+        {
+          "nombre": "Gregory Fabião",
+          "pais": ""
+        },
+        {
+          "nombre": "Ax de Castro",
+          "pais": ""
+        },
+        {
+          "nombre": "Marcos Sketch",
+          "pais": ""
+        },
+        {
+          "nombre": "Sofia Espanha",
+          "pais": ""
+        }
+      ],
+      "torneo": "BSOP ONE Neymar Jr. Edition",
+      "pais_evento": "Brasil",
+      "paises": [
+        "Brasil"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "R$ 875.000",
+          "valor": 875000.0,
+          "moneda": "R$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "R$ 4.800.000",
+          "valor": 4800000.0,
+          "moneda": "R$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "280 inscripciones",
+          "valor": 280.0,
+          "unidad": "inscripciones",
+          "campo": "resumen"
+        },
+        {
+          "texto": "R$ 470.000",
+          "valor": 470000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "R$ 320.000",
+          "valor": 320000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "R$ 1.400.000",
+          "valor": 1400000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "280 entradas",
+          "valor": 280.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "176 inscripciones",
+          "valor": 176.0,
+          "unidad": "inscripciones",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/gabriel-medeiros-main-event-recorde-bsop-one-68519.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews Brasil",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "R$ 875.000",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-22-a0535292",
+      "fecha": "2026-12-22",
+      "semana": "2026-W52",
+      "titulo": "Agustín Cairó es Player of the Year del Circuito Argentino de Poker 2026",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Agustín Cairó",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Lucio Vélez",
+          "pais": ""
+        },
+        {
+          "nombre": "Joaquín Piergentile",
+          "pais": ""
+        }
+      ],
+      "torneo": "CAP",
+      "pais_evento": "Argentina",
+      "paises": [
+        "Argentina"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/agustin-cairo-jugador-del-2026",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "CAP",
+      "premio": "",
+      "completado": [
+        "pais de jugador",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-22-4e434c17",
+      "fecha": "2026-12-22",
+      "semana": "2026-W52",
+      "titulo": "Exmiembro del consejo de Nueva Jersey condenado a 10 años de cárcel por operar juegos ilegales de póker",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Anand Shah",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$900.084",
+          "valor": 900084.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/new-jersey-councilman-anand-shah-10-years-prison-illegal-poker",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-22-1906a6e7",
+      "fecha": "2026-12-22",
+      "semana": "2026-W52",
+      "titulo": "Cambios tributarios de juego de 2026 dejan a jugadores de póker en incertidumbre ante futuro regulatorio",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-10-big-beautiful-bill-gambling-tax-52950.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
     {
       "id": "2026-12-21-f1c06887",
       "fecha": "2026-12-21",
@@ -38899,10 +39182,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "Winner Poker Series 2026",
@@ -38917,18 +39197,6 @@
           "valor": 200000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$1.800 millones",
-          "valor": 1800000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$800.000",
-          "valor": 800000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38967,10 +39235,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38994,18 +39259,6 @@
           "valor": 277200.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$15,000",
-          "valor": 15000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "56 entradas",
-          "valor": 56.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39050,9 +39303,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39107,10 +39358,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -39167,10 +39415,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39182,20 +39427,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$333",
-          "valor": 333.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "674 entradas",
-          "valor": 674.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker.org",
@@ -39231,10 +39463,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39253,32 +39482,7 @@
         "Venezuela"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$140.800.000",
-          "valor": 140800000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$200.000.000",
-          "valor": 200000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "176 entradas",
-          "valor": 176.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        },
-        {
-          "texto": "33 jugadores",
-          "valor": 33.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -39302,7 +39506,8 @@
         "torneo"
       ],
       "faltan": [
-        "texto de la noticia"
+        "texto de la noticia",
+        "premio"
       ],
       "torneo_normalizado": "Winner Poker Series Medellín",
       "completa": false
@@ -39317,10 +39522,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -39361,24 +39563,6 @@
           "valor": 405959.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$110,675",
-          "valor": 110675.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$65,808",
-          "valor": 65808.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "207 entradas",
-          "valor": 207.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39426,10 +39610,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "",
@@ -39471,9 +39652,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],

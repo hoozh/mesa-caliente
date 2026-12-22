@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "ventana_dias": 30,
-  "hechos_revisados": 232,
+  "hechos_revisados": 229,
   "personalidades": [
     {
       "texto": "Renan Bruschi",
@@ -246,6 +246,52 @@
       "nuevo": false
     },
     {
+      "texto": "Ax de Castro",
+      "clave": "ax de castro",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-02",
+      "ultima": "2026-12-22",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-22-c4c4ac60",
+          "titulo": "Gabriel Medeiros [nacionalidad a confirmar] gana Main Event récord del BSOP ONE Neymar Jr. Edition por R$ 875.000",
+          "fecha": "2026-12-22"
+        },
+        {
+          "id": "2026-12-02-8fe9470c",
+          "titulo": "Ax de Castro se proclama Campeón Brasileño de Poker 2026 tras BSOP Millions",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Lucio Vélez",
+      "clave": "lucio velez",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-14",
+      "ultima": "2026-12-22",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-22-a0535292",
+          "titulo": "Agustín Cairó es Player of the Year del Circuito Argentino de Poker 2026",
+          "fecha": "2026-12-22"
+        },
+        {
+          "id": "2026-12-14-ac911cff",
+          "titulo": "Yemel Abu Aiach gana Turbo 400 en Gran Final del CAP Rosario y casi repite en Flash",
+          "fecha": "2026-12-14"
+        }
+      ],
+      "nuevo": false
+    },
+    {
       "texto": "Jamie Gold",
       "clave": "jamie gold",
       "apariciones": 2,
@@ -310,29 +356,6 @@
           "id": "2026-12-18-0a220b95",
           "titulo": "Carlos Pomales cobra $155.000 en mesa final del ClubWPT Gold Super Gold Million",
           "fecha": "2026-12-18"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Octavio Borra",
-      "clave": "octavio borra",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-21",
-      "ultima": "2026-12-19",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-19-13784e7b",
-          "titulo": "Matías Rubiolo [nacionalidad a confirmar] lidera mesa final del Main Event de Gran Final del CAP con 26 finalistas",
-          "fecha": "2026-12-19"
-        },
-        {
-          "id": "2026-11-21-c70528a7",
-          "titulo": "Octavio Borra (Argentina) gana el R$ 2.500 One Day del BSOP Millions por R$ 128.000",
-          "fecha": "2026-11-21"
         }
       ],
       "nuevo": false
@@ -536,24 +559,6 @@
     {
       "texto": "Tom Wheaton",
       "clave": "tom wheaton",
-      "apariciones": 1,
-      "dias": 1,
-      "fuentes": 2,
-      "primera": "2026-12-21",
-      "ultima": "2026-12-21",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-21-58a8d89c",
-          "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
-          "fecha": "2026-12-21"
-        }
-      ],
-      "nuevo": true
-    },
-    {
-      "texto": "Will Gross",
-      "clave": "will gross",
       "apariciones": 1,
       "dias": 1,
       "fuentes": 2,

@@ -1,0 +1,495 @@
+{
+  "fecha": "2026-12-22",
+  "corridas": [
+    {
+      "id": "2026-12-22T12:00:39Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/brit-wins-penultimate-888-mystery-bounty-of-the-year-53071.htm",
+          "titular": "Brit Turns $55 into $4.1K in the Holiday Sale 888 Mystery Bounty Main EVent",
+          "primera_frase": "The Sunday Sale edition of the Mystery Bounty Main Event drew a 1,007-strong crowd."
+        },
+        {
+          "n": 2,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/new-jersey-councilman-anand-shah-10-years-prison-illegal-poker",
+          "titular": "Former New Jersey Councilman Sentenced To 10 Years In Prison For Running Illegal Poker Games",
+          "primera_frase": "Former New Jersey Councilmember Anand Shah was sentenced to 10 years in prison for running illegal poker games along with members of the Lucchese crime family."
+        },
+        {
+          "n": 3,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1807060-croreplay-rings-in-the-new-year-with-500000-giveaway",
+          "titular": "CrorePlay Rings In The New Year With $500,000 Giveaway",
+          "primera_frase": "CrorePlay’s New Year Giveaway offers $500,000 in prizes, with cash game promotions and the Icebreaker Series also continuing."
+        },
+        {
+          "n": 4,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227101-monday-shuffle-december-21-2026",
+          "titular": "The Monday Shuffle: December 21, 2026",
+          "primera_frase": "Christmas is quite near, and the poker industry is heading into its final stretch of the year with plenty still happening."
+        },
+        {
+          "n": 5,
+          "fuente": "blog.gtowizard.com",
+          "url": "https://blog.gtowizard.com/mega-release-20-upgrades-for-holdem-and-plo4/",
+          "titular": "Mega Release: 20+ Upgrades for Hold'em and PLO4",
+          "primera_frase": "Overlimps and up to 6 players to the flop, ICM from a screenshot, a free hand tracker, PLO4 Dynamic sizing and new PokerArena 6-max cash games."
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/nueva-york-inaugura-la-primera-sala-de-poker-legal-de-su-his-54616.htm",
+          "titular": "Nueva York inaugura la primera sala de póker legal de su historia",
+          "primera_frase": "Resorts World New York City abrió sus puertas ante una gran expectación."
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/gabriel-medeiros-main-event-recorde-bsop-one-68519.htm",
+          "titular": "Gabriel Medeiros crava Main Event recorde do BSOP ONE e leva R$ 875 mil",
+          "primera_frase": "A festa teve Neymar Jr como o grande anfitrião"
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/cipriani-locanda-cash-poker-sin-rake",
+          "titular": "Fiestas con poker en Punta del Este: el Locanda Casino by Cipriani estrena sus mesas sin comisión",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/tension-en-acr-siguen-los-retrasos-en-los-retiros-del-cajero",
+          "titular": "Tensión en ACR: siguen los retrasos en los retiros del cajero",
+          "primera_frase": "ACR"
+        },
+        {
+          "n": 10,
+          "fuente": "Circuito Argentino de Poker",
+          "url": "https://capoker.com.ar/matias-sirigliano-es-el-campeon-del-main-event-en-la-gran-final-de-rosario/",
+          "titular": "¡MATÍAS CIRIGLIANO ES EL CAMPEÓN DEL MAIN EVENT EN LA GRAN FINAL DE ROSARIO!",
+          "primera_frase": "Luego de haber protagonizado grandes remontadas en este Main Event, el último campeón del Second chance CPT y un soñador del poker, se consagra en la gran final del CAP como el campeón del Evento Prin"
+        },
+        {
+          "n": 11,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-10-big-beautiful-bill-gambling-tax-52950.htm",
+          "titular": "Top Stories of 2026; #10: Big Beautiful Bill Gambling Tax Changes Come into Force",
+          "primera_frase": "Gambling tax changes came into force in 2026, leaving poker players facing an uncertain future."
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227100-how-three-biggest-december-poker-festivals-fared",
+          "titular": "How the Three Biggest December Poker Festivals Fared in 2026",
+          "primera_frase": "With all three of December’s major live poker series now wrapped up, the tournament calendar has entered its final stretch of the year."
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/garrett-adelstein-documentario-j4o-robbi-jade-lew-68502.htm",
+          "titular": "Garrett Adelstein lança longo documentário sobre o escândalo do J4o; veja o resumo",
+          "primera_frase": "Veja o que esperar do documentário sobre a polêmica mão"
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/jamie-gold-wsop-punta-cana",
+          "titular": "«Cada día será una aventura»: Jamie Gold palpita lo que vivirá en el WSOP Super Circuit LATAM",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/consigue-hasta-un-50-por-ciento--de-cashback-en-diciembre26-jugando-blast-en-888",
+          "titular": "Consigue hasta un 50% de cashback en diciembre'26 jugando BLAST en 888",
+          "primera_frase": "888"
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/kick-2027-off-in-style-with-the-9-8m-pokerstars-new-year-ser-53068.htm",
+          "titular": "Kick 2027 Off In Style With the $9.8M PokerStars New Year Series",
+          "primera_frase": "The PokerStars New Year Series features 256 tournaments across 120 events."
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/diferencia-casino-online-y-sala-de-poker-stake",
+          "titular": "Diferencia entre casino online y sala de poker: el caso de Stake en Latam",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/consigue-hasta-un-50-por-ciento--de-cashback-en-diciembre26-jugando-blast-en-888.es",
+          "titular": "Consigue hasta un 50% de cashback en diciembre'26 jugando BLAST en 888.es",
+          "primera_frase": "888.es"
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/billeteras-digitales-para-poker-online-astropay",
+          "titular": "Cómo usar las billeteras digitales para poker online (el caso de AstroPay)",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/diego-moreno-festejo-con-titulo-en-la-ultima-posada-navidena-palace",
+          "titular": "Diego Moreno festejó con título en la última Posada Navideña Palace",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-estados-unidos/polemica-wpt-championship-all-in-ciegas",
+          "titular": "Polémica en el WPT: el campeón mundial se definió sin mirar las cartas",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/agustin-cairo-jugador-del-2026",
+          "titular": "Agustín Cairó es el Jugador del Año del Circuito Argentino de Poker 2026",
+          "primera_frase": ""
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/velupillai-mohan-signs-off-2026-with-a-ukpl-title-and-39-640-53065.htm",
+          "titular": "Velupillai Mohan Signs Off 2026 With a UKPL Title and £39,640",
+          "primera_frase": "The final £560 UKPL Main Event of the year drew 360 entrants, creating a £170,990 prize pool."
+        },
+        {
+          "n": 24,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-only-us-site-offer/",
+          "titular": "PokerStars on FanDuel Is the Only US Site to Offer Progressive Mystery Bounties",
+          "primera_frase": ""
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/20/snoop-dogg-is-the-wpts-latest-brand-ambassador/",
+          "titular": "Snoop Dogg is the WPT’s latest brand ambassador",
+          "primera_frase": "The World Poker Tour has announced superstar rapper Snoop Dogg as its newest brand ambassador."
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/raminder-singh-record-torneos",
+          "titular": "Quién es Raminder Singh, el nuevo máximo ganador de torneos",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/husband-and-wife-get-first-and-third-in-poker-tournament-53064.htm",
+          "titular": "Husband and Wife Get First and Third in Poker Tournament",
+          "primera_frase": "Husband and wife Kfir and Michal Nahum both made deep runs in the $1,100 BetMGM Championship"
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/garrett-adelstein-documental",
+          "titular": "«Did Robbi cheat?»: Garrett Adelstein estrenó un documental de casi 5 horas sobre la escandalosa mano del J-4",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/acr-poker-payouts-are-slow-52931.htm",
+          "titular": "ACR Players Concerned With Poker Site's Future Amid Slow Payouts",
+          "primera_frase": "Where's Phil Nagy at?"
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/eventos-de-poker-online-diciembre",
+          "titular": "¿Buscas dar el golpe antes de fin de año? Mira los 5 eventos de poker online con garantizados imperdibles en diciembre",
+          "primera_frase": ""
+        },
+        {
+          "n": 31,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/mike-wilklow-named-mspt-season-17-player-of-the-year-53041.htm",
+          "titular": "Mike Wilklow Named MSPT Season 17 Player of the Year; Rob Wazwaz Wins Season Finale",
+          "primera_frase": "See the final MSPT Season 17 Player of the Year standings."
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/la-pecera-poker-crisis-en-el-poker-mexicano-overlays-tras-la-wsopc",
+          "titular": "La Pecera Poker: Crisis en el poker mexicano con overlays tras la WSOPC",
+          "primera_frase": ""
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/invento-trampas-camaras-poker-en-vivo",
+          "titular": "El invento que busca terminar con las trampas en el poker en vivo",
+          "primera_frase": ""
+        },
+        {
+          "n": 34,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/argentina/cap/rubiolo-gran-final-cap",
+          "titular": "Matías Rubiolo lidera a los 26 finalistas del Main Event de la Gran Final del CAP",
+          "primera_frase": ""
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/chile/en-vivo-sigue-el-dia-1b-de-la-gran-final-del-osop-ovalle",
+          "titular": "Edgard Moreau conquistó el Main Event de la Gran Final del OSOP Ovalle",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-22T12:00:39Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/gandhi-grateful-for-partypoker-tour-london-main-event-win-53067.htm",
+          "titular": "Gandhi Incredibly Grateful for PartyPoker Tour London Main Event Victory",
+          "primera_frase": "A field of 421 entrants created a £187,345 prize pool.",
+          "con_extracto": true,
+          "tema": "PartyPoker Tour"
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/wpt-world-championship-wraps-las-vegas-chenxiang/",
+          "titular": "WPT World Championship Wraps Up in Las Vegas, Chenxiang Miao Wins the Title",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
+          "titular": "Chenxiang Miao wins WPT World Championship for $2,018,000",
+          "primera_frase": "Chenxiang Miao is the new WPT World Champion.",
+          "con_extracto": true,
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1807048-coinpoker-crowns-high-stakes-cash-game-world-champion",
+          "titular": "CoinPoker Crowns High Stakes Cash Game World Champion",
+          "primera_frase": "HarryHalfPotter won the CoinPoker High Stakes Cash Game World Championship, earning a $160,000 prize package and a trip to Las Vegas.",
+          "tema": "High Stakes"
+        },
+        {
+          "n": 5,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1805438-chenxiang-miao-wins-wpt-world-championship-for-2-million",
+          "titular": "Chenxiang Miao Wins WPT World Championship For $2 Million",
+          "primera_frase": "Chenxiang Miao topped 1,710 entries in the 2026 WPT World Championship at Wynn Las Vegas to earn $2,018,000.",
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/francisco-zufia-firma-un-cuarto-puesto-de-845-000-en-el-wpt-54617.htm",
+          "titular": "Francisco Zufía firma un cuarto puesto de 845.000 $ en el WPT World Championship",
+          "primera_frase": "El español acarició el podio en Las Vegas, donde Chenxiang Miao se coronó campeón.",
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/chenxiang-miao-vence-wpt-world-championship-68518.htm",
+          "titular": "Chenxiang Miao vence WPT World Championship e fatura US$ 2 milhões",
+          "primera_frase": "A mesa final foi marcada por várias mãos impressionantes",
+          "con_extracto": true,
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/wsop-paradise-negocio-ganancias-overlay",
+          "titular": "Los números de la WSOP Paradise: ¿fue negocio pese al millonario overlay?",
+          "primera_frase": "",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-estados-unidos/alan-ferraro-wpt-world-championship",
+          "titular": "Alan Ferraro cerró el 2026 con un bombazo en el WPT World Championship",
+          "primera_frase": "",
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/francisco-zufia-firma-el-resultado-de-su-vida-4.o-en-el-wpt-world-championship-por-845.000-USD",
+          "titular": "Francisco Zufia firma el resultado de su vida: 4.º en el WPT World Championship por 845.000 $",
+          "primera_frase": "WPT",
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 11,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/new-jersey-councilman-anand-shah-10-years-prison-illegal-poker",
+          "titular": "Former New Jersey Councilman Sentenced To 10 Years In Prison For Running Illegal Poker Games",
+          "primera_frase": "Former New Jersey Councilmember Anand Shah was sentenced to 10 years in prison for running illegal poker games along with members of the Lucchese crime family.",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-10-big-beautiful-bill-gambling-tax-52950.htm",
+          "titular": "Top Stories of 2026; #10: Big Beautiful Bill Gambling Tax Changes Come into Force",
+          "primera_frase": "Gambling tax changes came into force in 2026, leaving poker players facing an uncertain future.",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/garrett-adelstein-documentario-j4o-robbi-jade-lew-68502.htm",
+          "titular": "Garrett Adelstein lança longo documentário sobre o escândalo do J4o; veja o resumo",
+          "primera_frase": "Veja o que esperar do documentário sobre a polêmica mão",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/garrett-adelstein-documental",
+          "titular": "«Did Robbi cheat?»: Garrett Adelstein estrenó un documental de casi 5 horas sobre la escandalosa mano del J-4",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/20/snoop-dogg-is-the-wpts-latest-brand-ambassador/",
+          "titular": "Snoop Dogg is the WPT’s latest brand ambassador",
+          "primera_frase": "The World Poker Tour has announced superstar rapper Snoop Dogg as its newest brand ambassador.",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/kick-2027-off-in-style-with-the-9-8m-pokerstars-new-year-ser-53068.htm",
+          "titular": "Kick 2027 Off In Style With the $9.8M PokerStars New Year Series",
+          "primera_frase": "The PokerStars New Year Series features 256 tournaments across 120 events.",
+          "con_extracto": true
+        },
+        {
+          "n": 17,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-only-us-site-offer/",
+          "titular": "PokerStars on FanDuel Is the Only US Site to Offer Progressive Mystery Bounties",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/invento-trampas-camaras-poker-en-vivo",
+          "titular": "El invento que busca terminar con las trampas en el poker en vivo",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/gabriel-medeiros-main-event-recorde-bsop-one-68519.htm",
+          "titular": "Gabriel Medeiros crava Main Event recorde do BSOP ONE e leva R$ 875 mil",
+          "primera_frase": "A festa teve Neymar Jr como o grande anfitrião",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "Circuito Argentino de Poker",
+          "url": "https://capoker.com.ar/matias-sirigliano-es-el-campeon-del-main-event-en-la-gran-final-de-rosario/",
+          "titular": "¡MATÍAS CIRIGLIANO ES EL CAMPEÓN DEL MAIN EVENT EN LA GRAN FINAL DE ROSARIO!",
+          "primera_frase": "Luego de haber protagonizado grandes remontadas en este Main Event, el último campeón del Second chance CPT y un soñador del poker, se consagra en la gran final del CAP como el campeón del Evento Prin",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/agustin-cairo-jugador-del-2026",
+          "titular": "Agustín Cairó es el Jugador del Año del Circuito Argentino de Poker 2026",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/nueva-york-inaugura-la-primera-sala-de-poker-legal-de-su-his-54616.htm",
+          "titular": "Nueva York inaugura la primera sala de póker legal de su historia",
+          "primera_frase": "Resorts World New York City abrió sus puertas ante una gran expectación.",
+          "con_extracto": true
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/cipriani-locanda-cash-poker-sin-rake",
+          "titular": "Fiestas con poker en Punta del Este: el Locanda Casino by Cipriani estrena sus mesas sin comisión",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/jamie-gold-wsop-punta-cana",
+          "titular": "«Cada día será una aventura»: Jamie Gold palpita lo que vivirá en el WSOP Super Circuit LATAM",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 25,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1807060-croreplay-rings-in-the-new-year-with-500000-giveaway",
+          "titular": "CrorePlay Rings In The New Year With $500,000 Giveaway",
+          "primera_frase": "CrorePlay’s New Year Giveaway offers $500,000 in prizes, with cash game promotions and the Icebreaker Series also continuing.",
+          "con_extracto": true
+        },
+        {
+          "n": 26,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/tension-en-acr-siguen-los-retrasos-en-los-retiros-del-cajero",
+          "titular": "Tensión en ACR: siguen los retrasos en los retiros del cajero",
+          "primera_frase": "ACR",
+          "con_extracto": true
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/acr-poker-payouts-are-slow-52931.htm",
+          "titular": "ACR Players Concerned With Poker Site's Future Amid Slow Payouts",
+          "primera_frase": "Where's Phil Nagy at?"
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/consigue-hasta-un-50-por-ciento--de-cashback-en-diciembre26-jugando-blast-en-888",
+          "titular": "Consigue hasta un 50% de cashback en diciembre'26 jugando BLAST en 888",
+          "primera_frase": "888",
+          "con_extracto": true
+        },
+        {
+          "n": 29,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/consigue-hasta-un-50-por-ciento--de-cashback-en-diciembre26-jugando-blast-en-888.es",
+          "titular": "Consigue hasta un 50% de cashback en diciembre'26 jugando BLAST en 888.es",
+          "primera_frase": "888.es"
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

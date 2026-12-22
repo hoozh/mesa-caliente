@@ -1,0 +1,1212 @@
+{
+  "fecha": "2026-12-22",
+  "titulo": "22 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-22T12:00:39Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "21 dic 2026",
+          "titulo": "Exmiembro del consejo de Nueva Jersey condenado a 10 años de cárcel por operar juegos ilegales de póker",
+          "resumen": "El exmiembro del consejo de Nueva Jersey Anand Shah fue sentenciado a 10 años de prisión por operar juegos ilegales de póker con miembros de la familia criminal Lucchese. Shah pleiteó culpable a lavado de dinero, crimen organizado y abuso oficial en septiembre de 2026.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2026-12-21",
+              "url": "https://www.pokerlistings.com/news/new-jersey-councilman-anand-shah-10-years-prison-illegal-poker",
+              "hora": "12:58"
+            }
+          ],
+          "cuerpo": "Según fiscales, Shah actuó como agente de apuestas deportivas y administrador de póker en la operación de juego ilegal.\n\nShah pleiteó culpable en septiembre de 2026 a cargos de crimen organizado, lavado de dinero y abuso oficial. Los fiscales estimaron que, entre enero de 2017 y agosto de 2023, los ingresos criminales directamente atribuibles a Shah totalizaron $900.084. Durante las actividades ilegales, Shah forzó a jugadores a pagar deudas de juego a través de donaciones de campaña y amenazó con violencia física a múltiples víctimas que debían dinero.\n\nShah fue detenido en abril de 2025 tras una investigación de dos años. Es uno de 42 acusados en la operación de la familia Lucchese que incluyó juego ilegal, préstamos usureros, extorsión y lavado de dinero.",
+          "imagen": "https://www.pokerlistings.com/wp-content/uploads/2026/12/Anand-Shah.png",
+          "imagenes": [
+            {
+              "url": "https://www.pokerlistings.com/wp-content/uploads/2026/12/Anand-Shah.png",
+              "fuente": "PokerListings",
+              "enlace": "https://www.pokerlistings.com/news/new-jersey-councilman-anand-shah-10-years-prison-illegal-poker"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Exmiembro del consejo de Nueva Jersey condenado a 10 años de cárcel por operar juegos ilegales de póker",
+            "resumen": "El exmiembro del consejo de Nueva Jersey Anand Shah fue sentenciado a 10 años de prisión por operar juegos ilegales de póker con miembros de la familia criminal Lucchese. Shah pleiteó culpable a lavado de dinero, crimen organizado y abuso oficial en septiembre de 2026.",
+            "cuerpo": "Según fiscales, Shah actuó como agente de apuestas deportivas y administrador de póker en la operación de juego ilegal.\n\nShah pleiteó culpable en septiembre de 2026 a cargos de crimen organizado, lavado de dinero y abuso oficial. Los fiscales estimaron que, entre enero de 2017 y agosto de 2023, los ingresos criminales directamente atribuibles a Shah totalizaron $900.084. Durante las actividades ilegales, Shah forzó a jugadores a pagar deudas de juego a través de donaciones de campaña y amenazó con violencia física a múltiples víctimas que debían dinero.\n\nShah fue detenido en abril de 2025 tras una investigación de dos años. Es uno de 42 acusados en la operación de la familia Lucchese que incluyó juego ilegal, préstamos usureros, extorsión y lavado de dinero."
+          },
+          "version_notas": {
+            "titulo": "Anand Shah, exconcejal de Prospect Park, condenado a 10 años de prisión por operar juegos ilegales de poker con la familia Lucchese",
+            "resumen": "Anand Shah, exmiembro del consejo de Prospect Park, en Nueva Jersey, fue condenado a 10 años de prisión por operar juegos ilegales de poker con miembros de la familia criminal Lucchese. Shah se había declarado culpable de racketeo, lavado de dinero y abuso oficial.",
+            "cuerpo": "La condena de 10 años a Anand Shah, concejal de Prospect Park, cierra uno de los casos más llamativos de una causa que ya suma 42 personas acusadas desde las detenciones iniciales de abril de 2025, según detalla [PokerListings](https://www.pokerlistings.com/news/new-jersey-councilman-anand-shah-10-years-prison-illegal-poker). Shah se declaró culpable de racketeo, lavado de dinero y abuso oficial en septiembre.\nLas ganancias criminales atribuibles directamente a Shah sumaron $900,084 entre enero de 2017 y agosto de 2023. Además, admitió que hacía pagar deudas de apostadores mediante donaciones de campaña y que amenazó con causar daño corporal a varias víctimas que debían dinero por las apuestas.\nTras su arresto en abril de 2025, Shah pasó siete semanas en la cárcel. Renunció a su cargo en agosto y publicó una disculpa en Facebook. La fiscal general de Nueva Jersey, Jennifer Davenport, dijo: “El juego ilegal es peligroso y no tiene lugar en nuestro estado”.\nLos fiscales señalan a George Zappola, Joseph R. Perna y John G. Perna como los supuestos líderes de la empresa criminal. Los tres aceptaron acuerdos de culpabilidad en junio, con sentencias recomendadas de siete años, y John G. Perna ya recibió una condena de siete años.\nEl expediente incluye otras ramas. Joseph M. Perna fue acusado de encabezar, junto con su hijo, apuestas deportivas ilegales en campus universitarios, una operación que generó más de $2 millones en ganancias. Damon Jones admitió haber participado en partidas de poker amañadas y los fiscales pidieron 21 meses de prisión para él. Las autoridades también han ido tras las familias Bonanno, Gambino y Genovese.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Nacionalidad de Anand Shah: la fuente no la da, por eso no se escribe en la nota.",
+              "Fecha de la sentencia de Shah: la fuente no la precisa en los hechos recibidos.",
+              "Año de la renuncia de Shah (agosto) y de los acuerdos de culpabilidad (junio): la fuente no lo indica en los hechos recibidos.",
+              "Fecha de la condena de John G. Perna.",
+              "Si Joseph R. Perna (líder supuesto de la empresa) y Joseph M. Perna (apuestas en campus) son personas distintas: se mantienen los nombres tal como aparecen en la fuente.",
+              "Si la acusación formal es «racketeo» o «crimen organizado» (la bajada de la tarjeta usa la segunda expresión; los hechos, la primera).",
+              "Si la condena de 10 años de Shah fue anunciada por la fiscalía de Nueva Jersey o la dio a conocer PokerListings por otra vía."
+            ],
+            "costo_usd": 0.192812
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "22 dic 2026",
+          "titulo": "Cambios tributarios de juego de 2026 dejan a jugadores de póker en incertidumbre ante futuro regulatorio",
+          "resumen": "El artículo de PokerNews sobre los cambios impositivos de 2026 que entraron en vigencia el 1 de enero de 2026 aparece como una de las principales historias del año. La Ley \"Big Beautiful Bill\" (OBBBA) del presidente Trump incluía provisiones controvertidas sobre impuestos al juego.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-22",
+              "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-10-big-beautiful-bill-gambling-tax-52950.htm",
+              "hora": "09:00"
+            }
+          ],
+          "cuerpo": "Los cambios tributarios de juego conocidos como \"Big Beautiful Bill Act\" (OBBBA) del presidente Donald Trump entraron en vigencia el 1 de enero de 2026, dejando a jugadores de póker enfrentando un futuro regulatorio incierto.\n\nSeñaladas figuras del póker y personalidades de otros sectores del entretenimiento, como Dana White de la UFC, se sumaron a los esfuerzos por evitar los cambios.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/3fdca60073.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/3fdca60073.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-10-big-beautiful-bill-gambling-tax-52950.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Cambios tributarios de juego de 2026 dejan a jugadores de póker en incertidumbre ante futuro regulatorio",
+            "resumen": "El artículo de PokerNews sobre los cambios impositivos de 2026 que entraron en vigencia el 1 de enero de 2026 aparece como una de las principales historias del año. La Ley \"Big Beautiful Bill\" (OBBBA) del presidente Trump incluía provisiones controvertidas sobre impuestos al juego.",
+            "cuerpo": "Los cambios tributarios de juego conocidos como \"Big Beautiful Bill Act\" (OBBBA) del presidente Donald Trump entraron en vigencia el 1 de enero de 2026, dejando a jugadores de póker enfrentando un futuro regulatorio incierto.\n\nSeñaladas figuras del póker y personalidades de otros sectores del entretenimiento, como Dana White de la UFC, se sumaron a los esfuerzos por evitar los cambios."
+          },
+          "version_notas": {
+            "titulo": "Impuestos al juego en EE. UU.: la deducción de pérdidas quedó limitada al 90% y el futuro regulatorio sigue abierto",
+            "resumen": "Desde el 1° de enero de 2026, la ley One Big Beautiful Bill Act (OBBBA) limita la deducción de las pérdidas de juego al 90% de las ganancias. El cambio, que PokerNews ubica entre las grandes historias del año, sigue sin una solución legislativa a la vista.",
+            "cuerpo": "La OBBBA fue firmada por Trump el 4 de julio de 2025 y sus nuevas reglas de juego entraron en vigencia el 1° de enero de 2026. La norma permite deducir las pérdidas de juego solo hasta el 90% de las ganancias. Un jugador con $100,000 en ganancias y $100,000 en pérdidas, por ejemplo, ahora solo puede deducir $90,000.\nLos números de la temporada muestran un panorama mixto, de acuerdo con el [repaso de PokerNews](https://www.pokernews.com/news/2026/12/top-stories-of-2026-10-big-beautiful-bill-gambling-tax-52950.htm). La WSOP 2026 registró un récord de 251.899 entradas, pero su Main Event de $10,000 atrajo a 9.208 jugadores, frente a 9.735 en 2025. Nueve de los 11 eventos high roller comparables tuvieron menos entradas que el año anterior, con una caída combinada de casi 17%, y el WSOP Paradise Super Main Event pasó de 2.891 a 2.033 entradas.\nEl mismo repaso recoge otros datos de la temporada. Erik Seidel registra 15 cashes en 2026 según The Hendon Mob, con $776,105 en ganancias, su cifra más baja desde 2021. El Main Event del EPT Prague 2026 tuvo 1.316 entradas, frente a 1.224 el año anterior, y PokerStars adelantó el EPT Prague a 2027, con inicio el 28 de noviembre. Bitcoin, por su parte, cotiza en torno a la mitad de lo que valía en el mismo punto de 2025.\nEn el frente político, la FULL HOUSE Act, que restauraría la deducción total, pasó en septiembre el Comité de Medios y Arbitrios de la Cámara de Representantes por 38 votos a 5. En diciembre, sin embargo, el Comité de Asignaciones del Senado publicó su proyecto de gasto sin la disposición que devolvería esa deducción. Dina Titus anunció entonces un nuevo intento de incluir la derogación en la NDAA.\nLa oposición a las reglas también se expresó en otros ámbitos. En julio, diez oradores se manifestaron en contra en una audiencia pública del IRS a la que asistió PokerNews, y en mayo Dana White le escribió al presidente Trump para pedirle que ayudara a revertir los cambios.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Nacionalidad de Erik Seidel, Dina Titus y Dana White: la fuente no la da, por eso no se escribe.",
+              "Año de la audiencia del IRS (julio), de la carta de Dana White (mayo) y de las votaciones de septiembre y diciembre: la fuente recibida no lo precisa en los hechos.",
+              "Cargo o función de Dina Titus y de Dana White: no figura en los hechos.",
+              "Si la caída de entradas en eventos de alto buy-in y los resultados de Seidel se deben a la nueva norma: la fuente da las cifras, pero la nota no establece causa.",
+              "Fecha exacta de inicio del EPT Prague 2027 (la fuente solo dice 28 de noviembre) y relación del adelanto con las nuevas reglas."
+            ],
+            "costo_usd": 0.03671
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "21 dic 2026",
+            "titulo": "Gabriel Medeiros [nacionalidad a confirmar] gana Main Event récord del BSOP ONE Neymar Jr. Edition por R$ 875.000",
+            "resumen": "Gabriel Medeiros se coronó campeón del BSOP ONE Neymar Jr. Edition Main Event con 280 inscripciones y un prize pool de R$ 4.800.000. Neymar Jr. actuó como anfitrión del evento.",
+            "fuentes": [
+              {
+                "nombre": "PokerNews Brasil",
+                "fecha": "2026-12-21",
+                "url": "https://br.pokernews.com/noticias/2026/12/gabriel-medeiros-main-event-recorde-bsop-one-68519.htm",
+                "hora": "19:00"
+              }
+            ],
+            "cuerpo": "El torneó batió records al reunir la mayor cantidad de inscripciones jamás vista en un Main Event del BSOP ONE, llegando a 280 entradas que generaron una bolsa de premios superior a R$ 4.800.000.\n\nJosé Carlos Barbosa finalizó en segundo lugar por R$ 875.000 tras el acuerdo, y Gregory Fabião completó el podio en tercero por R$ 470.000. El festival fue auspiciado por Neymar Jr., quien actuó como anfitrión pero quedó fuera de la premiación por poco. Otros jugadores destacados del poker brasileño que cobraron incluyeron a Ax de Castro (Campeón Brasileño de Poker), Thiago Crema y Léo Rizzo, quienes cayeron próximos a la mesa final.\n\nEl 10K VIP del evento, que cerró la temporada 2026 del Campeonato Brasileño de Poker, fue ganado por Marcos Sketch con R$ 320.000 tras 176 inscripciones y un prize pool cercano a R$ 1.400.000.",
+            "imagen": "https://pnimg.net/w/articles/0/6b2/97a0191378.jpg",
+            "imagenes": [
+              {
+                "url": "https://pnimg.net/w/articles/0/6b2/97a0191378.jpg",
+                "fuente": "PokerNews Brasil",
+                "enlace": "https://br.pokernews.com/noticias/2026/12/gabriel-medeiros-main-event-recorde-bsop-one-68519.htm"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Gabriel Medeiros [nacionalidad a confirmar] gana Main Event récord del BSOP ONE Neymar Jr. Edition por R$ 875.000",
+              "resumen": "Gabriel Medeiros se coronó campeón del BSOP ONE Neymar Jr. Edition Main Event con 280 inscripciones y un prize pool de R$ 4.800.000. Neymar Jr. actuó como anfitrión del evento.",
+              "cuerpo": "El torneó batió records al reunir la mayor cantidad de inscripciones jamás vista en un Main Event del BSOP ONE, llegando a 280 entradas que generaron una bolsa de premios superior a R$ 4.800.000.\n\nJosé Carlos Barbosa finalizó en segundo lugar por R$ 875.000 tras el acuerdo, y Gregory Fabião completó el podio en tercero por R$ 470.000. El festival fue auspiciado por Neymar Jr., quien actuó como anfitrión pero quedó fuera de la premiación por poco. Otros jugadores destacados del poker brasileño que cobraron incluyeron a Ax de Castro (Campeón Brasileño de Poker), Thiago Crema y Léo Rizzo, quienes cayeron próximos a la mesa final.\n\nEl 10K VIP del evento, que cerró la temporada 2026 del Campeonato Brasileño de Poker, fue ganado por Marcos Sketch con R$ 320.000 tras 176 inscripciones y un prize pool cercano a R$ 1.400.000."
+            },
+            "version_notas": {
+              "titulo": "Gabriel Medeiros gana el Main Event del BSOP ONE Neymar Jr. Edition por R$ 875,000",
+              "resumen": "Gabriel Medeiros ganó el Main Event del BSOP ONE Neymar Jr. Edition y cobró R$ 875,000 tras cerrar un acuerdo de división del premio con José Carlos Barbosa, el vicecampeón, que recibió la misma cantidad.",
+              "cuerpo": "El Main Event reunió 280 entradas y su prize pool superó los R$ 4,8 millones. Medeiros y Barbosa llegaron al final y repartieron el premio mediante un acuerdo, así que ambos se llevaron R$ 875,000, según detalló [PokerNews Brasil](https://br.pokernews.com/noticias/2026/12/gabriel-medeiros-main-event-recorde-bsop-one-68519.htm).\nGregory Fabião terminó tercero y cobró R$ 470,000. Neymar Jr., anfitrión de la noche, quedó fuera de la premiación por poco, y Ax de Castro, Thiago Crema y Léo Rizzo cayeron cerca de la mesa final.\nEl 10K, con 176 entradas, cerró la temporada 2026 del Campeonato Brasileiro de Poker. Su prize pool se acercó a los R$ 1,4 millones. Marcos Sketch lo ganó y cobró R$ 320,000, Mateus Fraiz fue vicecampeón con R$ 210,000 y Martin Peralta, de Colombia, completó el podio con R$ 140,000.\nEl 1K Ladies Event recibió 37 mujeres. Sofia Espanha se quedó con el título y R$ 10,000, y Nathalya Siqueira fue la vicecampeona con R$ 7,000.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Nacionalidad de Gabriel Medeiros (la tarjeta dice «a confirmar»; la fuente recibida no la da) y de los demás jugadores, salvo Martin Peralta (Colombia, según la fuente).",
+                "Fecha del evento y de la mesa final: la fuente recibida no la indica y la fecha de la noticia (2026-12-22) no es la del evento.",
+                "Si el Main Event fue «récord»: figura en el titular de la tarjeta y en la URL de la fuente, pero ningún hecho recibido lo respalda ni dice con respecto a qué.",
+                "Sede del evento y cómo se desarrolló la división del premio (fichas de cada jugador al cerrarla).",
+                "Salas y serie: la tarjeta no trae datos."
+              ],
+              "costo_usd": 0.033168
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "22 dic 2026",
+            "titulo": "Agustín Cairó es Player of the Year del Circuito Argentino de Poker 2026",
+            "resumen": "Agustín Cairó de Junín se coronó Player of the Year del Circuito Argentino de Poker 2026 con 1.899,63 puntos, sumando dos títulos en Main Events y múltiples victorias en eventos especiales.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-22",
+                "url": "https://codigopoker.com/noticias/torneos/agustin-cairo-jugador-del-2026"
+              }
+            ],
+            "cuerpo": "Agustín Cairó se consagró Player of the Year del Circuito Argentino de Poker (CAP) 2026 tras una temporada destacada en la que acumuló 1.899,63 puntos. A pesar de llegar a la Gran Final con ventaja, Cairó debió esperar hasta la última jornada en Rosario, logrando sumar 40,05 puntos en la final para mantener su liderato.\n\nLa temporada de Cairó comenzó con una victoria emocionante en el CAP de Bariloche, donde derrotó al alemán Manig Loeser. Su bicampeonato en los Main Events de Bariloche y Puerto Iguazú, sumado a victorias en el Daily KO y Monster Stack en diversas fechas de Santa Rosa, le permitieron consolidar su posición en la carrera.\n\nSus perseguidores más cercanos fueron Lucio Vélez con 1.667,02 puntos y Joaquín Piergentile con 1.649,61 puntos, quien logró una remontada notable durante la temporada.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2023/11/07140426/MAIN-EVENT-DIA-1B-Agustin-Cairo.jpg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2023/11/07140426/MAIN-EVENT-DIA-1B-Agustin-Cairo.jpg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/agustin-cairo-jugador-del-2026"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Agustín Cairó es Player of the Year del Circuito Argentino de Poker 2026",
+              "resumen": "Agustín Cairó de Junín se coronó Player of the Year del Circuito Argentino de Poker 2026 con 1.899,63 puntos, sumando dos títulos en Main Events y múltiples victorias en eventos especiales.",
+              "cuerpo": "Agustín Cairó se consagró Player of the Year del Circuito Argentino de Poker (CAP) 2026 tras una temporada destacada en la que acumuló 1.899,63 puntos. A pesar de llegar a la Gran Final con ventaja, Cairó debió esperar hasta la última jornada en Rosario, logrando sumar 40,05 puntos en la final para mantener su liderato.\n\nLa temporada de Cairó comenzó con una victoria emocionante en el CAP de Bariloche, donde derrotó al alemán Manig Loeser. Su bicampeonato en los Main Events de Bariloche y Puerto Iguazú, sumado a victorias en el Daily KO y Monster Stack en diversas fechas de Santa Rosa, le permitieron consolidar su posición en la carrera.\n\nSus perseguidores más cercanos fueron Lucio Vélez con 1.667,02 puntos y Joaquín Piergentile con 1.649,61 puntos, quien logró una remontada notable durante la temporada."
+            },
+            "version_notas": {
+              "titulo": "Agustín Cairó es Player of the Year del Circuito Argentino de Poker 2026",
+              "resumen": "Agustín Cairó, de Junín, se consagró Player of the Year del Circuito Argentino de Poker 2026 al terminar la temporada con 1.899,63 puntos, por delante de Lucio Vélez (1.667,02) y Joaquín Piergentile (1.649,61).",
+              "cuerpo": "Cairó cerró el año como el mejor del ranking anual con dos victorias en Main Events, en Bariloche y en Puerto Iguazú. Vélez terminó segundo y Piergentile, tercero, según detalló [Código Poker](https://codigopoker.com/noticias/torneos/agustin-cairo-jugador-del-2026) en su cobertura del cierre del circuito.\nLa última fecha se disputó en Rosario y la Gran Final tuvo una última jornada decisiva. Allí Piergentile pasó de la novena a la tercera posición del ranking, el salto más grande de esa etapa.\nEl primer título de Cairó en el circuito llegó en el Main Event de Bariloche, disputado del 5 al 8 de febrero, con 320 inscriptos de $500 y $28K para el campeón. En el heads-up venció al alemán Manig Loeser, como recoge [Poker-Red](https://www.poker-red.com/noticias/agustin-cairo-fue-el-ganador-del-main-event-del-cap-bariloche-2026).\nEl segundo título fue el del Main Event de Iguazú, que ya cubrimos en [esta nota sobre el Main Event de Iguazú](https://latam.gipsyteam.com/news/22-09-2026/cap-resultados-agustin-cairo-gano-main-event-iguazu-26). Según [Poker10](https://poker10la.net/cap-iguazu-agustin-cairo-segundo-titulo-y-mas-lider-que-nunca/), con esa victoria Cairó reforzó su liderazgo en el ranking anual, posición que sostuvo hasta el final de la temporada.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Nacionalidad de Agustín Cairó: la fuente sólo dice que es de Junín, una ciudad, y no da el país",
+                "Fecha de la última fecha en Rosario y de la Gran Final",
+                "Premio u otro reconocimiento que recibe el Player of the Year (no figura en la fuente)",
+                "Cifras del contexto que no coinciden: Poker10 da 1.362 puntos de Cairó antes de Iguazú y 1.362,78 tras Santa Rosa; no se usaron",
+                "Fecha del Main Event de Iguazú (la fecha de la nota del sitio es de la publicación, no del evento)"
+              ],
+              "costo_usd": 0.035657
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 18736,
+        "tokens_cache_escritura": 49644,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 8869,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.125136
+      },
+      "recoleccion": {
+        "corte": "2026-12-21T09:00:35Z",
+        "motivo_corte": "última corrida exitosa (2026-12-21 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 126,
+            "por_orden": 99,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 3,
+            "por_tematica": 15
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 4
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "GamblingNews": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 10,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 1,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 1,
+              "enviados": 2
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 3,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 4,
+              "enviados": 3
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 14,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 9,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 18,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 17,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 3
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 24,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 22,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 9
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 20,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 4
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 9,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 275,
+        "titulares_nuevos": 32,
+        "titulares_enviados": 32,
+        "pendientes_enviados": 13,
+        "articulos_abiertos": 20,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 17,
+        "fuentes_con_fallo": 1,
+        "fuentes_en_pausa": 3,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 4,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 4
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 0,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": true,
+            "prioritarios": 0,
+            "por_tematica": 10,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 4,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 3,
+            "por_fecha": 1,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 1,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 3,
+            "modo": "fecha",
+            "leidos": 6,
+            "por_fecha": 3,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 2,
+            "por_tematica": 4,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "fallo",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 14,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 9,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 18,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 3,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 17,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 24,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 9,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 22,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 2,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 9
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 4,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 20,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 4
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 9,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 4
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 10,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 1,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 1,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 3,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 4,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 14,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 9,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 18,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 17,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 24,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 22,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 9
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 20,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 4
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 9,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "Cambios tributarios de juego de 2026 dejan a jugadores de póker en incertidumbre ante futuro regulatorio",
+          "motivo": "párrafo del cuerpo sin respaldo en la fuente (quitado)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Garrett Adelstein lanza documental de 4 horas sobre la controvertida mano J-4 con Robbi Jade Lew",
+          "motivo": "repetida",
+          "fuentes": [
+            "PokerNews Brasil",
+            "Código Poker"
+          ],
+          "previo": "Garrett Adelstein lanza documental de 4 horas 35 minutos sobre la controversia Jack-Four con Robbi Jade Lew"
+        },
+        {
+          "titulo": "World Poker Tour anuncia a Snoop Dogg como nuevo embajador de marca",
+          "motivo": "oración quitada (cifra «20», fecha «diciembre»): «El World Poker Tour anunció a Snoop Dogg como su nuevo embaj»",
+          "fuentes": [
+            "Poker Media Australia"
+          ]
+        },
+        {
+          "titulo": "World Poker Tour anuncia a Snoop Dogg como nuevo embajador de marca",
+          "motivo": "resumen vacío tras quitar lo que no está en la fuente",
+          "fuentes": [
+            "Poker Media Australia"
+          ]
+        },
+        {
+          "titulo": "PokerStars lanza New Year Series 2027 con 256 torneos y $9.8 millones garantizados",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "PokerStars en FanDuel es único sitio regulado estadounidense en ofrecer progressive mystery bounties",
+          "motivo": "oración quitada (lugar «estados unidos»): «PokerStars en FanDuel se convirtió en el único operador de p»",
+          "fuentes": [
+            "Pokerfuse"
+          ]
+        },
+        {
+          "titulo": "PokerStars en FanDuel es único sitio regulado estadounidense en ofrecer progressive mystery bounties",
+          "motivo": "resumen vacío tras quitar lo que no está en la fuente",
+          "fuentes": [
+            "Pokerfuse"
+          ]
+        },
+        {
+          "titulo": "Empresario británico desarrolla caja de dealer especial para prevenir trampas con cámaras ocultas",
+          "motivo": "cargo no indicado por la fuente en el título (empresario)",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Gabriel Medeiros [nacionalidad a confirmar] gana Main Event récord del BSOP ONE Neymar Jr. Edition por R$ 875.000",
+          "motivo": "marca de nacionalidad agregada",
+          "fuentes": [
+            "PokerNews Brasil"
+          ]
+        },
+        {
+          "titulo": "Matías Cirigliano gana Main Event de Gran Final del CAP 2026 en Rosario",
+          "motivo": "repetida",
+          "fuentes": [
+            "Circuito Argentino de Poker"
+          ],
+          "previo": "Matías Cirigliano [nacionalidad a confirmar] gana Main Event de Gran Final del CAP Rosario por $58.435; primer título"
+        },
+        {
+          "titulo": "Nueva York abre Resorts World NYC, su primera sala legal de póker en casino",
+          "motivo": "repetida",
+          "fuentes": [
+            "PokerNews en español"
+          ],
+          "previo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2"
+        },
+        {
+          "titulo": "Locanda Casino by Cipriani abre poker room en Punta del Este sin comisión en Navidad",
+          "motivo": "sin dato concreto (nombre, monto o evento)",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Jamie Gold anuncia WSOP Super Circuit Latin America en Punta Cana del 24 de enero al 2 de febrero",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://pokerfuse.com/latest-news/2026/12/wpt-world-championship-wraps-las-vegas-chenxiang/",
+          "motivo": "oración quitada (cifra «16.758.000»): «El torneo generó una bolsa de $16.758.000 con 214 pagados.»"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://pokerfuse.com/latest-news/2026/12/wpt-world-championship-wraps-las-vegas-chenxiang/",
+          "motivo": "oración quitada (cifra «110», nombre propio «Jesse», nombre propio «McVicker»): «Miao llegó como chip leader con 110 big blinds y definió con»"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
+          "motivo": "oración quitada (cifra «6», cifra «99», cifra «88»): «Michael Wilklow quedó 6° por $480.000 tras perder con 99 con»"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
+          "motivo": "oración quitada (cifra «5»): «Mitchell Hynam 5° por $630.000.»"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
+          "motivo": "oración quitada (cifra «4»): «Francisco Zufia 4° por $840.000.»"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://es.pokernews.com/noticias/2026/12/francisco-zufia-firma-un-cuarto-puesto-de-845-000-en-el-wpt-54617.htm",
+          "motivo": "oración quitada (cifra «4», lugar «espana»): «Francisco Zufía (España) firmó 4° lugar por €845.000.»"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://es.pokernews.com/noticias/2026/12/francisco-zufia-firma-un-cuarto-puesto-de-845-000-en-el-wpt-54617.htm",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «CrorePlay»"
+        },
+        {
+          "motivo": "cambio en sala descartado: el dato o la sala no figuran tal cual en la nota"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «888»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «888»"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 7,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 5070,
+        "tokens_salida": 474,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.00744
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 13,
+        "enviadas": 35,
+        "archivo": 10,
+        "rescatada": false,
+        "costo_usd": 0.00744,
+        "salas": 3
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 135930,
+        "aviso": ""
+      },
+      "temas": [
+        {
+          "tema": "PartyPoker Tour",
+          "linea": "Ayush Gandhi ganó el PartyPoker Tour London Main Event tras una mesa final con 421 inscripciones y £187.345 en bolsa de premios.",
+          "novedades": [
+            {
+              "aporta": "Gandhi recolectó £28.350 tras un acuerdo en heads-up y ganó un paquete online de £1.000. Es campeón del WSOP Circuit ring desde noviembre de 2025 y ganador del Hendon Mob Championship en diciembre de 2026 por £8.050.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-21",
+              "url": "https://www.pokernews.com/news/2026/12/gandhi-grateful-for-partypoker-tour-london-main-event-win-53067.htm",
+              "hora": "12:00",
+              "fuente": "PokerNews"
+            }
+          ]
+        },
+        {
+          "tema": "WPT World Championship",
+          "linea": "Chenxiang Miao se coronó campeón del WPT World Championship 2026 tras vencer a 1.710 inscripciones y ganar $2.018.000, el mayor score de su carrera.",
+          "novedades": [
+            {
+              "aporta": "Field incluyó a Phil Ivey y John Hennigan. Incluía mystery bounty pool de $1.000.000.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-21",
+              "url": "https://pokerfuse.com/latest-news/2026/12/wpt-world-championship-wraps-las-vegas-chenxiang/",
+              "hora": "12:48",
+              "fuente": "Pokerfuse"
+            },
+            {
+              "aporta": "Miao ganó el flip decisivo contra McVicker tras acuerdo. McVicker fue runner-up.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-22",
+              "url": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
+              "hora": "04:30",
+              "fuente": "PokerListings"
+            },
+            {
+              "aporta": "El torneo comenzó con 1.710 entradas. Mesa final de seis jugadores. Miao era chip leader; McVicker tenía stack abajo del promedio. Wilklow entró con el menor stack.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-21",
+              "url": "https://br.pokernews.com/noticias/2026/12/chenxiang-miao-vence-wpt-world-championship-68518.htm",
+              "hora": "18:00",
+              "fuente": "PokerNews Brasil"
+            },
+            {
+              "aporta": "Alan Ferraro cerró 2026 con resultado en WPT World Championship.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-22",
+              "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-estados-unidos/alan-ferraro-wpt-world-championship",
+              "fuente": "Código Poker"
+            },
+            {
+              "aporta": "Francisco Zufia firmó 4° en WPT World Championship por $845.000.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-22",
+              "url": "https://www.poker-red.com/noticias/francisco-zufia-firma-el-resultado-de-su-vida-4.o-en-el-wpt-world-championship-por-845.000-USD",
+              "fuente": "Poker Red"
+            }
+          ]
+        },
+        {
+          "tema": "High Stakes",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "HarryHalfPotter se corona campeón y recibe $160.000 en premios más viaje a Las Vegas.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-22",
+              "url": "https://www.cardplayer.com/poker-news/1807048-coinpoker-crowns-high-stakes-cash-game-world-champion",
+              "hora": "06:21",
+              "fuente": "CardPlayer"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 13666,
+        "tokens_salida": 8395,
+        "tokens_cache_escritura": 49644,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.117696
+      },
+      "registro": {
+        "hechos": 7,
+        "cambios_salas": 0,
+        "paises_confirmados": 0
+      },
+      "notas_tarjetas": {
+        "tarjetas": 4,
+        "hechas": 4,
+        "listas": 4,
+        "saltadas": {},
+        "costo_usd": 0.298347,
+        "investigacion_usd": 0.0717
+      }
+    }
+  ]
+}

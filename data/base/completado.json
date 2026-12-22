@@ -17755,6 +17755,60 @@
       "hechos_con_fuente": 13,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-22-4e434c17": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-22",
+      "hechos": 19,
+      "hechos_con_fuente": 19,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-22-1906a6e7": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-22",
+      "hechos": 18,
+      "hechos_con_fuente": 18,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-22-c4c4ac60": {
+      "jugadores": [
+        {
+          "nombre": "Martin Peralta",
+          "pais": "Colombia"
+        }
+      ],
+      "serie_propuesta": "BSOP ONE",
+      "festival": "BSOP ONE Neymar Jr. Edition",
+      "evento": "Main Event",
+      "premio": "R$ 875.000",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-22",
+      "hechos": 16,
+      "hechos_con_fuente": 16,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-22-a0535292": {
+      "pais_evento": "Argentina",
+      "jugadores": [
+        {
+          "nombre": "Agustín Cairó",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Manig Loeser",
+          "pais": "Alemania"
+        }
+      ],
+      "serie": "CAP",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-22",
+      "hechos": 9,
+      "hechos_con_fuente": 9,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -17851,6 +17905,7 @@
     "Winter Giveaway Series": 1,
     "CoinMillion": 1,
     "Winamax Poker Open": 1,
-    "888": 1
+    "888": 1,
+    "BSOP ONE": 1
   }
 }

@@ -237,24 +237,6 @@
   ],
   "menciones": [
     {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1791956-australia-poker-tournament-robbery-found-to-be-inside-job",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-08"
-    },
-    {
-      "dominio": "royalsea.com",
-      "articulo": "https://www.poker-red.com/noticias/imran-pirmohamed-campeon-en-murcia-por-21.500-eu",
-      "enlace": "https://royalsea.com/hu/casino/slots/game/n2-novomatic-book-of-ra-deluxe-6",
-      "fecha": "2026-12-08"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1796363-coinpoker-brings-full-poker-room-experience-to-desktop-browsers",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-08"
-    },
-    {
       "dominio": "globalpoker.com",
       "articulo": "https://www.pokerlistings.com/news/global-poker-exits-utah-state-gambling-crackdown",
       "enlace": "https://media.globalpoker.com/vgwholdings89e8-vgw-prod-817c/media/261201-POL-POK-TCs-31-0.pdf",
@@ -913,6 +895,84 @@
       "articulo": "https://www.pokernews.com/news/2026/12/betrivers-poker-wins-player-value-award-53039.htm",
       "enlace": "https://pokerindustrypro.com/news/article/pro-online-poker-awards-2026-winners",
       "fecha": "2026-12-21"
+    },
+    {
+      "dominio": "njoag.gov",
+      "articulo": "https://www.pokerlistings.com/news/new-jersey-councilman-anand-shah-10-years-prison-illegal-poker",
+      "enlace": "https://www.njoag.gov/prospect-park-councilman-lucchese-crime-family-members-among-those-sentenced-for-roles-in-illegal-gambling-operation/",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "cardplayer.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-10-big-beautiful-bill-gambling-tax-52950.htm",
+      "enlace": "https://www.cardplayer.com/poker-news/1748781-house-ways-means-committee-passes-bill-to-repeal-2026-gambling-tax-change",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "capoker.com.ar",
+      "articulo": "https://codigopoker.com/noticias/torneos/agustin-cairo-jugador-del-2026",
+      "enlace": "https://capoker.com.ar",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "locandapunta.com",
+      "articulo": "https://codigopoker.com/noticias/cipriani-locanda-cash-poker-sin-rake",
+      "enlace": "https://locandapunta.com/casino/",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1807060-croreplay-rings-in-the-new-year-with-500000-giveaway",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "poker.pro",
+      "articulo": "https://www.pokernews.com/news/2026/12/gandhi-grateful-for-partypoker-tour-london-main-event-win-53067.htm",
+      "enlace": "https://www.poker.pro/",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "raig.org",
+      "articulo": "https://www.pokernews.com/news/2026/12/gandhi-grateful-for-partypoker-tour-london-main-event-win-53067.htm",
+      "enlace": "https://www.raig.org/",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "gamblingtherapy.org",
+      "articulo": "https://www.pokernews.com/news/2026/12/gandhi-grateful-for-partypoker-tour-london-main-event-win-53067.htm",
+      "enlace": "https://www.gamblingtherapy.org/en",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "responsiblegambling.org",
+      "articulo": "https://www.pokernews.com/news/2026/12/gandhi-grateful-for-partypoker-tour-london-main-event-win-53067.htm",
+      "enlace": "https://www.responsiblegambling.org/",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "wpt.com",
+      "articulo": "https://pokerfuse.com/latest-news/2026/12/wpt-world-championship-wraps-las-vegas-chenxiang/",
+      "enlace": "http://www.wpt.com/",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
+      "enlace": "https://www.pokernews.com/news/2026/12/wpt-world-championship-final-table-53062.htm",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "tightpoker.com",
+      "articulo": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
+      "enlace": "https://www.tightpoker.com/news/chenxiang-miao-wins-wpt-world-championship-for-career-high-score/",
+      "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "somuchpoker.com",
+      "articulo": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
+      "enlace": "https://somuchpoker.com/news/chenxiang-miao-wins-wpt-world-championship-2026",
+      "fecha": "2026-12-22"
     }
   ]
 }
