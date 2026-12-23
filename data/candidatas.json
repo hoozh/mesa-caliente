@@ -237,48 +237,6 @@
   ],
   "menciones": [
     {
-      "dominio": "globalpoker.com",
-      "articulo": "https://www.pokerlistings.com/news/global-poker-exits-utah-state-gambling-crackdown",
-      "enlace": "https://media.globalpoker.com/vgwholdings89e8-vgw-prod-817c/media/261201-POL-POK-TCs-31-0.pdf",
-      "fecha": "2026-12-09"
-    },
-    {
-      "dominio": "utah.gov",
-      "articulo": "https://www.pokerlistings.com/news/global-poker-exits-utah-state-gambling-crackdown",
-      "enlace": "https://attorneygeneral.utah.gov/utah-sues-stake/",
-      "fecha": "2026-12-09"
-    },
-    {
-      "dominio": "courtlistener.com",
-      "articulo": "https://www.pokerlistings.com/news/global-poker-exits-utah-state-gambling-crackdown",
-      "enlace": "https://storage.courtlistener.com/recap/gov.uscourts.utd.168095/gov.uscourts.utd.168095.32.0.pdf",
-      "fecha": "2026-12-09"
-    },
-    {
-      "dominio": "gtowizard.com",
-      "articulo": "https://www.pokernews.com/news/2026/12/gto-wizard-unveils-completely-free-spot-of-the-week-feature-52944.htm",
-      "enlace": "https://gtowizard.com/week/",
-      "fecha": "2026-12-09"
-    },
-    {
-      "dominio": "santepubliquemontreal.ca",
-      "articulo": "https://www.pokerlistings.com/news/quebec-online-poker-igaming-new-government",
-      "enlace": "https://santepubliquemontreal.ca/actualite/jeux-de-hasard-et-dargent-montreal-des-pratiques-qui-se-transforment",
-      "fecha": "2026-12-09"
-    },
-    {
-      "dominio": "abigaming.ca",
-      "articulo": "https://www.pokerlistings.com/news/quebec-online-poker-igaming-new-government",
-      "enlace": "https://www.abigaming.ca/news/albertans-choosing-safe-regulated-igaming/",
-      "fecha": "2026-12-09"
-    },
-    {
-      "dominio": "entaingroup.com",
-      "articulo": "https://www.pokerlistings.com/news/quebec-online-poker-igaming-new-government",
-      "enlace": "https://www.entaingroup.com/news-insights/latest-news/2026/world-cup-fever-to-major-league-soccer-momentum/",
-      "fecha": "2026-12-09"
-    },
-    {
       "dominio": "pokercoaching.com",
       "articulo": "https://www.cardplayer.com/poker-news/1798051-thomas-blanton-wins-wsop-circuit-title-with-quads",
       "enlace": "https://cardplayer.pokercoaching.com/courses",
@@ -973,6 +931,48 @@
       "articulo": "https://www.pokerlistings.com/news/chenxiang-miao-wins-wpt-world-championship-2018000",
       "enlace": "https://somuchpoker.com/news/chenxiang-miao-wins-wpt-world-championship-2026",
       "fecha": "2026-12-22"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1806888-world-series-of-poker-europe-heads-back-to-prague-for-2027",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-23"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.pokerlistings.com/news/acr-poker-payout-delays-players-nagy-silent",
+      "enlace": "https://www.pokernews.com/news/2026/12/acr-poker-payouts-are-slow-52931.htm",
+      "fecha": "2026-12-23"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1808393-coinpoker-player-wins-100000-package-after-20-month-coinmasters",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-23"
+    },
+    {
+      "dominio": "hulopoker.com",
+      "articulo": "https://www.pokerlistings.com/hulopoker-eyes-market-launch-craig-done-interview",
+      "enlace": "https://hulopoker.com/poker",
+      "fecha": "2026-12-23"
+    },
+    {
+      "dominio": "betprosuite.com",
+      "articulo": "https://www.pokerlistings.com/hulopoker-eyes-market-launch-craig-done-interview",
+      "enlace": "https://betprosuite.com/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "dominio": "boletinoficial.gob.ar",
+      "articulo": "https://codigopoker.com/noticias/ley-ludopatia-cambios-poker-argentino",
+      "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352069/20261221?utm_source=chatgpt.com",
+      "fecha": "2026-12-23"
+    },
+    {
+      "dominio": "hustlercasinolive.com",
+      "articulo": "https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew",
+      "enlace": "https://hustlercasinolive.com/j4report/",
+      "fecha": "2026-12-23"
     }
   ]
 }

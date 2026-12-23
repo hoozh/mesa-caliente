@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22 21:29 UTC",
+  "generado": "2026-12-23 12:05 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,436 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-23-ce1c7fc5",
+      "fecha": "2026-12-23",
+      "semana": "2026-W52",
+      "titulo": "WSOP Europe regresa a Praga en 2027 tras romper récords de asistencia",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Alex Foxen",
+          "pais": "",
+          "personalidad": "alex-foxen"
+        }
+      ],
+      "torneo": "WSOP Europe",
+      "pais_evento": "República Checa",
+      "paises": [
+        "República Checa"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$15.311.740",
+          "valor": 15311740.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "2.617 entradas",
+          "valor": 2617.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€5.000",
+          "valor": 5000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€10.000",
+          "valor": 10000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1806888-world-series-of-poker-europe-heads-back-to-prague-for-2027",
+          "dominio": "cardplayer.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "CardPlayer",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "jugadores",
+        "pais_evento"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-23-c829ef3a",
+      "fecha": "2026-12-23",
+      "semana": "2026-W52",
+      "titulo": "Investigador de OpenAI asegura que GPT-Ada creó un bot de poker sobrehumano en 48 horas",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Patrick Leonard",
+          "pais": ""
+        },
+        {
+          "nombre": "Liv Boeree",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/una-ia-crea-en-48-horas-un-bot-de-poker-capaz-de-ganar-a-gto-wizard",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/poker-bot-inteligencia-artificial",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "jugadores"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-23-7915bff6",
+      "fecha": "2026-12-23",
+      "semana": "2026-W52",
+      "titulo": "ACR Poker enfrenta retrasos de pagos de semanas mientras su CEO permanece en silencio",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "ACR"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/acr-poker-payout-delays-players-nagy-silent",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/crece-preocupacion-por-futuro-de-acr-poker-retraso-pagos-54629.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/tension-en-acr-siguen-los-retrasos-en-los-retiros-del-cajero",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 3,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-23-6adae863",
+      "fecha": "2026-12-23",
+      "semana": "2026-W52",
+      "titulo": "GTO Wizard lanza 20+ actualizaciones para Hold'em y PLO4 con mejoras en profundidad y herramientas",
+      "tipo": "software",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "blog.gtowizard.com",
+          "url": "https://blog.gtowizard.com/mega-release-20-upgrades-for-holdem-and-plo4/",
+          "dominio": "blog.gtowizard.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "blog.gtowizard.com",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-23-3c69f533",
+      "fecha": "2026-12-23",
+      "semana": "2026-W52",
+      "titulo": "888LIVE abre su temporada 2027 en Madrid con diez torneos desde €100",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Gorka Akerreta",
+          "pais": "España"
+        },
+        {
+          "nombre": "Raul Gordo",
+          "pais": "España"
+        },
+        {
+          "nombre": "Jake Collins",
+          "pais": "Reino Unido"
+        }
+      ],
+      "torneo": "888LIVE Madrid 2027",
+      "pais_evento": "España",
+      "paises": [
+        "España",
+        "Reino Unido"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€100",
+          "valor": 100.0,
+          "moneda": "€",
+          "campo": "titulo"
+        },
+        {
+          "texto": "€220",
+          "valor": 220.0,
+          "moneda": "€",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€1.500",
+          "valor": 1500.0,
+          "moneda": "€",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€165",
+          "valor": 165.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€330",
+          "valor": 330.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/888live-heads-back-to-madrid-to-open-2027-poker-season-53066.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "888LIVE",
+      "premio": "€50,000",
+      "completado": [
+        "jugadores",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-23-331b6abc",
+      "fecha": "2026-12-23",
+      "semana": "2026-W52",
+      "titulo": "HuloPoker, nueva plataforma de poker online, se prepara para lanzamiento en mercados regulados",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "HuloPoker"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$1",
+          "valor": 1.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/hulopoker-eyes-market-launch-craig-done-interview",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-23-059bae94",
+      "fecha": "2026-12-23",
+      "semana": "2026-W52",
+      "titulo": "Ley de ludopatía argentina entra en vigencia; afecta al poker online y prohíbe publicidad de plataformas",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/ley-ludopatia-cambios-poker-argentino",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
     {
       "id": "2026-12-22-c4c4ac60",
       "fecha": "2026-12-22",
@@ -37983,10 +38413,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38008,12 +38435,6 @@
           "valor": 360000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$200 millones",
-          "valor": 200000000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38061,10 +38482,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -38082,32 +38500,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$500",
-          "valor": 500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,000",
-          "valor": 1000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$669,000",
-          "valor": 669000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "971 manos",
-          "valor": 971.0,
-          "unidad": "manos",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "CardPlayer",
@@ -38144,10 +38537,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "888"
       ],
@@ -38161,14 +38551,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "16 eventos",
-          "valor": 16.0,
-          "unidad": "eventos",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNewsDaily",
@@ -38205,10 +38588,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "Phenom Poker"
       ],
@@ -38262,9 +38642,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38280,14 +38658,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$109,000",
-          "valor": 109000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -38324,10 +38695,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38374,10 +38742,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38409,20 +38774,7 @@
         "España"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$1,500",
-          "valor": 1500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$200,000",
-          "valor": 200000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -38460,10 +38812,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38536,10 +38885,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38559,36 +38905,6 @@
           "valor": 128205.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$73,178",
-          "valor": 73178.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$350,000",
-          "valor": 350000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$851,075",
-          "valor": 851075.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "1.082 entradas",
-          "valor": 1082.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        },
-        {
-          "texto": "125 jugadores",
-          "valor": 125.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38629,10 +38945,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -38649,24 +38962,6 @@
           "valor": 75000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$30,000",
-          "valor": 30000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$4,000",
-          "valor": 4000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "27 participantes",
-          "valor": 27.0,
-          "unidad": "participantes",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38703,10 +38998,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -38739,20 +39031,7 @@
         "Rumanía"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "€15,5 millones",
-          "valor": 15500000.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "32.000 entradas",
-          "valor": 32000.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -38791,10 +39070,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38822,18 +39098,6 @@
           "valor": 412500.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$26.000",
-          "valor": 26000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$4,7 millones",
-          "valor": 4700000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38895,10 +39159,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -38973,10 +39234,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "ACR"
       ],
@@ -39012,24 +39270,6 @@
           "valor": 239819.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$2,650",
-          "valor": 2650.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,505,000",
-          "valor": 1505000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "602 entradas",
-          "valor": 602.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -39077,10 +39317,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -39092,14 +39329,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$250,000",
-          "valor": 250000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -39136,9 +39366,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {

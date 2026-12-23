@@ -681,6 +681,20 @@
         "pokernoticias.com"
       ],
       "estado": "activo"
+    },
+    {
+      "nombre": "Tema: Phil Nagy",
+      "palabras_clave": [
+        "Phil Nagy"
+      ],
+      "alta": "2026-12-23",
+      "ultima_novedad": "2026-12-23",
+      "fuentes": [
+        "poker-red.com",
+        "pokerlistings.com",
+        "pokernews.com"
+      ],
+      "estado": "activo"
     }
   ]
 }

@@ -1,0 +1,1188 @@
+{
+  "fecha": "2026-12-23",
+  "titulo": "23 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-23T12:00:31Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "22 dic 2026",
+          "titulo": "WSOP Europe regresa a Praga en 2027 tras romper récords de asistencia",
+          "resumen": "La World Series of Poker Europe vuelve a la ciudad de Praga del 22 de marzo al 5 de abril de 2027, en el Hilton Prague Atrium. El anuncio se da tras un exitoso 2026 en la misma sede que registró 2.617 entradas y un prize pool récord de $15.311.740.",
+          "fuentes": [
+            {
+              "nombre": "CardPlayer",
+              "fecha": "2026-12-22",
+              "url": "https://www.cardplayer.com/poker-news/1806888-world-series-of-poker-europe-heads-back-to-prague-for-2027",
+              "hora": "15:27"
+            }
+          ],
+          "cuerpo": "Tras el cambio de sede y fechas en 2026, la WSOP Europe regresa al Hilton Prague Atrium en 2027 con las mismas fechas de primavera. El Main Event está programado del 26 de marzo al 1º de abril con un buy-in reducido a €5.000 (antes era €10.000), un cambio que los jugadores recibieron positivamente.\n\nLos jugadores dejaron claro que Praga es el hogar correcto para WSOP Europe\".\n\nEl festival de 2026 en Praga marcó un hito para la serie, con el mayor prize pool en sus dos décadas de historia. Los cambios en el buy-in y la ubicación de primavera en lugar del otoño (cuando se jugaba en King's Resort Rozvadov durante años) demostraron ser atractivos para los participantes.",
+          "imagen": "https://www.cardplayer.com/wp-content/uploads/2026/12/WSOPE-27.jpeg",
+          "imagenes": [
+            {
+              "url": "https://www.cardplayer.com/wp-content/uploads/2026/12/WSOPE-27.jpeg",
+              "fuente": "CardPlayer",
+              "enlace": "https://www.cardplayer.com/poker-news/1806888-world-series-of-poker-europe-heads-back-to-prague-for-2027"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "WSOP Europe regresa a Praga en 2027 tras romper récords de asistencia",
+            "resumen": "La World Series of Poker Europe vuelve a la ciudad de Praga del 22 de marzo al 5 de abril de 2027, en el Hilton Prague Atrium. El anuncio se da tras un exitoso 2026 en la misma sede que registró 2.617 entradas y un prize pool récord de $15.311.740.",
+            "cuerpo": "Tras el cambio de sede y fechas en 2026, la WSOP Europe regresa al Hilton Prague Atrium en 2027 con las mismas fechas de primavera. El Main Event está programado del 26 de marzo al 1º de abril con un buy-in reducido a €5.000 (antes era €10.000), un cambio que los jugadores recibieron positivamente.\n\nLos jugadores dejaron claro que Praga es el hogar correcto para WSOP Europe\".\n\nEl festival de 2026 en Praga marcó un hito para la serie, con el mayor prize pool en sus dos décadas de historia. Los cambios en el buy-in y la ubicación de primavera en lugar del otoño (cuando se jugaba en King's Resort Rozvadov durante años) demostraron ser atractivos para los participantes."
+          },
+          "version_notas": {
+            "titulo": "WSOP Europe regresa a Praga en 2027: del 22 de marzo al 5 de abril en el Hilton Prague Atrium",
+            "resumen": "La WSOP Europe volverá al Hilton Prague Atrium, en Praga, del 22 de marzo al 5 de abril de 2027, con el Main Event previsto del 26 de marzo al 1 de abril. El anuncio llega tras la edición de 2026, que reunió 2.617 entradas y un prize pool de $15,311,740.",
+            "cuerpo": "La WSOP Europe 2027 se disputará del 22 de marzo al 5 de abril en el Hilton Prague Atrium, según [anunció](https://www.cardplayer.com/poker-news/1806888-world-series-of-poker-europe-heads-back-to-prague-for-2027) CardPlayer. El Main Event está previsto del 26 de marzo al 1 de abril.\nLa decisión se apoya en lo ocurrido este año. En 2026 el festival se trasladó al Hilton Prague Atrium y pasó a jugarse en primavera. Ese año el buy-in del Main Event bajó de €10.000 a €5.000, y el festival batió récords con 2.617 entradas. El prize pool fue de $15,311,740, el mayor en las dos décadas del torneo.\nGregory Chochon, director de operaciones de WSOP, explicó el regreso: “Volver al Hilton Prague Atrium en 2027, junto con King's Resort, fue una decisión fácil tras la energía y la afluencia récord de la primavera pasada”. Agregó que “los jugadores dejaron claro que Praga es el hogar adecuado para el WSOP Europe”.\nLa carrera al Jugador del Año de la WSOP comenzó en el WSOPE de 2026 y abarcó los tres grandes festivales de brazaletes. Ese formato volverá en 2027.\nAlex Foxen fue el primer campeón del Jugador del Año con las nuevas reglas. Ganó $8,000,000 como campeón del super main event de $26,000 del WSOP Paradise 2026 y, con esa victoria, consiguió su quinto brazalete de oro.\nLos organizadores aún no publicaron el calendario completo del WSOP Europe 2027 y esperan anunciarlo en las próximas semanas.",
+            "tipo_nota": "B",
+            "estado": "lista",
+            "parrafos": 6,
+            "errores": 0,
+            "avisos": 2,
+            "por_confirmar": [
+              "Nacionalidad de Alex Foxen y de Gregory Chochon: la fuente no la da",
+              "Fecha en que se disputó la edición 2026 del WSOP Europe: la fuente no la da",
+              "Calendario completo del WSOP Europe 2027: los organizadores aún no lo publicaron",
+              "Buy-in y fechas del Main Event 2027 más allá de las fechas anunciadas: no figuran en la fuente"
+            ],
+            "costo_usd": 0.198414
+          }
+        },
+        {
+          "clasificacion": "discusion",
+          "fecha": "23 dic 2026",
+          "titulo": "ACR Poker enfrenta retrasos de pagos de semanas mientras su CEO permanece en silencio",
+          "resumen": "Desde hace varias semanas, jugadores de ACR Poker reportan retrasos significativos en los retiros de fondos, con esperas de hasta 10 o más días. El CEO de Winning Poker Network, Phil Nagy, no ha hecho comentarios públicos sobre los atrasos, y la sala no ha confirmado ni explicado los problemas.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2026-12-23",
+              "url": "https://www.pokerlistings.com/news/acr-poker-payout-delays-players-nagy-silent",
+              "hora": "04:30"
+            },
+            {
+              "nombre": "PokerNews en español",
+              "fecha": "2026-12-23",
+              "url": "https://es.pokernews.com/noticias/2026/12/crece-preocupacion-por-futuro-de-acr-poker-retraso-pagos-54629.htm",
+              "hora": "08:19"
+            },
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-23",
+              "url": "https://www.poker-red.com/noticias/tension-en-acr-siguen-los-retrasos-en-los-retiros-del-cajero"
+            }
+          ],
+          "cuerpo": "Los problemas comenzaron hace varias semanas, según reportes de diciembre 20. Adam Hendrix, finalista del Main Event de las WSOP 2025, fue uno de los primeros jugadores en hacer público su malestar, reportando esperas de 6 y 12 días en retiros consecutivos. El profesional Bryan Paris indicó que sus retiros llegaban después de aproximadamente 10 días.\n\nSegún reportes, cientos de jugadores han compartido quejas similares en redes sociales. Ni ACR Poker ni Winning Poker Network han emitido un comunicado oficial explicando los retrasos ni confirmando problemas de liquidez. La sala tampoco ha respondido a las solicitudes de comentarios.\n\nEl silencio mantenido por la dirección de la sala ha generado preocupación adicional entre la comunidad."
+        },
+        {
+          "clasificacion": "discusion",
+          "fecha": "23 dic 2026",
+          "titulo": "HuloPoker, nueva plataforma de poker online, se prepara para lanzamiento en mercados regulados",
+          "resumen": "HuloPoker, fundada por Craig Done, está en preparativos para entrar en mercados regulados.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2026-12-23",
+              "url": "https://www.pokerlistings.com/hulopoker-eyes-market-launch-craig-done-interview",
+              "hora": "11:47"
+            }
+          ],
+          "cuerpo": "Craig Done, CEO de HuloPoker, indicó que la compañía aún evalúa mercados en función de su potencial comercial, entorno regulatorio y requisitos de licencia.\n\nAunque se enfoca principalmente en poker, HuloPoker busca expandirse también hacia la industria de casinos online más amplia.\n\nLos analistas predicen que la industria de casinos online en general alcanzará ingresos de más de $1 billón para 2030.",
+          "imagen": "https://www.pokerlistings.com/wp-content/uploads/2026/12/HuloPoker.jpeg",
+          "imagenes": [
+            {
+              "url": "https://www.pokerlistings.com/wp-content/uploads/2026/12/HuloPoker.jpeg",
+              "fuente": "PokerListings",
+              "enlace": "https://www.pokerlistings.com/hulopoker-eyes-market-launch-craig-done-interview"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "HuloPoker, nueva plataforma de poker online, se prepara para lanzamiento en mercados regulados",
+            "resumen": "HuloPoker, fundada por Craig Done, está en preparativos para entrar en mercados regulados.",
+            "cuerpo": "Craig Done, CEO de HuloPoker, indicó que la compañía aún evalúa mercados en función de su potencial comercial, entorno regulatorio y requisitos de licencia.\n\nAunque se enfoca principalmente en poker, HuloPoker busca expandirse también hacia la industria de casinos online más amplia.\n\nLos analistas predicen que la industria de casinos online en general alcanzará ingresos de más de $1 billón para 2030."
+          },
+          "version_notas": {
+            "titulo": "HuloPoker se prepara para mercados regulados, pero aún no tiene licencias",
+            "resumen": "HuloPoker, una nueva plataforma de poker online fundada por Craig Done, se prepara para lanzarse en mercados regulados. La plataforma está activa, pero todavía no cuenta con licencias y la empresa aún evalúa en qué jurisdicciones operará.",
+            "cuerpo": "HuloPoker es una nueva plataforma de poker online que se prepara para su lanzamiento en el mercado. Su fundador y CEO, Craig Done, tiene base en el Reino Unido y explicó el estado del proyecto en una entrevista con [PokerListings](https://www.pokerlistings.com/hulopoker-eyes-market-launch-craig-done-interview). La plataforma está activa, pero aún no ha obtenido licencias.\nLa decisión sobre dónde operar sigue abierta. “Nuestra intención es evaluar los mercados según su potencial comercial, su entorno regulatorio y sus requisitos de licencia antes de decidir dónde operar”, dijo Craig Done. El directivo agregó que establecer la estructura corporativa, de licencias y de cumplimiento adecuada es “una de las prioridades clave” antes de entrar en mercados regulados.\nEl contexto regulatorio es variado. El poker online es legal en el Reino Unido y en muchos otros países europeos, mientras que en Estados Unidos más estados consideran regular la industria. Virginia podría ser el próximo en legalizar, y sus legisladores volverán a revisar un proyecto de ley a principios del próximo año.\nLa propuesta de HuloPoker no se limita al poker. “Nuestro principal diferenciador es que HuloPoker está diseñado como un ecosistema de juegos más amplio y no solo de poker”, afirmó Craig Done. Además de Texas Hold'em, la plataforma ofrece juegos de casino en vivo, tragamonedas y minijuegos a través de proveedores integrados, y apunta a la industria más amplia de casinos online, que según analistas superará los $1 billón en ingresos para 2030. Su modelo de sucursales y tiendas permite a socios comerciales locales crear sus propias redes de tiendas y jugadores afiliados.\nDone dice que la empresa prefirió construir su propia plataforma en lugar de depender de una solución de terceros, y que un equipo de desarrollo de dos personas la armó desde cero. Antes de HuloPoker, creó BethoundPro, una plataforma británica de automatización de apuestas en galgos conectada a 21 sitios de casas de apuestas, que luego se expandió a otros deportes con BetProSuite.\nAhora la empresa busca socios con experiencia en licencias, desarrollo comercial, pagos y operaciones en mercados locales. La meta, según Craig Done, es convertir HuloPoker en una plataforma internacional integral de juegos y apuestas que incluya eventualmente apuestas deportivas.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 6,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Nacionalidad de Craig Done: la fuente solo dice que tiene base en el Reino Unido.",
+              "En qué jurisdicciones operará HuloPoker y cuándo espera obtener licencias o lanzarse: la fuente no da jurisdicciones ni fechas.",
+              "Año exacto de la nueva revisión del proyecto de ley en Virginia: la fuente dice «a principios del próximo año» y la nota no trae fecha de publicación.",
+              "Cifra de «más de 1 billón de dólares» para 2030: confirmar si se trata de $1 billón (1 trillion en inglés) y qué analistas la proyectan.",
+              "Qué significa exactamente que la plataforma esté «activa» sin licencias y quién puede acceder a ella.",
+              "Alcance real del modelo de sucursales y tiendas y quiénes serían los socios locales."
+            ],
+            "costo_usd": 0.035873
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "21 dic 2026",
+          "titulo": "GTO Wizard lanza 20+ actualizaciones para Hold'em y PLO4 con mejoras en profundidad y herramientas",
+          "resumen": "Las novedades incluyen soporte para óvers profundos de hasta 1.000bb, carga de spots de torneo desde historial de manos, un rastreador gratuito, y nuevas dinámicas de tamaño de apuestas para PLO4.",
+          "fuentes": [
+            {
+              "nombre": "blog.gtowizard.com",
+              "fecha": "2026-12-21",
+              "url": "https://blog.gtowizard.com/mega-release-20-upgrades-for-holdem-and-plo4/",
+              "hora": "17:09"
+            }
+          ],
+          "cuerpo": "Entre las principales mejoras del software de entrenamiento está la capacidad de que GTO Wizard AI elija tamaños de apuestas de 3-way, permitiendo que los usuarios carguen cualquier spot de torneo directamente desde un historial de manos. Las soluciones personalizadas ahora alcanzan profundidades de 1.000bb.\n\nPara jugadores de PLO4, la actualización incluye opciones de tamaño dinámico mejoradas. Además, se agregó un rastreador de manos gratuito para los usuarios.\n\nLa plataforma también lanzó nuevas mesas de cash de 6-max en PokerArena, expandiendo las opciones de entrenamiento disponibles.",
+          "imagen": "https://blog.gtowizard.com/content/2026/12/mega-release-header.png",
+          "imagenes": [
+            {
+              "url": "https://blog.gtowizard.com/content/2026/12/mega-release-header.png",
+              "fuente": "blog.gtowizard.com",
+              "enlace": "https://blog.gtowizard.com/mega-release-20-upgrades-for-holdem-and-plo4/"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "GTO Wizard lanza 20+ actualizaciones para Hold'em y PLO4 con mejoras en profundidad y herramientas",
+            "resumen": "Las novedades incluyen soporte para óvers profundos de hasta 1.000bb, carga de spots de torneo desde historial de manos, un rastreador gratuito, y nuevas dinámicas de tamaño de apuestas para PLO4.",
+            "cuerpo": "Entre las principales mejoras del software de entrenamiento está la capacidad de que GTO Wizard AI elija tamaños de apuestas de 3-way, permitiendo que los usuarios carguen cualquier spot de torneo directamente desde un historial de manos. Las soluciones personalizadas ahora alcanzan profundidades de 1.000bb.\n\nPara jugadores de PLO4, la actualización incluye opciones de tamaño dinámico mejoradas. Además, se agregó un rastreador de manos gratuito para los usuarios.\n\nLa plataforma también lanzó nuevas mesas de cash de 6-max en PokerArena, expandiendo las opciones de entrenamiento disponibles."
+          },
+          "version_notas": {
+            "titulo": "GTO Wizard lanza más de 20 mejoras para Hold'em y PLO4, con soluciones de hasta 1.000bb",
+            "resumen": "GTO Wizard presentó un paquete de más de 20 mejoras para Hold'em y PLO4. Entre ellas, soluciones personalizadas de hasta 1.000bb de profundidad y la carga de spots de torneo desde un historial de manos.",
+            "cuerpo": "GTO Wizard anunció una “mega release” con más de 20 actualizaciones para Hold'em y PLO4, según detalla el [blog](https://blog.gtowizard.com/mega-release-20-upgrades-for-holdem-and-plo4/) de la herramienta. El anuncio habla de mejoras en profundidad y en herramientas, y de nuevas dinámicas de tamaño de apuestas para PLO4.\nLa novedad en profundidad es que las soluciones personalizadas ahora llegan a 1.000bb. El anuncio también menciona soporte para óvers profundos de hasta esa misma cifra.\nPara torneos, ahora se puede cargar cualquier spot directamente desde un historial de manos. Así, un jugador puede llevar a la herramienta una situación concreta de una partida sin armarla de forma manual.\nOtro cambio es que GTO Wizard AI puede elegir los tamaños de apuesta para bets de 3 jugadores. En el resumen de la publicación se suman un rastreador gratuito y nuevas dinámicas de tamaño de apuestas para PLO4.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 4,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Lista completa de las más de 20 actualizaciones: los hechos recibidos solo detallan algunas",
+              "Fecha de lanzamiento de las mejoras: no la da la fuente recibida (la fecha de la noticia es 2026-12-23)",
+              "Cómo funciona el rastreador gratuito y qué incluye",
+              "Detalle de las nuevas dinámicas de tamaño de apuestas para PLO4",
+              "Si las mejoras están disponibles en todos los planes o solo en algunos"
+            ],
+            "costo_usd": 0.033444
+          }
+        },
+        {
+          "clasificacion": "discusion",
+          "fecha": "23 dic 2026",
+          "titulo": "Investigador de OpenAI asegura que GPT-Ada creó un bot de poker sobrehumano en 48 horas",
+          "resumen": "Noam Brown, investigador de OpenAI que trabajó en Libratus y Pluribus, afirmó que el modelo GPT-Ada en el programa Voyager de OpenAI desarrolló un bot de poker superior en un fin de semana. Brown pasó seis años en su doctorado investigando cómo crear bots de poker sobrehumanos.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-23",
+              "url": "https://www.poker-red.com/noticias/una-ia-crea-en-48-horas-un-bot-de-poker-capaz-de-ganar-a-gto-wizard"
+            },
+            {
+              "nombre": "Código Poker",
+              "fecha": "2026-12-23",
+              "url": "https://codigopoker.com/noticias/industria/poker-bot-inteligencia-artificial"
+            }
+          ],
+          "cuerpo": "Brown publicó en redes que \"pasé seis años de mi doctorado investigando cómo crear bots de poker sobrehumanos. GPT-Ada, el modelo del programa Voyager de OpenAI, creó uno mejor en un fin de semana. Por el camino, descubrió cómo hacer funcionar una idea que prácticamente había descartado\".\n\nBrown fue parte del desarrollo de Libratus y Pluribus, dos inteligencias artificiales que ganaron enfrentamientos contra algunos de los mejores jugadores del mundo en mesas de heads-up y de 6-max. Su afirmación sugiere un avance significativo en la capacidad de los modelos de IA de propósito general para resolver juegos complejos.\n\nLa declaración ha generado debate en la comunidad sobre la velocidad del progreso en IA y sus implicaciones para los juegos estratégicos. Sin embargo, no se ha publicado evidencia verificable del rendimiento del bot ni detalles técnicos sobre cómo fue desarrollado.",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/Imagen%20de%20ChatGPT%2023%20dic%202026%2C%2010_59_47.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/Imagen%20de%20ChatGPT%2023%20dic%202026%2C%2010_59_47.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/una-ia-crea-en-48-horas-un-bot-de-poker-capaz-de-ganar-a-gto-wizard"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Investigador de OpenAI asegura que GPT-Ada creó un bot de poker sobrehumano en 48 horas",
+            "resumen": "Noam Brown, investigador de OpenAI que trabajó en Libratus y Pluribus, afirmó que el modelo GPT-Ada en el programa Voyager de OpenAI desarrolló un bot de poker superior en un fin de semana. Brown pasó seis años en su doctorado investigando cómo crear bots de poker sobrehumanos.",
+            "cuerpo": "Brown publicó en redes que \"pasé seis años de mi doctorado investigando cómo crear bots de poker sobrehumanos. GPT-Ada, el modelo del programa Voyager de OpenAI, creó uno mejor en un fin de semana. Por el camino, descubrió cómo hacer funcionar una idea que prácticamente había descartado\".\n\nBrown fue parte del desarrollo de Libratus y Pluribus, dos inteligencias artificiales que ganaron enfrentamientos contra algunos de los mejores jugadores del mundo en mesas de heads-up y de 6-max. Su afirmación sugiere un avance significativo en la capacidad de los modelos de IA de propósito general para resolver juegos complejos.\n\nLa declaración ha generado debate en la comunidad sobre la velocidad del progreso en IA y sus implicaciones para los juegos estratégicos. Sin embargo, no se ha publicado evidencia verificable del rendimiento del bot ni detalles técnicos sobre cómo fue desarrollado."
+          },
+          "version_notas": {
+            "titulo": "Noam Brown, de OpenAI, afirma que GPT-Ada creó en 48 horas un bot de poker que vence a GTO Wizard",
+            "resumen": "Noam Brown, investigador de OpenAI que trabajó en Libratus y Pluribus, afirmó que GPT-Ada, el modelo del programa Voyager, desarrolló en un fin de semana un bot de poker mejor que el que él mismo había construido. Los resultados salen de pruebas del propio Brown, entre bots y sin rake, y aún no hay validación independiente.",
+            "cuerpo": "Brown asegura que GPT-Ada creó un bot de poker superior al suyo en un fin de semana, según contó [Poker Red](https://www.poker-red.com/noticias/una-ia-crea-en-48-horas-un-bot-de-poker-capaz-de-ganar-a-gto-wizard). El dato pesa por su trayectoria: pasó seis años de su doctorado investigando cómo crear bots de poker sobrehumanos, como recordó [Código Poker](https://codigopoker.com/noticias/industria/poker-bot-inteligencia-artificial).\nLa evolución de los modelos fue rápida. En enero, GPT-5.2 y Opus 4.5 no podían hacer solvers para el river por su cuenta. En septiembre, GPT-6 Astra ya podía hacerlos, pero no un bot de poker medianamente decente. Voyager es el primer modelo que logra un bot exitoso, de acuerdo con [Poker Red](https://www.poker-red.com/noticias/una-ia-crea-en-48-horas-un-bot-de-poker-capaz-de-ganar-a-gto-wizard).\nLos números son estos: el bot Tidal7c venció a GTO Wizard v2 por 2.1bb/100. Después, el bot H6, desarrollado desde cero en una ventana de 48 horas, venció a Tidal7c por 0.2bb/100. Su versión H6-Policy imita a H6, puede correr en CPU y venció a GTO Wizard v3 por 1.3bb/100. Además, el modelo optimizó los tamaños de apuesta con la red de valor, aunque Brown no le sugirió trabajar en eso ni ninguna otra línea de investigación.\nHay salvedades importantes. Según [poker.pro](https://www.poker.pro/poker-news/noam-brown-openai-gpt-ada-poker-bot-weekend-gto-wizard/), las pruebas enfrentaron a los bots entre sí, sin rake, y no contra humanos. GPT-Ada es el primer modelo del programa Voyager, que es de acceso por invitación para empresas e investigadores seleccionados y no está disponible públicamente. [SuperPowerDaily](https://superpowerdaily.com/posts/gpt-ada-built-a-poker-bot-in-48-hours-and-revived-a-research-idea-brown-says) señala que las victorias provienen de las pruebas de Brown y no de una validación independiente, y [OOSSA](https://oossa.com/en/openai-s-ai-builds-a-poker-bot-in-48-hours) apunta que un solo proyecto de poker no permite saber cómo rendiría GPT-Ada en otros problemas de investigación.\nBrown planea publicar en su cuenta personal un bot igual de fuerte y abrir su código y sus pesos. Mientras tanto, Liv Boeree expresó su preocupación por que la investigación humana se esté escapando de las manos de las personas, según reportó [Código Poker](https://codigopoker.com/noticias/industria/poker-bot-inteligencia-artificial).",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha en que Brown hizo la afirmación y fecha de la prueba de los 48 horas (las fuentes no las dan; la fecha de la tarjeta es 2026-12-23, que es la de la noticia, no la del evento).",
+              "Nacionalidad de Noam Brown (ninguna fuente la da).",
+              "Validación independiente de los resultados: por ahora solo hay pruebas de Brown, entre bots y sin rake.",
+              "Si Brown ya publicó el bot, el código y los pesos, y en qué fecha.",
+              "Quién desarrolló Tidal7c y si fue también obra del modelo (las fuentes no lo precisan).",
+              "Relación del pedido de Patrick Leonard a los embajadores de salas online (más inversión en seguridad) con esta noticia; no se incluyó en el texto."
+            ],
+            "costo_usd": 0.046289
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "22 dic 2026",
+          "titulo": "888LIVE abre su temporada 2027 en Madrid con diez torneos desde €100",
+          "resumen": "El tour 888LIVE regresa a Madrid del 9 al 17 de enero de 2027 en el Casino Gran Vía con una grilla variada que incluye un Opening Event de €220, torneos knock-out y un High Roller de €1.500.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-22",
+              "url": "https://www.pokernews.com/news/2026/12/888live-heads-back-to-madrid-to-open-2027-poker-season-53066.htm",
+              "hora": "12:00"
+            }
+          ],
+          "cuerpo": "El Opening Event de €220 tendrá cuatro salidas iniciales corriendo del 9 al 11 de enero, con conclusión el martes 12 de enero. Entre la variedad de torneos, destaca el €165 KO Rumble el 11 de enero y el €220 Mid Shot KO el 14 de enero.\n\nUn torneo €330 Mystery Bounty de dos días se juega entre estos dos eventos, con casi la mitad del buy-in destinado al prize pool de bounty misterioso. Para jugadores de Omaha, hay un evento €165 Pot-Limit Omaha el viernes 15 de enero.\n\nEl €1.500 High Roller es el único torneo de cuatro cifras de la semana y se juega en los dos días finales del festival, contando con un generoso stack inicial de 80.000 fichas. La grilla se compone principalmente de torneos No-Limit Hold'em.",
+          "region": "europa",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/900e490e48.png",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/900e490e48.png",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/888live-heads-back-to-madrid-to-open-2027-poker-season-53066.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "888LIVE abre su temporada 2027 en Madrid con diez torneos desde €100",
+            "resumen": "El tour 888LIVE regresa a Madrid del 9 al 17 de enero de 2027 en el Casino Gran Vía con una grilla variada que incluye un Opening Event de €220, torneos knock-out y un High Roller de €1.500.",
+            "cuerpo": "El Opening Event de €220 tendrá cuatro salidas iniciales corriendo del 9 al 11 de enero, con conclusión el martes 12 de enero. Entre la variedad de torneos, destaca el €165 KO Rumble el 11 de enero y el €220 Mid Shot KO el 14 de enero.\n\nUn torneo €330 Mystery Bounty de dos días se juega entre estos dos eventos, con casi la mitad del buy-in destinado al prize pool de bounty misterioso. Para jugadores de Omaha, hay un evento €165 Pot-Limit Omaha el viernes 15 de enero.\n\nEl €1.500 High Roller es el único torneo de cuatro cifras de la semana y se juega en los dos días finales del festival, contando con un generoso stack inicial de 80.000 fichas. La grilla se compone principalmente de torneos No-Limit Hold'em."
+          },
+          "version_notas": {
+            "titulo": "888LIVE abre su temporada 2027 en Madrid del 9 al 17 de enero",
+            "resumen": "El tour 888LIVE regresa a Madrid con su festival de apertura de 2027, que se juega en el Casino Gran Vía del 9 al 17 de enero. El Opening Event cuesta €220 y el High Roller de €1,500 es el torneo más caro de la semana.",
+            "cuerpo": "El Opening Event, de €220, tiene cuatro flights de inicio entre el 9 y el 11 de enero y termina el martes 12. Ese mismo 11 de enero se juega el KO Rumble, de €165, y el 14 llega el Mid Shot KO, de €220. El Mystery Bounty cuesta €330, se disputa en dos días y casi la mitad de la inscripción va al pozo del bounty misterioso, según detalla [PokerNews](https://www.pokernews.com/news/2026/12/888live-heads-back-to-madrid-to-open-2027-poker-season-53066.htm).\nEl viernes 15 de enero hay un torneo de Pot-Limit Omaha de €165. El High Roller de €1,500, el único torneo de cuatro cifras del festival, ocupa los dos últimos días, con un stack inicial de 80.000 y niveles de 40 minutos. El domingo final también se juegan el Big Shot, de €300, y el Closer, de €100.\nEl Main Event arranca con su primer flight el miércoles 13 de enero a las 16:00, hora local. Los Day 1B y 1C se juegan el jueves y el viernes, y el Day 1D Turbo, el sábado al mediodía. Cada jugador recibe 50.000 en fichas. El Day 2 se juega el sábado con niveles de 40 minutos y el domingo con niveles de una hora.\nPara llegar con el asiento ganado, hay satélites online de $109 los domingos y lunes hasta el 5 de enero, con dos paquetes garantizados de $1,800 por semana. También habrá tres satélites en vivo de €110 entre el 12 y el 14 de enero.\nEl Main Event de enero pasado lo ganó Gorka Akerreta, que se clasificó online por €55, superó un field de 360 entradas, derrotó a Raul Gordo en el heads-up y se llevó €50,000. Jake Collins cobró €10,300 por el séptimo puesto en ese mismo evento.",
+            "tipo_nota": "B",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 2,
+            "por_confirmar": [
+              "Buy-in del Main Event: la fuente no lo da.",
+              "Huso horario de las 16:00 del primer flight del Main Event: se escribió como hora local; falta convertirlo a UTC-3 si se confirma.",
+              "Fecha del Mystery Bounty: la fuente no la da en los datos recibidos.",
+              "Nacionalidad de Gorka Akerreta, Raul Gordo y Jake Collins: no la da la fuente, no se escribió.",
+              "Año exacto de la edición anterior: la fuente dice «enero pasado»; se mantuvo sin año.",
+              "El titular de la tarjeta habla de diez torneos, pero los datos recibidos suman nueve eventos distintos; no se usó la cifra.",
+              "Salas, jugadores y serie de la tarjeta vienen sin dato; no se agregó nada."
+            ],
+            "costo_usd": 0.034195
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "23 dic 2026",
+            "titulo": "Ley de ludopatía argentina entra en vigencia; afecta al poker online y prohíbe publicidad de plataformas",
+            "resumen": "El martes 22 de diciembre entró en vigencia la Ley 27.834 de Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea en Argentina. La normativa incluye expresamente a los juegos de destreza en plataformas digitales e impone restricciones a la publicidad y patrocinio.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-23",
+                "url": "https://codigopoker.com/noticias/ley-ludopatia-cambios-poker-argentino"
+              }
+            ],
+            "cuerpo": "La ley fue sancionada por el Congreso el 26 de noviembre, promulgada de hecho el 18 de diciembre y publicada en el Boletín Oficial el 22 de diciembre. Aunque el debate público se centró principalmente en las casas de apuestas deportivas y su relación comercial con el fútbol, las consecuencias también alcanzan al universo del poker digital.\n\nUno de los aspectos que genera mayor preocupación en la comunidad de poker es la prohibición de publicidad y patrocinio de las plataformas de juego online.\n\nEl Poder Ejecutivo dispone de 120 días para reglamentar la ley, período que será fundamental para conocer cómo se instrumentarán algunas de las restricciones y cuál será su verdadero impacto en la industria. Todavía quedan varios interrogantes por resolver sobre la aplicación práctica de las normas.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/22183708/ley-ludopatia.png",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/22183708/ley-ludopatia.png",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/ley-ludopatia-cambios-poker-argentino"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Ley de ludopatía argentina entra en vigencia; afecta al poker online y prohíbe publicidad de plataformas",
+              "resumen": "El martes 22 de diciembre entró en vigencia la Ley 27.834 de Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea en Argentina. La normativa incluye expresamente a los juegos de destreza en plataformas digitales e impone restricciones a la publicidad y patrocinio.",
+              "cuerpo": "La ley fue sancionada por el Congreso el 26 de noviembre, promulgada de hecho el 18 de diciembre y publicada en el Boletín Oficial el 22 de diciembre. Aunque el debate público se centró principalmente en las casas de apuestas deportivas y su relación comercial con el fútbol, las consecuencias también alcanzan al universo del poker digital.\n\nUno de los aspectos que genera mayor preocupación en la comunidad de poker es la prohibición de publicidad y patrocinio de las plataformas de juego online.\n\nEl Poder Ejecutivo dispone de 120 días para reglamentar la ley, período que será fundamental para conocer cómo se instrumentarán algunas de las restricciones y cuál será su verdadero impacto en la industria. Todavía quedan varios interrogantes por resolver sobre la aplicación práctica de las normas."
+            },
+            "version_notas": {
+              "titulo": "Entra en vigencia la ley de ludopatía en Argentina: alcanza al poker online y prohíbe la publicidad de plataformas",
+              "resumen": "La Ley 27.834 de Prevención de Ludopatía y Regulación de Juegos de Azar y Apuestas en Línea entró en vigencia el martes 22 de diciembre en Argentina. La norma incluye expresamente a los juegos de destreza en plataformas digitales y prohíbe su publicidad y patrocinio.",
+              "cuerpo": "La ley entró en vigencia el martes 22 de diciembre, después de que el Congreso la sancionara el 26 de noviembre y de que fuera promulgada de hecho el 18 de diciembre. Se publicó en el Boletín Oficial un lunes, según detalla [Código Poker](https://codigopoker.com/noticias/ley-ludopatia-cambios-poker-argentino). El Poder Ejecutivo dispone de 120 días para reglamentarla.\nPara el poker, el punto central es que el texto incluye expresamente a los juegos de destreza desarrollados en plataformas digitales. La ley apunta fundamentalmente al juego online y no supone una prohibición general de los torneos presenciales en establecimientos habilitados.\nEn materia de publicidad, la norma prohíbe la publicidad y el patrocinio de las plataformas de juego online. Alcanza tanto a la publicidad directa como a la encubierta, incluida la de influencers y personalidades públicas. Hay una excepción dentro de las salas de juego autorizadas, con advertencias sanitarias obligatorias.\nLa ley también prohíbe los bonos de bienvenida y las acciones de fidelización. El rakeback, los programas VIP, las tablas de clasificación y los sistemas de acumulación de puntos podrían verse afectados, según sus características y la interpretación de la autoridad de aplicación, de acuerdo con Código Poker.\nLa normativa no establece una prohibición general de transmitir, enseñar o informar sobre poker. Además, contempla períodos de adecuación para determinadas obligaciones e invita a las provincias y a la Ciudad de Buenos Aires a adherir en los aspectos correspondientes a sus competencias.",
+              "tipo_nota": "A",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 0,
+              "por_confirmar": [
+                "Fecha exacta de publicación en el Boletín Oficial (la fuente solo dice que fue un lunes)",
+                "Alcance concreto sobre rakeback, programas VIP, tablas de clasificación y acumulación de puntos, pendiente de la reglamentación y de la interpretación de la autoridad de aplicación",
+                "Duración de los períodos de adecuación y obligaciones a las que aplican",
+                "Qué salas o plataformas operan en Argentina y quedan alcanzadas (la tarjeta no trae salas)"
+              ],
+              "costo_usd": 0.020831
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 16512,
+        "tokens_cache_escritura": 49644,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 6659,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.111862
+      },
+      "recoleccion": {
+        "corte": "2026-12-22T09:00:39Z",
+        "motivo_corte": "última corrida exitosa (2026-12-22 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 133,
+            "por_orden": 101,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 1,
+            "por_tematica": 16
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 16,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 3
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "GamblingNews": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 10,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 2,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 2,
+              "enviados": 2
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 3,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 4,
+              "enviados": 3
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 11,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 8,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 9,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 19,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 18,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 24,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 23,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 8
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 21,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 3
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 277,
+        "titulares_nuevos": 26,
+        "titulares_enviados": 26,
+        "pendientes_enviados": 18,
+        "articulos_abiertos": 15,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 17,
+        "fuentes_con_fallo": 0,
+        "fuentes_en_pausa": 4,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 3,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 16,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 0,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": true,
+            "prioritarios": 0,
+            "por_tematica": 10,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 6,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 4,
+            "por_fecha": 2,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 2,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 3,
+            "modo": "fecha",
+            "leidos": 6,
+            "por_fecha": 3,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 4,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 11,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 8,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 9,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 19,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 18,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 24,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 8,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 23,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 8
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 3,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 21,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 16,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 10,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 2,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 2,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 3,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 4,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 11,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 8,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 9,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 19,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 18,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 24,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 23,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 8
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 21,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "Garrett Adelstein lanza documental de 4 horas 35 minutos sobre la controversia Jack-Four con Robbi Jade Lew",
+          "motivo": "repetida",
+          "fuentes": [
+            "PokerNews Brasil",
+            "Código Poker"
+          ],
+          "previo": "Garrett Adelstein lanza documental de 4 horas 35 minutos sobre la controversia Jack-Four con Robbi Jade Lew"
+        },
+        {
+          "titulo": "HuloPoker, nueva plataforma de poker online, se prepara para lanzamiento en mercados regulados",
+          "motivo": "oración quitada (lugar «estados unidos»): «La plataforma ya está operativa pero aún no cuenta con licen»",
+          "fuentes": [
+            "PokerListings"
+          ]
+        },
+        {
+          "titulo": "GTO Wizard lanza 20+ actualizaciones para Hold'em y PLO4 con mejoras en profundidad y herramientas",
+          "motivo": "oración quitada (cifra «21», fecha «diciembre»): «GTO Wizard publicó una actualización masiva el 21 de diciemb»",
+          "fuentes": [
+            "blog.gtowizard.com"
+          ]
+        },
+        {
+          "titulo": "Garrett Adelstein dedica casi cinco horas a analizar la controvertida mano con Robbi Jade Lew en documental",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Red"
+          ],
+          "previo": "Garrett Adelstein lanza documental de 4 horas 35 minutos sobre la controversia Jack-Four con Robbi Jade Lew"
+        },
+        {
+          "titulo": "Matías Cirigliano gana el Main Event de la Gran Final del Circuito Argentino de Poker en Rosario",
+          "motivo": "repetida",
+          "fuentes": [
+            "Circuito Argentino de Poker"
+          ],
+          "previo": "Matías Cirigliano [nacionalidad a confirmar] gana Main Event de Gran Final del CAP Rosario por $58.435; primer título"
+        },
+        {
+          "titulo": "Jamie Gold anticipa la WSOP Super Circuit LATAM en Punta Cana del 24 de enero al 2 de febrero",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500"
+        },
+        {
+          "titulo": "CoinPoker corona campeones en su Main Event del CoinMillion y cierra promoción de 20 meses",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "tema": "Hustler Casino Live",
+          "url": "https://codigopoker.com/noticias/hustler-pozo-36k-42",
+          "motivo": "oración quitada (cifra «22», fecha «diciembre»): «En Max Pain Monday del 22 de diciembre, se jugó una mano en »"
+        },
+        {
+          "tema": "Hustler Casino Live",
+          "url": "https://codigopoker.com/noticias/hustler-pozo-36k-42",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «888»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «888.es»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «CrorePlay»"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 7,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 5470,
+        "tokens_salida": 444,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.00769
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 12,
+        "enviadas": 43,
+        "archivo": 10,
+        "rescatada": false,
+        "costo_usd": 0.00769,
+        "salas": 2
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 135930,
+        "aviso": ""
+      },
+      "uso_redaccion": {
+        "tokens_entrada": 11042,
+        "tokens_salida": 6215,
+        "tokens_cache_escritura": 49644,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.104172
+      },
+      "registro": {
+        "hechos": 7,
+        "cambios_salas": 0,
+        "paises_confirmados": 0
+      },
+      "notas_tarjetas": {
+        "tarjetas": 7,
+        "hechas": 6,
+        "listas": 6,
+        "saltadas": {},
+        "costo_usd": 0.369046,
+        "investigacion_usd": 0.072605
+      }
+    }
+  ]
+}

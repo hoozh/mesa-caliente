@@ -17826,6 +17826,93 @@
       "premio": "$1,000",
       "lote": "msgbatch_01UiLWJsUR8KwkREXjjmah3j",
       "fecha": "2026-12-22"
+    },
+    "2026-12-23-ce1c7fc5": {
+      "pais_evento": "República Checa",
+      "jugadores": [
+        {
+          "nombre": "Alex Foxen",
+          "pais": ""
+        }
+      ],
+      "serie_propuesta": "World Series of Poker Europe",
+      "festival": "WSOP Europe 2027",
+      "evento": "Main Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-23",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 2,
+      "choques": 0
+    },
+    "2026-12-23-331b6abc": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-23",
+      "hechos": 19,
+      "hechos_con_fuente": 19,
+      "citas_con_autor": 6,
+      "choques": 0
+    },
+    "2026-12-23-6adae863": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-23",
+      "hechos": 3,
+      "hechos_con_fuente": 3,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-23-c829ef3a": {
+      "jugadores": [
+        {
+          "nombre": "Patrick Leonard",
+          "pais": ""
+        },
+        {
+          "nombre": "Liv Boeree",
+          "pais": ""
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-23",
+      "hechos": 17,
+      "hechos_con_fuente": 17,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-23-3c69f533": {
+      "pais_evento": "España",
+      "jugadores": [
+        {
+          "nombre": "Gorka Akerreta",
+          "pais": "España"
+        },
+        {
+          "nombre": "Raul Gordo",
+          "pais": "España"
+        },
+        {
+          "nombre": "Jake Collins",
+          "pais": "Reino Unido"
+        }
+      ],
+      "serie": "888LIVE",
+      "festival": "888LIVE Madrid 2027",
+      "evento": "Main Event",
+      "premio": "€50,000",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-23",
+      "hechos": 22,
+      "hechos_con_fuente": 22,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-23-059bae94": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-23",
+      "hechos": 15,
+      "hechos_con_fuente": 15,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -17923,6 +18010,7 @@
     "CoinMillion": 1,
     "Winamax Poker Open": 1,
     "888": 1,
-    "BSOP ONE": 1
+    "BSOP ONE": 1,
+    "World Series of Poker Europe": 1
   }
 }
