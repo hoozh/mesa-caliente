@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24 12:06 UTC",
+  "generado": "2026-12-24 21:19 UTC",
   "fecha": "2026-12-24",
   "desde": "2026-09-21",
   "hasta": "2026-12-24",
@@ -21,7 +21,7 @@
     "enlace propio (la fuente es una portada)": 6,
     "jugadores": 3
   },
-  "jugadores": 1418,
+  "jugadores": 1424,
   "jugadores_con_pais": 440,
   "por_seccion": {
     "general": 598,
@@ -67,7 +67,7 @@
     "México": 3,
     "Bélgica": 2
   },
-  "completadas_por_lote": 629,
+  "completadas_por_lote": 630,
   "por_serie": {
     "WSOP Circuit": 74,
     "BSOP": 33,

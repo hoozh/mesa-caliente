@@ -18036,6 +18036,37 @@
       "hechos_con_fuente": 15,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-23-7915bff6": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Adam Hendrix",
+          "pais": ""
+        },
+        {
+          "nombre": "Bryan Paris",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Nagy",
+          "pais": ""
+        },
+        {
+          "nombre": "Todd Witteles",
+          "pais": ""
+        },
+        {
+          "nombre": "Chris Moneymaker",
+          "pais": ""
+        },
+        {
+          "nombre": "Chris Hunichen",
+          "pais": ""
+        }
+      ],
+      "lote": "msgbatch_015AcwJzEybmNQ7AmBB7ESbS",
+      "fecha": "2026-12-24"
     }
   },
   "series_propuestas": {

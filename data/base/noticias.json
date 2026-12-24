@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24 12:06 UTC",
+  "generado": "2026-12-24 21:19 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -690,7 +690,32 @@
       "salas": [
         "ACR"
       ],
-      "jugadores": [],
+      "jugadores": [
+        {
+          "nombre": "Adam Hendrix",
+          "pais": ""
+        },
+        {
+          "nombre": "Bryan Paris",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Nagy",
+          "pais": ""
+        },
+        {
+          "nombre": "Todd Witteles",
+          "pais": ""
+        },
+        {
+          "nombre": "Chris Moneymaker",
+          "pais": ""
+        },
+        {
+          "nombre": "Chris Hunichen",
+          "pais": ""
+        }
+      ],
       "torneo": "",
       "pais_evento": "",
       "paises": [],
@@ -727,7 +752,9 @@
       "revisar": [],
       "serie": "",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores"
+      ],
       "faltan": [],
       "torneo_normalizado": "",
       "completa": true
