@@ -130,6 +130,7 @@ def llamador_busqueda(cfg: dict):
             uso["busquedas"] += int(getattr(st, "web_search_requests", 0) or 0) if st else 0
             uso["lecturas"] += int(getattr(st, "web_fetch_requests", 0) or 0) if st else 0
             partes = [b.text for b in r.content if getattr(b, "type", "") == "text"]
+            uso["cortada"] = r.stop_reason == "max_tokens"
             if r.stop_reason != "pause_turn":
                 break
             mensajes = [mensajes[0], {"role": "assistant", "content": r.content}]
@@ -150,6 +151,9 @@ def investigar(t: dict, fuentes: list[dict], cfg: dict, precios: dict, llamar) -
                         int(cfg.get("max_tokens", 3000)), int(cfg.get("busquedas", 2)), int(cfg.get("lecturas", 2)),
                         cfg.get("esfuerzo", "low"))
     datos = _json(texto)
+    if uso.get("cortada") or (texto.strip() and not datos):
+        # Respuesta cortada o sin JSON legible (21–24 dic: 5 de 12, todas con la salida en el tope): se anota.
+        uso["sin_json"] = True
     vistas = {(f.get("url") or "").strip() for f in fuentes}
     oficial = datos.get("oficial") if isinstance(datos.get("oficial"), dict) else None
     if oficial and (not str(oficial.get("url", "")).startswith("http") or oficial["url"] in vistas):

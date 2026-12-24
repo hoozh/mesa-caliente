@@ -361,6 +361,7 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
                                                                if u in f"{v['resumen']}\n{v['cuerpo']}"),
                                             "urls_ofrecidas": len({x["url"] for x in investigada["reacciones"] + investigada["contexto"]}), "busquedas": investigada["uso"].get("busquedas", 0),
                                             "lecturas": investigada["uso"].get("lecturas", 0),
+                                            "cortada": bool(investigada["uso"].get("sin_json")),
                                             "reacciones": len(investigada["reacciones"]), "contexto": len(investigada["contexto"]),
                                             "oficial": bool(investigada.get("oficial")),
                                             "hermanas": sum(1 for f in investigada["fuentes_extra"] if f.get("clase") == "hermana")}

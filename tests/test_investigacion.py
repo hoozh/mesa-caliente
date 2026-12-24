@@ -89,3 +89,15 @@ def test_filtra_portadas_y_al_protagonista():
             "contexto": [{"dato": "z", "url": "https://www.gipsyteam.com/"}]}), {"tokens_entrada": 10, "tokens_salida": 1}
     r = investigacion.investigar({"titulo": "Kevin Martin se retira"}, [], {}, {"claude-haiku-5-5": {"entrada": 0.1, "salida": 0.5}}, llamar)
     assert [x["quien"] for x in r["reacciones"]] == ["Jeff Platt"] and r["contexto"] == []
+
+
+def test_respuesta_cortada_se_anota():
+    def llamar(*a):
+        return '{"oficial": null, "reacciones": [{"quien": "A", "dic', {"tokens_entrada": 10, "tokens_salida": 3000, "cortada": True}
+    r = investigacion.investigar({"titulo": "x"}, [], {}, {"claude-haiku-5-5": {"entrada": 0.1, "salida": 0.5}}, llamar)
+    assert r["uso"]["sin_json"] and r["reacciones"] == []
+
+
+def test_topes_de_salida_de_tarjetas():
+    aj = json.loads((_raiz.__globals__["RAIZ"] / "config" / "ajustes.json").read_text(encoding="utf-8"))["notas_tarjetas"]
+    assert aj["investigacion"]["max_tokens"] >= 6000 and aj["nota"]["max_tokens_extraer"] >= 8000
