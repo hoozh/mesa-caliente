@@ -1,0 +1,467 @@
+{
+  "fecha": "2026-12-24",
+  "corridas": [
+    {
+      "id": "2026-12-24T12:00:30Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/grosvenor-national-poker-league-2027-53074.htm",
+          "titular": "Grosvenor Revamps National Poker League With £400K Guaranteed for 2027",
+          "primera_frase": "Two leagues, £400K guaranteed and monthly freerolls in Grosvenor's revamped 2027 NPL."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/christmas-weekend-guarantees-over-100k-prizes/",
+          "titular": "Christmas Weekend Guarantees Over $100k in Prizes in BetRivers Snowfall Series",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/running-aces-dealer-charged-illegal-poker-games-minnesota",
+          "titular": "Running Aces Dealer Charged With Running Illegal Poker Games at Minnesota Home",
+          "primera_frase": "A Running Aces Casino dealer is facing charges of running an illegal gambling operation at his Woodbury residence."
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1807660-leaderboard-who-is-in-pokers-60-million-club",
+          "titular": "Leaderboard: Who Is In Poker’s $60 Million Club?",
+          "primera_frase": "Led by Bryn Kenney ($92.1M) and Stephen Chidwick ($83.6M), here is a look at the 11 players in poker’s $60 million club heading into 2027."
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/felipe-boianovsky-vice-ggmillions-68530.htm",
+          "titular": "Felipe Boianovsky leva vice valioso no GGMillion$ após heads-up contra alemão",
+          "primera_frase": "O \"lipe piv\" do online chegou muito perto do bicampeonato"
+        },
+        {
+          "n": 6,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/mejores-momentos-bsop",
+          "titular": "Los 5 mejores momentos del BSOP que dejó el 2026 y qué esperar de la nueva temporada",
+          "primera_frase": ""
+        },
+        {
+          "n": 7,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo",
+          "titular": "Historia del poker español (I): Una década que lo cambió todo",
+          "primera_frase": "Historia del Poker"
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-9-tom-goldstein-sentencing-brings-end-t-52886.htm",
+          "titular": "Top Stories of 2026; #9: Tom Goldstein Sentencing Caps Off Poker Tax Fraud Case",
+          "primera_frase": "The former superstar lawyer was sentenced to six years in federal prison."
+        },
+        {
+          "n": 9,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview",
+          "titular": "New Online Poker Platform HuloPoker Eyes Market Launch",
+          "primera_frase": "A new online poker platform, HuloPoker, is preparing for market launch."
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/888live-madri-2027-programacao-68527.htm",
+          "titular": "888LIVE começa temporada 2027 em Madri; confira a programação completa",
+          "primera_frase": "O festival acontece em janeiro e trará 10 torneios, com buy-ins a partir de apenas €100."
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/feliz-navidad-agustin-borges",
+          "titular": "¡Feliz Navidad, Agustín! Borges recibió un hermoso regalo en GGPoker",
+          "primera_frase": ""
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-celebra-la-navidad-con-regalos-y-mas-de-5-millones-garantizados",
+          "titular": "Winamax celebra la Navidad con regalos y más de 5 millones garantizados",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/felipe-boianovsky-ggmillion-diciembre",
+          "titular": "Felipe Boianovsky fue runner-up en el penúltimo GGMillion$ del año",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/shipitplz-convierte-una-entrada-gratuita-en-91.285-USD-en-el-coinmillion",
+          "titular": "«shipitplz» convierte una entrada gratuita en 91.285 $ en el CoinMillion",
+          "primera_frase": "CoinPoker"
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/micro-stakes-consejos",
+          "titular": "Los mejores consejos para crushear los micro stakes",
+          "primera_frase": ""
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027",
+          "titular": "Las WSOP Europe volverán a Praga en plena Semana Santa de 2027",
+          "primera_frase": "WSOPE 2027"
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-premia-tus-rachas-de-victorias-con-el-regreso-de-expresso-evo",
+          "titular": "Winamax premia tus rachas de victorias con el regreso de Expresso Evo",
+          "primera_frase": "Winamax España"
+        },
+        {
+          "n": 18,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wsop-super-circuit-punta-cana-schedule-53072.htm",
+          "titular": "Travel Like a VIP with Hard Rock WSOP Ambassador Jamie Gold",
+          "primera_frase": "There are 18 ring events on the schedule."
+        },
+        {
+          "n": 19,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1808393-coinpoker-player-wins-100000-package-after-20-month-coinmasters",
+          "titular": "CoinPoker Player Wins $100,000 Package After 20-Month CoinMasters",
+          "primera_frase": "The CoinPoker CoinMasters has ended with ggggUnit collecting all seven Coins before winning a $100,000 poker career package."
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Industry PRO",
+          "url": "https://pokerindustrypro.com/news/article/227102-christmas-2026-look-online-poker-promotions",
+          "titular": "Christmas 2026: A Look at Online Poker’s Festive Promotions",
+          "primera_frase": "With Christmas just around the corner, online poker operators are in the middle of their festive campaigns, with a wide range of promotions and special events running across the industry."
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/22/expanded-aussie-millions-satellite-program-to-introduce-satellites-at-crown-sydney-and-crown-perth-in-early-2027/",
+          "titular": "Expanded Aussie Millions satellite program to introduce satellites at Crown Sydney and Crown Perth in early 2027",
+          "primera_frase": "Crown Melbourne has unveiled plans to significantly expand its satellite program for the 2027 Aussie Millions nationwide, including satellites at its Sydney and Perth casinos."
+        },
+        {
+          "n": 22,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/kfir-nahum-wins-aria-poker-open-title-wife-michal-takes-third/",
+          "titular": "Kfir Nahum Wins Aria Poker Open Title as Wife Michal Takes Third",
+          "primera_frase": "Married couple Kfir and Michal Nahum finished first and third in the 2026 Aria Poker Open $1,100 BetMGM Poker Open Championship on December 20."
+        },
+        {
+          "n": 23,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/brasileiro-fortytwo42-mystery-bounty-main-event-68525.htm",
+          "titular": "Brasileiro é vice no Mystery Bounty Main Event da 888; veja mais detalhes",
+          "primera_frase": "A edição fez parte do Sunday Sale e recebeu 1.007 entradas"
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/top-5-historias-de-acr-poker",
+          "titular": "Top 5 historias de ACR Poker que marcaron el 2026 en las mesas online",
+          "primera_frase": ""
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew",
+          "titular": "Garrett Adelstein dedica casi cinco horas a la polémica con Robbi Jade Lew",
+          "primera_frase": "Garret Adelstein"
+        },
+        {
+          "n": 26,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/11/rungood-poker-series-2026-winners-52869.htm",
+          "titular": "Take a Look Back at the RunGood Poker Series in 2026",
+          "primera_frase": "Daniel Lowery, Justin Arnwine and others won RunGood titles in 2026."
+        },
+        {
+          "n": 27,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1807257-free-ticket-winner-takes-down-90k-in-the-coinmillion",
+          "titular": "Free Ticket Winner Takes Down $90k In The CoinMillion",
+          "primera_frase": "Not for the first time, players who won their entry via ticket promotions and satellites have been the biggest benefactors in the $1 million guaranteed CoinMillion."
+        },
+        {
+          "n": 28,
+          "fuente": "Poker Media Australia",
+          "url": "https://www.pokermedia.com.au/2026/12/22/sydneys-kings-room-to-run-aussie-millions-satellites-under-new-partnership-with-crown/",
+          "titular": "Sydney’s Kings Room to run Aussie Millions satellites under new partnership with Crown",
+          "primera_frase": "Southern Sydney poker venue Kings Room has been named exclusive New South Wales partner of Crown’s Aussie Millions in a move that will provide local players with more opportunities to qualify for Aust"
+        },
+        {
+          "n": 29,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/new-year-series-pokerstars-2027-68523.htm",
+          "titular": "New Year Series dá início a 2027 no PokerStars com US$ 9,8 milhões garantidos",
+          "primera_frase": "A série conta com 256 torneios divididos através de 120 eventos"
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/gano-us500-mil-demando-casino-ludopatia",
+          "titular": "Insólito: ganó US$500.000 en un casino y lo demandó por fomentar su ludopatía",
+          "primera_frase": ""
+        },
+        {
+          "n": 31,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-poker-se-vuelve-del-reves-en-una-nueva-entrega-de-kadabra",
+          "titular": "El poker se vuelve del revés en una nueva entrega de Kadabra",
+          "primera_frase": "Kadabra"
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/sorbet-poker-seis-modalidades-irish-open",
+          "titular": "SORBET: el poker sin Hold’em que combina seis modalidades y se jugará en el IPO",
+          "primera_frase": ""
+        },
+        {
+          "n": 33,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/consigue-hasta-un-50-por-ciento--de-cashback-en-diciembre26-jugando-blast-en-888",
+          "titular": "Consigue hasta un 50% de cashback en diciembre'26 jugando BLAST en 888",
+          "primera_frase": "888"
+        },
+        {
+          "n": 34,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/comunidad/lifestyle/alan-longo-consejos-fin-de-ano",
+          "titular": "Consejos para tomarse un descanso del poker y que realmente sirva",
+          "primera_frase": ""
+        },
+        {
+          "n": 35,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/consigue-hasta-un-50-por-ciento--de-cashback-en-diciembre26-jugando-blast-en-888.es",
+          "titular": "Consigue hasta un 50% de cashback en diciembre'26 jugando BLAST en 888.es",
+          "primera_frase": "888.es"
+        },
+        {
+          "n": 36,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/jamie-gold-wsop-punta-cana",
+          "titular": "«Cada día será una aventura»: Jamie Gold palpita lo que vivirá en el WSOP Super Circuit LATAM",
+          "primera_frase": ""
+        },
+        {
+          "n": 37,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/diferencia-casino-online-y-sala-de-poker-stake",
+          "titular": "Diferencia entre casino online y sala de poker: el caso de Stake en Latam",
+          "primera_frase": ""
+        },
+        {
+          "n": 38,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/billeteras-digitales-para-poker-online-astropay",
+          "titular": "Cómo usar las billeteras digitales para poker online (el caso de AstroPay)",
+          "primera_frase": ""
+        },
+        {
+          "n": 39,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/mexico/diego-moreno-festejo-con-titulo-en-la-ultima-posada-navidena-palace",
+          "titular": "Diego Moreno festejó con título en la última Posada Navideña Palace",
+          "primera_frase": ""
+        },
+        {
+          "n": 40,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wpt/wpt-estados-unidos/polemica-wpt-championship-all-in-ciegas",
+          "titular": "Polémica en el WPT: el campeón mundial se definió sin mirar las cartas",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-24T12:00:30Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/francisco-zufia-termina-cuarto-en-el-wpt-world-championship-zf23/",
+          "titular": "Francisco Zufía termina cuarto en el WPT World Championship y se lleva US$840.000",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 2,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/alex-foxen-wsop-poy-2026",
+          "titular": "Jugador del Año: el camino de Alex Foxen para convertirse en el mejor de la WSOP 2026",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 3,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/cuanto-han-ganado-las-wsop-paradise-pese-a-sus-millonarios-overlays",
+          "titular": "¿Cuánto han ganado las WSOP Paradise pese a sus millonarios overlays?",
+          "primera_frase": "WSOP Paradise Bahamas",
+          "con_extracto": true,
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1807660-leaderboard-who-is-in-pokers-60-million-club",
+          "titular": "Leaderboard: Who Is In Poker’s $60 Million Club?",
+          "primera_frase": "Led by Bryn Kenney ($92.1M) and Stephen Chidwick ($83.6M), here is a look at the 11 players in poker’s $60 million club heading into 2027.",
+          "con_extracto": true
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-9-tom-goldstein-sentencing-brings-end-t-52886.htm",
+          "titular": "Top Stories of 2026; #9: Tom Goldstein Sentencing Caps Off Poker Tax Fraud Case",
+          "primera_frase": "The former superstar lawyer was sentenced to six years in federal prison.",
+          "con_extracto": true
+        },
+        {
+          "n": 6,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview",
+          "titular": "New Online Poker Platform HuloPoker Eyes Market Launch",
+          "primera_frase": "A new online poker platform, HuloPoker, is preparing for market launch.",
+          "con_extracto": true
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/grosvenor-national-poker-league-2027-53074.htm",
+          "titular": "Grosvenor Revamps National Poker League With £400K Guaranteed for 2027",
+          "primera_frase": "Two leagues, £400K guaranteed and monthly freerolls in Grosvenor's revamped 2027 NPL.",
+          "con_extracto": true
+        },
+        {
+          "n": 8,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/running-aces-dealer-charged-illegal-poker-games-minnesota",
+          "titular": "Running Aces Dealer Charged With Running Illegal Poker Games at Minnesota Home",
+          "primera_frase": "A Running Aces Casino dealer is facing charges of running an illegal gambling operation at his Woodbury residence.",
+          "con_extracto": true
+        },
+        {
+          "n": 9,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1808393-coinpoker-player-wins-100000-package-after-20-month-coinmasters",
+          "titular": "CoinPoker Player Wins $100,000 Package After 20-Month CoinMasters",
+          "primera_frase": "The CoinPoker CoinMasters has ended with ggggUnit collecting all seven Coins before winning a $100,000 poker career package.",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew",
+          "titular": "Garrett Adelstein dedica casi cinco horas a la polémica con Robbi Jade Lew",
+          "primera_frase": "Garret Adelstein",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/jamie-gold-wsop-punta-cana",
+          "titular": "«Cada día será una aventura»: Jamie Gold palpita lo que vivirá en el WSOP Super Circuit LATAM",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/felipe-boianovsky-vice-ggmillions-68530.htm",
+          "titular": "Felipe Boianovsky leva vice valioso no GGMillion$ após heads-up contra alemão",
+          "primera_frase": "O \"lipe piv\" do online chegou muito perto do bicampeonato",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/felipe-boianovsky-ggmillion-diciembre",
+          "titular": "Felipe Boianovsky fue runner-up en el penúltimo GGMillion$ del año",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/brasileiro-fortytwo42-mystery-bounty-main-event-68525.htm",
+          "titular": "Brasileiro é vice no Mystery Bounty Main Event da 888; veja mais detalhes",
+          "primera_frase": "A edição fez parte do Sunday Sale e recebeu 1.007 entradas",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/new-year-series-pokerstars-2027-68523.htm",
+          "titular": "New Year Series dá início a 2027 no PokerStars com US$ 9,8 milhões garantidos",
+          "primera_frase": "A série conta com 256 torneios divididos através de 120 eventos",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/mexico/diego-moreno-festejo-con-titulo-en-la-ultima-posada-navidena-palace",
+          "titular": "Diego Moreno festejó con título en la última Posada Navideña Palace",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027",
+          "titular": "Las WSOP Europe volverán a Praga en plena Semana Santa de 2027",
+          "primera_frase": "WSOPE 2027",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/shipitplz-convierte-una-entrada-gratuita-en-91.285-USD-en-el-coinmillion",
+          "titular": "«shipitplz» convierte una entrada gratuita en 91.285 $ en el CoinMillion",
+          "primera_frase": "CoinPoker",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-celebra-la-navidad-con-regalos-y-mas-de-5-millones-garantizados",
+          "titular": "Winamax celebra la Navidad con regalos y más de 5 millones garantizados",
+          "primera_frase": "Winamax España",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-premia-tus-rachas-de-victorias-con-el-regreso-de-expresso-evo",
+          "titular": "Winamax premia tus rachas de victorias con el regreso de Expresso Evo",
+          "primera_frase": "Winamax España",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/consigue-hasta-un-50-por-ciento--de-cashback-en-diciembre26-jugando-blast-en-888",
+          "titular": "Consigue hasta un 50% de cashback en diciembre'26 jugando BLAST en 888",
+          "primera_frase": "888",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

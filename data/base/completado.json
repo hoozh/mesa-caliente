@@ -17913,6 +17913,129 @@
       "hechos_con_fuente": 15,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-24-27281f6a": {
+      "jugadores": [
+        {
+          "nombre": "Bryn Kenney",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Stephen Chidwick",
+          "pais": "Inglaterra"
+        },
+        {
+          "nombre": "Jason Koon",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Mikita Badziakouski",
+          "pais": "Bielorrusia"
+        },
+        {
+          "nombre": "Alex Foxen",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-24",
+      "hechos": 16,
+      "hechos_con_fuente": 16,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-24-73d0ffed": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-24",
+      "hechos": 23,
+      "hechos_con_fuente": 23,
+      "citas_con_autor": 6,
+      "choques": 0
+    },
+    "2026-12-24-4f42bd34": {
+      "pais_evento": "Reino Unido",
+      "serie_propuesta": "National Poker League",
+      "premio": "£20,000 en Live Event Credit",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-24",
+      "hechos": 19,
+      "hechos_con_fuente": 19,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-24-3a17eba1": {
+      "pais_evento": "Estados Unidos",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-24",
+      "hechos": 17,
+      "hechos_con_fuente": 17,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-24-b51b6f0e": {
+      "pais_evento": "República Checa",
+      "jugadores": [
+        {
+          "nombre": "Marius Kudzmanas",
+          "pais": "Lituania"
+        },
+        {
+          "nombre": "Antonio Guimaraens",
+          "pais": "España"
+        }
+      ],
+      "serie": "WSOP",
+      "festival": "WSOP Europe 2027",
+      "evento": "Main Event",
+      "premio": "2.000.000 €",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-24",
+      "hechos": 21,
+      "hechos_con_fuente": 21,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-24-fbe8abd1": {
+      "jugadores": [
+        {
+          "nombre": "Felipe Boianovsky",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Tobias Eichenseher",
+          "pais": "Alemania"
+        },
+        {
+          "nombre": "Alisson Piekazewicz",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Samuel Vousden",
+          "pais": "Finlandia"
+        }
+      ],
+      "serie": "GGMillion$",
+      "evento": "GGMillion$ High Rollers de US$10.000",
+      "premio": "US$321.375",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-24",
+      "hechos": 10,
+      "hechos_con_fuente": 10,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-24-7eaa5acb": {
+      "pais_evento": "México",
+      "serie_propuesta": "Posadas Navideñas en Casino Palace",
+      "festival": "Posada Navideña de Casino Palace en Angelópolis, Puebla",
+      "evento": "No-Limit Hold´em",
+      "premio": "MXN$74.000",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-24",
+      "hechos": 15,
+      "hechos_con_fuente": 15,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -18011,6 +18134,8 @@
     "Winamax Poker Open": 1,
     "888": 1,
     "BSOP ONE": 1,
-    "World Series of Poker Europe": 1
+    "World Series of Poker Europe": 1,
+    "National Poker League": 1,
+    "Posadas Navideñas en Casino Palace": 1
   }
 }

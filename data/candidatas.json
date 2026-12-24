@@ -233,57 +233,18 @@
       "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
       "ejemplo": "https://www.poker.pro/poker-news/ept/ept-prague-2026-henniges-final-five-kohmann-wins-mystery-bounty/",
       "origen": "automatica"
+    },
+    {
+      "nombre": "winamax.es",
+      "dominio": "winamax.es",
+      "detectada": "2026-12-24",
+      "detectada_texto": "detectada el 24 de diciembre de 2026",
+      "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
+      "ejemplo": "https://www.winamax.es/x-mas_fever",
+      "origen": "automatica"
     }
   ],
   "menciones": [
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1798051-thomas-blanton-wins-wsop-circuit-title-with-quads",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-10"
-    },
-    {
-      "dominio": "crownmelbourne.com.au",
-      "articulo": "https://www.pokernews.com/news/2026/12/aussie-millions-2027-returns-crown-melbourne-april-8-24-52980.htm",
-      "enlace": "https://www.crownmelbourne.com.au/getmedia/449f792f-963f-4c29-a371-453f10abc6ea/20102026_-2027-aussie-millions_oct26-apr27_satellite-calendar__1.pdf",
-      "fecha": "2026-12-10"
-    },
-    {
-      "dominio": "opgr.org",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/mark-goffman-talks-difficult-choices-sunk-cost/",
-      "enlace": "https://opgr.org",
-      "fecha": "2026-12-10"
-    },
-    {
-      "dominio": "ggpoker.com",
-      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/ggpoker-wsop-arturo-vidal",
-      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
-      "fecha": "2026-12-10"
-    },
-    {
-      "dominio": "stake.com",
-      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/cash-drops-de-stake-poker",
-      "enlace": "https://stake.com/?offer=codigopoker&#038;c=ceoZPrjj",
-      "fecha": "2026-12-10"
-    },
-    {
-      "dominio": "stake.mx",
-      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/cash-drops-de-stake-poker",
-      "enlace": "https://stake.mx/?offer=codigopoker&c=NDeH8BtT",
-      "fecha": "2026-12-10"
-    },
-    {
-      "dominio": "wsop.com",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/martin-kabrhel-and-stake-partner-wsop-paradise/",
-      "enlace": "https://wsop.com/",
-      "fecha": "2026-12-10"
-    },
-    {
-      "dominio": "opgr.org",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/martin-kabrhel-and-stake-partner-wsop-paradise/",
-      "enlace": "https://opgr.org",
-      "fecha": "2026-12-10"
-    },
     {
       "dominio": "pokerstars.com",
       "articulo": "https://pokerfuse.com/latest-news/2026/12/2026-ept-prague-main-event-becomes-second-largest/",
@@ -973,6 +934,114 @@
       "articulo": "https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew",
       "enlace": "https://hustlercasinolive.com/j4report/",
       "fecha": "2026-12-23"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1807660-leaderboard-who-is-in-pokers-60-million-club",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "thfndry.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-9-tom-goldstein-sentencing-brings-end-t-52886.htm",
+      "enlace": "https://www.thfndry.com/the-tell/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "nv.us",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-9-tom-goldstein-sentencing-brings-end-t-52886.htm",
+      "enlace": "https://www.leg.state.nv.us/Session/76th2011/Exhibits/Assembly/JUD/AJUD534F.pdf",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "supremecourt.gov",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-9-tom-goldstein-sentencing-brings-end-t-52886.htm",
+      "enlace": "https://www.supremecourt.gov/Search.aspx?FileName=/docketfiles/12-574.htm",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "nytimes.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-9-tom-goldstein-sentencing-brings-end-t-52886.htm",
+      "enlace": "https://www.nytimes.com/2025/12/28/magazine/thomas-goldstein-supreme-court-gambling.html",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "abajournal.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-9-tom-goldstein-sentencing-brings-end-t-52886.htm",
+      "enlace": "https://www.abajournal.com/news/article/scotusblog-founder-goldstein-to-remain-in-prison-as-appeal-continues",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "bloomberglaw.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-9-tom-goldstein-sentencing-brings-end-t-52886.htm",
+      "enlace": "https://news.bloomberglaw.com/us-law-week/doj-admits-confusion-but-denies-error-at-tom-goldstein-trial",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "hulopoker.com",
+      "articulo": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview",
+      "enlace": "https://hulopoker.com/poker",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "betprosuite.com",
+      "articulo": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview",
+      "enlace": "https://betprosuite.com/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "grosvenorcasinos.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/grosvenor-national-poker-league-2027-53074.htm",
+      "enlace": "https://www.grosvenorcasinos.com/poker/national-poker-league",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "limitless-news.com",
+      "articulo": "https://www.pokerlistings.com/news/running-aces-dealer-charged-illegal-poker-games-minnesota",
+      "enlace": "https://www.limitless-news.com/local/woodbury-running-aces-dealer-illegal-gambling-investigation",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "wsop.com",
+      "articulo": "https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027",
+      "enlace": "https://www.wsop.com/news/world-series-of-poker-europe-returns-to-prague-in-2027/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "kings-resort.com",
+      "articulo": "https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027",
+      "enlace": "https://www.kings-resort.com/news/wsope-2026-in-prague-rewrote-the-record-books",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "pokerstrategy.com",
+      "articulo": "https://www.poker-red.com/noticias/shipitplz-convierte-una-entrada-gratuita-en-91.285-USD-en-el-coinmillion",
+      "enlace": "https://www.pokerstrategy.com/news/world-of-poker/368k-paid-out-to-satellite-and-free-ticket-winners-in-the-coinmillion/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "coinpoker.com",
+      "articulo": "https://www.poker-red.com/noticias/shipitplz-convierte-una-entrada-gratuita-en-91.285-USD-en-el-coinmillion",
+      "enlace": "https://coinpoker.com/tournaments/millions/",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "winamax.es",
+      "articulo": "https://www.poker-red.com/noticias/winamax-celebra-la-navidad-con-regalos-y-mas-de-5-millones-garantizados",
+      "enlace": "https://www.winamax.es/space-xmas",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "winamax.es",
+      "articulo": "https://www.poker-red.com/noticias/winamax-premia-tus-rachas-de-victorias-con-el-regreso-de-expresso-evo",
+      "enlace": "https://www.winamax.es/expresso-evolution",
+      "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "pokerfuse.com",
+      "articulo": "https://www.poker-red.com/noticias/cuanto-han-ganado-las-wsop-paradise-pese-a-sus-millonarios-overlays",
+      "enlace": "https://pokerfuse.com/latest-news/2026/12/how-profitable-was-2026-wsop-paradise-festival/",
+      "fecha": "2026-12-24"
     }
   ]
 }

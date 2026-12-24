@@ -1,36 +1,8 @@
 {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "ventana_dias": 30,
-  "hechos_revisados": 228,
+  "hechos_revisados": 226,
   "personalidades": [
-    {
-      "texto": "Renan Bruschi",
-      "clave": "renan bruschi",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 2,
-      "primera": "2026-11-23",
-      "ultima": "2026-12-09",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-09-5c49eee3",
-          "titulo": "Belarmino de Souza lidera brasileños al Día 2 del GGMillion$ Championship en WSOP Paradise",
-          "fecha": "2026-12-09"
-        },
-        {
-          "id": "2026-11-24-7f8e6afd",
-          "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
-          "fecha": "2026-11-24"
-        },
-        {
-          "id": "2026-11-23-9e0cbb0b",
-          "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
-          "fecha": "2026-11-23"
-        }
-      ],
-      "nuevo": false
-    },
     {
       "texto": "Eric Wasserson",
       "clave": "eric wasserson",
@@ -54,6 +26,29 @@
         {
           "id": "2026-11-26-551089b9",
           "titulo": "Andrew Robl [nacionalidad a confirmar] pierde $1.241.000 (moneda a confirmar) en High Stakes Poker tras dejar decisión clave al azar",
+          "fecha": "2026-11-26"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Felipe Boianovsky",
+      "clave": "felipe boianovsky",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-11-26",
+      "ultima": "2026-12-24",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-24-fbe8abd1",
+          "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
+          "fecha": "2026-12-24"
+        },
+        {
+          "id": "2026-11-26-a9b98a9b",
+          "titulo": "Felipe Boianovsky [nacionalidad a confirmar] suma dos mesas finales valiosas en APT Championship Taipéi; João Victor Menezes gana Millionaire Maker en BSOP Millions",
           "fecha": "2026-11-26"
         }
       ],
@@ -195,52 +190,6 @@
           "id": "2026-12-02-e6990c50",
           "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
           "fecha": "2026-12-02"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Bryan Taylor",
-      "clave": "bryan taylor",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-23",
-      "ultima": "2026-11-24",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-24-267007c7",
-          "titulo": "Bryan Taylor gana el GUKPT Grand Final Midi Main del Grosvenor Victoria por £52.780",
-          "fecha": "2026-11-24"
-        },
-        {
-          "id": "2026-11-23-ff9ccbc3",
-          "titulo": "Bryan Taylor gana su tercer título en el Grosvenor Victoria en 2026",
-          "fecha": "2026-11-23"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Kelvin Kerber",
-      "clave": "kelvin kerber",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-23",
-      "ultima": "2026-11-24",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-11-24-7f8e6afd",
-          "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
-          "fecha": "2026-11-24"
-        },
-        {
-          "id": "2026-11-23-9e0cbb0b",
-          "titulo": "Kelvin Kerber gana el 250K Super High Roller del BSOP Millions",
-          "fecha": "2026-11-23"
         }
       ],
       "nuevo": false
@@ -448,6 +397,29 @@
       "nuevo": false
     },
     {
+      "texto": "Renan Bruschi",
+      "clave": "renan bruschi",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-11-24",
+      "ultima": "2026-12-09",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-09-5c49eee3",
+          "titulo": "Belarmino de Souza lidera brasileños al Día 2 del GGMillion$ Championship en WSOP Paradise",
+          "fecha": "2026-12-09"
+        },
+        {
+          "id": "2026-11-24-7f8e6afd",
+          "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
+          "fecha": "2026-11-24"
+        }
+      ],
+      "nuevo": false
+    },
+    {
       "texto": "José Gil Rodriguez",
       "clave": "jose gil rodriguez",
       "apariciones": 1,
@@ -516,6 +488,42 @@
       "nuevo": false
     },
     {
+      "texto": "Tobias Eichenseher",
+      "clave": "tobias eichenseher",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-24",
+      "ultima": "2026-12-24",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-24-fbe8abd1",
+          "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "nuevo": true
+    },
+    {
+      "texto": "Alisson Piekazewicz",
+      "clave": "alisson piekazewicz",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-24",
+      "ultima": "2026-12-24",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-24-fbe8abd1",
+          "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "nuevo": true
+    },
+    {
       "texto": "Tom Wheaton",
       "clave": "tom wheaton",
       "apariciones": 1,
@@ -547,24 +555,6 @@
           "id": "2026-12-21-58a8d89c",
           "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
           "fecha": "2026-12-21"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Liv Boeree",
-      "clave": "liv boeree",
-      "apariciones": 1,
-      "dias": 1,
-      "fuentes": 2,
-      "primera": "2026-12-17",
-      "ultima": "2026-12-17",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-17-751b69c9",
-          "titulo": "Liv Boeree habla sobre IA, teoría de juegos y el futuro en podcast \"The Tough Call\"",
-          "fecha": "2026-12-17"
         }
       ],
       "nuevo": false
@@ -771,46 +761,46 @@
       "nuevo": false
     },
     {
-      "texto": "GUKPT Grand Final Midi Main",
-      "clave": "gukpt grand final midi main",
+      "texto": "Posada Navideña",
+      "clave": "posada navidena",
       "apariciones": 2,
       "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-23",
-      "ultima": "2026-11-24",
+      "fuentes": 1,
+      "primera": "2026-12-12",
+      "ultima": "2026-12-24",
       "ejemplos": [
         {
-          "id": "2026-11-24-267007c7",
-          "titulo": "Bryan Taylor gana el GUKPT Grand Final Midi Main del Grosvenor Victoria por £52.780",
-          "fecha": "2026-11-24"
+          "id": "2026-12-24-7eaa5acb",
+          "titulo": "Diego Moreno [nacionalidad a confirmar] gana Posada Navideña de Casino Palace en Puebla con título en Angelópolis",
+          "fecha": "2026-12-24"
         },
         {
-          "id": "2026-11-23-ff9ccbc3",
-          "titulo": "Bryan Taylor gana su tercer título en el Grosvenor Victoria en 2026",
-          "fecha": "2026-11-23"
+          "id": "2026-12-12-e7ce2745",
+          "titulo": "Juan Carlos Rivera lidera la Posada Navideña de Casino Palace en Ciudad de México",
+          "fecha": "2026-12-12"
         }
       ],
-      "origen": "torneo",
+      "origen": "frase",
       "nuevo": false
     },
     {
-      "texto": "Grosvenor Victoria",
-      "clave": "grosvenor victoria",
+      "texto": "Casino Palace",
+      "clave": "casino palace",
       "apariciones": 2,
       "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-23",
-      "ultima": "2026-11-24",
+      "fuentes": 1,
+      "primera": "2026-12-12",
+      "ultima": "2026-12-24",
       "ejemplos": [
         {
-          "id": "2026-11-24-267007c7",
-          "titulo": "Bryan Taylor gana el GUKPT Grand Final Midi Main del Grosvenor Victoria por £52.780",
-          "fecha": "2026-11-24"
+          "id": "2026-12-24-7eaa5acb",
+          "titulo": "Diego Moreno [nacionalidad a confirmar] gana Posada Navideña de Casino Palace en Puebla con título en Angelópolis",
+          "fecha": "2026-12-24"
         },
         {
-          "id": "2026-11-23-ff9ccbc3",
-          "titulo": "Bryan Taylor gana su tercer título en el Grosvenor Victoria en 2026",
-          "fecha": "2026-11-23"
+          "id": "2026-12-12-e7ce2745",
+          "titulo": "Juan Carlos Rivera lidera la Posada Navideña de Casino Palace en Ciudad de México",
+          "fecha": "2026-12-12"
         }
       ],
       "origen": "frase",

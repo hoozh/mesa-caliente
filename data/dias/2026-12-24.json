@@ -1,0 +1,1285 @@
+{
+  "fecha": "2026-12-24",
+  "titulo": "24 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-24T12:00:30Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "23 dic 2026",
+          "titulo": "Bryn Kenney lidera el ranking de ganancias con $92,1 millones",
+          "resumen": "Bryn Kenney encabeza la lista de ganancias en poker de torneos vivos con $92,1 millones, seguido por Stephen Chidwick con $83,6 millones. Actualmente hay 11 jugadores en el club de los $60 millones, liderados por figuras del circuito de high rollers.",
+          "fuentes": [
+            {
+              "nombre": "CardPlayer",
+              "fecha": "2026-12-23",
+              "url": "https://www.cardplayer.com/poker-news/1807660-leaderboard-who-is-in-pokers-60-million-club",
+              "hora": "16:53"
+            }
+          ],
+          "cuerpo": "Bryn Kenney mantiene el récord de ganador en un torneo: $20,606,421, obtenidos en un acuerdo heads-up en el Triton Million Charity Invitational de 2019.\n\nStephen Chidwick completa el podio con $83,6 millones en ganancias de por vida. El crecimiento de los nosebleed-stakes tournaments ha transformado significativamente la parte superior de la lista, permitiendo a los jugadores ganar cantidades vastamente mayores en un solo año que lo que era posible hace décadas.\n\nActualmente, 11 jugadores han acumulado más de $60 millones en ganancias de torneos vivos, en su mayoría estrellas del moderno circuito de high rollers.",
+          "imagen": "https://www.cardplayer.com/wp-content/uploads/2026/12/60-Million-Club-scaled.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.cardplayer.com/wp-content/uploads/2026/12/60-Million-Club-scaled.jpg",
+              "fuente": "CardPlayer",
+              "enlace": "https://www.cardplayer.com/poker-news/1807660-leaderboard-who-is-in-pokers-60-million-club"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Bryn Kenney lidera el ranking de ganancias con $92,1 millones",
+            "resumen": "Bryn Kenney encabeza la lista de ganancias en poker de torneos vivos con $92,1 millones, seguido por Stephen Chidwick con $83,6 millones. Actualmente hay 11 jugadores en el club de los $60 millones, liderados por figuras del circuito de high rollers.",
+            "cuerpo": "Bryn Kenney mantiene el récord de ganador en un torneo: $20,606,421, obtenidos en un acuerdo heads-up en el Triton Million Charity Invitational de 2019.\n\nStephen Chidwick completa el podio con $83,6 millones en ganancias de por vida. El crecimiento de los nosebleed-stakes tournaments ha transformado significativamente la parte superior de la lista, permitiendo a los jugadores ganar cantidades vastamente mayores en un solo año que lo que era posible hace décadas.\n\nActualmente, 11 jugadores han acumulado más de $60 millones en ganancias de torneos vivos, en su mayoría estrellas del moderno circuito de high rollers."
+          },
+          "version_notas": {
+            "titulo": "Bryn Kenney lidera el ranking de ganancias de por vida con $92,1 millones",
+            "resumen": "Bryn Kenney encabeza la lista de ganancias de por vida en torneos en vivo con $92,1 millones, seguido por Stephen Chidwick con $83,6 millones. Ya son 11 los jugadores que superan los $60 millones en premios.",
+            "cuerpo": "Kenney es el único miembro del club de los $90 millones, según el [ranking de CardPlayer](https://www.cardplayer.com/poker-news/1807660-leaderboard-who-is-in-pokers-60-million-club). Suma 242 cobros, con un promedio cercano a $381,000, y es campeón de dos brazaletes. También tiene el mayor premio de la historia del poker: $20,606,421, que ganó por un acuerdo heads-up en el Triton Million Charity Invitational de 2019.\nChidwick, de Deal, Inglaterra, y de 37 años, es el único otro jugador que supera los $80 millones. Acumula $83,6 millones en 419 cobros y tiene 45 títulos registrados.\nJason Koon ocupa el tercer lugar con cerca de $77,6 millones en 268 cobros. Tiene 41 años y es campeón de 12 Triton. Detrás aparece el bielorruso Mikita Badziakouski, de 34 años, que superó los $75 millones tras un quinto puesto de $1,030,000 en un evento Triton North Cyprus de $100,000.\nEl estadounidense Alex Foxen, de 35 años y con siete premios de siete cifras, también figura en la lista. Ganó el super main event de $26,000 del WSOP Paradise 2026, con 2.033 inscripciones, y se llevó $8,000,000 y su quinto brazalete. Completan el ranking Adrian Mateos, Isaac Haxton, Justin Bonomo, Dan Smith, Daniel Dvoress y Daniel Negreanu.\nKenney llegó a esta cifra tras un 2026 de resultados altos. Fue segundo en el EPT Monte Carlo de €250,000 el 5 de mayo, por $2,898,308, y segundo en el evento de $250,000 del WSOP el 15 de junio, por $2,776,634, según su [registro de resultados](https://www.cardplayer.com/poker-players/54732-bryn-kenney/results). Después ganó el King's Charity Super High Roller de $100,000 en Jeju el 30 de julio: venció a Jesse Lonis en el heads-up y cobró [$1,954,000](https://www.cardplayer.com/poker-news/1729491-bryn-kenney-wins-1-9-million-in-king-poker-cup-high-roller-in-korea).\nLas cifras son de premios brutos. El blog de análisis [Deuces Cracked](https://www.deucescracked.com/blog/pro-poker-player-earnings-data-analysis) advierte que los premios de Kenney no equivalen a ingresos netos, porque no descuentan buy-ins, backers ni impuestos. El mismo análisis señala que en julio Kenney fue el primer jugador en superar los $90 millones en torneos en vivo.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 6,
+            "errores": 0,
+            "avisos": 1,
+            "por_confirmar": [
+              "Nacionalidad de Bryn Kenney: la fuente recibida no la da, por eso no se escribe en el texto.",
+              "Edad de Bryn Kenney: no figura en los hechos.",
+              "Fecha de publicación del ranking de CardPlayer y fecha de corte de las cifras: la fuente no la da (24 dic es la fecha de la noticia, no del ranking).",
+              "Fecha del quinto puesto de Badziakouski en Triton North Cyprus: no figura.",
+              "El orden exacto de los puestos 5 al 11 no está en los hechos, solo los nombres.",
+              "Si la lista de CardPlayer ya incluye el resultado de Foxen en el WSOP Paradise 2026: no se indica."
+            ],
+            "costo_usd": 0.146694
+          }
+        },
+        {
+          "clasificacion": "discusion",
+          "fecha": "23 dic 2026",
+          "titulo": "HuloPoker, nueva plataforma online de poker, se prepara para lanzamiento en mercados regulados",
+          "resumen": "HuloPoker, fundada por Craig Done, se prepara para lanzar operaciones en mercados regulados. La plataforma está operativa pero aún no ha asegurado licencias; Done indicó que la empresa está evaluando jurisdicciones según potencial comercial, entorno regulatorio y requisitos de licenciamiento.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2026-12-23",
+              "url": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview",
+              "hora": "11:47"
+            }
+          ],
+          "cuerpo": "Craig Done, fundador y CEO de HuloPoker, confirmó que la compañía aún está considerando qué mercados objetivo buscar.\n\nAunque inicialmente enfocada en poker online, HuloPoker también apunta al sector más amplio del casino online, que los analistas predicen crecerá a más de $1 billón en ingresos para 2030. La plataforma se diseñó como un ecosistema de juego más amplio en lugar de una plataforma solo de poker.",
+          "imagen": "https://www.pokerlistings.com/wp-content/uploads/2026/12/HuloPoker.jpeg",
+          "imagenes": [
+            {
+              "url": "https://www.pokerlistings.com/wp-content/uploads/2026/12/HuloPoker.jpeg",
+              "fuente": "PokerListings",
+              "enlace": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "HuloPoker, nueva plataforma online de poker, se prepara para lanzamiento en mercados regulados",
+            "resumen": "HuloPoker, fundada por Craig Done, se prepara para lanzar operaciones en mercados regulados. La plataforma está operativa pero aún no ha asegurado licencias; Done indicó que la empresa está evaluando jurisdicciones según potencial comercial, entorno regulatorio y requisitos de licenciamiento.",
+            "cuerpo": "Craig Done, fundador y CEO de HuloPoker, confirmó que la compañía aún está considerando qué mercados objetivo buscar.\n\nAunque inicialmente enfocada en poker online, HuloPoker también apunta al sector más amplio del casino online, que los analistas predicen crecerá a más de $1 billón en ingresos para 2030. La plataforma se diseñó como un ecosistema de juego más amplio en lugar de una plataforma solo de poker."
+          },
+          "version_notas": {
+            "titulo": "HuloPoker ya funciona, pero aún no tiene licencias ni jurisdicción definida",
+            "resumen": "HuloPoker, una nueva plataforma online de poker fundada por Craig Done, ya está en funcionamiento pero todavía no ha obtenido licencias. La empresa sigue evaluando en qué jurisdicciones operará antes de lanzarse en mercados regulados.",
+            "cuerpo": "Done, fundador y CEO de HuloPoker con base en el Reino Unido, explicó en una entrevista con [PokerListings](https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview) que la empresa elegirá dónde operar según el potencial comercial de cada mercado, su entorno regulatorio y sus requisitos de licenciamiento. También indicó que armar la estructura corporativa, de licenciamiento y de cumplimiento es una de las prioridades antes de entrar en mercados regulados.\nEl contexto ayuda a entender la apuesta. El poker online es legal en el Reino Unido y en muchos otros países europeos, y en Estados Unidos más estados evalúan regular la industria. Virginia podría ser el próximo en legalizarlo: sus legisladores volverán a revisar un proyecto de ley a comienzos del próximo año.\nHuloPoker también apunta al negocio más amplio de los casinos online, un sector que los analistas prevén que supere 1 billón de dólares en ingresos para 2030. Según Done, la diferencia principal es que la plataforma está pensada como un ecosistema de juego y no solo como una sala de poker. Además de Texas Hold’em, ofrece juegos de casino en vivo, tragamonedas y varios minijuegos a través de proveedores integrados. Su modelo de sucursales y tiendas permite que socios comerciales locales armen sus propias redes de tiendas y jugadores afiliados.\nLa plataforma se construyó desde cero, sin recurrir a una solución de terceros, con un equipo pequeño de dos desarrolladores. Done reconoce que ponerla en marcha exigió “considerable tiempo y esfuerzo”, y que el desafío actual es conseguir licencias y atraer usuarios al sitio.\nAntes de HuloPoker, Done creó BethoundPro, una plataforma británica de automatización de apuestas en galgos conectada a 21 sitios de casas de apuestas, que luego se expandió a otros deportes con BetProSuite. Para él, la tecnología es solo una parte del proceso: también pesan la estructura de negocio, los requisitos de licencia de cada país, los pagos y los socios operativos. Por eso la empresa busca aliados con experiencia en licencias, desarrollo de negocio, pagos y operaciones locales, con el objetivo de convertirse en una plataforma internacional de juego y apuestas que eventualmente incluya apuestas deportivas. Publicaremos cualquier novedad sobre licencias y mercados.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Jurisdicciones en las que HuloPoker pedirá licencia: la fuente dice que aún las evalúa.",
+              "Fecha prevista de lanzamiento: la fuente no la da.",
+              "Fecha de la entrevista de PokerListings: no consta en los hechos. La fecha de la noticia (24 dic 2026) no es la del evento.",
+              "Nacionalidad de Craig Done: la fuente solo dice que tiene base en el Reino Unido, por eso no se escribe.",
+              "Cifra de «1 billón de dólares» para 2030: confirmar en la fuente si es 1 trillion (10^12) y a qué análisis corresponde.",
+              "«A comienzos del próximo año» para la revisión del proyecto en Virginia: la fuente es relativa; confirmar el año exacto.",
+              "Antecedente del 23 dic 2026: es la misma noticia en otra URL de PokerListings (F2). No aporta datos nuevos, así que no se usó; revisar si la tarjeta está duplicada.",
+              "Estado de la nota: tarjeta EN DISCUSIÓN. Confirmar con una fuente adicional que la plataforma está operativa y qué licencias tramita."
+            ],
+            "costo_usd": 0.03955
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "23 dic 2026",
+          "titulo": "Grosvenor revamping National Poker League 2027 con £400K garantizados",
+          "resumen": "Grosvenor Poker reformula su National Poker League para 2027 con dos ligas separadas, cada una con £200.000 garantizados, totalizando £400.000 en garantías desde el inicio. La estructura elimina la carrera anual de clasificación de un año completo.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-23",
+              "url": "https://www.pokernews.com/news/2026/12/grosvenor-national-poker-league-2027-53074.htm",
+              "hora": "17:00"
+            }
+          ],
+          "cuerpo": "La mayor reforma del NPL es la eliminación de la competencia por clasificación anual. La competencia ahora se divide en dos temporadas de aproximadamente seis meses cada una, con sus propios tableros, premios y campeón.\n\nTodos los jugadores comienzan desde cero cuando la segunda liga arranca con Goliath. Los jugadores pueden ganar premios en ambas competiciones, ofreciendo flexibilidad para aquellos que no pueden comprometerse a viajar por el Reino Unido jugando poker durante 12 meses consecutivos.\n\nGrosvenor también ha revelado su calendario de poker completo para 2027, presentando festivales del GUKPT (celebrando su 20 aniversario), eventos G400, G300 y G200, además de Goliath, Behemoth y el UK Open. La iniciativa incluye freerolls online mensuales con £24.000 adicionales en premios.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/bd227d5f97.png",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/bd227d5f97.png",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/grosvenor-national-poker-league-2027-53074.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Grosvenor revamping National Poker League 2027 con £400K garantizados",
+            "resumen": "Grosvenor Poker reformula su National Poker League para 2027 con dos ligas separadas, cada una con £200.000 garantizados, totalizando £400.000 en garantías desde el inicio. La estructura elimina la carrera anual de clasificación de un año completo.",
+            "cuerpo": "La mayor reforma del NPL es la eliminación de la competencia por clasificación anual. La competencia ahora se divide en dos temporadas de aproximadamente seis meses cada una, con sus propios tableros, premios y campeón.\n\nTodos los jugadores comienzan desde cero cuando la segunda liga arranca con Goliath. Los jugadores pueden ganar premios en ambas competiciones, ofreciendo flexibilidad para aquellos que no pueden comprometerse a viajar por el Reino Unido jugando poker durante 12 meses consecutivos.\n\nGrosvenor también ha revelado su calendario de poker completo para 2027, presentando festivales del GUKPT (celebrando su 20 aniversario), eventos G400, G300 y G200, además de Goliath, Behemoth y el UK Open. La iniciativa incluye freerolls online mensuales con £24.000 adicionales en premios."
+          },
+          "version_notas": {
+            "titulo": "Grosvenor reformula la NPL 2027: dos ligas con £200,000 garantizados cada una",
+            "resumen": "Grosvenor Poker rediseña su National Poker League para 2027 con dos ligas separadas de £200,000 garantizados cada una, £400,000 en total desde el inicio. El primer play-off en vivo se jugará en Goliath 2027, en Coventry.",
+            "cuerpo": "La NPL 2027 deja atrás la carrera anual de clasificación y divide la competencia en dos temporadas de unos seis meses, una por liga, según detalló [PokerNews](https://www.pokernews.com/news/2026/12/grosvenor-national-poker-league-2027-53074.htm). También desaparecen las ligas High Roller y Low Roller que se probaron en 2026. Los £400,000 quedan garantizados independientemente de la participación, y a ellos se suman £24,000 en freerolls online mensuales.\nEn cada liga, los £200,000 se reparten así: £105,000 para los 18 primeros de la clasificación, £45,000 reservados para un play-off en vivo y £50,000 para un freeroll invitacional exclusivo de 24 jugadores. A los torneos de la liga se les aplica una tarifa de administración del 5%.\nEl líder de cada clasificación será el Grosvenor Player of the Season y recibirá £20,000 en Live Event Credit; el 18.º puesto vale £2,500. Los puestos 19 a 108 de cada liga quedan invitados a un play-off en vivo con 30 plazas de £1,500. El primero se jugará en Goliath 2027, en Coventry.\nPara el freeroll invitacional, ganar uno de los 16 torneos seleccionados por temporada da una plaza. En cada invitacional todos los participantes reciben al menos £1,000 en Live Event Credit y el ganador se llevará £9,000.\nLos freerolls online serán 12 clasificaciones mensuales, cada una con un freeroll de £2,000. Los 150 primeros de cada periodo clasificatorio reciben invitación al freeroll correspondiente.",
+            "tipo_nota": "B",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 2,
+            "por_confirmar": [
+              "Fechas de inicio y cierre de las dos temporadas de la NPL 2027 (la fuente solo dice que duran unos seis meses).",
+              "Fecha exacta del play-off en vivo de Goliath 2027 en Coventry (la fuente no la da).",
+              "Fechas de los 16 torneos seleccionados por temporada para el freeroll invitacional.",
+              "Jugadores y nacionalidades: la fuente no menciona ninguno, por lo que no se escribe ninguna."
+            ],
+            "costo_usd": 0.031722
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "24 dic 2026",
+          "titulo": "Running Aces acusado de operar juegos ilegales de poker en su casa de Minnesota",
+          "resumen": "Benjamin Ryan Berg, empleado de Running Aces Casino, fue acusado de operar una casa de juego ilegal en su residencia de Woodbury, Minnesota, donde organizaba juegos de Pot Limit Omaha y No Limit Hold'em con buy-ins hasta $600.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2026-12-24",
+              "url": "https://www.pokerlistings.com/news/running-aces-dealer-charged-illegal-poker-games-minnesota",
+              "hora": "10:25"
+            }
+          ],
+          "cuerpo": "Berg, junto con su esposa, también empleada del casino, fue investigado por la División Alcohol y Juego de Minnesota tras una revisión de docenas de mensajes en Facebook que se remontan a marzo de 2025 hasta marzo de 2026.\n\nEntre los cargos enfrentados por Berg figuran mantener u operar un lugar de juego, participar intencionadamente en los ingresos de un lugar de juego, y recibir, registrar u otorgar apuestas u ofertas de apuestas. Alegadamente publicaba juegos en Facebook; una publicación ofrecía un costo de cobertura de $30 sin rake.\n\nAl ser interrogado en mayo de 2026, Berg admitió haber organizado ocho noches de juego en el año anterior, aunque afirmó que solo algunas involucraban póker y que las reuniones principalmente incluyeran juegos de mesa y otras actividades no relacionadas con juego. Sin embargo, otros informes de asistentes confirmaron que se jugaba póker en esas noches.",
+          "imagen": "https://www.pokerlistings.com/wp-content/uploads/2026/12/Running-Aces.png",
+          "imagenes": [
+            {
+              "url": "https://www.pokerlistings.com/wp-content/uploads/2026/12/Running-Aces.png",
+              "fuente": "PokerListings",
+              "enlace": "https://www.pokerlistings.com/news/running-aces-dealer-charged-illegal-poker-games-minnesota"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Running Aces acusado de operar juegos ilegales de poker en su casa de Minnesota",
+            "resumen": "Benjamin Ryan Berg, empleado de Running Aces Casino, fue acusado de operar una casa de juego ilegal en su residencia de Woodbury, Minnesota, donde organizaba juegos de Pot Limit Omaha y No Limit Hold'em con buy-ins hasta $600.",
+            "cuerpo": "Berg, junto con su esposa, también empleada del casino, fue investigado por la División Alcohol y Juego de Minnesota tras una revisión de docenas de mensajes en Facebook que se remontan a marzo de 2025 hasta marzo de 2026.\n\nEntre los cargos enfrentados por Berg figuran mantener u operar un lugar de juego, participar intencionadamente en los ingresos de un lugar de juego, y recibir, registrar u otorgar apuestas u ofertas de apuestas. Alegadamente publicaba juegos en Facebook; una publicación ofrecía un costo de cobertura de $30 sin rake.\n\nAl ser interrogado en mayo de 2026, Berg admitió haber organizado ocho noches de juego en el año anterior, aunque afirmó que solo algunas involucraban póker y que las reuniones principalmente incluyeran juegos de mesa y otras actividades no relacionadas con juego. Sin embargo, otros informes de asistentes confirmaron que se jugaba póker en esas noches."
+          },
+          "version_notas": {
+            "titulo": "Empleado de Running Aces, acusado de operar juegos ilegales de poker en su casa de Minnesota",
+            "resumen": "Benjamin Ryan Berg, empleado de Running Aces Casino, fue acusado de operar una casa de juego ilegal en su residencia de Woodbury, Minnesota, donde organizaba partidas de Pot Limit Omaha y No Limit Hold'em con buy-ins de hasta $600. La investigación estuvo a cargo de la División de Control de Alcohol y Juego de Minnesota.",
+            "cuerpo": "Berg habría organizado las partidas junto con su esposa, que también trabaja en el casino. La investigación de la División de Control de Alcohol y Juego de Minnesota comenzó tras una denuncia recibida en noviembre, y el caso lo reportó [PokerListings](https://www.pokerlistings.com/news/running-aces-dealer-charged-illegal-poker-games-minnesota).\nLos cargos son tres: mantener u operar un lugar de juego, participar intencionalmente en los ingresos de un lugar de juego, y recibir, registrar o reenviar apuestas. Los tres son delitos menores y cada uno tiene una pena máxima de 364 días de prisión y una multa de $3,000.\nBerg publicitaba los juegos de su casa en Facebook. Los investigadores revisaron decenas de mensajes fechados entre marzo de 2025 y marzo de 2026, y uno de ellos anunciaba un cargo de entrada de $30 sin rake. Las partidas eran de Pot Limit Omaha y No Limit Hold'em, con buy-ins de hasta $600.\nLa denuncia describe partidas sin dinero en efectivo: los participantes le transferían dinero a Berg por Venmo a cambio de fichas, y él les devolvía las ganancias por la misma plataforma. En una entrevista realizada en mayo, Berg admitió que organizó ocho noches de juego en el último año, aunque aclaró que solo algunas incluían poker.\nUn gerente de Running Aces informó además que Berg y su esposa habían faltado a turnos mientras organizaban estos juegos.\nMinnesota no ha legalizado el poker online, así que los jugadores del estado solo pueden jugar en casinos como Running Aces.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 6,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha en que se presentaron los cargos: la fuente no la da en los hechos recibidos.",
+              "Nacionalidad de Benjamin Ryan Berg: la fuente no la indica.",
+              "Año de la denuncia recibida en noviembre y de la entrevista de mayo: la fuente los da en forma relativa («el año pasado», «en mayo»).",
+              "Nombre de la esposa y si también enfrenta cargos: no figura en los hechos.",
+              "Tribunal o condado que lleva el caso y fecha de la primera audiencia: sin dato.",
+              "Postura de Running Aces sobre la situación laboral de Berg y su esposa: sin dato."
+            ],
+            "costo_usd": 0.029704
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "24 dic 2026",
+          "titulo": "WSOP Europe 2027 regresa a Praga en Semana Santa con mismo formato exitoso",
+          "resumen": "Las World Series of Poker confirmaron el retorno de WSOP Europe a Praga del 22 de marzo al 5 de abril de 2027, manteniendo el cambio de sede desde Rozvadov y las fechas de primavera que resultaron exitosas en 2026.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-24",
+              "url": "https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027"
+            }
+          ],
+          "cuerpo": "El Hilton Prague Atrium nuevamente albergará el festival de la mano de King's Resort. Gregory Chochon, director de operaciones de las WSOP, confirmó: \"Los jugadores dejaron claro que Praga es el lugar adecuado para las World Series of Poker Europe\".\n\nEl Main Event de €5.300 se disputará del 26 de marzo al 1 de abril. El calendario completo de torneos será anunciado posteriormente. El movimiento a Praga en 2026 resultó en un aumento significativo de participación: el Main Event de 2025 en Rozvadov con buy-in de €10.350 reunió 659 registros; en 2026, con la mudanza a Praga y rebaja del buy-in, la asistencia creció sustancialmente.\n\nLa decisión de repetir la fórmula refleja el éxito del cambio de ubicación y fechas, consolidando Praga como la sede preferida para las WSOP Europe.",
+          "region": "europa",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/WSOP-Europe-Praga-2027-oficial%20%281%29.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/WSOP-Europe-Praga-2027-oficial%20%281%29.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "WSOP Europe 2027 regresa a Praga en Semana Santa con mismo formato exitoso",
+            "resumen": "Las World Series of Poker confirmaron el retorno de WSOP Europe a Praga del 22 de marzo al 5 de abril de 2027, manteniendo el cambio de sede desde Rozvadov y las fechas de primavera que resultaron exitosas en 2026.",
+            "cuerpo": "El Hilton Prague Atrium nuevamente albergará el festival de la mano de King's Resort. Gregory Chochon, director de operaciones de las WSOP, confirmó: \"Los jugadores dejaron claro que Praga es el lugar adecuado para las World Series of Poker Europe\".\n\nEl Main Event de €5.300 se disputará del 26 de marzo al 1 de abril. El calendario completo de torneos será anunciado posteriormente. El movimiento a Praga en 2026 resultó en un aumento significativo de participación: el Main Event de 2025 en Rozvadov con buy-in de €10.350 reunió 659 registros; en 2026, con la mudanza a Praga y rebaja del buy-in, la asistencia creció sustancialmente.\n\nLa decisión de repetir la fórmula refleja el éxito del cambio de ubicación y fechas, consolidando Praga como la sede preferida para las WSOP Europe."
+          },
+          "version_notas": {
+            "titulo": "WSOP Europe 2027 vuelve a Praga del 22 de marzo al 5 de abril",
+            "resumen": "Las World Series of Poker confirmaron que WSOP Europe regresa a Praga del 22 de marzo al 5 de abril de 2027, en el Hilton Prague Atrium y de la mano de King's Resort. El Main Event, con un buy-in de €5,300, se jugará del 26 de marzo al 1° de abril.",
+            "cuerpo": "El festival mantiene la sede que estrenó en 2026, cuando dejó Rozvadov para mudarse a Praga, y se realizará otra vez en el Hilton Prague Atrium junto a King's Resort. La noticia la dio a conocer [Poker Red](https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027), que recoge las palabras de Gregory Chochon, director de operaciones de las WSOP: “Los jugadores dejaron claro que Praga es el lugar adecuado para las World Series of Poker Europe”.\nEl cambio de sede vino acompañado de una rebaja en el buy-in del Main Event. En 2025, en Rozvadov, la entrada era de €10,350 y se registraron 659 jugadores. En 2026, ya en Praga, el buy-in bajó a €5,300, con €10,000,000 garantizados, y el torneo recibió 2.617 entradas, por encima del récord anterior de 817, que databa de 2023.\nLa bolsa de premios del Main Event 2026 llegó a €13,085,000. El lituano Marius Kudzmanas se llevó €2,000,000 y un nuevo brazalete, mientras que el español Antonio Guimaraens terminó quinto por €425,000.\nEn conjunto, los 15 torneos con brazalete de 2026 reunieron 15.779 entradas de jugadores de 83 países y repartieron €35,810,276 en premios. El circuito de Jugador del Año arranca en Praga, sigue en Las Vegas durante el verano y cierra en diciembre en las WSOP Paradise de Bahamas.\nLos satélites para el Main Event de WSOP Europe se juegan en GGPoker mediante los clasificatorios de WSOP Express. Quien quiera combinar viajes tiene además el Irish Poker Open, que se celebrará del 18 al 29 de marzo en el Royal Dublin Society, con 48 eventos numerados ya anunciados. Su torneo principal tiene un buy-in de €1,150 y €2,500,000 garantizados, y sus dos últimos vuelos iniciales se disputarán el viernes 26 de marzo.",
+            "tipo_nota": "B",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 3,
+            "por_confirmar": [
+              "Año del Irish Poker Open (la fuente da 18 al 29 de marzo y el viernes 26 de marzo sin indicar el año; no se escribió)",
+              "Nacionalidad de Gregory Chochon (la fuente no la da)",
+              "Fechas de la edición 2026 de WSOP Europe en Praga (la fuente no las da; no se escribieron)",
+              "Fecha de la Binion Cup y nacionalidad de Alex Foxen (la fuente no las da; el dato no se usó)",
+              "Si GGPoker tiene reseña en LATAM para enlazarla (no se recibió URL)"
+            ],
+            "costo_usd": 0.036594
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "23-24 dic 2026",
+            "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
+            "resumen": "El brasileño Felipe Boianovsky fue runner-up en el GGMillion$ High Rollers de $10,000 en GGPoker, perdiendo en heads-up contra el alemán Tobias Eichenseher por $251,985. Boianovsky había ganado el torneo en junio con $402,456.",
+            "fuentes": [
+              {
+                "nombre": "PokerNews Brasil",
+                "fecha": "2026-12-23",
+                "url": "https://br.pokernews.com/noticias/2026/12/felipe-boianovsky-vice-ggmillions-68530.htm",
+                "hora": "18:39"
+              },
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-24",
+                "url": "https://codigopoker.com/noticias/felipe-boianovsky-ggmillion-diciembre"
+              }
+            ],
+            "cuerpo": "Boianovsky superó un field de 163 entradas en la plataforma, llegando al heads-up donde enfrentó a Eichenseher. El brasileño del Samba Team inició con ventaja en el heads-up pero vio cómo su rival revertía la situación.\n\nEn la mano decisiva, en desventaja de 2 a 1, Boianovsky tenía A♥10♠ contra A♣8♣. Con esta mano llegó a all-in pero no logró mantener su ventaja. Esta es la segunda finalización de Boianovsky en el torneo tras otras tres mesas finales, sumando cinco apariciones en la mesa final del evento semanal de mayor buy-in de GGPoker.\n\nTambién en el mismo torneo, el brasileño Alisson Piekazewicz llegó a la mesa final con el tercero mayor stack y terminó en octavo lugar por $58,553.",
+            "imagen": "https://pnimg.net/w/articles/0/6b2/c16ccbc447.jpg",
+            "imagenes": [
+              {
+                "url": "https://pnimg.net/w/articles/0/6b2/c16ccbc447.jpg",
+                "fuente": "PokerNews Brasil",
+                "enlace": "https://br.pokernews.com/noticias/2026/12/felipe-boianovsky-vice-ggmillions-68530.htm"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
+              "resumen": "El brasileño Felipe Boianovsky fue runner-up en el GGMillion$ High Rollers de $10,000 en GGPoker, perdiendo en heads-up contra el alemán Tobias Eichenseher por $251,985. Boianovsky había ganado el torneo en junio con $402,456.",
+              "cuerpo": "Boianovsky superó un field de 163 entradas en la plataforma, llegando al heads-up donde enfrentó a Eichenseher. El brasileño del Samba Team inició con ventaja en el heads-up pero vio cómo su rival revertía la situación.\n\nEn la mano decisiva, en desventaja de 2 a 1, Boianovsky tenía A♥10♠ contra A♣8♣. Con esta mano llegó a all-in pero no logró mantener su ventaja. Esta es la segunda finalización de Boianovsky en el torneo tras otras tres mesas finales, sumando cinco apariciones en la mesa final del evento semanal de mayor buy-in de GGPoker.\n\nTambién en el mismo torneo, el brasileño Alisson Piekazewicz llegó a la mesa final con el tercero mayor stack y terminó en octavo lugar por $58,553."
+            },
+            "version_notas": {
+              "titulo": "Felipe Boianovsky, subcampeón del GGMillion$ High Rollers de $10,000: Tobias Eichenseher le gana el heads-up",
+              "resumen": "Felipe Boianovsky fue subcampeón del GGMillion$ High Rollers de $10,000 en GGPoker: perdió el heads-up ante Tobias Eichenseher y cobró $251,985. Eichenseher se llevó el título y $321,375.",
+              "cuerpo": "El torneo se jugó en las mesas virtuales de GGPoker y reunió 163 entradas, que formaron un pozo de $1,581,100, detalló [Código Poker](https://codigopoker.com/noticias/felipe-boianovsky-ggmillion-diciembre). Boianovsky llegó al último duelo con las de ganar en fichas, aunque por poco.\nEl heads-up arrancó con 9,1 millones de fichas para Boianovsky contra 8 millones para Eichenseher. Pese a esa pequeña ventaja inicial, Boianovsky perdió el [heads-up](https://br.pokernews.com/noticias/2026/12/felipe-boianovsky-vice-ggmillions-68530.htm) y se quedó con el segundo puesto.\nEichenseher se consagró campeón y cobró $321,375, mientras que el premio de Boianovsky como runner-up fue de $251,985. Alisson Piekazewicz también llegó al cierre del torneo: terminó octavo y se llevó $58,553.\nPara Boianovsky, esta final tiene un precedente directo: ya había ganado este mismo torneo en junio, con un premio de $402,456, como contó PokerNews Brasil en su [crónica del subcampeonato](https://br.pokernews.com/noticias/2026/12/felipe-boianovsky-vice-ggmillions-68530.htm). Esta vez se quedó a un paso de repetir.\nSu racha de resultados viene de antes. En octubre, PokerNews Brasil reportó su [triunfo en el Main Event High del WCOOP](https://br.pokernews.com/noticias/2026/10/felipe-boianovsky-main-event-high-wcoop-67734.htm), y a fines de noviembre informó que sumó dos mesas finales en el [APT Championship Taipéi](https://br.pokernews.com/noticias/2026/11/felipe-boianovsky-apt-championship-68293.htm).",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Nacionalidad de Felipe Boianovsky: la bajada de la tarjeta dice brasileño, pero ni F1 ni F2 la dan, y el antecedente de noviembre la marca a confirmar.",
+                "Nacionalidad de Tobias Eichenseher: la bajada dice alemán, pero las fuentes recibidas no lo confirman.",
+                "Fecha del evento (día de la final y del heads-up): no figura en las fuentes; la fecha de la noticia, 24 dic 2026, no es la del torneo.",
+                "Nombre oficial de la serie o evento dentro de GGMillion$ (la tarjeta no trae dato de torneo o serie).",
+                "Fechas reales de los antecedentes (WCOOP y APT Championship Taipéi): las fechas recibidas son las de las notas, no las de los torneos, por eso en el texto solo van como «en octubre» y «a fines de noviembre» según PokerNews Brasil.",
+                "Alisson Piekazewicz: nacionalidad no confirmada; no se menciona en el texto."
+              ],
+              "costo_usd": 0.044247
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "24 dic 2026",
+            "titulo": "Diego Moreno [nacionalidad a confirmar] gana Posada Navideña de Casino Palace en Puebla con título en Angelópolis",
+            "resumen": "Diego Moreno se coronó campeón de la última Posada Navideña de Casino Palace en Angelópolis, Puebla, superando la garantía de MXN$300.000 tras vencer a Carlos Horta en el heads-up final.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-24",
+                "url": "https://codigopoker.com/noticias/torneos/mexico/diego-moreno-festejo-con-titulo-en-la-ultima-posada-navidena-palace"
+              }
+            ],
+            "cuerpo": "El torneo en modalidad No-Limit Hold'em registró 268 entradas con buy-in de MXN$1.500 distribuidas en seis vuelos clasificatorios a lo largo de la semana. El recaudo total superó la garantía, generando una bolsa de premios de MXN$333.650 repartida entre 33 finalistas.\n\nMoreno cerró el año de manera destacada, llevándose el título del festival navideño. Entre los participantes que llegaron a la mesa final estuvieron Pablo Castro (30°), Jorge de Dios (28°), Carlos Ortega (25°) y Alejandro Segura (21°), todos con pagos desde MXN$2.600.\n\nMoreno no solo se llevó el título sino que también contribuyó a una causa social de su localidad, combinando su éxito competitivo con beneficencia.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/21170825/Diego-Moreno-Posada-Palace-Puebla-dic-2026.jpeg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/21170825/Diego-Moreno-Posada-Palace-Puebla-dic-2026.jpeg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/mexico/diego-moreno-festejo-con-titulo-en-la-ultima-posada-navidena-palace"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Diego Moreno [nacionalidad a confirmar] gana Posada Navideña de Casino Palace en Puebla con título en Angelópolis",
+              "resumen": "Diego Moreno se coronó campeón de la última Posada Navideña de Casino Palace en Angelópolis, Puebla, superando la garantía de MXN$300.000 tras vencer a Carlos Horta en el heads-up final.",
+              "cuerpo": "El torneo en modalidad No-Limit Hold'em registró 268 entradas con buy-in de MXN$1.500 distribuidas en seis vuelos clasificatorios a lo largo de la semana. El recaudo total superó la garantía, generando una bolsa de premios de MXN$333.650 repartida entre 33 finalistas.\n\nMoreno cerró el año de manera destacada, llevándose el título del festival navideño. Entre los participantes que llegaron a la mesa final estuvieron Pablo Castro (30°), Jorge de Dios (28°), Carlos Ortega (25°) y Alejandro Segura (21°), todos con pagos desde MXN$2.600.\n\nMoreno no solo se llevó el título sino que también contribuyó a una causa social de su localidad, combinando su éxito competitivo con beneficencia."
+            },
+            "version_notas": {
+              "titulo": "Diego Moreno gana la Posada Navideña de Casino Palace en Angelópolis y se lleva MXN$74,000",
+              "resumen": "Diego Moreno ganó la última Posada Navideña de Casino Palace en su sede Angelópolis, en Puebla, y cobró MXN$74,000 por el primer puesto tras vencer a Carlos Horta en el heads-up final. El torneo superó su garantía de MXN$300,000 con una bolsa de MXN$333,650.",
+              "cuerpo": "Diego Moreno se quedó con el título de la Posada Navideña de Casino Palace en Angelópolis, Puebla, el último de los tres torneos de la serie de Posadas Navideñas que la casa organizó este mes. En el mano a mano final superó a Carlos Horta y se llevó MXN$74,000 por el primer puesto, según detalló [Código Poker](https://codigopoker.com/noticias/torneos/mexico/diego-moreno-festejo-con-titulo-en-la-ultima-posada-navidena-palace).\nEl evento fue un No-Limit Hold'em de varios días, con buy-in de MXN$1,500, y reunió 268 entradas. Con ellas la bolsa de premios llegó a MXN$333,650, por encima de la garantía de MXN$300,000. Cobraron 33 participantes, y el pago mínimo fue de MXN$2,600.\nCarlos Horta, subcampeón, recibió MXN$49,250. El tercer lugar fue para Omar Herrera, con MXN$33,900; Ricardo Salinas fue cuarto por MXN$24,800 y Diana Luna cerró la mesa de los cinco mejores con MXN$18,200 por el quinto puesto.\nLos tres torneos de la serie destinaron MXN$100 de cada entrada a causas sociales. La causa de la sede Puebla se dará a conocer más adelante en las redes sociales de Casino Palace.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Nacionalidad de Diego Moreno: la fuente no la da (Puebla es la sede del torneo, no la nacionalidad del jugador)",
+                "Nacionalidad de Carlos Horta, Omar Herrera, Ricardo Salinas y Diana Luna: la fuente no la da",
+                "Fecha del evento y de la final: la fuente no la da; la fecha de la noticia (24 dic 2026) no es la fecha del torneo",
+                "Causa social de la sede Puebla: la anunciará Casino Palace en sus redes",
+                "Si la fuente indica 'mesa final' con número de jugadores: no consta, por eso no se usa ese término",
+                "Fechas de los otros dos torneos de la serie y sus ganadores: no constan en la fuente"
+              ],
+              "costo_usd": 0.035711
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 17901,
+        "tokens_cache_escritura": 33008,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 8117,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.099746
+      },
+      "recoleccion": {
+        "corte": "2026-12-23T09:00:31Z",
+        "motivo_corte": "última corrida exitosa (2026-12-23 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 140,
+            "por_orden": 100,
+            "por_tope": 0,
+            "por_dia1": 1,
+            "ya_vistos": 0,
+            "por_tematica": 16
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 18,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 11,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "GamblingNews": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 10,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 1,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 1,
+              "ya_vistos": 0,
+              "por_tematica": 2,
+              "enviados": 2
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 5,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 4,
+              "enviados": 1
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 18,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 2
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 23,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 26,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 5
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 18,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 6
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 277,
+        "titulares_nuevos": 20,
+        "titulares_enviados": 20,
+        "pendientes_enviados": 23,
+        "articulos_abiertos": 20,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 17,
+        "fuentes_con_fallo": 1,
+        "fuentes_en_pausa": 3,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 18,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 11,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 0,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": true,
+            "prioritarios": 0,
+            "por_tematica": 10,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 6,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 4,
+            "por_fecha": 1,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 1,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 2,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 6,
+            "por_fecha": 5,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 4,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "fallo",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 18,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 1,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 23,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 5,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 26,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 5
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 6,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 18,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 6
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 18,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 11,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 10,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 1,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 1,
+          "ya_vistos": 0,
+          "por_tematica": 2,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 5,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 4,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 18,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 23,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 26,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 5
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 18,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 6
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "fuente": "PokerListings",
+          "titulo": "Bill Targeting Poker Death Tax To Be Introduced Early Next Year After Failed Efforts",
+          "url": "https://www.pokerlistings.com/news/fair-bet-act-introduce-congress-2027-repeal-poker-death-tax",
+          "torneo": "FAIR BET",
+          "motivo": "avance de día 1 de un torneo que no está en config/torneos_relevantes.json"
+        },
+        {
+          "titulo": "Bryn Kenney lidera el ranking histórico de ganancias con US$92,1 millones",
+          "motivo": "superlativo quitado: «histórico»",
+          "fuentes": [
+            "CardPlayer"
+          ]
+        },
+        {
+          "titulo": "Bryn Kenney lidera el ranking histórico de ganancias con US$92,1 millones",
+          "motivo": "superlativo quitado: «histórica»",
+          "fuentes": [
+            "CardPlayer"
+          ]
+        },
+        {
+          "titulo": "Tom Goldstein, abogado superstar del poker, sentenciado a 6 años de prisión por fraude tributario",
+          "motivo": "título con datos que no están en la fuente (cifra «6»)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "HuloPoker, nueva plataforma online de poker, se prepara para lanzamiento en mercados regulados",
+          "motivo": "párrafo del cuerpo sin respaldo en la fuente (quitado)",
+          "fuentes": [
+            "PokerListings"
+          ]
+        },
+        {
+          "titulo": "Repartidor de Running Aces acusado de operar juegos ilegales de poker en su casa de Minnesota",
+          "motivo": "nombre corregido: «Repartidor Running Aces» → «Running Aces» (se quitó: Repartidor)",
+          "fuentes": [
+            "PokerListings"
+          ]
+        },
+        {
+          "titulo": "Garrett Adelstein publica documental de 5 horas sobre la polémica Robbi Jade Lew",
+          "motivo": "título con datos que no están en la fuente (cifra «5»)",
+          "fuentes": [
+            "Poker Red"
+          ]
+        },
+        {
+          "titulo": "\"shipitplz\" convierte entrada gratuita en US$91.285 en el CoinMillion de CoinPoker",
+          "motivo": "oración quitada (cita « obtuvo una entrada de US$215 para el Co»): «El jugador \"shipitplz\" obtuvo una entrada de US$215 para el »",
+          "fuentes": [
+            "Poker Red"
+          ]
+        },
+        {
+          "titulo": "\"shipitplz\" convierte entrada gratuita en US$91.285 en el CoinMillion de CoinPoker",
+          "motivo": "resumen vacío tras quitar lo que no está en la fuente",
+          "fuentes": [
+            "Poker Red"
+          ]
+        },
+        {
+          "titulo": "Jamie Gold anuncia WSOP Super Circuit LATAM en Punta Cana con poker de alto nivel",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500"
+        },
+        {
+          "titulo": "\"fortytwo42\" es runner-up en Mystery Bounty Main Event de 888; \"TheBlackTail\" campeón",
+          "motivo": "título con datos que no están en la fuente (cita « es runner-up en Mystery Bounty Main Eve»)",
+          "fuentes": [
+            "PokerNews Brasil"
+          ]
+        },
+        {
+          "titulo": "PokerStars abre New Year Series 2027 con US$9,8 millones garantizados y 256 torneos",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "PokerNews Brasil"
+          ]
+        },
+        {
+          "titulo": "Diego Moreno [nacionalidad a confirmar] gana Posada Navideña de Casino Palace en Puebla con título en Angelópolis",
+          "motivo": "marca de nacionalidad agregada",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "GgggUnit gana US$100.000 en paquete de carrera del CoinMasters de CoinPoker tras 20 meses de competición",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://pokernoticias.com/francisco-zufia-termina-cuarto-en-el-wpt-world-championship-zf23/",
+          "motivo": "oración quitada (cifra «1»): «Resultado final: Zufía cuarto por US$840.000; Chenxiang Miao»"
+        },
+        {
+          "tema": "WPT World Championship",
+          "url": "https://pokernoticias.com/francisco-zufia-termina-cuarto-en-el-wpt-world-championship-zf23/",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "tema": "WSOP Paradise",
+          "url": "https://www.poker-red.com/noticias/cuanto-han-ganado-las-wsop-paradise-pese-a-sus-millonarios-overlays",
+          "motivo": "oración quitada (cifra «6»): «20 torneos con brazalete, 10.049 entradas, US$147.989.333 en»"
+        },
+        {
+          "tema": "WSOP Paradise",
+          "url": "https://www.poker-red.com/noticias/cuanto-han-ganado-las-wsop-paradise-pese-a-sus-millonarios-overlays",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "motivo": "formato de dólares corregido en 4 tarjeta(s) (US$/USD → $)"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «Winamax»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «Winamax»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «888»"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 8,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4888,
+        "tokens_salida": 930,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.009538
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 14,
+        "enviadas": 40,
+        "archivo": 22,
+        "rescatada": false,
+        "costo_usd": 0.009538,
+        "salas": 3
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 90930,
+        "aviso": ""
+      },
+      "temas": [
+        {
+          "tema": "Tema: Lucas Jumalon",
+          "linea": "Alex Foxen se consagró Player of the Year de la WSOP 2026 tras ganar el Super Main Event de WSOP Paradise con su quinto brazalete y US$8.000.000.",
+          "novedades": [
+            {
+              "aporta": "Alex Foxen es WSOP POY 2026; ganó Super Main Event de WSOP Paradise con quinto brazalete y US$8.000.000; cambio de formato: primera vez que WSOP Las Vegas, Europe y Paradise suman puntos a un mismo ranking; se cuentan los 15 mejores cobros de cada jugador; nuevo sistema pondera buy-in y field para favorecer high stakes y torneos largos.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-24",
+              "url": "https://codigopoker.com/noticias/alex-foxen-wsop-poy-2026",
+              "fuente": "Código Poker"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 13013,
+        "tokens_salida": 7187,
+        "tokens_cache_escritura": 33008,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.090208
+      },
+      "registro": {
+        "hechos": 8,
+        "cambios_salas": 0,
+        "paises_confirmados": 0
+      },
+      "notas_tarjetas": {
+        "tarjetas": 7,
+        "hechas": 7,
+        "listas": 7,
+        "saltadas": {},
+        "costo_usd": 0.364222,
+        "investigacion_usd": 0.070381
+      }
+    }
+  ]
+}

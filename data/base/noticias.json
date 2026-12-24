@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23 21:20 UTC",
+  "generado": "2026-12-24 12:06 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,527 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-24-fbe8abd1",
+      "fecha": "2026-12-24",
+      "semana": "2026-W52",
+      "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Felipe Boianovsky",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Tobias Eichenseher",
+          "pais": "Alemania"
+        },
+        {
+          "nombre": "Alisson Piekazewicz",
+          "pais": "Brasil"
+        }
+      ],
+      "torneo": "GGMillion$",
+      "pais_evento": "",
+      "paises": [
+        "Alemania",
+        "Brasil"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$10,000",
+          "valor": 10000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$251,985",
+          "valor": 251985.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$402,456",
+          "valor": 402456.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$58,553",
+          "valor": 58553.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "163 entradas",
+          "valor": 163.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/felipe-boianovsky-vice-ggmillions-68530.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/felipe-boianovsky-ggmillion-diciembre",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerNews Brasil",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "GGMillion$",
+      "premio": "US$321.375",
+      "completado": [
+        "pais de jugador",
+        "torneo"
+      ],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-24-b51b6f0e",
+      "fecha": "2026-12-24",
+      "semana": "2026-W52",
+      "titulo": "WSOP Europe 2027 regresa a Praga en Semana Santa con mismo formato exitoso",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Marius Kudzmanas",
+          "pais": "Lituania"
+        },
+        {
+          "nombre": "Antonio Guimaraens",
+          "pais": "España"
+        }
+      ],
+      "torneo": "WSOP Europe 2027",
+      "pais_evento": "República Checa",
+      "paises": [
+        "España",
+        "Lituania",
+        "República Checa"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€5.300",
+          "valor": 5300.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€10.350",
+          "valor": 10350.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP",
+      "premio": "2.000.000 €",
+      "completado": [
+        "jugadores",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-24-7eaa5acb",
+      "fecha": "2026-12-24",
+      "semana": "2026-W52",
+      "titulo": "Diego Moreno [nacionalidad a confirmar] gana Posada Navideña de Casino Palace en Puebla con título en Angelópolis",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Diego Moreno",
+          "pais": ""
+        },
+        {
+          "nombre": "Carlos Horta",
+          "pais": ""
+        }
+      ],
+      "torneo": "Posada Navideña de Casino Palace en Angelópolis, Puebla",
+      "pais_evento": "México",
+      "paises": [
+        "México"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "268 entradas",
+          "valor": 268.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/mexico/diego-moreno-festejo-con-titulo-en-la-ultima-posada-navidena-palace",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "MXN$74.000",
+      "completado": [
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-24-73d0ffed",
+      "fecha": "2026-12-24",
+      "semana": "2026-W52",
+      "titulo": "HuloPoker, nueva plataforma online de poker, se prepara para lanzamiento en mercados regulados",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "HuloPoker"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$1",
+          "valor": 1.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "duplicado_de": "2026-12-23-331b6abc",
+      "duplicado_motivo": "titulares casi iguales",
+      "completa": true
+    },
+    {
+      "id": "2026-12-24-4f42bd34",
+      "fecha": "2026-12-24",
+      "semana": "2026-W52",
+      "titulo": "Grosvenor revamping National Poker League 2027 con £400K garantizados",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [
+        "Grosvenor Poker"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "Reino Unido",
+      "paises": [
+        "Reino Unido"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "£400K",
+          "valor": 400000.0,
+          "moneda": "£",
+          "campo": "titulo"
+        },
+        {
+          "texto": "£200.000",
+          "valor": 200000.0,
+          "moneda": "£",
+          "campo": "resumen"
+        },
+        {
+          "texto": "£24.000",
+          "valor": 24000.0,
+          "moneda": "£",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/grosvenor-national-poker-league-2027-53074.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "£20,000 en Live Event Credit",
+      "completado": [
+        "pais_evento"
+      ],
+      "faltan": [
+        "torneo o serie"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-24-3a17eba1",
+      "fecha": "2026-12-24",
+      "semana": "2026-W52",
+      "titulo": "Running Aces acusado de operar juegos ilegales de poker en su casa de Minnesota",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Benjamin Ryan Berg",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "Estados Unidos",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$600",
+          "valor": 600.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$30",
+          "valor": 30.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/running-aces-dealer-charged-illegal-poker-games-minnesota",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais_evento"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-24-27281f6a",
+      "fecha": "2026-12-24",
+      "semana": "2026-W52",
+      "titulo": "Bryn Kenney lidera el ranking de ganancias con $92,1 millones",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Bryn Kenney",
+          "pais": "Estados Unidos",
+          "personalidad": "bryn-kenney"
+        },
+        {
+          "nombre": "Stephen Chidwick",
+          "pais": "Inglaterra",
+          "personalidad": "stephen-chidwick"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Estados Unidos",
+        "Inglaterra"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$92,1 millones",
+          "valor": 92100000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$83,6 millones",
+          "valor": 83600000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$60 millones",
+          "valor": 60000000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "11 jugadores",
+          "valor": 11.0,
+          "unidad": "jugadores",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$20,606,421",
+          "valor": 20606421.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1807660-leaderboard-who-is-in-pokers-60-million-club",
+          "dominio": "cardplayer.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "CardPlayer",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
     {
       "id": "2026-12-23-ce1c7fc5",
       "fecha": "2026-12-23",
@@ -38008,9 +38529,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -38058,10 +38577,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "ACR"
       ],
@@ -38084,24 +38600,6 @@
           "valor": 536577.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$2,650",
-          "valor": 2650.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$5,335,750",
-          "valor": 5335750.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "2.143 entradas",
-          "valor": 2143.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38153,10 +38651,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38178,26 +38673,7 @@
         "Colombia"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$42.000.000",
-          "valor": 42000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$41.000.000",
-          "valor": 41000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$38.000.000",
-          "valor": 38000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -38235,10 +38711,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38294,9 +38767,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38352,10 +38823,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "WSOP Circuit",
@@ -38364,20 +38832,7 @@
       "temas": [
         "Tema: No-Limit Hold'em"
       ],
-      "cifras": [
-        {
-          "texto": "$1,700",
-          "valor": 1700.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$5,000",
-          "valor": 5000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "WSOP.com",
