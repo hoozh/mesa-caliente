@@ -179,37 +179,48 @@
     {
       "id": "damian-salas",
       "nombre": "Damián Salas",
-      "alias": [],
+      "alias": [
+        "pampa27"
+      ],
       "historica": false,
-      "resumen": ""
+      "resumen": "Argentina. Campeón del Main Event de la WSOP 2020 y 7.º en el de 2017."
     },
     {
       "id": "nacho-barbero",
       "nombre": "Nacho Barbero",
-      "alias": [],
+      "alias": [
+        "José Ignacio Barbero",
+        "José Ignacio \"Nacho\" Barbero"
+      ],
       "historica": false,
-      "resumen": ""
+      "resumen": "Argentina. Único jugador con tres títulos del Latin American Poker Tour y brazalete de la WSOP 2022."
     },
     {
       "id": "felipe-ramos",
       "nombre": "Felipe Ramos",
-      "alias": [],
+      "alias": [
+        "Felipe \"Mojave\" Ramos"
+      ],
       "historica": false,
-      "resumen": ""
+      "resumen": "Brasil. Tres veces segundo en eventos de brazalete de la WSOP y figura mediática del poker brasileño."
     },
     {
       "id": "yuri-martins",
       "nombre": "Yuri Martins",
-      "alias": [],
+      "alias": [
+        "Yuri Dzivielevski",
+        "Yuri Martins Dzivielevski",
+        "theNERDguy"
+      ],
       "historica": false,
-      "resumen": ""
+      "resumen": "Brasil. Siete brazaletes de la WSOP: el brasileño más laureado de la serie."
     },
     {
       "id": "rafael-moraes",
       "nombre": "Rafael Moraes",
       "alias": [],
       "historica": false,
-      "resumen": ""
+      "resumen": "Brasil. Lideró el Main Event de la WSOP 2016 en el Día 4 y fue 3.º en el €25,750 de la Gran Final del EPT 2016."
     },
     {
       "id": "neymar-jr",
@@ -257,6 +268,495 @@
       "alias": [],
       "historica": false,
       "resumen": "Jonathan Jaffe es un jugador de alto nivel que ha ganado tres títulos en la serie Triton Super High Roller, incluyendo el Evento #5 de $50.000 eight-max en North Cyprus 2026 por $1.627.000. Sus victorias anteriores en Triton fueron en Monte Carlo 2023 y Jeju 2025, y acumula casi $24.5 millones en ganancias de por vida."
+    },
+    {
+      "id": "aaron-sevilla",
+      "nombre": "Aarón Sevilla",
+      "alias": [],
+      "historica": false,
+      "resumen": "México. Campeón de un €5,000 Turbo de la WSOP Europe 2026 y líder del Día 1b del Super Main Event de WSOP Paradise 2026."
+    },
+    {
+      "id": "alejandro-papo-mc-lococo",
+      "nombre": "Alejandro Lococo",
+      "alias": [
+        "Papo MC",
+        "Alejandro \"Papo MC\" Lococo"
+      ],
+      "historica": false,
+      "resumen": "Argentina. Campeón del Triton Million Invitational de WSOP Paradise 2024 y 7.º en el Main Event de la WSOP 2021."
+    },
+    {
+      "id": "alex-komaromi",
+      "nombre": "Alex Komaromi",
+      "alias": [],
+      "historica": false,
+      "resumen": "Uruguay. Primer campeón uruguayo del LAPT (Punta del Este 2011) y primer brazalete de Uruguay (WSOP Europe 2015)."
+    },
+    {
+      "id": "alex-manzano",
+      "nombre": "Alex Manzano",
+      "alias": [],
+      "historica": false,
+      "resumen": "Chile. Campeón del LAPT São Paulo 2011 y brazalete de la WSOP 2024 en el $600 PLO Deepstack."
+    },
+    {
+      "id": "alexandre-gomes",
+      "nombre": "Alexandre Gomes",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Primer brasileño con un brazalete de la WSOP (2008) y campeón del WPT Bellagio Cup V (2009)."
+    },
+    {
+      "id": "alisson-piekazewicz",
+      "nombre": "Alisson Piekazewicz",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Campeón de Triton en Jeju y del €25,000 del EPT Monte-Carlo en 2026."
+    },
+    {
+      "id": "andre-akkari",
+      "nombre": "André Akkari",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Brazalete de la WSOP 2011, integrante del Team PokerStars Pro y fundador de FURIA Esports."
+    },
+    {
+      "id": "andres-korn",
+      "nombre": "Andrés Korn",
+      "alias": [],
+      "historica": false,
+      "resumen": "Argentina. Brazalete de la WSOP 2017 en el $5,000 NLH y una carrera larga en el circuito internacional."
+    },
+    {
+      "id": "angel-guillen",
+      "nombre": "Ángel Guillén",
+      "alias": [],
+      "historica": false,
+      "resumen": "México. Brazalete de la WSOP 2009 y campeón del WPT Prime Gold Coast 2023 en Australia."
+    },
+    {
+      "id": "belarmino-de-souza",
+      "nombre": "Belarmino de Souza",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Tercero en el Super Main Event de WSOP Paradise 2025."
+    },
+    {
+      "id": "brian-kaufman",
+      "nombre": "Brian Kaufman",
+      "alias": [],
+      "historica": false,
+      "resumen": "Uruguay. Cuarto en el Main Event del PokerStars Championship Barcelona 2017 y campeón del Enjoy Poker Tour de Punta del Este 2023."
+    },
+    {
+      "id": "brunno-botteon",
+      "nombre": "Brunno Botteon",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Subcampeón de la mesa final internacional del Main Event de la WSOP 2020 y campeón del LAPT Río de Janeiro 2024."
+    },
+    {
+      "id": "bruno-volkmann",
+      "nombre": "Bruno Volkmann",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Jugador de high rollers de Triton; subcampeón del $60,000 de Triton Londres 2023."
+    },
+    {
+      "id": "carlos-leiva",
+      "nombre": "Carlos Leiva",
+      "alias": [],
+      "historica": false,
+      "resumen": "Argentina. Brazalete de la WSOP 2025 en el $1,000 Pot-Limit Omaha."
+    },
+    {
+      "id": "christian-roberts",
+      "nombre": "Christian Roberts",
+      "alias": [],
+      "historica": false,
+      "resumen": "Venezuela. Sexto en el WPT World Championship 2024 y brazalete online de la WSOP 2023."
+    },
+    {
+      "id": "daniel-ospina",
+      "nombre": "Daniel Ospina",
+      "alias": [],
+      "historica": false,
+      "resumen": "Colombia. Primer brazalete de la WSOP para Colombia (2018, 2-7 Lowball Draw) y especialista en juegos mixtos."
+    },
+    {
+      "id": "diego-ventura",
+      "nombre": "Diego Ventura",
+      "alias": [],
+      "historica": false,
+      "resumen": "Perú. Brazalete de la WSOP 2023 y subcampeón del Main Event del PCA 2015."
+    },
+    {
+      "id": "dorian-rios",
+      "nombre": "Dorian Ríos",
+      "alias": [],
+      "historica": false,
+      "resumen": "Venezuela. Dos subcampeonatos en eventos de brazalete de la WSOP (2016 y 2026)."
+    },
+    {
+      "id": "ezequiel-waigel",
+      "nombre": "Ezequiel Waigel",
+      "alias": [
+        "Ezequiel \"EZ\" Waigel"
+      ],
+      "historica": false,
+      "resumen": "Argentina. Sexto en el Main Event del EPT Barcelona 2023 y campeón del R$100,000 del KSOP South America 2024."
+    },
+    {
+      "id": "fabiano-kovalski",
+      "nombre": "Fabiano Kovalski",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Dos títulos en tres días en el EPT Barcelona 2026 y campeón de un GGMillion$ en octubre de 2026."
+    },
+    {
+      "id": "fabrizio-gonzalez",
+      "nombre": "Fabrizio González",
+      "alias": [],
+      "historica": false,
+      "resumen": "Uruguay. Campeón del Latin America Poker Championship 2018."
+    },
+    {
+      "id": "farid-jattin",
+      "nombre": "Farid Jattin",
+      "alias": [],
+      "historica": false,
+      "resumen": "Colombia. Campeón del A$25,000 del Aussie Millions 2020 y del Main Event del Seminole Hard Rock Poker Open 2023."
+    },
+    {
+      "id": "felipe-boianovsky",
+      "nombre": "Felipe Boianovsky",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Jugador de super high rollers; campeón del $50,000 del BSOP Super High Roller Series 2025."
+    },
+    {
+      "id": "felipe-ketzer",
+      "nombre": "Felipe Ketzer",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Campeón del €25,000 inaugural del EPT Barcelona 2023."
+    },
+    {
+      "id": "francisco-benitez",
+      "nombre": "Francisco Benítez",
+      "alias": [],
+      "historica": false,
+      "resumen": "Uruguay. Dos títulos en el EPT Barcelona 2022, entre ellos el primer €25,000 de esa edición."
+    },
+    {
+      "id": "franco-spitale",
+      "nombre": "Franco Spitale",
+      "alias": [],
+      "historica": false,
+      "resumen": "Argentina. Brazalete de la WSOP 2024 en el Millionaire Maker y 8.º en el Super Main Event de WSOP Paradise 2025."
+    },
+    {
+      "id": "giuseppe-iadisernia",
+      "nombre": "Giuseppe Iadisernia",
+      "alias": [],
+      "historica": false,
+      "resumen": "Venezuela. Campeón del evento principal del WPT Lucky Hearts Poker Open 2026."
+    },
+    {
+      "id": "humberto-brenes",
+      "nombre": "Humberto Brenes",
+      "alias": [],
+      "historica": false,
+      "resumen": "Costa Rica. Dos brazaletes de la WSOP en 1993 y cuarto en el Main Event de 1988; lo apodan «The Shark»."
+    },
+    {
+      "id": "ivan-freitez",
+      "nombre": "Iván Freitez",
+      "alias": [
+        "Ivan Freitez"
+      ],
+      "historica": false,
+      "resumen": "Venezuela. Campeón de la Gran Final del EPT 2011 en Madrid."
+    },
+    {
+      "id": "ivan-luca",
+      "nombre": "Ivan Luca",
+      "alias": [
+        "Iván Luca"
+      ],
+      "historica": false,
+      "resumen": "Argentina. Brazalete de la WSOP 2015 y jugador de high rollers del circuito PokerStars entre 2015 y 2018."
+    },
+    {
+      "id": "jc-alvarado",
+      "nombre": "Juan Carlos Alvarado",
+      "alias": [
+        "JC Alvarado",
+        "Juan Carlos \"JC\" Alvarado"
+      ],
+      "historica": false,
+      "resumen": "México. Subcampeón del Super High Roller de €50,000 del EPT Barcelona 2012."
+    },
+    {
+      "id": "joao-simao",
+      "nombre": "João Simão",
+      "alias": [
+        "Joao Simao"
+      ],
+      "historica": false,
+      "resumen": "Brasil. Cuatro brazaletes de la WSOP y campeón del Triton Invitational de Jeju 2026."
+    },
+    {
+      "id": "jose-juan-gomez",
+      "nombre": "José Juan Gómez",
+      "alias": [],
+      "historica": false,
+      "resumen": "México. Campeón del €550 Colossus de la WSOP Europe 2025, el primer brazalete mexicano en quince años."
+    },
+    {
+      "id": "luis-velador",
+      "nombre": "José Luis Velador",
+      "alias": [
+        "Luis Velador"
+      ],
+      "historica": false,
+      "resumen": "México. Único mexicano con dos brazaletes de la WSOP (2008 y 2010) y 10.º en el Main Event de 2014."
+    },
+    {
+      "id": "jose-severino",
+      "nombre": "José Severino",
+      "alias": [],
+      "historica": false,
+      "resumen": "Panamá. Campeón del Main Event del WSOP Circuit de Carolina del Norte 2025."
+    },
+    {
+      "id": "juan-bologna",
+      "nombre": "Juan Bologna",
+      "alias": [],
+      "historica": false,
+      "resumen": "Argentina. Subcampeón del Baha-MONSTER STACK y 12.º en el Super Main Event de WSOP Paradise 2026."
+    },
+    {
+      "id": "juan-rodriguez",
+      "nombre": "Juan Rodríguez",
+      "alias": [],
+      "historica": false,
+      "resumen": "Perú. Tercer brazalete de Perú: $5,000 Seniors High Roller de la WSOP 2026."
+    },
+    {
+      "id": "julian-pineda",
+      "nombre": "Julián Pineda",
+      "alias": [],
+      "historica": false,
+      "resumen": "Colombia. Quinto en el Main Event del EPT Barcelona 2025."
+    },
+    {
+      "id": "kelvin-kerber",
+      "nombre": "Kelvin Kerber",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Brazalete de la WSOP 2025 en el Tag Team y campeón del R$500,000 de BSOP Millions 2026."
+    },
+    {
+      "id": "leo-fernandez",
+      "nombre": "Leo Fernández",
+      "alias": [],
+      "historica": false,
+      "resumen": "Argentina. Campeón del LAPT Panamá 2012 y del Main Event de BSOP Millions 2014; viene del ajedrez y el backgammon."
+    },
+    {
+      "id": "luis-yepez",
+      "nombre": "Luis Yépez",
+      "alias": [
+        "Luis Yépez Carmona"
+      ],
+      "historica": false,
+      "resumen": "Venezuela. Especialista en el WSOP Circuit: Main Events de Southern Indiana 2024 y Las Vegas 2026."
+    },
+    {
+      "id": "marcelo-aziz",
+      "nombre": "Marcelo Aziz",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Subcampeón del Super Main Event de WSOP Paradise 2024."
+    },
+    {
+      "id": "maria-lampropulos",
+      "nombre": "María Lampropulos",
+      "alias": [
+        "Maria Lampropulos"
+      ],
+      "historica": false,
+      "resumen": "Argentina. Campeona del partypoker Millions de Nottingham 2017 y del Main Event del PCA 2018."
+    },
+    {
+      "id": "mario-javier-lopez",
+      "nombre": "Mario Javier López",
+      "alias": [
+        "Mario López",
+        "Mario Lopez"
+      ],
+      "historica": false,
+      "resumen": "Argentina. Dos títulos del LAPT (Chile 2014 y Uruguay 2015) y campeón del Estrellas Poker Tour de Barcelona 2015."
+    },
+    {
+      "id": "matheus-machado",
+      "nombre": "Matheus Machado",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Subcampeón del GGMillion$ High Rollers de la WSOP Online 2026."
+    },
+    {
+      "id": "mauricio-salazar",
+      "nombre": "Mauricio Salazar",
+      "alias": [],
+      "historica": false,
+      "resumen": "Colombia. Segundo en el High Roller de €25,000 del EPT Montecarlo 2024."
+    },
+    {
+      "id": "mayu-roca",
+      "nombre": "Mayu Roca Uribe",
+      "alias": [
+        "Mayu Roca",
+        "marroca5"
+      ],
+      "historica": false,
+      "resumen": "Colombia. Cuarto en la Gran Final del EPT de Montecarlo 2014 y subcampeón del WPT Bratislava 2011."
+    },
+    {
+      "id": "michael-acevedo",
+      "nombre": "Michael Acevedo",
+      "alias": [],
+      "historica": false,
+      "resumen": "Costa Rica. Subcampeón del Mystery Millions de la WSOP 2025."
+    },
+    {
+      "id": "michael-duek",
+      "nombre": "Michael Duek",
+      "alias": [],
+      "historica": false,
+      "resumen": "Argentina y Estados Unidos (argentino-estadounidense). Tercero en el Main Event de la WSOP 2022 y especialista en Pot-Limit Omaha."
+    },
+    {
+      "id": "nick-yunis",
+      "nombre": "Nick Yunis",
+      "alias": [],
+      "historica": false,
+      "resumen": "Chile. Campeón del Main Event del WPT bestbet Scramble 2024."
+    },
+    {
+      "id": "nicolas-fierro",
+      "nombre": "Nicolás Fierro",
+      "alias": [],
+      "historica": false,
+      "resumen": "Chile. Puesto 34 en el Main Event de la WSOP 2011 y dos terceros puestos en eventos de brazalete ese año."
+    },
+    {
+      "id": "oscar-alache",
+      "nombre": "Oscar Alache",
+      "alias": [
+        "Óscar Alache"
+      ],
+      "historica": false,
+      "resumen": "Chile. Dos títulos del LAPT: Lima 2014 y Viña del Mar 2015."
+    },
+    {
+      "id": "pablo-brito-silva",
+      "nombre": "Pablo Brito Silva",
+      "alias": [
+        "Pablo Silva"
+      ],
+      "historica": false,
+      "resumen": "Brasil. Campeón del Main Event de partypoker MILLIONS South America 2020."
+    },
+    {
+      "id": "pablo-melogno",
+      "nombre": "Pablo Melogno",
+      "alias": [],
+      "historica": false,
+      "resumen": "Uruguay. Campeón del Main Event del WSOP International Circuit de Uruguay 2018."
+    },
+    {
+      "id": "pedro-garagnani",
+      "nombre": "Pedro Garagnani",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Campeón de Triton en el $30,000 Bounty Turbo de Londres 2023."
+    },
+    {
+      "id": "pedro-padilha",
+      "nombre": "Pedro Padilha",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Cuarto brasileño campeón de Triton (Jeju 2026) y campeón del €25,000 del EPT Monte-Carlo 2025."
+    },
+    {
+      "id": "ramiro-petrone",
+      "nombre": "Ramiro Petrone",
+      "alias": [],
+      "historica": false,
+      "resumen": "Argentina. Campeón del Main Event de partypoker MILLIONS Online 2021 y 4.º en el Main Event de la WSOP Online 2023."
+    },
+    {
+      "id": "renan-bruschi",
+      "nombre": "Renan Bruschi",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Especialista en online: cuatro títulos en el WCOOP 2026."
+    },
+    {
+      "id": "richard-dubini",
+      "nombre": "Richard Dubini",
+      "alias": [],
+      "historica": false,
+      "resumen": "Argentina. Puesto 12 en el Main Event de la WSOP 2017."
+    },
+    {
+      "id": "rodrigo-selouan",
+      "nombre": "Rodrigo Selouan",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Brazalete de la WSOP Online 2025 en el evento de $10 millones garantizados."
+    },
+    {
+      "id": "santiago-nadal",
+      "nombre": "Santiago Nadal",
+      "alias": [],
+      "historica": false,
+      "resumen": "México. Subcampeón del Estrellas Poker Tour de Barcelona 2024."
+    },
+    {
+      "id": "sebastian-toro",
+      "nombre": "Sebastián Toro Henao",
+      "alias": [
+        "Sebastián Toro"
+      ],
+      "historica": false,
+      "resumen": "Colombia. Campeón del $3,500 de $5 millones garantizados del Wynn Summer Classic 2026."
+    },
+    {
+      "id": "tomas-szwarcberg",
+      "nombre": "Tomás Szwarcberg",
+      "alias": [],
+      "historica": false,
+      "resumen": "México. Puesto 30 en el Main Event de la WSOP 2024 y 21 en el de 2025."
+    },
+    {
+      "id": "victoriano-perches",
+      "nombre": "Victoriano Perches",
+      "alias": [
+        "Victor Perches"
+      ],
+      "historica": false,
+      "resumen": "México. Primer brazalete de la WSOP para México (2006)."
+    },
+    {
+      "id": "vivian-saliba",
+      "nombre": "Vivian Saliba",
+      "alias": [],
+      "historica": false,
+      "resumen": "Brasil. Embajadora de 888poker y brazalete de la WSOP Europe 2024 en el €2,000 PLO."
     }
   ]
 }
