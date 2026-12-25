@@ -2251,7 +2251,7 @@
     },
     {
       "id": "msgbatch_01NLuCEM79EaZW2PeQ8kc4yH",
-      "estado": "enviado",
+      "estado": "recogido",
       "creado": "2026-12-24 21:18 UTC",
       "noticias": 8,
       "registro": 0,
@@ -2266,6 +2266,33 @@
         "a-97519e702371ac5e",
         "a-b328dcbcdecfe2a1",
         "a-c8c4a0548366d285"
+      ],
+      "recogido": "2026-12-25 21:20 UTC",
+      "costo_usd": 0.003534,
+      "errores": 1,
+      "motivos": {
+        "cortado (max_tokens)": 1
+      }
+    },
+    {
+      "id": "msgbatch_01Xtcn2GTBdcjJRW2TepWp9K",
+      "estado": "enviado",
+      "creado": "2026-12-25 21:20 UTC",
+      "noticias": 10,
+      "registro": 1,
+      "archivo": 9,
+      "costo_maximo_usd": 0.005673,
+      "ids": [
+        "2026-12-25-cb9b57ff",
+        "a-9d1971af641f1f8c",
+        "a-07aae8eda8ab1241",
+        "a-6e378def8c8d6ed2",
+        "a-ad197d53b72c6432",
+        "a-4f033db067f3ddf9",
+        "a-242460d61b444f1b",
+        "a-289f7ea972762509",
+        "a-8b62320c8435e82b",
+        "a-0d68014403a03bc3"
       ]
     }
   ]
