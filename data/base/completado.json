@@ -18067,6 +18067,198 @@
       ],
       "lote": "msgbatch_015AcwJzEybmNQ7AmBB7ESbS",
       "fecha": "2026-12-24"
+    },
+    "2026-12-25-484bb137": {
+      "jugadores": [
+        {
+          "nombre": "Paul Wolfe",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-25",
+      "hechos": 21,
+      "hechos_con_fuente": 21,
+      "citas_con_autor": 4,
+      "choques": 0
+    },
+    "2026-12-25-5d04da4a": {
+      "serie": "WSOP",
+      "evento": "Main Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-25",
+      "hechos": 12,
+      "hechos_con_fuente": 12,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-25-2c1d9c47": {
+      "jugadores": [
+        {
+          "nombre": "Garrett Adelstein",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Robbi Jade Lew",
+          "pais": ""
+        },
+        {
+          "nombre": "Jacob «Rip» Chavez",
+          "pais": ""
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-25",
+      "hechos": 17,
+      "hechos_con_fuente": 17,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-25-76cc3bae": {
+      "pais_evento": "Estados Unidos",
+      "jugadores": [
+        {
+          "nombre": "Snoop Dogg",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Ivey",
+          "pais": ""
+        },
+        {
+          "nombre": "Alexandra Botez",
+          "pais": ""
+        },
+        {
+          "nombre": "Doug Polk",
+          "pais": ""
+        }
+      ],
+      "serie": "WPT",
+      "festival": "WPT World Championship",
+      "evento": "WPT World Championship",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-25",
+      "hechos": 6,
+      "hechos_con_fuente": 6,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-25-b48c5e28": {
+      "jugadores": [
+        {
+          "nombre": "Elvir Nuhiu",
+          "pais": "Suiza"
+        }
+      ],
+      "serie_propuesta": "PokerStars Live",
+      "festival": "PokerStars Open Campione 2026",
+      "evento": "Main Event",
+      "premio": "€200,640",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-25",
+      "hechos": 19,
+      "hechos_con_fuente": 19,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-25-b5f094f6": {
+      "pais_evento": "España",
+      "jugadores": [
+        {
+          "nombre": "Carlos Mortensen",
+          "pais": "España"
+        },
+        {
+          "nombre": "Chris Moneymaker",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Alexander Stevic",
+          "pais": "Suecia"
+        },
+        {
+          "nombre": "Juan Maceiras",
+          "pais": "España"
+        },
+        {
+          "nombre": "Armando Romano «SobraoBoY»",
+          "pais": "España"
+        },
+        {
+          "nombre": "Dan Simcelescu",
+          "pais": "Rumanía"
+        }
+      ],
+      "serie": "EPT",
+      "festival": "EPT Barcelona",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-25",
+      "hechos": 20,
+      "hechos_con_fuente": 20,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-25-e2d465c3": {
+      "pais_evento": "España",
+      "jugadores": [
+        {
+          "nombre": "Gorka Akerreta",
+          "pais": "España"
+        },
+        {
+          "nombre": "Raul Gordo",
+          "pais": "España"
+        },
+        {
+          "nombre": "Jake Collins",
+          "pais": "Reino Unido"
+        }
+      ],
+      "serie": "888LIVE",
+      "festival": "888LIVE Madrid 2027",
+      "evento": "Main Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-25",
+      "hechos": 17,
+      "hechos_con_fuente": 17,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-25-2fe5d14a": {
+      "pais_evento": "Brasil",
+      "jugadores": [
+        {
+          "nombre": "Jorge Romero",
+          "pais": "Chile"
+        },
+        {
+          "nombre": "Kaio Camargo",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Valentín Piergentile",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Augusto Hagen",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Carlos Serrano",
+          "pais": "Colombia"
+        }
+      ],
+      "serie": "BSOP",
+      "festival": "BSOP Summer",
+      "evento": "Main Event",
+      "premio": "R$600.000",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-25",
+      "hechos": 15,
+      "hechos_con_fuente": 15,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -18167,6 +18359,7 @@
     "BSOP ONE": 1,
     "World Series of Poker Europe": 1,
     "National Poker League": 1,
-    "Posadas Navideñas en Casino Palace": 1
+    "Posadas Navideñas en Casino Palace": 1,
+    "PokerStars Live": 1
   }
 }

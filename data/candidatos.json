@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "ventana_dias": 30,
-  "hechos_revisados": 226,
+  "hechos_revisados": 225,
   "personalidades": [
     {
       "texto": "Eric Wasserson",
@@ -27,6 +27,52 @@
           "id": "2026-11-26-551089b9",
           "titulo": "Andrew Robl [nacionalidad a confirmar] pierde $1.241.000 (moneda a confirmar) en High Stakes Poker tras dejar decisión clave al azar",
           "fecha": "2026-11-26"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Aloisio Dourado",
+      "clave": "aloisio dourado",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-02",
+      "ultima": "2026-12-25",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-25-2fe5d14a",
+          "titulo": "BSOP 2026: cinco momentos que definieron la temporada y qué esperar en 2027",
+          "fecha": "2026-12-25"
+        },
+        {
+          "id": "2026-12-02-8fe9470c",
+          "titulo": "Ax de Castro se proclama Campeón Brasileño de Poker 2026 tras BSOP Millions",
+          "fecha": "2026-12-02"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Snoop Dogg",
+      "clave": "snoop dogg",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-16",
+      "ultima": "2026-12-25",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-25-76cc3bae",
+          "titulo": "Snoop Dogg hace su debut en poker en el WPT World Championship de Wynn",
+          "fecha": "2026-12-25"
+        },
+        {
+          "id": "2026-12-16-6e222deb",
+          "titulo": "Snoop Dogg se une como embajador del World Poker Tour; juega cash con Phil Ivey",
+          "fecha": "2026-12-16"
         }
       ],
       "nuevo": false
@@ -190,6 +236,29 @@
           "id": "2026-12-02-e6990c50",
           "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
           "fecha": "2026-12-02"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Alexandra Botez",
+      "clave": "alexandra botez",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 1,
+      "primera": "2026-12-15",
+      "ultima": "2026-12-25",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-25-76cc3bae",
+          "titulo": "Snoop Dogg hace su debut en poker en el WPT World Championship de Wynn",
+          "fecha": "2026-12-25"
+        },
+        {
+          "id": "2026-12-15-d14d4357",
+          "titulo": "Kristen y Alex Foxen participan en Solana Showdown II durante WSOP Paradise",
+          "fecha": "2026-12-15"
         }
       ],
       "nuevo": false
@@ -397,29 +466,6 @@
       "nuevo": false
     },
     {
-      "texto": "Renan Bruschi",
-      "clave": "renan bruschi",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-24",
-      "ultima": "2026-12-09",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-09-5c49eee3",
-          "titulo": "Belarmino de Souza lidera brasileños al Día 2 del GGMillion$ Championship en WSOP Paradise",
-          "fecha": "2026-12-09"
-        },
-        {
-          "id": "2026-11-24-7f8e6afd",
-          "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "José Gil Rodriguez",
       "clave": "jose gil rodriguez",
       "apariciones": 1,
@@ -522,42 +568,6 @@
         }
       ],
       "nuevo": true
-    },
-    {
-      "texto": "Tom Wheaton",
-      "clave": "tom wheaton",
-      "apariciones": 1,
-      "dias": 1,
-      "fuentes": 2,
-      "primera": "2026-12-21",
-      "ultima": "2026-12-21",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-21-58a8d89c",
-          "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
-          "fecha": "2026-12-21"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Will Gross",
-      "clave": "will gross",
-      "apariciones": 1,
-      "dias": 1,
-      "fuentes": 2,
-      "primera": "2026-12-21",
-      "ultima": "2026-12-21",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-21-58a8d89c",
-          "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
-          "fecha": "2026-12-21"
-        }
-      ],
-      "nuevo": false
     }
   ],
   "palabras_clave": [
@@ -715,54 +725,8 @@
       "nuevo": false
     },
     {
-      "texto": "Kevin Hart",
-      "clave": "kevin hart",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-24",
-      "ultima": "2026-12-04",
-      "ejemplos": [
-        {
-          "id": "2026-12-04-5465bc2e",
-          "titulo": "Kevin Hart casi pierde $5 millones en mano contra Michael Moncek con cartas descubiertas",
-          "fecha": "2026-12-04"
-        },
-        {
-          "id": "2026-11-24-46b953b1",
-          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "APT Championship 2026",
-      "clave": "apt championship 2026",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-24",
-      "ultima": "2026-11-28",
-      "ejemplos": [
-        {
-          "id": "2026-11-28-47e87f98",
-          "titulo": "APT Championship 2026 ratifica su posición en el calendario global de poker con 600 entradas en Main Event",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-24-f8f2dc56",
-          "titulo": "Vincent Huang y Chang Lee ganan los high rollers del APT Championship 2026 en Taipéi",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Posada Navideña",
-      "clave": "posada navidena",
+      "texto": "Casino Palace",
+      "clave": "casino palace",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
@@ -784,8 +748,8 @@
       "nuevo": false
     },
     {
-      "texto": "Casino Palace",
-      "clave": "casino palace",
+      "texto": "Posada Navideña",
+      "clave": "posada navidena",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
@@ -970,29 +934,6 @@
         }
       ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "High Stakes Poker",
-      "clave": "high stakes poker",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-24",
-      "ultima": "2026-11-25",
-      "ejemplos": [
-        {
-          "id": "2026-11-25-3fb9c091",
-          "titulo": "Ryan Feldman remonta en High Stakes Poker tras perder US$ 900.000 en dos días",
-          "fecha": "2026-11-25"
-        },
-        {
-          "id": "2026-11-24-46b953b1",
-          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     }
   ]

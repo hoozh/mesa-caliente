@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24 21:19 UTC",
+  "generado": "2026-12-25 12:07 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,719 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-25-e2d465c3",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "888LIVE abre su temporada 2027 en Madrid con diez torneos desde €100",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [
+        "888"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Gorka Akerreta",
+          "pais": "España"
+        },
+        {
+          "nombre": "Raul Gordo",
+          "pais": "España"
+        },
+        {
+          "nombre": "Jake Collins",
+          "pais": "Reino Unido"
+        }
+      ],
+      "torneo": "888LIVE Madrid 2027",
+      "pais_evento": "España",
+      "paises": [
+        "España",
+        "Reino Unido"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€100",
+          "valor": 100.0,
+          "moneda": "€",
+          "campo": "titulo"
+        },
+        {
+          "texto": "€1.500",
+          "valor": 1500.0,
+          "moneda": "€",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€220",
+          "valor": 220.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€165",
+          "valor": 165.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€330",
+          "valor": 330.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/888live-madri-2027-programacao-68527.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews Brasil",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "888LIVE",
+      "premio": "",
+      "completado": [
+        "jugadores",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "duplicado_de": "2026-12-23-3c69f533",
+      "duplicado_motivo": "mismo titular",
+      "completa": true
+    },
+    {
+      "id": "2026-12-25-cb9b57ff",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "PokerStars Live cierra 2026 con récord de fields; EPT 2027 con buy-in mínimo de €5.000",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "EPT 2027",
+        "EPT Praga"
+      ],
+      "cifras": [
+        {
+          "texto": "€5.000",
+          "valor": 5000.0,
+          "moneda": "€",
+          "campo": "titulo"
+        },
+        {
+          "texto": "5.003 entradas",
+          "valor": 5003.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€1.150",
+          "valor": 1150.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€2.500.000",
+          "valor": 2500000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€4.852.910",
+          "valor": 4852910.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€336.798",
+          "valor": 336798.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€1.682.880",
+          "valor": 1682880.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€178.840",
+          "valor": 178840.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "1.753 entradas",
+          "valor": 1753.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/pokerstars-live-2026-review-ept-2027-buy-in",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-25-b5f094f6",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "Historia del poker español (I): Una década que transformó el juego",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Carlos Mortensen",
+          "pais": "España"
+        },
+        {
+          "nombre": "Chris Moneymaker",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Alexander Stevic",
+          "pais": "Suecia"
+        },
+        {
+          "nombre": "Juan Maceiras",
+          "pais": "España"
+        },
+        {
+          "nombre": "Armando Romano «SobraoBoY»",
+          "pais": "España"
+        },
+        {
+          "nombre": "Dan Simcelescu",
+          "pais": "Rumanía"
+        }
+      ],
+      "torneo": "EPT Barcelona",
+      "pais_evento": "España",
+      "paises": [
+        "España",
+        "Estados Unidos",
+        "Rumanía",
+        "Suecia"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "EPT",
+      "premio": "",
+      "completado": [
+        "jugadores",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-25-b48c5e28",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "PokerStars Live 2026: récords de pozos y ganancias en 12 meses en cuatro continentes",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Elvir Nuhiu",
+          "pais": "Suiza"
+        }
+      ],
+      "torneo": "PokerStars Open Campione 2026",
+      "pais_evento": "",
+      "paises": [
+        "Suiza"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€1.100",
+          "valor": 1100.0,
+          "moneda": "€",
+          "campo": "resumen"
+        },
+        {
+          "texto": "1.583 entradas",
+          "valor": 1583.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        },
+        {
+          "texto": "€200.640",
+          "valor": 200640.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pokerstars-live-year-in-review-2026-52775.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "€200,640",
+      "completado": [
+        "jugadores",
+        "torneo"
+      ],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-25-76cc3bae",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "Snoop Dogg hace su debut en poker en el WPT World Championship de Wynn",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [
+        "WPT"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Snoop Dogg",
+          "pais": ""
+        },
+        {
+          "nombre": "Phil Ivey",
+          "pais": "",
+          "personalidad": "phil-ivey"
+        },
+        {
+          "nombre": "Alexandra Botez",
+          "pais": ""
+        },
+        {
+          "nombre": "Doug Polk",
+          "pais": "",
+          "personalidad": "doug-polk"
+        }
+      ],
+      "torneo": "WPT World Championship",
+      "pais_evento": "Estados Unidos",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [
+        "WPT World Championship",
+        "Tema: Triton North Cyprus"
+      ],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WPT",
+      "premio": "",
+      "completado": [
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "WPT World Championship",
+      "completa": true
+    },
+    {
+      "id": "2026-12-25-5d04da4a",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "WSOP 2026 marca hito con cobertura en ESPN y nueva producción",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "WSOP",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-8-wsop-overhaul-welcomed-main-event-espn-52884.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP",
+      "premio": "",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "WSOP",
+      "completa": true
+    },
+    {
+      "id": "2026-12-25-484bb137",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "Paul Wolfe, pro de Full Tilt Poker durante la época de bonanza",
+      "tipo": "obituario",
+      "tipo_nota": "E",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Paul Wolfe",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$378,957",
+          "valor": 378957.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$10,000",
+          "valor": 10000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$106,700",
+          "valor": 106700.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/former-full-tilt-poker-pro-paul-wolfe-passes-away-53076.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-25-2fe5d14a",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "BSOP 2026: cinco momentos que definieron la temporada y qué esperar en 2027",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Aloisio Dourado",
+          "pais": ""
+        },
+        {
+          "nombre": "Jorge Romero",
+          "pais": "Chile"
+        }
+      ],
+      "torneo": "BSOP Summer",
+      "pais_evento": "Brasil",
+      "paises": [
+        "Brasil",
+        "Chile"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "854 entradas",
+          "valor": 854.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        },
+        {
+          "texto": "R$5.000",
+          "valor": 5000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "R$600.000",
+          "valor": 600000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "R$400.000",
+          "valor": 400000.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "R$3.577.772",
+          "valor": 3577772.0,
+          "moneda": "R$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/mejores-momentos-bsop",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "BSOP",
+      "premio": "R$600.000",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-25-2c1d9c47",
+      "fecha": "2026-12-25",
+      "semana": "2026-W52",
+      "titulo": "Garrett Adelstein reavive polémica de Robbi Jade Lew con análisis de cinco horas",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Garrett Adelstein",
+          "pais": "Estados Unidos",
+          "personalidad": "garrett-adelstein"
+        },
+        {
+          "nombre": "Robbi Jade Lew",
+          "pais": ""
+        },
+        {
+          "nombre": "Jacob «Rip» Chavez",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [
+        "Hustler Casino Live"
+      ],
+      "cifras": [
+        {
+          "texto": "$109,000",
+          "valor": 109000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$269,000",
+          "valor": 269000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$135,000",
+          "valor": 135000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "jugadores"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
     {
       "id": "2026-12-24-fbe8abd1",
       "fecha": "2026-12-24",
@@ -38035,10 +38748,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "WSOP Super Circuit LATAM",
@@ -38047,26 +38757,7 @@
         "República Dominicana"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$3,500",
-          "valor": 3500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$2,000,000",
-          "valor": 2000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "18 eventos",
-          "valor": 18.0,
-          "unidad": "eventos",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "WSOP.com",
@@ -38101,10 +38792,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38179,10 +38867,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38196,26 +38881,7 @@
         "Colombia"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$3.000.000",
-          "valor": 3000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$435.000.000",
-          "valor": 435000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$300 millones",
-          "valor": 300000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -38244,7 +38910,8 @@
         "torneo"
       ],
       "faltan": [
-        "texto de la noticia"
+        "texto de la noticia",
+        "premio"
       ],
       "torneo_normalizado": "Winner Poker Series Medellín",
       "completa": false
@@ -38259,10 +38926,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "CLSOP Poker Series Festival",
@@ -38271,20 +38935,7 @@
         "República Dominicana"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$500",
-          "valor": 500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$100,000",
-          "valor": 100000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -38319,10 +38970,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38337,26 +38985,7 @@
         "Corea del Sur"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$43,265",
-          "valor": 43265.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$851,075",
-          "valor": 851075.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "1.082 entradas",
-          "valor": 1082.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -38391,10 +39020,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "WSOP Online"
       ],
@@ -38408,32 +39034,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$2,000",
-          "valor": 2000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$90,000",
-          "valor": 90000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$225,000",
-          "valor": 225000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "18 eventos",
-          "valor": 18.0,
-          "unidad": "eventos",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Pokerfuse",
@@ -38469,10 +39070,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38496,14 +39094,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "372 entradas",
-          "valor": 372.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Código Poker",
