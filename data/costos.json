@@ -3933,6 +3933,16 @@
       "tokens_salida": 173,
       "costo_usd": 0.001973,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-26",
+      "id": "perfil-daniel-negreanu-0145",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 2377,
+      "tokens_salida": 192,
+      "costo_usd": 0.003337,
+      "estado": "ok"
     }
   ]
 }
