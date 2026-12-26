@@ -3893,6 +3893,16 @@
       "tokens_salida": 9717,
       "costo_usd": 0.003534,
       "noticias": 8
+    },
+    {
+      "fecha": "2026-12-26",
+      "id": "perfil-snoop-dogg-0122",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 1321,
+      "tokens_salida": 156,
+      "costo_usd": 0.002101,
+      "estado": "ok"
     }
   ]
 }
