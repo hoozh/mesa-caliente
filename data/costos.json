@@ -3913,6 +3913,16 @@
       "tokens_salida": 116,
       "costo_usd": 0.001545,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-26",
+      "id": "perfil-jamie-gold-0127",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 986,
+      "tokens_salida": 132,
+      "costo_usd": 0.001646,
+      "estado": "ok"
     }
   ]
 }
