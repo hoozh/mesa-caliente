@@ -3903,6 +3903,16 @@
       "tokens_salida": 156,
       "costo_usd": 0.002101,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-26",
+      "id": "perfil-alexandra-botez-0123",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 965,
+      "tokens_salida": 116,
+      "costo_usd": 0.001545,
+      "estado": "ok"
     }
   ]
 }
