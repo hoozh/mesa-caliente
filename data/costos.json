@@ -3923,6 +3923,16 @@
       "tokens_salida": 132,
       "costo_usd": 0.001646,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-26",
+      "id": "perfil-felipe-boianovsky-0134",
+      "tipo": "perfil",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 1108,
+      "tokens_salida": 173,
+      "costo_usd": 0.001973,
+      "estado": "ok"
     }
   ]
 }
