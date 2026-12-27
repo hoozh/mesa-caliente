@@ -18378,6 +18378,41 @@
       "hechos_con_fuente": 14,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-25-cb9b57ff": {
+      "tipo_nota": "A",
+      "jugadores": [
+        {
+          "nombre": "Narcis Nedelcu",
+          "pais": ""
+        },
+        {
+          "nombre": "Oskar Bilstad",
+          "pais": "Noruega"
+        },
+        {
+          "nombre": "Michael Linster",
+          "pais": ""
+        },
+        {
+          "nombre": "Malte Henniges",
+          "pais": "Alemania"
+        },
+        {
+          "nombre": "Ali Abdulzahra",
+          "pais": ""
+        },
+        {
+          "nombre": "Jonas Hagstrom",
+          "pais": "Suecia"
+        }
+      ],
+      "serie": "EPT",
+      "salas": [
+        "PokerStars"
+      ],
+      "lote": "msgbatch_01Xtcn2GTBdcjJRW2TepWp9K",
+      "fecha": "2026-12-27"
     }
   },
   "series_propuestas": {

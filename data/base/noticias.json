@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27 03:20 UTC",
+  "generado": "2026-12-27 20:40 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -625,10 +625,39 @@
       "salas": [
         "PokerStars"
       ],
-      "jugadores": [],
-      "torneo": "",
+      "jugadores": [
+        {
+          "nombre": "Narcis Nedelcu",
+          "pais": ""
+        },
+        {
+          "nombre": "Oskar Bilstad",
+          "pais": "Noruega"
+        },
+        {
+          "nombre": "Michael Linster",
+          "pais": ""
+        },
+        {
+          "nombre": "Malte Henniges",
+          "pais": "Alemania"
+        },
+        {
+          "nombre": "Ali Abdulzahra",
+          "pais": ""
+        },
+        {
+          "nombre": "Jonas Hagstrom",
+          "pais": "Suecia"
+        }
+      ],
+      "torneo": "EPT",
       "pais_evento": "",
-      "paises": [],
+      "paises": [
+        "Alemania",
+        "Noruega",
+        "Suecia"
+      ],
       "temas": [
         "EPT 2027",
         "EPT Praga"
@@ -704,11 +733,13 @@
       "corregida": false,
       "oculta": false,
       "revisar": [],
-      "serie": "",
+      "serie": "EPT",
       "premio": "",
-      "completado": [],
+      "completado": [
+        "jugadores",
+        "torneo"
+      ],
       "faltan": [
-        "torneo o serie",
         "país del evento"
       ],
       "torneo_normalizado": "",

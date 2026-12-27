@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27 03:20 UTC",
+  "generado": "2026-12-27 20:40 UTC",
   "fecha": "2026-12-27",
   "desde": "2026-09-21",
   "hasta": "2026-12-27",
@@ -15,14 +15,14 @@
   "faltan": {
     "texto de la noticia": 656,
     "país del evento": 394,
-    "torneo o serie": 70,
+    "torneo o serie": 69,
     "premio": 33,
     "confirmar el tipo de nota": 14,
     "enlace propio (la fuente es una portada)": 6,
     "jugadores": 3
   },
-  "jugadores": 1451,
-  "jugadores_con_pais": 458,
+  "jugadores": 1457,
+  "jugadores_con_pais": 461,
   "por_seccion": {
     "general": 606,
     "latam": 246,
@@ -67,7 +67,7 @@
     "México": 3,
     "Bélgica": 2
   },
-  "completadas_por_lote": 641,
+  "completadas_por_lote": 642,
   "por_serie": {
     "WSOP Circuit": 74,
     "BSOP": 34,
@@ -80,8 +80,8 @@
     "PokerGO Tour": 20,
     "Winner Poker Series": 20,
     "GGMillion$": 18,
+    "EPT": 18,
     "RunGood Poker Series": 17,
-    "EPT": 17,
     "Poker Masters": 15,
     "CAP": 13,
     "WCOOP": 11,
@@ -124,8 +124,8 @@
   },
   "torneos_propuestos": {
     "GGMillion$": 6,
+    "EPT": 6,
     "WPT": 5,
-    "EPT": 5,
     "Gran Final del CAP": 4,
     "WSOP Europe": 4,
     "RunGood Poker Series": 3,
