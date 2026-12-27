@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25 21:20 UTC",
+  "generado": "2026-12-27 03:20 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,504 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-27-d849b4d9",
+      "fecha": "2026-12-27",
+      "semana": "2026-W52",
+      "titulo": "WSOP Super Circuit Latam llega a Punta Cana del 24 de enero al 2 de febrero",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Arturo Vidal",
+          "pais": "Chile"
+        },
+        {
+          "nombre": "Michael Mizrachi",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Jamie Gold",
+          "pais": "",
+          "personalidad": "jamie-gold"
+        }
+      ],
+      "torneo": "WSOP Super Circuit Latam",
+      "pais_evento": "República Dominicana",
+      "paises": [
+        "Chile",
+        "Estados Unidos",
+        "República Dominicana"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$180 millones",
+          "valor": 180000000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$14 millones",
+          "valor": 14000000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "18 eventos",
+          "valor": 18.0,
+          "unidad": "eventos",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/wsop-super-circuit-latam-un-mes",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP Super Circuit",
+      "premio": "US$2.000.000",
+      "completado": [
+        "jugadores",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "WSOP Super Circuit Latam",
+      "completa": true
+    },
+    {
+      "id": "2026-12-27-56a79ba5",
+      "fecha": "2026-12-27",
+      "semana": "2026-W52",
+      "titulo": "Autoridades de Buenos Aires estiman que 80% de apuestas online son ilegales",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "Argentina",
+      "paises": [
+        "Argentina"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/buenos-aires-apuestas-online-ilegales",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-27-54e99d38",
+      "fecha": "2026-12-27",
+      "semana": "2026-W52",
+      "titulo": "Adrián Mateos [nacionalidad a confirmar], único hispano con más de $60 millones acumulados en torneos",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Adrián Mateos",
+          "pais": "España",
+          "personalidad": "adrian-mateos"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "España"
+      ],
+      "temas": [
+        "WSOP Paradise",
+        "Tema: Lucas Jumalon",
+        "Tema: Triton North Cyprus"
+      ],
+      "cifras": [
+        {
+          "texto": "$60 millones",
+          "valor": 60000000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$74,149,684",
+          "valor": 74149684.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$32,497",
+          "valor": 32497.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$74,182,181",
+          "valor": 74182181.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$200,000",
+          "valor": 200000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$6,370,000",
+          "valor": 6370000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$250,000",
+          "valor": 250000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$4,334,411",
+          "valor": 4334411.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$100,000",
+          "valor": 100000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$800,000",
+          "valor": 800000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "11 jugadores",
+          "valor": 11.0,
+          "unidad": "jugadores",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "137 entradas",
+          "valor": 137.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Noticias",
+          "url": "https://pokernoticias.com/adrian-mateos-el-unico-hispano-en-el-club-de-los-us-60-3n9g/",
+          "dominio": "pokernoticias.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Noticias",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-27-3b0d1323",
+      "fecha": "2026-12-27",
+      "semana": "2026-W52",
+      "titulo": "Yokosawa, Liu y Luther confirmadas para KPC Poker Jeju en enero",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Masato Yokosawa",
+          "pais": "Japón"
+        },
+        {
+          "nombre": "Xuan Liu",
+          "pais": ""
+        },
+        {
+          "nombre": "Nikita Luther",
+          "pais": "India"
+        }
+      ],
+      "torneo": "KPC Poker Jeju 2027",
+      "pais_evento": "Corea del Sur",
+      "paises": [
+        "Corea del Sur",
+        "India",
+        "Japón"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$30,000",
+          "valor": 30000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/kpc-poker-jeju-january-2027-yokosawa-liu-luther",
+          "dominio": "pokerlistings.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/kpc-poker-jeju-january-2027-confirmed-players-53073.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerListings",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-27-32963494",
+      "fecha": "2026-12-27",
+      "semana": "2026-W52",
+      "titulo": "Historia del poker español (II): Una generación para la historia",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Adrián Mateos",
+          "pais": "España",
+          "personalidad": "adrian-mateos"
+        }
+      ],
+      "torneo": "WSOP Europe",
+      "pais_evento": "Francia",
+      "paises": [
+        "España",
+        "Francia"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/historia-del-poker-espanol-ii-una-generacion-para-la-historia",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "WSOP",
+      "premio": "1.000.000 €",
+      "completado": [
+        "jugadores",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-27-1d3eb33f",
+      "fecha": "2026-12-27",
+      "semana": "2026-W52",
+      "titulo": "WSOP Europe 2027 regresa a Praga con Main Event de €5.000",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Marius Kudzmanas",
+          "pais": "Lituania"
+        },
+        {
+          "nombre": "Antonio Guimaraens",
+          "pais": "España"
+        }
+      ],
+      "torneo": "WSOP Europe 2027",
+      "pais_evento": "Chequia",
+      "paises": [
+        "Chequia",
+        "España",
+        "Lituania"
+      ],
+      "temas": [
+        "WSOP Paradise"
+      ],
+      "cifras": [
+        {
+          "texto": "€5.000",
+          "valor": 5000.0,
+          "moneda": "€",
+          "campo": "titulo"
+        },
+        {
+          "texto": "€13.085.000",
+          "valor": 13085000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€10 millones",
+          "valor": 10000000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€2.000.000",
+          "valor": 2000000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€425.000",
+          "valor": 425000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "2.617 entradas",
+          "valor": 2617.0,
+          "unidad": "entradas",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/las-wsop-europe-2027-regresaran-a-praga-con-un-main-event-de-54638.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews en español",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "jugadores",
+        "pais_evento",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
     {
       "id": "2026-12-25-e2d465c3",
       "fecha": "2026-12-25",
@@ -390,7 +888,8 @@
       "jugadores": [
         {
           "nombre": "Snoop Dogg",
-          "pais": ""
+          "pais": "",
+          "personalidad": "snoop-dogg"
         },
         {
           "nombre": "Phil Ivey",
@@ -399,7 +898,8 @@
         },
         {
           "nombre": "Alexandra Botez",
-          "pais": ""
+          "pais": "",
+          "personalidad": "alexandra-botez"
         },
         {
           "nombre": "Doug Polk",
@@ -745,7 +1245,8 @@
       "jugadores": [
         {
           "nombre": "Felipe Boianovsky",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "felipe-boianovsky"
         },
         {
           "nombre": "Tobias Eichenseher",
@@ -2229,7 +2730,8 @@
       "jugadores": [
         {
           "nombre": "Jamie Gold",
-          "pais": ""
+          "pais": "",
+          "personalidad": "jamie-gold"
         }
       ],
       "torneo": "WSOP Super Circuit Latin America",
@@ -5175,7 +5677,8 @@
       "jugadores": [
         {
           "nombre": "Snoop Dogg",
-          "pais": ""
+          "pais": "",
+          "personalidad": "snoop-dogg"
         },
         {
           "nombre": "Phil Ivey",
@@ -5500,7 +6003,8 @@
         },
         {
           "nombre": "Alexandra Botez",
-          "pais": ""
+          "pais": "",
+          "personalidad": "alexandra-botez"
         }
       ],
       "torneo": "Solana Showdown II",
@@ -10203,7 +10707,8 @@
       "jugadores": [
         {
           "nombre": "Jamie Gold",
-          "pais": ""
+          "pais": "",
+          "personalidad": "jamie-gold"
         }
       ],
       "torneo": "WSOP Super Circuit Punta Cana 2027",
@@ -15236,7 +15741,8 @@
       "jugadores": [
         {
           "nombre": "Felipe Boianovsky",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "felipe-boianovsky"
         },
         {
           "nombre": "João Victor Menezes",
@@ -32623,7 +33129,8 @@
         },
         {
           "nombre": "Jamie Gold",
-          "pais": ""
+          "pais": "",
+          "personalidad": "jamie-gold"
         }
       ],
       "torneo": "WSOP Paradise 2026",
@@ -37396,10 +37903,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37451,10 +37955,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37470,20 +37971,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "372 entradas",
-          "valor": 372.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        },
-        {
-          "texto": "45 participantes",
-          "valor": 45.0,
-          "unidad": "participantes",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Código Poker",
@@ -37521,10 +38009,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37605,10 +38090,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37628,24 +38110,6 @@
           "valor": 254203.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$25,000",
-          "valor": 25000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$21,098",
-          "valor": 21098.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "1.091 entradas",
-          "valor": 1091.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37706,10 +38170,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "",
@@ -37751,10 +38212,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37814,10 +38272,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37875,10 +38330,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37897,44 +38349,7 @@
         "Tema: Joel Cattelane",
         "Tema: Turning Stone"
       ],
-      "cifras": [
-        {
-          "texto": "$1,700",
-          "valor": 1700.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$246,362",
-          "valor": 246362.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1 millón",
-          "valor": 1000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,5 millones",
-          "valor": 1500000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$164,220",
-          "valor": 164220.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "996 entradas",
-          "valor": 996.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "WSOP.com",
@@ -37991,10 +38406,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38010,32 +38422,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$800",
-          "valor": 800.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$50,173",
-          "valor": 50173.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$200,000",
-          "valor": 200000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "341 entradas",
-          "valor": 341.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -38071,10 +38458,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38094,36 +38478,6 @@
           "valor": 9000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$336 millones",
-          "valor": 336000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$800 millones",
-          "valor": 800000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$2.200.000",
-          "valor": 2200000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "115 inscripciones",
-          "valor": 115.0,
-          "unidad": "inscripciones",
-          "campo": "resumen"
-        },
-        {
-          "texto": "30 jugadores",
-          "valor": 30.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38164,9 +38518,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38220,10 +38572,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -38238,42 +38587,6 @@
           "valor": 250000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$44",
-          "valor": 44.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,500",
-          "valor": 1500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$100,000",
-          "valor": 100000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$5,000,000",
-          "valor": 5000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,000,000",
-          "valor": 1000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "50 torneos",
-          "valor": 50.0,
-          "unidad": "torneos",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38334,10 +38647,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38357,26 +38667,7 @@
         "República Dominicana"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$50.000.000",
-          "valor": 50000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$88.900.000",
-          "valor": 88900000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$20 millones",
-          "valor": 20000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -38415,10 +38706,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -38470,10 +38758,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "WPT Venetian Fall Championship",
@@ -38486,12 +38771,6 @@
           "valor": 2000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$5,000",
-          "valor": 5000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -38536,10 +38815,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "WPT Prime Taiwan 2027",
@@ -38583,9 +38859,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -38661,10 +38935,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38690,24 +38961,6 @@
           "valor": 620000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$51,000",
-          "valor": 51000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,550,000",
-          "valor": 1550000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "31 entradas",
-          "valor": 31.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -49878,7 +50131,8 @@
       "jugadores": [
         {
           "nombre": "Felipe Boianovsky",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "felipe-boianovsky"
         }
       ],
       "torneo": "WCOOP 2026",
@@ -54144,7 +54398,8 @@
       "jugadores": [
         {
           "nombre": "Alexandra Botez",
-          "pais": ""
+          "pais": "",
+          "personalidad": "alexandra-botez"
         },
         {
           "nombre": "PaymoneyWubby",
@@ -55373,7 +55628,8 @@
         },
         {
           "nombre": "Alexandra Botez",
-          "pais": ""
+          "pais": "",
+          "personalidad": "alexandra-botez"
         },
         {
           "nombre": "xQc",

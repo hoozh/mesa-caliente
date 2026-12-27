@@ -18259,6 +18259,125 @@
       "hechos_con_fuente": 15,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-27-3b0d1323": {
+      "pais_evento": "Corea del Sur",
+      "jugadores": [
+        {
+          "nombre": "Masato Yokosawa",
+          "pais": "Japón"
+        },
+        {
+          "nombre": "Xuan Liu",
+          "pais": ""
+        },
+        {
+          "nombre": "Nikita Luther",
+          "pais": "India"
+        }
+      ],
+      "serie_propuesta": "KPC Poker Series",
+      "festival": "KPC Poker Jeju 2027",
+      "evento": "KPC Main Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-27",
+      "hechos": 25,
+      "hechos_con_fuente": 25,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-27-1d3eb33f": {
+      "pais_evento": "Chequia",
+      "jugadores": [
+        {
+          "nombre": "Marius Kudzmanas",
+          "pais": "Lituania"
+        },
+        {
+          "nombre": "Antonio Guimaraens",
+          "pais": "España"
+        }
+      ],
+      "festival": "WSOP Europe 2027",
+      "evento": "Main Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-27",
+      "hechos": 19,
+      "hechos_con_fuente": 19,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-27-32963494": {
+      "pais_evento": "Francia",
+      "jugadores": [
+        {
+          "nombre": "Adrián Mateos",
+          "pais": "España"
+        }
+      ],
+      "serie": "WSOP",
+      "festival": "WSOP Europe",
+      "evento": "Main Event",
+      "premio": "1.000.000 €",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-27",
+      "hechos": 9,
+      "hechos_con_fuente": 9,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-27-54e99d38": {
+      "jugadores": [
+        {
+          "nombre": "Adrián Mateos",
+          "pais": "España"
+        },
+        {
+          "nombre": "Alex Foxen",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-27",
+      "hechos": 17,
+      "hechos_con_fuente": 17,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-27-d849b4d9": {
+      "pais_evento": "República Dominicana",
+      "jugadores": [
+        {
+          "nombre": "Arturo Vidal",
+          "pais": "Chile"
+        },
+        {
+          "nombre": "Michael Mizrachi",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Jamie Gold",
+          "pais": ""
+        }
+      ],
+      "serie": "WSOP Super Circuit",
+      "festival": "WSOP Super Circuit Latam",
+      "evento": "WSOP Super Circuit Main Event",
+      "premio": "US$2.000.000",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-27",
+      "hechos": 16,
+      "hechos_con_fuente": 16,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-27-56a79ba5": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-27",
+      "hechos": 14,
+      "hechos_con_fuente": 14,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -18360,6 +18479,7 @@
     "World Series of Poker Europe": 1,
     "National Poker League": 1,
     "Posadas Navideñas en Casino Palace": 1,
-    "PokerStars Live": 1
+    "PokerStars Live": 1,
+    "KPC Poker Series": 1
   }
 }
