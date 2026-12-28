@@ -1,37 +1,37 @@
 {
-  "generado": "2026-12-27 20:40 UTC",
-  "fecha": "2026-12-27",
+  "generado": "2026-12-28 12:05 UTC",
+  "fecha": "2026-12-28",
   "desde": "2026-09-21",
-  "hasta": "2026-12-27",
-  "noticias": 876,
-  "temas_fuera_de_la_base": 95,
+  "hasta": "2026-12-28",
+  "noticias": 881,
+  "temas_fuera_de_la_base": 97,
   "duplicadas": 9,
-  "completas": 143,
+  "completas": 145,
   "sin_fecha": 0,
   "sin_fuente": 0,
-  "con_una_sola_fuente": 705,
+  "con_una_sola_fuente": 708,
   "sin_texto": 656,
   "fuente_es_portada": 6,
   "faltan": {
     "texto de la noticia": 656,
-    "país del evento": 394,
-    "torneo o serie": 69,
+    "país del evento": 396,
+    "torneo o serie": 70,
     "premio": 33,
-    "confirmar el tipo de nota": 14,
+    "confirmar el tipo de nota": 15,
     "enlace propio (la fuente es una portada)": 6,
     "jugadores": 3
   },
-  "jugadores": 1457,
-  "jugadores_con_pais": 461,
+  "jugadores": 1462,
+  "jugadores_con_pais": 463,
   "por_seccion": {
-    "general": 606,
+    "general": 610,
     "latam": 246,
-    "europa": 15
+    "europa": 16
   },
   "por_tipo_nota": {
-    "A": 203,
-    "B": 197,
-    "C": 394,
+    "A": 206,
+    "B": 198,
+    "C": 395,
     "D": 22,
     "E": 10,
     "F": 17,
@@ -39,9 +39,9 @@
     "H": 10,
     "I": 12
   },
-  "tipo_nota_a_revisar": 14,
+  "tipo_nota_a_revisar": 15,
   "por_pais_evento": {
-    "(sin país)": 598,
+    "(sin país)": 602,
     "Estados Unidos": 32,
     "Panamá": 27,
     "Bahamas": 26,
@@ -65,9 +65,9 @@
     "Inglaterra": 3,
     "Italia": 3,
     "México": 3,
-    "Bélgica": 2
+    "Japón": 2
   },
-  "completadas_por_lote": 642,
+  "completadas_por_lote": 646,
   "por_serie": {
     "WSOP Circuit": 74,
     "BSOP": 34,

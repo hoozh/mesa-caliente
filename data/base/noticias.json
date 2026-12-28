@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27 20:40 UTC",
+  "generado": "2026-12-28 12:05 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,349 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-28-f30e506f",
+      "fecha": "2026-12-28",
+      "semana": "2026-W53",
+      "titulo": "Winamax Series 2027 inaugura enero con €36 millones garantizados y 396 torneos",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "Winamax Series 2027",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€36 millones",
+          "valor": 36000000.0,
+          "moneda": "€",
+          "campo": "titulo"
+        },
+        {
+          "texto": "396 torneos",
+          "valor": 396.0,
+          "unidad": "torneos",
+          "campo": "titulo"
+        },
+        {
+          "texto": "€35 millones",
+          "valor": 35000000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€125",
+          "valor": 125.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "€5 millones",
+          "valor": 5000000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "339 eventos",
+          "valor": 339.0,
+          "unidad": "eventos",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/winamax-series-inauguraran-2027-con-mas-de-36-millones-d-54646.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews en español",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-28-ca407bdf",
+      "fecha": "2026-12-28",
+      "semana": "2026-W53",
+      "titulo": "Jugador capturado en video intercambiando cartas en club de poker de Japón",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "Japan Open Poker Tour",
+      "pais_evento": "Japón",
+      "paises": [
+        "Japón"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/insolita-trampa-sacude-al-poker-japones",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1809680-watch-poker-player-caught-swapping-cards-at-japan-card-club",
+          "dominio": "cardplayer.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-28-c295c0a3",
+      "fecha": "2026-12-28",
+      "semana": "2026-W53",
+      "titulo": "Juan Pardo busca ganar GGMillion$ de $10.000 el 29 de diciembre",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "eventos"
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Juan Pardo",
+          "pais": "España",
+          "personalidad": "juan-pardo"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "España"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$10.000",
+          "valor": 10000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$2 millones",
+          "valor": 2000000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$404.362",
+          "valor": 404362.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$50.545",
+          "valor": 50545.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-despide-el-ano-en-la-mesa-final-del-ggmillionUSD",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "404.362 $",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-28-58603a90",
+      "fecha": "2026-12-28",
+      "semana": "2026-W53",
+      "titulo": "Industria del poker busca respuestas ante auge de sitios no regulados",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "CoinPoker",
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Benjamin \"bencb\" Rolle",
+          "pais": ""
+        },
+        {
+          "nombre": "Patrick Leonard",
+          "pais": ""
+        },
+        {
+          "nombre": "Mario Mosboeck",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-6-industry-searches-for-answers-to-unreg-52941.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "jugadores"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-28-22b0cc48",
+      "fecha": "2026-12-28",
+      "semana": "2026-W53",
+      "titulo": "Steve Enríquez se despide de GGPoker tras tres años y medio como embajador",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa"
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Steve Enríquez",
+          "pais": "España"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "España"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/steve-enriquez-pone-fin-a-su-etapa-como-embajador-de-ggpoker-54647.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/steve-enriquez-pone-fin-a-su-etapa-como-embajador-de-ggpoker",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerNews en español",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
     {
       "id": "2026-12-27-d849b4d9",
       "fecha": "2026-12-27",
@@ -1285,7 +1628,8 @@
         },
         {
           "nombre": "Alisson Piekazewicz",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "alisson-piekazewicz"
         }
       ],
       "torneo": "GGMillion$",
@@ -3156,7 +3500,8 @@
       "jugadores": [
         {
           "nombre": "Luis Yépez Carmona",
-          "pais": "Venezuela"
+          "pais": "Venezuela",
+          "personalidad": "luis-yepez"
         },
         {
           "nombre": "Carlos Pomales",
@@ -6181,7 +6526,8 @@
       "jugadores": [
         {
           "nombre": "Luis Yepez",
-          "pais": "Venezuela"
+          "pais": "Venezuela",
+          "personalidad": "luis-yepez"
         },
         {
           "nombre": "Calvin Anderson",
@@ -9488,11 +9834,13 @@
       "jugadores": [
         {
           "nombre": "Belarmino de Souza",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "belarmino-de-souza"
         },
         {
           "nombre": "Renan Bruschi",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "renan-bruschi"
         },
         {
           "nombre": "Victor Correa",
@@ -15469,7 +15817,8 @@
       "jugadores": [
         {
           "nombre": "Julián Pineda",
-          "pais": "Colombia"
+          "pais": "Colombia",
+          "personalidad": "julian-pineda"
         }
       ],
       "torneo": "GGMillion$ Festival",
@@ -15781,7 +16130,8 @@
         },
         {
           "nombre": "Bruno Volkmann",
-          "pais": ""
+          "pais": "",
+          "personalidad": "bruno-volkmann"
         },
         {
           "nombre": "Chang Hwan Lee",
@@ -17636,11 +17986,13 @@
       "jugadores": [
         {
           "nombre": "Kelvin Kerber",
-          "pais": ""
+          "pais": "",
+          "personalidad": "kelvin-kerber"
         },
         {
           "nombre": "Renan Bruschi",
-          "pais": ""
+          "pais": "",
+          "personalidad": "renan-bruschi"
         }
       ],
       "torneo": "BSOP Millions",
@@ -18739,11 +19091,13 @@
       "jugadores": [
         {
           "nombre": "Kelvin Kerber",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "kelvin-kerber"
         },
         {
           "nombre": "Renan Bruschi",
-          "pais": ""
+          "pais": "",
+          "personalidad": "renan-bruschi"
         },
         {
           "nombre": "Rafael Moraes",
@@ -19236,7 +19590,8 @@
         },
         {
           "nombre": "Matheus Machado",
-          "pais": ""
+          "pais": "",
+          "personalidad": "matheus-machado"
         },
         {
           "nombre": "Thiago Crema",
@@ -19244,11 +19599,13 @@
         },
         {
           "nombre": "Renan Bruschi",
-          "pais": ""
+          "pais": "",
+          "personalidad": "renan-bruschi"
         },
         {
           "nombre": "Kelvin Kerber",
-          "pais": ""
+          "pais": "",
+          "personalidad": "kelvin-kerber"
         }
       ],
       "torneo": "BSOP Millions 2026",
@@ -20794,7 +21151,8 @@
         },
         {
           "nombre": "Fabiano Kovalski",
-          "pais": ""
+          "pais": "",
+          "personalidad": "fabiano-kovalski"
         },
         {
           "nombre": "André Moreira",
@@ -21506,7 +21864,8 @@
       "jugadores": [
         {
           "nombre": "Fabiano Kovalski",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "fabiano-kovalski"
         },
         {
           "nombre": "Carlos Serrano",
@@ -22005,7 +22364,8 @@
         },
         {
           "nombre": "Alisson Piekazewicz",
-          "pais": ""
+          "pais": "",
+          "personalidad": "alisson-piekazewicz"
         }
       ],
       "torneo": "BSOP Millions 2026",
@@ -23083,7 +23443,8 @@
       "jugadores": [
         {
           "nombre": "Felipe Ketzer",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "felipe-ketzer"
         }
       ],
       "torneo": "Triton ONE Chipre",
@@ -26339,7 +26700,8 @@
       "jugadores": [
         {
           "nombre": "Pedro Padilha",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "pedro-padilha"
         },
         {
           "nombre": "Gabriel Tavares",
@@ -26995,7 +27357,8 @@
         },
         {
           "nombre": "Pedro Padilha",
-          "pais": ""
+          "pais": "",
+          "personalidad": "pedro-padilha"
         },
         {
           "nombre": "Gabriel Tavares",
@@ -36490,7 +36853,8 @@
       "jugadores": [
         {
           "nombre": "Fabiano Kovalski",
-          "pais": ""
+          "pais": "",
+          "personalidad": "fabiano-kovalski"
         }
       ],
       "torneo": "GGMillion$ US$ 10.000",
@@ -36977,10 +37341,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37000,18 +37361,6 @@
           "valor": 470500.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$5,300",
-          "valor": 5300.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "584 entradas",
-          "valor": 584.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37050,10 +37399,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37100,10 +37446,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "888"
       ],
@@ -37127,18 +37470,6 @@
           "valor": 25522.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$254,203",
-          "valor": 254203.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "1.091 entradas",
-          "valor": 1091.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37183,10 +37514,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37216,18 +37544,6 @@
           "valor": 48200.0,
           "moneda": "€",
           "campo": "titulo"
-        },
-        {
-          "texto": "€312.587",
-          "valor": 312587.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "1.279 entradas",
-          "valor": 1279.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37274,10 +37590,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "Natural8"
       ],
@@ -37363,10 +37676,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "",
@@ -37408,10 +37718,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -37472,10 +37779,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37491,56 +37795,7 @@
         "Estados Unidos"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$100,000",
-          "valor": 100000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$3,000",
-          "valor": 3000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$2,000",
-          "valor": 2000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$50,000",
-          "valor": 50000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,000",
-          "valor": 1000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$10,000",
-          "valor": 10000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$500",
-          "valor": 500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$400",
-          "valor": 400.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -37577,10 +37832,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -37610,42 +37862,6 @@
           "valor": 157649.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$108",
-          "valor": 108.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$150",
-          "valor": 150.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$104,229",
-          "valor": 104229.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,050",
-          "valor": 1050.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$81,127",
-          "valor": 81127.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "7.368 entradas",
-          "valor": 7368.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37686,10 +37902,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -37717,18 +37930,6 @@
           "valor": 358405.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$2,308,900",
-          "valor": 2308900.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "237 entradas",
-          "valor": 237.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37768,10 +37969,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37848,10 +38046,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -38248,7 +38443,8 @@
       "jugadores": [
         {
           "nombre": "Farid Jattin",
-          "pais": "Colombia"
+          "pais": "Colombia",
+          "personalidad": "farid-jattin"
         }
       ],
       "torneo": "",
@@ -40121,7 +40317,8 @@
         },
         {
           "nombre": "João Simão",
-          "pais": ""
+          "pais": "",
+          "personalidad": "joao-simao"
         }
       ],
       "torneo": "Triton Poker Series in N. Cyprus",
@@ -40531,7 +40728,8 @@
         },
         {
           "nombre": "Diego Ventura",
-          "pais": "Perú"
+          "pais": "Perú",
+          "personalidad": "diego-ventura"
         },
         {
           "nombre": "Ari Engel",
@@ -40606,7 +40804,8 @@
         },
         {
           "nombre": "Yuri Dzivielevski",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "yuri-martins"
         },
         {
           "nombre": "José Orlando",
@@ -41127,11 +41326,13 @@
         },
         {
           "nombre": "Kelvin Kerber",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "kelvin-kerber"
         },
         {
           "nombre": "Rodrigo Selouan",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "rodrigo-selouan"
         }
       ],
       "torneo": "US$ 10.000 GGMillion$ HR",
@@ -45226,7 +45427,8 @@
       "jugadores": [
         {
           "nombre": "Fabiano Kovalski",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "fabiano-kovalski"
         }
       ],
       "torneo": "GGMillion$ High Roller",
@@ -45278,7 +45480,8 @@
       "jugadores": [
         {
           "nombre": "João Simão",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "joao-simao"
         }
       ],
       "torneo": "Poker Masters Evento #1",
@@ -46446,7 +46649,8 @@
         },
         {
           "nombre": "Alejandro 'Papo MC' Lococo",
-          "pais": ""
+          "pais": "",
+          "personalidad": "alejandro-papo-mc-lococo"
         },
         {
           "nombre": "Bobby James",
@@ -47434,7 +47638,8 @@
       "jugadores": [
         {
           "nombre": "João Simão",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "joao-simao"
         }
       ],
       "torneo": "Super High Roller Bowl PLO",
@@ -47862,7 +48067,8 @@
       "jugadores": [
         {
           "nombre": "João Simão",
-          "pais": ""
+          "pais": "",
+          "personalidad": "joao-simao"
         },
         {
           "nombre": "Lautaro Guerra",
@@ -51023,7 +51229,8 @@
         },
         {
           "nombre": "Alejandro \"Papo MC\" Lococo",
-          "pais": ""
+          "pais": "",
+          "personalidad": "alejandro-papo-mc-lococo"
         },
         {
           "nombre": "Goodarla",
@@ -52784,7 +52991,8 @@
         },
         {
           "nombre": "Matheus Machado",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "matheus-machado"
         },
         {
           "nombre": "Roeland Peeks",
@@ -52870,11 +53078,13 @@
       "jugadores": [
         {
           "nombre": "Belarmino de Souza",
-          "pais": ""
+          "pais": "",
+          "personalidad": "belarmino-de-souza"
         },
         {
           "nombre": "Yuri Martins Dzivielevski",
-          "pais": ""
+          "pais": "",
+          "personalidad": "yuri-martins"
         }
       ],
       "torneo": "",
@@ -54855,7 +55065,8 @@
       "jugadores": [
         {
           "nombre": "Renan Bruschi",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "renan-bruschi"
         }
       ],
       "torneo": "WCOOP 2026",
@@ -56336,7 +56547,8 @@
       "jugadores": [
         {
           "nombre": "Joao Simao",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "joao-simao"
         },
         {
           "nombre": "Nick Schulman",
@@ -57513,7 +57725,8 @@
       "jugadores": [
         {
           "nombre": "Renan Bruschi",
-          "pais": ""
+          "pais": "",
+          "personalidad": "renan-bruschi"
         }
       ],
       "torneo": "",
@@ -58133,7 +58346,8 @@
         },
         {
           "nombre": "Renan Bruschi",
-          "pais": ""
+          "pais": "",
+          "personalidad": "renan-bruschi"
         }
       ],
       "torneo": "WCOOP 2026",
@@ -58851,7 +59065,8 @@
       "jugadores": [
         {
           "nombre": "Joao Simao",
-          "pais": "Brasil"
+          "pais": "Brasil",
+          "personalidad": "joao-simao"
         },
         {
           "nombre": "Nick Petrangelo",

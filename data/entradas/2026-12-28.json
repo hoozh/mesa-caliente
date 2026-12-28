@@ -1,0 +1,305 @@
+{
+  "fecha": "2026-12-28",
+  "corridas": [
+    {
+      "id": "2026-12-28T12:00:33Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/beyond-the-felt-21-years-of-building-a-legacy-for-women-53079.htm",
+          "titular": "Beyond the Felt: 21 Years of Building a Legacy for Women in Las Vegas Poker",
+          "primera_frase": "Lupe Soto reflects on 21 Years of building a legacy for women in Las Vegas poker."
+        },
+        {
+          "n": 2,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/online-poker-revenue-pennsylvania-november",
+          "titular": "Online Poker Generated Over $2m in Pennsylvania in November, Down From October",
+          "primera_frase": "Online poker generated over $2 million in revenue in Pennsylvania in November, slightly down from $2.2 million in October."
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/steve-enriquez-pone-fin-a-su-etapa-como-embajador-de-ggpoker-54647.htm",
+          "titular": "Steve Enríquez pone fin a su etapa como embajador de GGPoker",
+          "primera_frase": "El cántabro se despide de la sala tras tres años y medio de colaboración."
+        },
+        {
+          "n": 4,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/costa-rica-poker-festival-2027-fechas-precios-y-como-entrar-7s6j/",
+          "titular": "Costa Rica Poker Festival 2027: fechas, precios y cómo entrar desde US$70",
+          "primera_frase": ""
+        },
+        {
+          "n": 5,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/praga-vuelve-a-repartir-brazaletes-la-wsop-europe-2027-ya-tiene-fecha",
+          "titular": "¡Praga vuelve a repartir brazaletes! La WSOP Europe 2027 ya tiene fecha",
+          "primera_frase": ""
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/steve-enriquez-pone-fin-a-su-etapa-como-embajador-de-ggpoker",
+          "titular": "Steve Enríquez pone fin a su etapa como embajador de GGPoker",
+          "primera_frase": "GGpoker"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/rungood-tokyo-colossus-diamond-poker-series-batumi",
+          "titular": "RunGood Colossus opens in Tokyo; Diamond Series sets Batumi dates",
+          "primera_frase": "The RunGood Poker Series is scheduled to open its year-end Colossus in Tokyo today, December 28, with PokerNews reporting a ¥15,000 no-limit hold'em buy-in at Belle Salle Takadanobaba in Shinjuku.…"
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/winamax-series-inauguraran-2027-con-mas-de-36-millones-d-54646.htm",
+          "titular": "Las Winamax Series inaugurarán 2027 con más de 36 millones de euros garantizados",
+          "primera_frase": "Winamax celebrará una nueva edición de su festival insignia con 396 torneos."
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/insolita-trampa-sacude-al-poker-japones",
+          "titular": "El as bajo la manga existe: insólita trampa sacude al poker japonés",
+          "primera_frase": ""
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-despide-el-ano-en-la-mesa-final-del-ggmillionUSD",
+          "titular": "Juan Pardo despide el año en la mesa final del GGMillion$",
+          "primera_frase": "GGpoker"
+        },
+        {
+          "n": 11,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/pokerstars-leaves-austria-new-online-licensing-law",
+          "titular": "PokerStars exits Austria on December 29 as new licensing law looms",
+          "primera_frase": "PokerStars will stop serving Austrian players on Tuesday, December 29, two days before a new gambling law forces unlicensed operators out of the market."
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/eventos-en-vivo-satelites-online",
+          "titular": "BSOP y WSOP-C: los grandes eventos en vivo a los que puedes llegar con un satélite online",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/historia-del-poker-espanol-y-emprendimiento-en-el-programa-407-ya-en-ivoox",
+          "titular": "Historia del poker español y emprendimiento en el programa 407, ya en iVoox",
+          "primera_frase": "MarcaPóker"
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/app-de-pagos-para-poker",
+          "titular": "¿Qué buscan hoy los jugadores en una app de pagos para poker? Comodidad, rapidez y control desde el celular",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ggpoker-prepara-su-desembarco-en-espana-para-febrero-de-2027",
+          "titular": "GGPoker prepara su desembarco en España para febrero de 2027",
+          "primera_frase": "GGpoker"
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/poker-sueno-3",
+          "titular": "Del sueño a la bancarrota: por qué tantos jugadores profesionales de poker fracasan en tres años",
+          "primera_frase": ""
+        },
+        {
+          "n": 17,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/texas-poker-year-in-review-53070.htm",
+          "titular": "There Were Good Times and Bad Times: A 2026 Texas Poker Review",
+          "primera_frase": "There were good times and bad times."
+        },
+        {
+          "n": 18,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810091-why-most-professional-poker-players-go-broke-in-the-first-three-years",
+          "titular": "Why Most Professional Poker Players Go Broke In The First Three Years",
+          "primera_frase": "Thinking of turning pro? Alex Fitzgerald points out the six common mistakes that will kill your poker bankroll."
+        },
+        {
+          "n": 19,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/coinpoker-expulsa-a-jugadores-que-usaban-inteligencia-2hd3/",
+          "titular": "CoinPoker expulsa a jugadores que usaban inteligencia artificial para obtener ventaja en sus mesas",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/apuestas-insolitas-navidad-2026-polymarket",
+          "titular": "Las apuestas más insólitas en Navidad: desde los regalos de Papá Noel a la llegada de Jesús",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-6-industry-searches-for-answers-to-unreg-52941.htm",
+          "titular": "Top Stories of 2026; #6: Industry Searches for Answers to Unregulated Poker Sites",
+          "primera_frase": "PokerStars' David Lappin called CoinPoker \"one of the biggeset assaults on our industry\""
+        },
+        {
+          "n": 22,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1809680-watch-poker-player-caught-swapping-cards-at-japan-card-club",
+          "titular": "WATCH: Poker Player Caught Swapping Cards At Japan Card Club",
+          "primera_frase": "A Japanese poker club posted a video this week showing a player utilizing the “ace up the sleeve” cheat."
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/dealer-acusado-poker-casino-clandestino",
+          "titular": "Era dealer de un casino y lo acusan de organizar poker clandestino en su casa",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-28T12:00:33Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-5-wsop-player-of-the-year-race-goes-down-52899.htm",
+          "titular": "Top Stories of 2026; #5: Alex Foxen Closes Out Tight WSOP Player of the Year Race",
+          "primera_frase": "This year's Player of the Year race was decided at WSOP Paradise.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 2,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/phil-hellmuth-wall-street",
+          "titular": "Tony G vs. Phil Hellmuth: un HU de US$200K que se juega en Wall Street",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/beyond-the-felt-21-years-of-building-a-legacy-for-women-53079.htm",
+          "titular": "Beyond the Felt: 21 Years of Building a Legacy for Women in Las Vegas Poker",
+          "primera_frase": "Lupe Soto reflects on 21 Years of building a legacy for women in Las Vegas poker.",
+          "con_extracto": true
+        },
+        {
+          "n": 4,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/online-poker-revenue-pennsylvania-november",
+          "titular": "Online Poker Generated Over $2m in Pennsylvania in November, Down From October",
+          "primera_frase": "Online poker generated over $2 million in revenue in Pennsylvania in November, slightly down from $2.2 million in October.",
+          "con_extracto": true
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/steve-enriquez-pone-fin-a-su-etapa-como-embajador-de-ggpoker-54647.htm",
+          "titular": "Steve Enríquez pone fin a su etapa como embajador de GGPoker",
+          "primera_frase": "El cántabro se despide de la sala tras tres años y medio de colaboración.",
+          "con_extracto": true
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/steve-enriquez-pone-fin-a-su-etapa-como-embajador-de-ggpoker",
+          "titular": "Steve Enríquez pone fin a su etapa como embajador de GGPoker",
+          "primera_frase": "GGpoker"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/rungood-tokyo-colossus-diamond-poker-series-batumi",
+          "titular": "RunGood Colossus opens in Tokyo; Diamond Series sets Batumi dates",
+          "primera_frase": "The RunGood Poker Series is scheduled to open its year-end Colossus in Tokyo today, December 28, with PokerNews reporting a ¥15,000 no-limit hold'em buy-in at Belle Salle Takadanobaba in Shinjuku.…",
+          "con_extracto": true
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/winamax-series-inauguraran-2027-con-mas-de-36-millones-d-54646.htm",
+          "titular": "Las Winamax Series inaugurarán 2027 con más de 36 millones de euros garantizados",
+          "primera_frase": "Winamax celebrará una nueva edición de su festival insignia con 396 torneos.",
+          "con_extracto": true
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/insolita-trampa-sacude-al-poker-japones",
+          "titular": "El as bajo la manga existe: insólita trampa sacude al poker japonés",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1809680-watch-poker-player-caught-swapping-cards-at-japan-card-club",
+          "titular": "WATCH: Poker Player Caught Swapping Cards At Japan Card Club",
+          "primera_frase": "A Japanese poker club posted a video this week showing a player utilizing the “ace up the sleeve” cheat."
+        },
+        {
+          "n": 11,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-despide-el-ano-en-la-mesa-final-del-ggmillionUSD",
+          "titular": "Juan Pardo despide el año en la mesa final del GGMillion$",
+          "primera_frase": "GGpoker",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/pokerstars-leaves-austria-new-online-licensing-law",
+          "titular": "PokerStars exits Austria on December 29 as new licensing law looms",
+          "primera_frase": "PokerStars will stop serving Austrian players on Tuesday, December 29, two days before a new gambling law forces unlicensed operators out of the market.",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ggpoker-prepara-su-desembarco-en-espana-para-febrero-de-2027",
+          "titular": "GGPoker prepara su desembarco en España para febrero de 2027",
+          "primera_frase": "GGpoker",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/coinpoker-expulsa-a-jugadores-que-usaban-inteligencia-2hd3/",
+          "titular": "CoinPoker expulsa a jugadores que usaban inteligencia artificial para obtener ventaja en sus mesas",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-6-industry-searches-for-answers-to-unreg-52941.htm",
+          "titular": "Top Stories of 2026; #6: Industry Searches for Answers to Unregulated Poker Sites",
+          "primera_frase": "PokerStars' David Lappin called CoinPoker \"one of the biggeset assaults on our industry\"",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/dealer-acusado-poker-casino-clandestino",
+          "titular": "Era dealer de un casino y lo acusan de organizar poker clandestino en su casa",
+          "primera_frase": "",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

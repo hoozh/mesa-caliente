@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "ventana_dias": 30,
-  "hechos_revisados": 204,
+  "hechos_revisados": 202,
   "personalidades": [
     {
       "texto": "Xuan Liu",
@@ -387,54 +387,22 @@
       "nuevo": false
     },
     {
-      "texto": "Alex Arias",
-      "clave": "alex arias",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-27",
-      "ultima": "2026-11-28",
-      "paises": [
-        "República Dominicana"
-      ],
+      "texto": "Steve Enríquez",
+      "clave": "steve enriquez",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-28",
+      "ultima": "2026-12-28",
+      "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-28-0f196134",
-          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-27-da7d3339",
-          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
-          "fecha": "2026-11-27"
+          "id": "2026-12-28-22b0cc48",
+          "titulo": "Steve Enríquez se despide de GGPoker tras tres años y medio como embajador",
+          "fecha": "2026-12-28"
         }
       ],
-      "nuevo": false
-    },
-    {
-      "texto": "Gonzalo López",
-      "clave": "gonzalo lopez",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-27",
-      "ultima": "2026-11-28",
-      "paises": [
-        "Argentina"
-      ],
-      "ejemplos": [
-        {
-          "id": "2026-11-28-8a411ccb",
-          "titulo": "Gonzalo López gana el High Roller del CLSOP Poker Festival con $7.260",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-27-3d0bcb1b",
-          "titulo": "Gonzalo López lidera High Roller del CLSOP Poker Festival con 272.600 fichas en República Dominicana",
-          "fecha": "2026-11-27"
-        }
-      ],
-      "nuevo": false
+      "nuevo": true
     },
     {
       "texto": "Masato Yokosawa",
@@ -491,24 +459,6 @@
       "nuevo": false
     },
     {
-      "texto": "Alisson Piekazewicz",
-      "clave": "alisson piekazewicz",
-      "apariciones": 1,
-      "dias": 1,
-      "fuentes": 2,
-      "primera": "2026-12-24",
-      "ultima": "2026-12-24",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-24-fbe8abd1",
-          "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
-          "fecha": "2026-12-24"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Tom Wheaton",
       "clave": "tom wheaton",
       "apariciones": 1,
@@ -540,6 +490,42 @@
           "id": "2026-12-21-58a8d89c",
           "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
           "fecha": "2026-12-21"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Liv Boeree",
+      "clave": "liv boeree",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-17",
+      "ultima": "2026-12-17",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-17-751b69c9",
+          "titulo": "Liv Boeree habla sobre IA, teoría de juegos y el futuro en podcast \"The Tough Call\"",
+          "fecha": "2026-12-17"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Iago Botelho",
+      "clave": "iago botelho",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-01",
+      "ultima": "2026-12-01",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-01-69227041",
+          "titulo": "Iago Botelho gana BSOP Millions Championship con $540.000, su mayor premio en vivo",
+          "fecha": "2026-12-01"
         }
       ],
       "nuevo": false
@@ -577,10 +563,10 @@
     {
       "texto": "CLSOP Poker Festival",
       "clave": "clsop poker festival",
-      "apariciones": 7,
-      "dias": 5,
+      "apariciones": 5,
+      "dias": 4,
       "fuentes": 1,
-      "primera": "2026-11-27",
+      "primera": "2026-11-28",
       "ultima": "2026-12-02",
       "ejemplos": [
         {
@@ -723,8 +709,8 @@
       "nuevo": false
     },
     {
-      "texto": "Casino Palace",
-      "clave": "casino palace",
+      "texto": "Posada Navideña",
+      "clave": "posada navidena",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
@@ -746,8 +732,8 @@
       "nuevo": false
     },
     {
-      "texto": "Posada Navideña",
-      "clave": "posada navidena",
+      "texto": "Casino Palace",
+      "clave": "casino palace",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
@@ -878,34 +864,6 @@
           "id": "2026-12-09-f3f0ec04",
           "titulo": "Sergio Kun Agüero participa en Gran Final Millonaria de Enjoy Punta del Este",
           "fecha": "2026-12-09"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "República Dominicana",
-      "clave": "republica dominicana",
-      "apariciones": 3,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-27",
-      "ultima": "2026-12-02",
-      "ejemplos": [
-        {
-          "id": "2026-12-02-e6990c50",
-          "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
-          "fecha": "2026-12-02"
-        },
-        {
-          "id": "2026-11-27-da7d3339",
-          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
-          "fecha": "2026-11-27"
-        },
-        {
-          "id": "2026-11-27-3d0bcb1b",
-          "titulo": "Gonzalo López lidera High Roller del CLSOP Poker Festival con 272.600 fichas en República Dominicana",
-          "fecha": "2026-11-27"
         }
       ],
       "origen": "frase",
