@@ -182,7 +182,7 @@ def test_medicion_los_lunes_en_barridos_programados_y_apagable():
 
 def test_vista_costos_en_el_administrador():
     html = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
-    assert 'data-v="costos"' in html and "VISTAS.costos" in html and "data/costos.json" in html
+    assert "['costos', '" in html and "VISTAS.costos" in html and "data/costos.json" in html
     assert "max_costo_usd_por_dia" in html and "Tarjetas manuales" in html and "Mediciones con y sin documentos de SEI" in html
 
 

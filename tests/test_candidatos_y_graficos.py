@@ -81,7 +81,7 @@ def test_el_barrido_guarda_los_candidatos_sin_costo(raiz_temporal, descarga_ejem
 
 def test_administrador_con_candidatos_y_graficos():
     html = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
-    assert 'data-v="candidatos"' in html and "VISTAS.candidatos" in html and "candidatos_descartados.json" in html
+    assert "['candidatos', '" in html and "VISTAS.candidatos" in html and "candidatos_descartados.json" in html
     assert "graficoDias" in html and "graficoCategorias" in html
     assert html.count("graficoDias(") >= 5 and "d-graficos" in html  # Costos (4) y Consultar registros
     assert "chart.js" not in html.lower() and "d3js" not in html.lower()  # SVG propio, sin librerías de gráficos
