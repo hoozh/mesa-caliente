@@ -92,5 +92,46 @@
       "usd_por_busqueda": 0.01,
       "costo_estimado": 0.08
     }
+  },
+  "crear_tarjeta": {
+    "descripcion": "Extensión de «Crear tarjeta» (S, M, L). La M es la de las tarjetas del barrido: medida el 28 dic 2026 sobre las últimas 40 (21 al 27 dic; 37 con el flujo de NOTAS): cuerpo de 231 palabras (mediana; la mitad central, 168 a 283), 4 a 6 párrafos, bajada de 41. Antes la M pedía un solo párrafo y la L, dos. L: 420 a 600 palabras (Hoozh, 28 dic 2026).",
+    "max_tokens": 4000,
+    "max_caracteres_por_fuente": 10000,
+    "bajada_palabras": [
+      30,
+      50
+    ],
+    "tamanos": {
+      "small": {
+        "parrafos": [
+          0,
+          0
+        ],
+        "palabras": [
+          0,
+          0
+        ]
+      },
+      "medium": {
+        "parrafos": [
+          4,
+          6
+        ],
+        "palabras": [
+          170,
+          280
+        ]
+      },
+      "large": {
+        "parrafos": [
+          8,
+          11
+        ],
+        "palabras": [
+          420,
+          600
+        ]
+      }
+    }
   }
 }
