@@ -1,0 +1,65 @@
+{
+  "fecha": "2026-12-28",
+  "titulo": "28 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "registro-20261228T111802",
+      "origen": "registro",
+      "titulo_mostrar": "Tarjeta creada desde el registro",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "2026-12-27",
+          "titulo": "Yokosawa, Liu y Luther confirmadas para KPC Poker Jeju en enero",
+          "resumen": "El YouTuber japonés Masato Yokosawa, la campeona de Triton Xuan Liu y la ganadora de bracelet WSOP Nikita Luther participarán en KPC Poker Jeju del 2 al 13 de enero. El festival incluye un evento de $30,000 con trofeo personalizado de oro y cristal, y un bracelet de oro para mixed games.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": null,
+              "url": "https://www.pokerlistings.com/news/kpc-poker-jeju-january-2027-yokosawa-liu-luther"
+            },
+            {
+              "nombre": "PokerNews",
+              "fecha": null,
+              "url": "https://www.pokernews.com/news/2026/12/kpc-poker-jeju-january-2027-confirmed-players-53073.htm"
+            }
+          ],
+          "cuerpo": "KPC Poker abrirá su calendario 2027 en el resort Jeju Shinhwa World de Corea del Sur del 2 al 13 de enero, según confirmó la organización el 25 de diciembre. El festival contará con la participación de Masato Yokosawa, uno de los mejores conocidos en Japón, Xuan Liu, campeona del Event #60 Final Coronation de Triton y embajadora oficial de la sala, y Nikita Luther, ganadora de un bracelet de la WSOP.\n\nEl programa incluye un evento cierre de $30,000 con un trofeo personalizado de oro y cristal en lugar de la estatuilla tradicional. Los trofeos de los eventos principales llevan un diseño en oro y negro con la pica del emblema de KPC, mientras que los eventos de high stakes cuentan con un diseño coronado.\n\nOtros jugadores confirmados incluyen a los creadores de contenido AJ Suited Poker y profesionales japoneses como Chinatsu Uda y Kyosuke Nagami. KPC Poker también ofrece traslados gratuitos desde el aeropuerto, descuentos de hasta el 50% en cuotas administrativas y un descuento del 20% en restaurantes del complejo.\n\nEn colaboración con la Mixed Asian Poker Series, KPC Poker realiza un ranking de mixed games con leaderboard dedicado. Los seis mejores jugadores y el novato mejor clasificado se enfrentarán en una final Dealer's Choice el 12 de enero con 38 variantes de poker. El bracelet de oro y KRW 3 millones garantizados van para el campeón, más el 0,7% de los buy-ins de mixed games.\n\nLa cobertura en directo comienza el 3 de enero con Bobby James y Aaron Paul Kramer como comentaristas oficiales en la cuenta de X de KPC Poker. El primer evento es un freeroll el 2 de enero a las 11 a.m., y la entrega de premios del evento cierre con la corona personalizada tendrá lugar el 13 de enero.",
+          "imagen": "https://www.pokerlistings.com/wp-content/uploads/2026/12/2e94d8da671d-1.webp",
+          "imagenes": [
+            {
+              "url": "https://www.pokerlistings.com/wp-content/uploads/2026/12/2e94d8da671d-1.webp",
+              "fuente": "PokerListings",
+              "enlace": "https://www.pokerlistings.com/news/kpc-poker-jeju-january-2027-yokosawa-liu-luther"
+            },
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/ba129de9d7.png",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/kpc-poker-jeju-january-2027-confirmed-players-53073.htm"
+            }
+          ],
+          "revisar": [
+            "tarjeta creada desde el registro"
+          ]
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [],
+        "texto": null
+      },
+      "notas": [
+        "Creada desde hechos (2026-12-27-3b0d1323), tamaño medium."
+      ],
+      "uso": {
+        "tokens_entrada": 3054,
+        "tokens_salida": 674,
+        "tokens_cache_escritura": 33364,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.048129
+      },
+      "controles": []
+    }
+  ]
+}

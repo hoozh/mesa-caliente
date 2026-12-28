@@ -4144,6 +4144,19 @@
       "tokens_salida": 7213,
       "costo_usd": 0.002752,
       "noticias": 10
+    },
+    {
+      "fecha": "2026-12-28",
+      "id": "registro-20261228T111802",
+      "tipo": "tarjeta_registro",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 3054,
+      "tokens_salida": 674,
+      "tokens_cache_escritura": 33364,
+      "costo_usd": 0.048129,
+      "estado": "ok",
+      "tamano": "medium",
+      "palabras_cuerpo": 298
     }
   ]
 }

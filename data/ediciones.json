@@ -61,6 +61,22 @@
           ]
         }
       ]
+    },
+    "2026-12-28-63a861b5": {
+      "oculta": true,
+      "original": {
+        "titulo": "Yokosawa, Liu y Luther confirmadas para KPC Poker Jeju en enero",
+        "resumen": "El YouTuber japonés Masato Yokosawa, la campeona de Triton Xuan Liu y la ganadora de bracelet WSOP Nikita Luther participarán en KPC Poker Jeju del 2 al 13 de enero. El festival incluye un evento de $30,000 con trofeo personalizado de oro y cristal, y un bracelet de oro para mixed games."
+      },
+      "historial": [
+        {
+          "fecha": "2026-12-28 11:18 UTC",
+          "motivo": "Creada desde hechos (medium); oculta hasta revisarla.",
+          "campos": [
+            "oculta"
+          ]
+        }
+      ]
     }
   },
   "nota": "Ediciones manuales del administrador por id de tarjeta (el mismo id del registro). Cada una guarda el original y el historial de correcciones: SEI lo usa para aprender."
