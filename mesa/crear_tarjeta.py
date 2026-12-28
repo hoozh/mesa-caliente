@@ -20,6 +20,7 @@ import hashlib
 import json
 import os
 import re
+import tempfile
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -133,8 +134,92 @@ def items_de_fuentes(fuentes: list[dict], ajustes: dict, descargar) -> list[dict
     return items
 
 
+REGLA_BLOQUES = "de 3 a 6 bloques, todos "
+
+
+def formato_notas(ext: dict) -> str:
+    """Las reglas de las tarjetas del barrido con la extensión pedida en la regla 1."""
+    from .prueba_notas import FORMATO_TARJETA
+    if REGLA_BLOQUES not in FORMATO_TARJETA:
+        raise ValueError("La regla 1 de FORMATO_TARJETA cambió: revise REGLA_BLOQUES.")
+    (p1, p2), (w1, w2) = ext["parrafos"], ext["palabras"]
+    if not p2:
+        return FORMATO_TARJETA.replace(REGLA_BLOQUES, "ningún bloque («bloques» va vacío: []; esta tarjeta es solo titular y lead). En otras tarjetas serían ")
+    return FORMATO_TARJETA.replace(REGLA_BLOQUES, f"de {p1} a {p2} bloques ({w1} a {w2} palabras en total, sin contar el lead; si los hechos no "
+                                                  "alcanzan, menos: nunca se rellena ni se repite), todos ")
+
+
+def redactar_con_notas(raiz: Path, reg: dict, nid: str, ext: dict, ajustes: dict, hoy, dir_sei: Path | None, llamar=None,
+                       descargar=None) -> dict:
+    """El camino de las tarjetas del barrido (Haiku extrae, Sonnet redacta, TOOL revisa), con contexto de la base propia y
+    Personalidades. Sin la investigación de pago. Devuelve {'version', 'llamadas', 'problemas', 'avisos'}."""
+    from . import prueba_notas as pn
+    from .catalogo_torneos import Catalogo
+    from .contexto import Contexto, lineas
+    from .preparar import nota as nota_mod
+
+    cfg = pn.configuracion(ajustes)
+    preparar = leer_json(raiz / "config" / "preparar.json", {}) or {}
+    conf = {**(preparar.get("instalacion", {}).get("nota", {})), **(cfg.get("nota") or {}),
+            "max_costo_usd_por_nota": float((ajustes.get("crear_tarjeta") or {}).get("max_costo_usd", 0.3))}
+    precios = {**preparar.get("precios_usd_por_millon", {}), **ajustes.get("precios_usd_por_millon", {})}
+    llamar = llamar or pn.llamador(cfg)
+    t = {"titulo": reg["titulo"], "resumen": reg["resumen"], "cuerpo": reg["cuerpo"], "fuentes": reg["fuentes"], "clasificacion": "confirmado"}
+    paq = pn.paquete_de(t, nid, reg["fecha"], reg["datos"])
+    nombre, _, propuesta = Catalogo(raiz).normalizar(paq["torneo"]) if paq.get("torneo") else ("", "", "")
+    c = cfg.get("contexto") or {}
+    paq["contexto_lineas"] = lineas(Contexto(raiz, dir_sei).para(
+        nid, hoy, [j.get("nombre", "") for j in paq["jugadores"]], nombre or propuesta, "", paq["salas"], paq["tipo_nota"]["letra"],
+        int(c.get("dias_atras", 120)), int(c.get("max_antecedentes", 6)), int(c.get("max_notas_sitio", 3)), titulo=reg["titulo"]))
+    with tempfile.TemporaryDirectory(prefix="tarjeta-") as tmp:
+        r = nota_mod.generar(paq, conf, precios, dir_sei, llamar, descargar or nota_mod.descargar_texto, carpeta_trabajo=Path(tmp),
+                             sistema_extraer=pn.SISTEMA_EXTRAER_DATOS, formato=formato_notas(ext), docx=False)
+    v = pn.version_de(r) if r.get("nota") else {}
+    return {"version": v if v.get("titulo") and v.get("resumen") else None, "llamadas": r["cuenta"].llamadas,
+            "problemas": r.get("problemas") or [], "avisos": r.get("avisos") or [], "motivo": r.get("motivo", "")}
+
+
+def _redactar_simple(reg: dict, items: list[dict], mensaje: str, ext: dict, conf: dict, ajustes: dict, fuentes: list[dict], llamar,
+                     avisos: list, gastos: list) -> dict:
+    """El camino anterior: una llamada al modelo del barrido, con los controles del barrido. Reserva del flujo de NOTAS."""
+    b1, b2 = conf.get("bajada_palabras") or [30, 50]
+    sistema = SISTEMA_TARJETA.format(cuerpo=pedido_cuerpo(ext), bajada_min=b1, bajada_max=b2)
+    docs = sei.cargar()
+    if docs["texto"]:
+        sistema = [{"type": "text", "text": docs["texto"], "cache_control": {"type": "ephemeral"}},
+                   {"type": "text", "text": sistema}]
+    nombre = modelo.modelo_configurado(ajustes)
+    texto, uso = (llamar or modelo.llamar_anthropic)(sistema, mensaje, nombre, conf.get("max_tokens", 4000))
+    del docs, sistema
+    uso = modelo._con_costo(uso, nombre, ajustes)
+    gastos.append({"modelo": nombre, **{k: v for k, v in uso.items() if k != "modelo"}})
+    datos = modelo._extraer_json(texto)
+
+    # Controles: los mismos del barrido (nada que no esté en el texto enviado) y los de estilo.
+    texto_enviado = calidad.texto_items(items)
+    tarjeta = {"clasificacion": "confirmado", "fecha": reg["fecha"], "titulo": limpiar_texto(datos.get("titulo")) or reg["titulo"],
+               "resumen": limpiar_texto(datos.get("resumen")),
+               "fuentes": fuentes}
+    ok, motivos = control.verificar_nombres(tarjeta, texto_enviado)
+    if ok:
+        ok, m2 = calidad.aplicar_regla_maxima(tarjeta, texto_enviado)
+        motivos += m2
+    if not ok or not tarjeta.get("resumen"):
+        avisos.append("El título o la bajada tenían datos que no están en el registro ni en las notas: se usó el título del registro.")
+        tarjeta.update(titulo=reg["titulo"], resumen=reg["resumen"] or "")
+    avisos += motivos
+    if ext["parrafos"][1]:
+        cuerpo, cambios = modelo.verificar_cuerpo(str(datos.get("cuerpo") or ""), tarjeta["titulo"], items)
+        parrafos = [p for p in cuerpo.split("\n\n") if p][:ext["parrafos"][1]]
+        if parrafos:
+            tarjeta["cuerpo"] = "\n\n".join(parrafos)
+        avisos += cambios
+    return tarjeta
+
+
 def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str, llamar=None,
-          descargar=recoleccion.descargar_http, ahora: datetime | None = None) -> dict:
+          descargar=recoleccion.descargar_http, ahora: datetime | None = None,
+          llamar_notas=None, descargar_notas=None, dir_sei: Path | None = None) -> dict:
     raiz = Path(raiz)
     ahora = ahora or datetime.now(timezone.utc)
     if tamano not in TAMANOS:
@@ -153,50 +238,42 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
                                                  ensure_ascii=False) + "\n\nNotas que lo cuentan:\n" + "\n\n".join(
         f"[{it['fuente']}] {it.get('titulo') or ''}\n{it.get('primera_linea') or ''}\n{it.get('extracto') or ''}".strip()
         for it in items[1:])
-    b1, b2 = conf.get("bajada_palabras") or [30, 50]
-    sistema = SISTEMA_TARJETA.format(cuerpo=pedido_cuerpo(ext), bajada_min=b1, bajada_max=b2)
-    docs = sei.cargar()
-    if docs["texto"]:
-        sistema = [{"type": "text", "text": docs["texto"], "cache_control": {"type": "ephemeral"}},
-                   {"type": "text", "text": sistema}]
-    nombre = modelo.modelo_configurado(ajustes)
-    texto, uso = (llamar or modelo.llamar_anthropic)(sistema, mensaje, nombre, conf.get("max_tokens", 4000))
-    del docs, sistema
-    uso = modelo._con_costo(uso, nombre, ajustes)
-    datos = modelo._extraer_json(texto)
-
-    # Controles: los mismos del barrido (nada que no esté en el texto enviado) y los de estilo.
-    texto_enviado = calidad.texto_items(items)
-    tarjeta = {"clasificacion": "confirmado", "fecha": reg["fecha"], "titulo": limpiar_texto(datos.get("titulo")) or reg["titulo"],
-               "resumen": limpiar_texto(datos.get("resumen")),
-               "fuentes": [{"nombre": f.get("nombre", ""), "fecha": f.get("fecha"), "url": f.get("url", "")} for f in reg["fuentes"]]}
-    avisos = []
-    ok, motivos = control.verificar_nombres(tarjeta, texto_enviado)
-    if ok:
-        ok, m2 = calidad.aplicar_regla_maxima(tarjeta, texto_enviado)
-        motivos += m2
-    if not ok or not tarjeta.get("resumen"):
-        avisos.append("El título o la bajada tenían datos que no están en el registro ni en las notas: se usó el título del registro.")
-        tarjeta.update(titulo=reg["titulo"], resumen=reg["resumen"] or "")
-    avisos += motivos
-    corta = ""
+    fuentes = [{"nombre": f.get("nombre", ""), "fecha": f.get("fecha"), "url": f.get("url", "")} for f in reg["fuentes"]]
+    avisos, para_revisar, gastos, tarjeta = [], [], [], None
+    if conf.get("flujo") == "notas" and reg["fuentes"]:
+        try:
+            n = redactar_con_notas(raiz, reg, clave if origen == "hechos" else "", ext, ajustes, ahora.date(), dir_sei, llamar_notas, descargar_notas)
+            gastos += n["llamadas"]
+            avisos += n["avisos"]
+            if n["version"]:
+                v = n["version"]
+                tarjeta = {"clasificacion": "confirmado", "fecha": reg["fecha"], "titulo": v["titulo"], "resumen": v["resumen"], "fuentes": fuentes}
+                parrafos = [p for p in v["cuerpo"].split("\n") if p.strip()][:ext["parrafos"][1]]
+                if parrafos:
+                    tarjeta["cuerpo"] = "\n\n".join(parrafos)
+                para_revisar += [f"TOOL: {str(x)[:200]}" for x in n["problemas"]] + [f"por confirmar: {str(x)[:200]}" for x in v["por_confirmar"][:6]]
+            else:
+                avisos.append("NOTAS no devolvió la tarjeta" + (f" ({n['motivo']})" if n["motivo"] else ""))
+        except Exception as e:  # noqa: BLE001 — la tarjeta sale igual, por el camino anterior
+            avisos.append(f"NOTAS falló: {type(e).__name__}")
+        if not tarjeta:
+            para_revisar.append("redactada con el modelo chico: el flujo de NOTAS no respondió")
+    if not tarjeta:
+        tarjeta = _redactar_simple(reg, items, mensaje, ext, conf, ajustes, fuentes, llamar, avisos, gastos)
     if ext["parrafos"][1]:
-        cuerpo, cambios = modelo.verificar_cuerpo(str(datos.get("cuerpo") or ""), tarjeta["titulo"], items)
-        parrafos = [p for p in cuerpo.split("\n\n") if p][:ext["parrafos"][1]]
-        if parrafos:
-            tarjeta["cuerpo"] = "\n\n".join(parrafos)
-        avisos += cambios
         largo_cuerpo = contar_palabras(tarjeta.get("cuerpo", ""))
         if largo_cuerpo < ext["palabras"][0]:  # se avisa, no se rellena ni se vuelve a llamar al modelo
-            corta = f"más corta que una {LETRA[tamano]}: {largo_cuerpo} palabras de {ext['palabras'][0]} a {ext['palabras'][1]}"
-            avisos.append(corta)
+            para_revisar.append(f"más corta que una {LETRA[tamano]}: {largo_cuerpo} palabras de {ext['palabras'][0]} a {ext['palabras'][1]}")
+    avisos += para_revisar
+    uso = {k: sum(g.get(k, 0) or 0 for g in gastos) for k in ("tokens_entrada", "tokens_salida", "tokens_cache_escritura", "tokens_cache_lectura")}
+    uso["costo_usd"] = round(sum(g.get("costo_usd", 0) or 0 for g in gastos), 6)
     imagenes = modelo.imagenes_de_fuentes(items[1:])
     if imagenes:
         tarjeta["imagen"], tarjeta["imagenes"] = imagenes[0]["url"], imagenes
     revision.marcar([tarjeta])
     hoy_dol = ahora.date()
     dolares.corregir_y_anotar(raiz, hoy_dol.isoformat(), f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", [tarjeta])
-    tarjeta["revisar"] = list(dict.fromkeys((tarjeta.get("revisar") or []) + ["tarjeta creada desde el registro"] + ([corta] if corta else [])))
+    tarjeta["revisar"] = list(dict.fromkeys((tarjeta.get("revisar") or []) + ["tarjeta creada desde el registro"] + para_revisar))
 
     hoy = ahora.date()
     corrida = {"id": f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", "origen": "registro", "titulo_mostrar": "Tarjeta creada desde el registro",
@@ -212,10 +289,9 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
     escribir_json(ruta_ed, ediciones)
     ruta_costos = raiz / "data" / "costos.json"
     costos = leer_json(ruta_costos, {"corridas": []})
-    costos["corridas"].append({"fecha": hoy.isoformat(), "id": corrida["id"], "tipo": "tarjeta_registro", "modelo": nombre,
-                               "tokens_entrada": uso.get("tokens_entrada", 0), "tokens_salida": uso.get("tokens_salida", 0),
-                               **{k: uso[k] for k in ("tokens_cache_escritura", "tokens_cache_lectura") if uso.get(k)},
-                               "costo_usd": uso.get("costo_usd", 0.0), "estado": "ok", "tamano": tamano, "palabras_cuerpo": contar_palabras(tarjeta.get("cuerpo", ""))})
+    for g in gastos:  # una línea por llamada, con el id de la corrida
+        costos["corridas"].append({"fecha": hoy.isoformat(), "id": corrida["id"], "tipo": "tarjeta_registro", "estado": "ok", "tamano": tamano,
+                                   "palabras_cuerpo": contar_palabras(tarjeta.get("cuerpo", "")), "tokens_entrada": 0, "tokens_salida": 0, "costo_usd": 0.0, **g})
     escribir_json(ruta_costos, costos)
     return {"nid": nid, "titulo": tarjeta["titulo"], "tamano": tamano, "costo_usd": uso.get("costo_usd", 0.0), "avisos": avisos}
 
@@ -227,7 +303,8 @@ def main() -> None:
     ap.add_argument("--tamano", required=True, choices=TAMANOS)
     a = ap.parse_args()
     privado = os.environ.get("MESA_DIR_PRIVADO", "").strip()
-    r = crear(RAIZ, Path(privado) if privado else None, a.origen, a.clave, a.tamano)
+    sei_dir = os.environ.get("PREPARAR_DIR_SEI", "").strip()
+    r = crear(RAIZ, Path(privado) if privado else None, a.origen, a.clave, a.tamano, dir_sei=Path(sei_dir) if sei_dir else None)
     # Solo datos de la tarjeta creada (nunca el contenido de los documentos de SEI).
     print(json.dumps({k: r[k] for k in ("nid", "tamano", "costo_usd")}, ensure_ascii=False))
     print(f"Avisos: {len(r['avisos'])}")

@@ -81,7 +81,9 @@ def test_desde_un_hecho_usa_el_texto_publicado(raiz_temporal, tmp_path):
 def test_flujo_y_boton_del_administrador():
     from mesa.util import RAIZ
     flujo = (RAIZ / ".github" / "workflows" / "crear-tarjeta.yml").read_text(encoding="utf-8")
-    assert "python -m mesa.crear_tarjeta" in flujo and "SEI_LECTURA_TOKEN" in flujo and "set +x" in flujo
+    assert "python -m mesa.crear_tarjeta" in flujo and "SEI_LECTURA_TOKEN" in flujo
+    # Los documentos de SEI van a una carpeta aparte que nunca se agrega al repositorio.
+    assert "path: sei-completo" in flujo and "git add data docs\n" in flujo and "PREPARAR_DIR_SEI" in flujo
     admin = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
     assert "crear-tarjeta.yml/dispatches" in admin and "data-crear" in admin
 
@@ -138,3 +140,53 @@ def test_configuracion_y_ayuda_del_administrador_coinciden():
 
 def test_contar_palabras_no_cuenta_la_direccion():
     assert crear_tarjeta.contar_palabras("Según [Poker Red](https://x.com/a b) ganó") == 4
+
+
+class ModeloNotas:
+    """Haiku extrae y Sonnet redacta, como en el barrido."""
+    def __init__(self, bloques=5, falla=False):
+        self.pedidos, self.bloques, self.falla = [], bloques, falla
+
+    def __call__(self, sistema, mensaje, modelo_, max_tokens):
+        self.pedidos.append((modelo_, str(sistema)))
+        if self.falla:
+            raise RuntimeError("sin servicio")
+        uso = {"tokens_entrada": 1000, "tokens_salida": 100}
+        if "haiku" in modelo_:
+            return json.dumps({"hechos": [{"texto": "Fulano ganó", "fuente": "F1"}], "choques": [], "datos": {}}), uso
+        parrafo = " ".join(["palabra"] * 50) + " [Medio](https://medio.com/n/1)."
+        return json.dumps({"tipo_nota": "C", "h1": "Título de NOTAS", "lead": "Lead de NOTAS.", "por_confirmar": ["país"],
+                           "bloques": [{"tipo": "parrafo", "texto": parrafo} for _ in range(self.bloques)]}), uso
+
+
+def _con_notas(raiz, tmp_path, tamano, notas):
+    def simple(sistema, mensaje, modelo_, max_tokens):
+        simple.usado = True
+        return json.dumps({"titulo": ARCHIVO["titulo"], "resumen": "Fulano Inventado ganó $50,000 en Lima.", "cuerpo": _cuerpo(5, 50)}), {"tokens_entrada": 10, "tokens_salida": 5}
+    simple.usado = False
+    crear_tarjeta.crear(raiz, _privado(tmp_path), "archivo", crear_tarjeta.clave_archivo(ARCHIVO), tamano, simple,
+                        DescargaFalsa({"https://medio.com/n/1": (200, HTML)}), AHORA, llamar_notas=notas, descargar_notas=lambda u, n: "Fulano ganó en Lima.")
+    t = leer_json(raiz / "data" / "dias" / f"{AHORA.date().isoformat()}.json")["corridas"][-1]["tarjetas"][0]
+    return t, simple.usado, [c for c in leer_json(raiz / "data" / "costos.json")["corridas"] if c.get("tipo") == "tarjeta_registro"]
+
+
+def test_crear_usa_el_flujo_de_notas_con_la_extension_pedida(raiz_temporal, tmp_path):
+    notas = ModeloNotas()
+    t, simple, costos = _con_notas(raiz_temporal, tmp_path, "medium", notas)
+    assert not simple and t["titulo"] == "Título de NOTAS" and len(t["cuerpo"].split("\n\n")) == 5
+    assert [("haiku" in m, "sonnet" in m) for m, _ in notas.pedidos][:2] == [(True, False), (False, True)]
+    assert "de 4 a 6 bloques (170 a 280 palabras" in notas.pedidos[1][1] and "de 3 a 6 bloques" not in notas.pedidos[1][1]
+    assert len(costos) >= 2 and all(c["costo_usd"] > 0 and c["tamano"] == "medium" for c in costos)
+    assert "por confirmar: país" in t["revisar"]
+
+
+def test_si_notas_falla_la_escribe_el_modelo_chico_y_se_anota(raiz_temporal, tmp_path):
+    t, simple, costos = _con_notas(raiz_temporal, tmp_path, "medium", ModeloNotas(falla=True))
+    assert simple and t["titulo"] == ARCHIVO["titulo"] and len(costos) == 1
+    assert any("modelo chico" in x for x in t["revisar"])
+
+
+def test_small_con_notas_no_lleva_cuerpo(raiz_temporal, tmp_path):
+    notas = ModeloNotas(bloques=0)
+    t, simple, _ = _con_notas(raiz_temporal, tmp_path, "small", notas)
+    assert not simple and "cuerpo" not in t and "«bloques» va vacío" in notas.pedidos[1][1]
