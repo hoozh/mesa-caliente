@@ -1,7 +1,7 @@
 name: Crear tarjeta desde el registro
 
-# Se dispara desde el administrador («Consultar registros» → «Crear tarjeta»). Una sola llamada al modelo,
-# con los documentos de SEI; la tarjeta queda oculta hasta que Hoozh la revise y la publique.
+# Se dispara desde el administrador («Consultar registros» → «Crear tarjeta»). El mismo camino de las tarjetas del
+# barrido (extrae Haiku, redacta Sonnet, revisa TOOL), sin la investigación de pago; la tarjeta queda oculta hasta que Hoozh la revise y la publique.
 on:
   workflow_dispatch:
     inputs:
@@ -43,26 +43,20 @@ jobs:
           token: ${{ secrets.MESA_PRIVADO_TOKEN }}
           path: privado
 
-      # Privacidad: igual que en el barrido (carpeta temporal fuera del repositorio; nada se imprime).
-      - name: Descargar los documentos de SEI
+      # Privacidad: igual que en el barrido (carpeta aparte, nunca se agrega al repositorio; nada se imprime).
+      - name: Descargar la instalación de SEI
         if: env.TIENE_SEI == 'true'
-        env:
-          SEI_LECTURA_TOKEN: ${{ secrets.SEI_LECTURA_TOKEN }}
-        run: |
-          set +x
-          carpeta="$RUNNER_TEMP/sei"
-          mkdir -p "$carpeta"
-          for f in guia-traduccion-poker.md reglas-comunes-sei.md estandar-editorial-notas.md redaccion-natural-anti-ia.md; do
-            if curl -sf -o "$carpeta/$f" \
-                 -H "Authorization: Bearer $SEI_LECTURA_TOKEN" \
-                 -H "Accept: application/vnd.github.raw+json" \
-                 "https://api.github.com/repos/hoozh/SEO-Articles/contents/docs/estandares/$f"; then
-              echo "Documento de SEI descargado: $f"
-            else
-              rm -f "$carpeta/$f"
-              echo "::warning::Falta el documento de SEI $f (la tarjeta se escribe sin él)."
-            fi
-          done
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.PREPARAR_REPO_SEI || 'hoozh/SEO-Articles' }}
+          token: ${{ secrets.SEI_LECTURA_TOKEN }}
+          path: sei-completo
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/estandares/
+            /Herramientas/tool/
+            /Herramientas/verificador/
+            /Entregas/BIBLIO/pares_traduccion/*/estilo.md
 
       - uses: actions/setup-python@v7
         with:
@@ -70,14 +64,16 @@ jobs:
           cache: pip
 
       - name: Instalar dependencias
-        run: pip install -r requirements.txt
+        run: pip install -r requirements.txt python-docx lxml
 
       - name: Crear la tarjeta
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY_PRUEBA: ${{ secrets.ANTHROPIC_API_KEY_PREPARAR || secrets.ANTHROPIC_API_KEY }}
+          PREPARAR_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei-completo', github.workspace) || '' }}
           MESA_MODELO: ${{ vars.MESA_MODELO }}
           MESA_DIR_PRIVADO: ${{ env.TIENE_PRIVADO == 'true' && format('{0}/privado', github.workspace) || '' }}
-          MESA_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei', runner.temp) || '' }}
+          MESA_DIR_SEI: ${{ env.TIENE_SEI == 'true' && format('{0}/sei-completo/docs/estandares', github.workspace) || '' }}
           ORIGEN: ${{ inputs.origen }}
           CLAVE: ${{ inputs.clave }}
           TAMANO: ${{ inputs.tamano }}
