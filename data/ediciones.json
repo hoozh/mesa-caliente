@@ -61,6 +61,22 @@
           ]
         }
       ]
+    },
+    "2026-12-28-0282ee15": {
+      "oculta": true,
+      "original": {
+        "titulo": "Yokosawa, Liu y Luther estarán en KPC Poker Jeju en enero",
+        "resumen": "El festival de KPC Poker Jeju se juega del 2 al 13 de enero de 2027 en el LES A Casino, dentro de Jeju Shinhwa World, con 1.680 millones de wones garantizados. Ya están confirmados Masato Yokosawa, Xuan Liu y Nikita Luther."
+      },
+      "historial": [
+        {
+          "fecha": "2026-12-28 11:40 UTC",
+          "motivo": "Creada desde hechos (medium); oculta hasta revisarla.",
+          "campos": [
+            "oculta"
+          ]
+        }
+      ]
     }
   },
   "nota": "Ediciones manuales del administrador por id de tarjeta (el mismo id del registro). Cada una guarda el original y el historial de correcciones: SEI lo usa para aprender."

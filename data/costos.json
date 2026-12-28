@@ -4144,6 +4144,33 @@
       "tokens_salida": 7213,
       "costo_usd": 0.002752,
       "noticias": 10
+    },
+    {
+      "fecha": "2026-12-28",
+      "id": "registro-20261228T114031",
+      "tipo": "tarjeta_registro",
+      "estado": "ok",
+      "tamano": "medium",
+      "palabras_cuerpo": 198,
+      "tokens_entrada": 3973,
+      "tokens_salida": 3232,
+      "costo_usd": 0.002013,
+      "paso": "extraer",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "fecha": "2026-12-28",
+      "id": "registro-20261228T114031",
+      "tipo": "tarjeta_registro",
+      "estado": "ok",
+      "tamano": "medium",
+      "palabras_cuerpo": 198,
+      "tokens_entrada": 1494,
+      "tokens_salida": 2764,
+      "costo_usd": 0.13925,
+      "paso": "redactar",
+      "modelo": "claude-sonnet-5-5",
+      "tokens_cache_escritura": 43449
     }
   ]
 }
