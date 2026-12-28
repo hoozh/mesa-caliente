@@ -45,7 +45,7 @@ def test_large_desde_el_archivo_queda_oculta_con_fuentes_y_costo(raiz_temporal, 
     t = dia["corridas"][-1]["tarjetas"][0]
     assert t["fuentes"] == [{"nombre": "Medio Inventado", "fecha": "2026-11-25", "url": "https://medio.com/n/1"}]
     parrafos = t["cuerpo"].split("\n\n")
-    assert len(parrafos) <= 2 and "900,000" not in t["cuerpo"] and "Lima" in t["cuerpo"]  # dato inventado: quitado
+    assert len(parrafos) == 2 and "900,000" not in t["cuerpo"] and "Lima" in t["cuerpo"]  # dato inventado: quitado
     assert t["imagen"] == "https://medio.com/f.jpg" and "tarjeta creada desde el registro" in t["revisar"]
     ed = leer_json(raiz_temporal / "data" / "ediciones.json")["tarjetas"][r["nid"]]
     assert ed["oculta"] is True
@@ -84,3 +84,57 @@ def test_flujo_y_boton_del_administrador():
     assert "python -m mesa.crear_tarjeta" in flujo and "SEI_LECTURA_TOKEN" in flujo and "set +x" in flujo
     admin = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
     assert "crear-tarjeta.yml/dispatches" in admin and "data-crear" in admin
+
+
+def _cuerpo(parrafos, palabras):
+    """Cuerpo sin nombres ni cifras (nada que los controles puedan quitar)."""
+    return "\n\n".join(" ".join(["el", "field", "llegó", "a", "la", "mesa", "final", "de", "noche", "y"] * (palabras // 10)) + "." for _ in range(parrafos))
+
+
+def _crear(raiz, tmp_path, tamano, cuerpo):
+    llamadas = []
+
+    def llamar(sistema, mensaje, modelo, max_tokens):
+        llamadas.append({"sistema": sistema if isinstance(sistema, str) else sistema[-1]["text"], "mensaje": mensaje, "max": max_tokens})
+        return json.dumps({"titulo": ARCHIVO["titulo"], "resumen": "Fulano Inventado ganó $50,000 en Lima.", "cuerpo": cuerpo}), \
+            {"tokens_entrada": 1000, "tokens_salida": 200}
+    r = crear_tarjeta.crear(raiz, _privado(tmp_path), "archivo", crear_tarjeta.clave_archivo(ARCHIVO), tamano, llamar,
+                            DescargaFalsa({"https://medio.com/n/1": (200, HTML)}), AHORA)
+    t = leer_json(raiz / "data" / "dias" / f"{AHORA.date().isoformat()}.json")["corridas"][-1]["tarjetas"][0]
+    return llamadas[0], t, r
+
+
+def test_medium_pide_y_conserva_la_extension_del_barrido(raiz_temporal, tmp_path):
+    pedido, t, r = _crear(raiz_temporal, tmp_path, "medium", _cuerpo(5, 50))
+    assert "de 4 a 6 párrafos cortos, 170 a 280 palabras" in pedido["sistema"] and "de 30 a 50 palabras" in pedido["sistema"]
+    assert "nunca rellene" in pedido["sistema"] and pedido["max"] >= 3000
+    assert len(t["cuerpo"].split("\n\n")) == 5 and not any("más corta" in x for x in t["revisar"])  # antes quedaba uno
+    costo = leer_json(raiz_temporal / "data" / "costos.json")["corridas"][-1]
+    assert costo["palabras_cuerpo"] == 250
+
+
+def test_medium_corta_se_marca_y_no_se_rellena(raiz_temporal, tmp_path):
+    _, t, r = _crear(raiz_temporal, tmp_path, "medium", _cuerpo(2, 40))
+    assert "más corta que una M: 80 palabras de 170 a 280" in t["revisar"] and len(t["cuerpo"].split("\n\n")) == 2
+
+
+def test_tamanos_crecen_y_ninguno_pasa_su_tope(raiz_temporal, tmp_path):
+    pedido, t, _ = _crear(raiz_temporal, tmp_path, "large", _cuerpo(12, 40))
+    assert "de 6 a 8 párrafos cortos, 300 a 420 palabras" in pedido["sistema"] and len(t["cuerpo"].split("\n\n")) == 8
+    pedido, t, _ = _crear(raiz_temporal, tmp_path, "small", _cuerpo(3, 40))
+    assert 'cuerpo": vacío' in pedido["sistema"] and "cuerpo" not in t
+
+
+def test_configuracion_y_ayuda_del_administrador_coinciden():
+    from mesa.util import RAIZ
+    aj = leer_json(RAIZ / "config" / "ajustes.json", {})
+    e = {t: crear_tarjeta.extension(aj, t) for t in crear_tarjeta.TAMANOS}
+    assert e["small"]["palabras"][1] < e["medium"]["palabras"][0] < e["medium"]["palabras"][1] < e["large"]["palabras"][0]
+    admin = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
+    m, g = e["medium"], e["large"]
+    assert f"de {m['parrafos'][0]} a {m['parrafos'][1]} párrafos y {m['palabras'][0]} a {m['palabras'][1]} palabras" in admin
+    assert f"de {g['parrafos'][0]} a {g['parrafos'][1]} párrafos y {g['palabras'][0]} a {g['palabras'][1]} palabras" in admin
+
+
+def test_contar_palabras_no_cuenta_la_direccion():
+    assert crear_tarjeta.contar_palabras("Según [Poker Red](https://x.com/a b) ganó") == 4

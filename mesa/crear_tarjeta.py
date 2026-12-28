@@ -3,8 +3,9 @@
 Toma un hecho del registro (data/registro/hechos.jsonl) o un resultado del archivo privado
 (resultados/archivo.jsonl) y escribe una tarjeta con sus datos y sus fuentes, en uno de tres tamaños:
 - small: titular y bajada;
-- medium: titular, bajada y un párrafo;
-- large: titular, bajada y dos párrafos (como los textos largos del barrido).
+- medium: la extensión de las tarjetas del barrido (la correcta, decisión de Hoozh del 27 dic 2026);
+- large: un escalón más que la del barrido.
+Los párrafos y las palabras de cada tamaño están en config/ajustes.json («crear_tarjeta»).
 
 Una sola llamada al modelo por tarjeta, con los documentos de SEI (caché de prompt) y solo con lo que dicen
 el registro y las notas que cita (se vuelven a abrir para leer su texto). Pasa los mismos controles que la
@@ -18,6 +19,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -25,24 +27,44 @@ from . import calidad, control, dolares, modelo, recoleccion, registro, revision
 from .dias import agregar_corrida, cargar_dias
 from .util import RAIZ, escribir_json, leer_json, limpiar_texto
 
-TAMANOS = {"small": 0, "medium": 1, "large": 2}
+TAMANOS = ("small", "medium", "large")
+LETRA = {"small": "S", "medium": "M", "large": "L"}
+# Si falta la configuración. La M se midió sobre las últimas 40 tarjetas del barrido (28 dic 2026).
+EXTENSION = {"small": {"parrafos": [0, 0], "palabras": [0, 0]},
+             "medium": {"parrafos": [4, 6], "palabras": [170, 280]},
+             "large": {"parrafos": [6, 8], "palabras": [300, 420]}}
 
 SISTEMA_TARJETA = """Usted redacta una tarjeta de noticias de poker para Mesa Caliente, en español neutro, a partir de un hecho ya registrado y del texto de las notas que lo cuentan.
 
 Devuelva solo JSON: {{"titulo": "...", "resumen": "...", "cuerpo": "..."}}
 
 - "titulo": en español, con la jerga y los nombres propios en inglés; el hecho principal.
-- "resumen": la bajada, de 2 a 3 líneas.
+- "resumen": la bajada, de {bajada_min} a {bajada_max} palabras.
 - "cuerpo": {cuerpo}
 - Solo datos que estén en el registro o en el texto de las notas que recibe: nombres, cifras, fechas, lugares, cargos, nacionalidades. Nunca invente ni complete. Si un dato no está, no lo mencione y no diga que falta.
 - Las fuentes se nombran en el texto cuando hace falta ("según PokerNews"); no hable de "la fuente" ni de "la información disponible".
 - Números con el formato de GipsyTeam: dólares con "$" pegado y coma de miles ("$110,938"); cantidades con punto de miles ("2.310 inscripciones"). Comillas rectas dobles para las citas, traducidas al español.
 """
 
-CUERPOS = {0: 'vacío ("").',
-           1: "un párrafo con lo esencial (quién, qué, cuándo, dónde, cuánto) que no repita la bajada.",
-           2: 'dos párrafos separados por una línea en blanco ("\\n\\n"): el primero con los datos duros (cuándo, '
-              "qué, dónde, cuánto); el segundo con el contexto o lo que dijeron los involucrados, según el texto."}
+def extension(ajustes: dict, tamano: str) -> dict:
+    """Párrafos y palabras que pide un tamaño (config/ajustes.json → crear_tarjeta.tamanos)."""
+    return {**EXTENSION[tamano], **(((ajustes.get("crear_tarjeta") or {}).get("tamanos") or {}).get(tamano) or {})}
+
+
+def pedido_cuerpo(ext: dict) -> str:
+    """Lo que se le pide al modelo para el cuerpo."""
+    (p1, p2), (w1, w2) = ext["parrafos"], ext["palabras"]
+    if not p2:
+        return 'vacío ("").'
+    return (f'de {p1} a {p2} párrafos cortos, {w1} a {w2} palabras en total, separados por una línea en blanco ("\\n\\n"). '
+            "El primero, con el hecho y sus datos (quién, qué, cuándo, dónde, cuánto), sin repetir la bajada; los siguientes, "
+            "con el desarrollo, el contexto y lo que dijeron los involucrados, según el texto. Si las notas no dan para esa "
+            "extensión, escriba menos: nunca rellene ni repita.")
+
+
+def contar_palabras(texto: str) -> int:
+    """Palabras que se leen (de un enlace cuenta su texto, no la dirección)."""
+    return len(re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", texto or "").split())
 
 
 def clave_archivo(e: dict) -> str:
@@ -119,7 +141,10 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
         raise SystemExit("Tamaño desconocido: small, medium o large.")
     ajustes = leer_json(raiz / "config" / "ajustes.json", {})
     reg = buscar_registro(raiz, privado, origen, clave)
-    items = items_de_fuentes(reg["fuentes"], ajustes, descargar)
+    conf, ext = ajustes.get("crear_tarjeta") or {}, extension(ajustes, tamano)
+    # El texto de cada nota entra con el mismo largo que en el flujo de NOTAS: con menos material, la M sale corta.
+    largo = conf.get("max_caracteres_por_fuente") or ajustes.get("max_caracteres_extracto_tarjeta", 3000)
+    items = items_de_fuentes(reg["fuentes"], {**ajustes, "max_caracteres_extracto_tarjeta": largo}, descargar)
     # Lo que dice el registro también cuenta como texto enviado (para los controles).
     items.insert(0, {"fuente": "registro", "url": "", "titulo": reg["titulo"], "primera_linea": reg["resumen"],
                      "extracto": "\n".join(x for x in (reg["cuerpo"], json.dumps(reg["datos"], ensure_ascii=False)
@@ -128,13 +153,14 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
                                                  ensure_ascii=False) + "\n\nNotas que lo cuentan:\n" + "\n\n".join(
         f"[{it['fuente']}] {it.get('titulo') or ''}\n{it.get('primera_linea') or ''}\n{it.get('extracto') or ''}".strip()
         for it in items[1:])
-    sistema = SISTEMA_TARJETA.format(cuerpo=CUERPOS[TAMANOS[tamano]])
+    b1, b2 = conf.get("bajada_palabras") or [30, 50]
+    sistema = SISTEMA_TARJETA.format(cuerpo=pedido_cuerpo(ext), bajada_min=b1, bajada_max=b2)
     docs = sei.cargar()
     if docs["texto"]:
         sistema = [{"type": "text", "text": docs["texto"], "cache_control": {"type": "ephemeral"}},
                    {"type": "text", "text": sistema}]
     nombre = modelo.modelo_configurado(ajustes)
-    texto, uso = (llamar or modelo.llamar_anthropic)(sistema, mensaje, nombre, ajustes.get("max_tokens_tarjeta", 1500))
+    texto, uso = (llamar or modelo.llamar_anthropic)(sistema, mensaje, nombre, conf.get("max_tokens", 3000))
     del docs, sistema
     uso = modelo._con_costo(uso, nombre, ajustes)
     datos = modelo._extraer_json(texto)
@@ -153,19 +179,24 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
         avisos.append("El título o la bajada tenían datos que no están en el registro ni en las notas: se usó el título del registro.")
         tarjeta.update(titulo=reg["titulo"], resumen=reg["resumen"] or "")
     avisos += motivos
-    if TAMANOS[tamano]:
+    corta = ""
+    if ext["parrafos"][1]:
         cuerpo, cambios = modelo.verificar_cuerpo(str(datos.get("cuerpo") or ""), tarjeta["titulo"], items)
-        parrafos = [p for p in cuerpo.split("\n\n") if p][:TAMANOS[tamano]]
+        parrafos = [p for p in cuerpo.split("\n\n") if p][:ext["parrafos"][1]]
         if parrafos:
             tarjeta["cuerpo"] = "\n\n".join(parrafos)
         avisos += cambios
+        largo_cuerpo = contar_palabras(tarjeta.get("cuerpo", ""))
+        if largo_cuerpo < ext["palabras"][0]:  # se avisa, no se rellena ni se vuelve a llamar al modelo
+            corta = f"más corta que una {LETRA[tamano]}: {largo_cuerpo} palabras de {ext['palabras'][0]} a {ext['palabras'][1]}"
+            avisos.append(corta)
     imagenes = modelo.imagenes_de_fuentes(items[1:])
     if imagenes:
         tarjeta["imagen"], tarjeta["imagenes"] = imagenes[0]["url"], imagenes
     revision.marcar([tarjeta])
     hoy_dol = ahora.date()
     dolares.corregir_y_anotar(raiz, hoy_dol.isoformat(), f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", [tarjeta])
-    tarjeta["revisar"] = list(dict.fromkeys((tarjeta.get("revisar") or []) + ["tarjeta creada desde el registro"]))
+    tarjeta["revisar"] = list(dict.fromkeys((tarjeta.get("revisar") or []) + ["tarjeta creada desde el registro"] + ([corta] if corta else [])))
 
     hoy = ahora.date()
     corrida = {"id": f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", "origen": "registro", "titulo_mostrar": "Tarjeta creada desde el registro",
@@ -184,7 +215,7 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
     costos["corridas"].append({"fecha": hoy.isoformat(), "id": corrida["id"], "tipo": "tarjeta_registro", "modelo": nombre,
                                "tokens_entrada": uso.get("tokens_entrada", 0), "tokens_salida": uso.get("tokens_salida", 0),
                                **{k: uso[k] for k in ("tokens_cache_escritura", "tokens_cache_lectura") if uso.get(k)},
-                               "costo_usd": uso.get("costo_usd", 0.0), "estado": "ok", "tamano": tamano})
+                               "costo_usd": uso.get("costo_usd", 0.0), "estado": "ok", "tamano": tamano, "palabras_cuerpo": contar_palabras(tarjeta.get("cuerpo", ""))})
     escribir_json(ruta_costos, costos)
     return {"nid": nid, "titulo": tarjeta["titulo"], "tamano": tamano, "costo_usd": uso.get("costo_usd", 0.0), "avisos": avisos}
 
@@ -193,7 +224,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Crea una tarjeta oculta desde el registro.")
     ap.add_argument("--origen", required=True, choices=("hechos", "archivo"))
     ap.add_argument("--clave", required=True)
-    ap.add_argument("--tamano", required=True, choices=tuple(TAMANOS))
+    ap.add_argument("--tamano", required=True, choices=TAMANOS)
     a = ap.parse_args()
     privado = os.environ.get("MESA_DIR_PRIVADO", "").strip()
     r = crear(RAIZ, Path(privado) if privado else None, a.origen, a.clave, a.tamano)
