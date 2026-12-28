@@ -1,0 +1,416 @@
+{
+  "semana": "2026-W52",
+  "desde": "2026-12-21",
+  "hasta": "2026-12-27",
+  "generado": "2026-12-28 22:49 UTC",
+  "hechos": 48,
+  "cambios_registrados": 3,
+  "temas": [
+    {
+      "texto": "Nueva York inaugura su primera sala legal de póker en Resorts World NYC, marcando un hito regulatorio para el estado con el primer torneo oficial de la sala.",
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/resorts-world-nyc-first-legal-poker-room"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/nueva-york-primera-sala-legal-poker"
+        }
+      ]
+    },
+    {
+      "texto": "Cambios tributarios de juego de 2026 generan incertidumbre entre jugadores de póker respecto al futuro regulatorio.",
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-10-big-beautiful-bill-gambling-tax-52950.htm"
+        }
+      ]
+    },
+    {
+      "texto": "Investigaciones judicales avanzan contra operadores de juegos ilegales de póker, con condenas a exmiembros de consejos y acusaciones contra casas de juego.",
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/new-jersey-councilman-anand-shah-10-years-prison-illegal-poker"
+        },
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/running-aces-dealer-charged-illegal-poker-games-minnesota"
+        }
+      ]
+    },
+    {
+      "texto": "GTO Wizard implementa más de 20 actualizaciones para Hold'em y PLO4 con mejoras en profundidad y herramientas de análisis.",
+      "fuentes": [
+        {
+          "nombre": "blog.gtowizard.com",
+          "url": "https://blog.gtowizard.com/mega-release-20-upgrades-for-holdem-and-plo4/"
+        }
+      ]
+    },
+    {
+      "texto": "Investigador de OpenAI reporta que GPT-Ada creó un bot de poker sobrehumano en 48 horas, planteando interrogantes sobre inteligencia artificial en el juego.",
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/una-ia-crea-en-48-horas-un-bot-de-poker-capaz-de-ganar-a-gto-wizard"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/poker-bot-inteligencia-artificial"
+        }
+      ]
+    },
+    {
+      "texto": "ACR Poker enfrenta retrasos de pagos de varias semanas mientras su CEO permanece en silencio.",
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/acr-poker-payout-delays-players-nagy-silent"
+        },
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/crece-preocupacion-por-futuro-de-acr-poker-retraso-pagos-54629.htm"
+        },
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/tension-en-acr-siguen-los-retrasos-en-los-retiros-del-cajero"
+        }
+      ]
+    },
+    {
+      "texto": "HuloPoker, nueva plataforma de póker online, se prepara para su lanzamiento en mercados regulados.",
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/hulopoker-eyes-market-launch-craig-done-interview"
+        },
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview"
+        }
+      ]
+    },
+    {
+      "texto": "WSOP Europe regresa a Praga en 2027 con Main Event de €5.000, manteniendo formato y atrayendo récords de asistencia.",
+      "fuentes": [
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1806888-world-series-of-poker-europe-heads-back-to-prague-for-2027"
+        },
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-wsop-europe-volveran-a-praga-en-plena-semana-santa-de-2027"
+        },
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/las-wsop-europe-2027-regresaran-a-praga-con-un-main-event-de-54638.htm"
+        }
+      ]
+    }
+  ],
+  "cambios": [
+    {
+      "texto": "ACR · Pagos y retiros · 21 dic 2026: «Bryan Paris, a pro who plays on multiple poker sites, then tweeted that he'd been receiving his ACR payouts, but they're taking like ten days»",
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/acr-poker-payouts-are-slow-52931.htm"
+        }
+      ]
+    },
+    {
+      "texto": "PokerStars · Series y torneos insignia · 21 dic 2026: «PokerStars on FanDuel became the only online poker operator in the US to offer progressive mystery bounty tournaments (PMBTs)»",
+      "fuentes": [
+        {
+          "nombre": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-only-us-site-offer/"
+        }
+      ]
+    },
+    {
+      "texto": "PokerStars · Series y torneos insignia · 21 dic 2026: «The new tournament schedule at PokerStars on FanDuel gives players across New Jersey, Michigan, and Pennsylvania a chance to play at least three PMBTs every week, with additional events likely to be introduced in the near future»",
+      "fuentes": [
+        {
+          "nombre": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-only-us-site-offer/"
+        }
+      ]
+    }
+  ],
+  "latinos": [
+    {
+      "texto": "Jamie Gold anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500, con llegada confirmada a República Dominicana del 24 de enero al 2 de febrero.",
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/jamie-gold-wsop-circuit-interview-53063.htm"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/punta-cana/wsop-super-circuit-latam-un-mes"
+        }
+      ]
+    },
+    {
+      "texto": "Iguazú Poker Tour 2027 se disputa del 4 al 7 de febrero en City Center Iguazú con $200.000 garantizados.",
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/ipt-carnaval-2027-iguazu-200k-garantizados"
+        }
+      ]
+    },
+    {
+      "texto": "Kfir Nahum gana BetMGM Poker Open Championship del Aria, con su esposa Michal tercera en el torneo.",
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kfir-nahum-y-esposa-torneo"
+        }
+      ]
+    },
+    {
+      "texto": "Rolando Soria cierra Gran Final del CAP Rosario ganando High Roller por $51.110, mientras Matías Cirigliano gana Main Event por $58.435 en su primer título.",
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/rolando-soria-gran-final-del-cap"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/gran-final-cap-matias-cirigliano"
+        }
+      ]
+    },
+    {
+      "texto": "Gabriel Medeiros gana Main Event récord del BSOP ONE Neymar Jr. Edition por R$ 875.000 en Brasil.",
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/gabriel-medeiros-main-event-recorde-bsop-one-68519.htm"
+        }
+      ]
+    },
+    {
+      "texto": "Agustín Cairó es Player of the Year del Circuito Argentino de Poker 2026.",
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/agustin-cairo-jugador-del-2026"
+        }
+      ]
+    },
+    {
+      "texto": "Felipe Boianovsky llega a final de GGMillion$ de GGPoker, acercándose a su segundo título.",
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/felipe-boianovsky-vice-ggmillions-68530.htm"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/felipe-boianovsky-ggmillion-diciembre"
+        }
+      ]
+    },
+    {
+      "texto": "Diego Moreno gana Posada Navideña de Casino Palace en Puebla con título en Angelópolis.",
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/mexico/diego-moreno-festejo-con-titulo-en-la-ultima-posada-navidena-palace"
+        }
+      ]
+    },
+    {
+      "texto": "Adrián Mateos es único hispano con más de $60 millones acumulados en torneos.",
+      "fuentes": [
+        {
+          "nombre": "Poker Noticias",
+          "url": "https://pokernoticias.com/adrian-mateos-el-unico-hispano-en-el-club-de-los-us-60-3n9g/"
+        }
+      ]
+    },
+    {
+      "texto": "Ley de ludopatía argentina entra en vigencia, afectando al póker online y prohibiendo publicidad de plataformas.",
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/ley-ludopatia-cambios-poker-argentino"
+        }
+      ]
+    },
+    {
+      "texto": "Autoridades de Buenos Aires estiman que 80% de apuestas online son ilegales.",
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/buenos-aires-apuestas-online-ilegales"
+        }
+      ]
+    },
+    {
+      "texto": "BSOP 2026 define cinco momentos clave de la temporada con participación de Aloisio Dourado y Jorge Romero, con expectativas para 2027.",
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/bsop/mejores-momentos-bsop"
+        }
+      ]
+    },
+    {
+      "texto": "888LIVE abre su temporada 2027 en Madrid con diez torneos desde €100.",
+      "fuentes": [
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/888live-madri-2027-programacao-68527.htm"
+        }
+      ]
+    }
+  ],
+  "fuentes_nuevas": [
+    {
+      "nombre": "blog.gtowizard.com",
+      "clase": "medio",
+      "hechos": [
+        {
+          "titulo": "GTO Wizard lanza 20+ actualizaciones para Hold'em y PLO4 con mejoras en profundidad y herramientas",
+          "url": "https://blog.gtowizard.com/mega-release-20-upgrades-for-holdem-and-plo4/"
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "tema": "High Stakes",
+      "motivo": "apareció 2 días (21 dic 2026, 22 dic 2026); tema caliente que siguió 5 semanas seguidas",
+      "texto": "El cash game de alto nivel continúa concentrando la atención de competidores en plataformas como CoinPoker con el High Stakes Cash Game World Championship 2026.",
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/harryhalfpotter-gana-el-high-stakes-cgwc-y-manu-saavedra-termina-tercero"
+        },
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1807048-coinpoker-crowns-high-stakes-cash-game-world-champion"
+        }
+      ]
+    },
+    {
+      "tema": "WPT World Championship",
+      "motivo": "8 fuentes distintas; apareció 3 días (22 dic 2026, 25 dic 2026, 27 dic 2026); tema caliente que siguió 5 semanas seguidas",
+      "texto": "El WPT World Championship consolida su relevancia con participación de figuras como Snoop Dogg, Phil Ivey y Alexandra Botez, reflejando expansión del torneo en audiencias diversas.",
+      "fuentes": [
+        {
+          "nombre": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/wpt-world-championship-wraps-las-vegas-chenxiang/"
+        },
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm"
+        },
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/las-wsop-europe-2027-regresaran-a-praga-con-un-main-event-de-54638.htm"
+        },
+        {
+          "nombre": "Poker Noticias",
+          "url": "https://pokernoticias.com/adrian-mateos-el-unico-hispano-en-el-club-de-los-us-60-3n9g/"
+        },
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/heated-rivalry-tony-g-phil-hellmuth-bet-on-nvidia-stock-53077.htm"
+        }
+      ]
+    },
+    {
+      "tema": "ACR Poker enfrenta retrasos de pagos de semanas mientras su CEO permanece en silencio",
+      "motivo": "3 fuentes distintas",
+      "texto": "ACR Poker enfrenta crisis operativa con retrasos de pagos de semanas mientras su CEO permanece sin comunicación.",
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/acr-poker-payout-delays-players-nagy-silent"
+        }
+      ]
+    },
+    {
+      "tema": "HuloPoker, nueva plataforma de poker online, se prepara para lanzamiento en mercados regulados",
+      "motivo": "apareció 2 días (23 dic 2026, 24 dic 2026)",
+      "texto": "HuloPoker se posiciona como nueva plataforma de póker online preparando lanzamiento en mercados regulados.",
+      "fuentes": [
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/hulopoker-eyes-market-launch-craig-done-interview"
+        },
+        {
+          "nombre": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/hulopoker-eyes-market-launch-craig-done-interview"
+        }
+      ]
+    },
+    {
+      "tema": "888LIVE abre su temporada 2027 en Madrid con diez torneos desde €100",
+      "motivo": "apareció 2 días (23 dic 2026, 25 dic 2026)",
+      "texto": "888LIVE abre su temporada 2027 en Madrid con estructura de diez torneos desde €100, consolidando presencia en mercado español.",
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/888live-heads-back-to-madrid-to-open-2027-poker-season-53066.htm"
+        },
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/888live-madri-2027-programacao-68527.htm"
+        }
+      ]
+    },
+    {
+      "tema": "Hustler Casino Live",
+      "motivo": "tema caliente que siguió 3 semanas seguidas",
+      "texto": "Garrett Adelstein reaviva polémica histórica sobre Robbi Jade Lew en Hustler Casino Live con análisis de cinco horas.",
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew"
+        }
+      ]
+    },
+    {
+      "tema": "Historia del poker español (I): Una década que transformó el juego",
+      "motivo": "apareció 2 días (25 dic 2026, 27 dic 2026)",
+      "texto": "Historia del póker español examina una década de transformación del juego y una generación de jugadores que marcó época.",
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo"
+        },
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/historia-del-poker-espanol-ii-una-generacion-para-la-historia"
+        }
+      ]
+    }
+  ],
+  "nota": null,
+  "controles": [],
+  "uso": {
+    "tokens_entrada": 3594,
+    "tokens_salida": 1644,
+    "modelo": "claude-haiku-4-5",
+    "costo_usd": 0.011814
+  },
+  "avisos": [],
+  "intentos": [
+    {
+      "n": 1,
+      "max_tokens": 2000,
+      "tokens_salida": 1644,
+      "truncado": false,
+      "error": null
+    }
+  ],
+  "estado": "ok"
+}

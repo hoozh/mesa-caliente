@@ -4355,6 +4355,27 @@
       "tokens_salida": 4980,
       "costo_usd": 0.034805,
       "estado": "ok"
+    },
+    {
+      "fecha": "2026-12-28",
+      "id": "2026-12-28T22:49:52Z",
+      "tipo": "brief",
+      "semana": "2026-W52",
+      "modelo": "claude-haiku-4-5",
+      "tokens_entrada": 3594,
+      "tokens_salida": 1644,
+      "costo_usd": 0.011814,
+      "estado": "ok",
+      "intentos": 1
+    },
+    {
+      "fecha": "2026-12-28",
+      "id": "radar-2026-W52",
+      "tipo": "radar",
+      "modelo": "claude-opus-5-5",
+      "tokens_entrada": 10644,
+      "tokens_salida": 5028,
+      "costo_usd": 0.143136
     }
   ]
 }
