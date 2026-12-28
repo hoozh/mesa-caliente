@@ -10,3 +10,9 @@ def test_noticias_tiene_los_ocho_filtros_y_busca_en_la_base():
         assert nombre in vista
     assert "data/base/noticias.json" in vista and "docs/datos/tarjetas.json" in vista and "Guardar esta vista" in vista
     assert "data/ediciones.json" in vista and 'id="cab-q"' in admin
+
+
+def test_editar_parte_del_texto_que_muestra_la_pagina():
+    from mesa.util import RAIZ
+    admin = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
+    assert "tj.datos.tarjetas.map(loPublicado)" in admin and "t.version_mostrada === 'notas'" in admin
