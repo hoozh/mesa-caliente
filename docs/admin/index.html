@@ -315,6 +315,11 @@ td.titulo { min-width: 220px; }
     } catch (e) { cab.textContent = 'Error de conexión'; if (est) { est.className = 'estado-error'; est.textContent = e.message; } return false; }
   }
 
+  // El texto que muestra la página: si salió la versión de NOTAS, esa; la redacción anterior queda en «anterior».
+  // «Editar» y «Preparar» parten de aquí (28 dic 2026: antes abrían la redacción anterior y al guardar pisaban la de NOTAS).
+  function loPublicado(t) { const v = t.version_mostrada === 'notas' && t.version_notas; if (!v) return t;
+    return { ...t, titulo: v.titulo, resumen: v.resumen, cuerpo: String(v.cuerpo || '').replace(/\n+/g, '\n\n'), anterior: { titulo: t.titulo, resumen: t.resumen, cuerpo: t.cuerpo } }; }
+
   // ---------------------------------------------------------------- Filtros de Noticias
   // Junta docs/datos/tarjetas.json (60 días, editables) con data/base/noticias.json (sala, jugadores, países, tipo de nota
   // y las noticias anteriores, que solo se consultan) por el mismo id. No usa el modelo ni guarda nada en GitHub.
@@ -361,7 +366,7 @@ td.titulo { min-width: 220px; }
     let sinBase = false;
     const base = await leerJSON('data/base/noticias.json', { noticias: [] }).then(x => Array.isArray(x.datos) ? x.datos : x.datos.noticias || []).catch(() => { sinBase = true; return []; });
     let SITIO = st.datos, shaSitio = st.sha;
-    const T = tj.datos.tarjetas; let E = ed.datos; let sha = ed.sha;
+    const T = tj.datos.tarjetas.map(loPublicado); let E = ed.datos; let sha = ed.sha;
     const FILAS = filasNoticias(T, base, SITIO.secciones), HOY = FILAS.length ? FILAS[0].dia : hoyISO();
     vista.innerHTML = `
     <div id="n-vistas" role="group" aria-label="Vistas"></div>
@@ -445,7 +450,7 @@ td.titulo { min-width: 220px; }
         <p class="ayuda mb-3">${esc(fechaLarga(actual.dia))} · Fuentes: ${actual.fuentes.map(f => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a>`).join(', ')}</p>
         <div class="mb-3"><label class="form-label" for="e-tit">Título</label><input class="form-control" id="e-tit" value="${esc(x.titulo || actual.titulo)}"></div>
         <div class="mb-3"><label class="form-label" for="e-res">Bajada (resumen corto de la tarjeta)</label><textarea class="form-control" id="e-res" rows="3">${esc(x.resumen || actual.resumen || '')}</textarea></div>
-        <div class="mb-3"><label class="form-label" for="e-cue">Texto de la noticia (página propia: dos párrafos o más, separados por una línea en blanco)</label><textarea class="form-control" id="e-cue" rows="9" placeholder="Si queda vacío, la página usa la bajada.">${esc(x.cuerpo || actual.cuerpo || '')}</textarea></div>
+        <div class="mb-3"><label class="form-label" for="e-cue">Texto de la noticia (página propia: dos párrafos o más, separados por una línea en blanco; los enlaces van como [texto](dirección))</label><textarea class="form-control" id="e-cue" rows="9" placeholder="Si queda vacío, la página usa la bajada.">${esc(x.cuerpo || actual.cuerpo || '')}</textarea></div>
         <div class="mb-3"><label class="form-label">Imágenes (la primera va arriba; las demás, entre párrafos)</label><div id="e-imgs" class="d-grid gap-2"></div>
           <button class="btn btn-sm btn-outline-dark mt-2" id="e-img-add" type="button">+ Agregar imagen</button></div>
         <div class="mb-3"><label class="form-label">Secciones</label><div class="d-flex flex-wrap gap-3" id="e-secs">${(SITIO.secciones || []).map(sc => `<label class="form-check"><input class="form-check-input" type="checkbox" value="${esc(sc.id)}" ${(x.secciones || []).includes(sc.id) ? 'checked' : ''}> <span class="form-check-label">${esc(sc.nombre)}</span></label>`).join('')}</div>
@@ -698,7 +703,7 @@ td.titulo { min-width: 220px; }
   const CLASIF = { confirmado: 'CONFIRMADO: nota normal', discusion: 'EN DISCUSIÓN: tipo A con la sección «Qué queda por confirmar»', rumor: 'RUMOR: no se redacta salvo pedido' };
   const oraciones = t => String(t || '').replace(/\s+/g, ' ').split(/(?<=[.!?…])\s+(?=[A-ZÁÉÍÓÚÑ¿¡"“$\d])/).map(x => x.trim()).filter(x => x.length > 15);
   function armarPaquete(t, e, b, fuentesBase) {
-    const titulo = e.titulo || t.titulo, bajada = e.resumen || t.resumen || '', cuerpo = e.cuerpo || t.cuerpo || '';
+    const titulo = e.titulo || t.titulo, bajada = e.resumen || t.resumen || '', cuerpo = (e.cuerpo || t.cuerpo || '').replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1');
     const fuentes = ((b && b.fuentes) || (t.fuentes || []).map(f => ({ nombre: f.nombre, url: f.url, clase: '', estado: '' }))).map(f => ({ ...f, confiabilidad: ((fuentesBase || []).find(x => x.nombre === f.nombre) || {}).confiabilidad || 'sin datos' }));
     const nombres = [...new Set(fuentes.map(f => f.nombre))];
     const vistos = new Set(), hechos = [];
