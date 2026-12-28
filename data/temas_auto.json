@@ -56,7 +56,7 @@
         "Purple Jacket."
       ],
       "alta": "2026-10-18",
-      "ultima_novedad": "2026-12-18",
+      "ultima_novedad": "2026-12-27",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
@@ -223,7 +223,7 @@
         "Shaun Deeb"
       ],
       "alta": "2026-10-28",
-      "ultima_novedad": "2026-12-24",
+      "ultima_novedad": "2026-12-25",
       "fuentes": [
         "codigopoker.com",
         "poker-red.com",
@@ -506,7 +506,7 @@
         "pokernews.com",
         "pokernoticias.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: Triton North Cyprus",
@@ -524,7 +524,7 @@
         "Triton North Cyprus"
       ],
       "alta": "2026-11-22",
-      "ultima_novedad": "2026-12-24",
+      "ultima_novedad": "2026-12-27",
       "fuentes": [
         "cardplayer.com",
         "codigopoker.com",
@@ -566,7 +566,7 @@
         "pokernews.com",
         "pokernoticias.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: Player Value",
@@ -637,7 +637,7 @@
         "pokernews.com",
         "pokernewsdaily.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: Biao Ding",
@@ -665,7 +665,7 @@
         "poker-red.com",
         "pokerfuse.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: Chris Hunichen",
@@ -680,7 +680,7 @@
         "pokernewsdaily.com",
         "pokernoticias.com"
       ],
-      "estado": "activo"
+      "estado": "inactivo"
     },
     {
       "nombre": "Tema: Phil Nagy",

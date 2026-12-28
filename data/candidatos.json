@@ -1,55 +1,50 @@
 {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-27",
   "ventana_dias": 30,
-  "hechos_revisados": 226,
+  "hechos_revisados": 204,
   "personalidades": [
     {
-      "texto": "Eric Wasserson",
-      "clave": "eric wasserson",
-      "apariciones": 3,
+      "texto": "Xuan Liu",
+      "clave": "xuan liu",
+      "apariciones": 2,
       "dias": 2,
-      "fuentes": 3,
-      "primera": "2026-11-26",
-      "ultima": "2026-11-27",
+      "fuentes": 2,
+      "primera": "2026-12-10",
+      "ultima": "2026-12-27",
       "paises": [],
       "ejemplos": [
         {
-          "id": "2026-11-27-b1a457d9",
-          "titulo": "Jason Mercier comparte en podcast su historia de ser apuñalado en Italia la noche que ganó EPT Sanremo",
-          "fecha": "2026-11-27"
+          "id": "2026-12-27-3b0d1323",
+          "titulo": "Yokosawa, Liu y Luther confirmadas para KPC Poker Jeju en enero",
+          "fecha": "2026-12-27"
         },
         {
-          "id": "2026-11-26-284aacc5",
-          "titulo": "Andrew Robl desafía a Eric Wasserson en High Stakes Poker tras perder tres sesiones consecutivas",
-          "fecha": "2026-11-26"
-        },
-        {
-          "id": "2026-11-26-551089b9",
-          "titulo": "Andrew Robl [nacionalidad a confirmar] pierde $1.241.000 (moneda a confirmar) en High Stakes Poker tras dejar decisión clave al azar",
-          "fecha": "2026-11-26"
+          "id": "2026-12-10-887379df",
+          "titulo": "Xuan Liu y Jungleman Cates se enfrentan en Season 2 de Hellmuth's Home Game",
+          "fecha": "2026-12-10"
         }
       ],
       "nuevo": false
     },
     {
-      "texto": "Felipe Boianovsky",
-      "clave": "felipe boianovsky",
+      "texto": "Aloisio Dourado",
+      "clave": "aloisio dourado",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
-      "primera": "2026-11-26",
-      "ultima": "2026-12-24",
+      "primera": "2026-12-02",
+      "ultima": "2026-12-25",
       "paises": [],
       "ejemplos": [
         {
-          "id": "2026-12-24-fbe8abd1",
-          "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
-          "fecha": "2026-12-24"
+          "id": "2026-12-25-2fe5d14a",
+          "titulo": "BSOP 2026: cinco momentos que definieron la temporada y qué esperar en 2027",
+          "fecha": "2026-12-25"
         },
         {
-          "id": "2026-11-26-a9b98a9b",
-          "titulo": "Felipe Boianovsky [nacionalidad a confirmar] suma dos mesas finales valiosas en APT Championship Taipéi; João Victor Menezes gana Millionaire Maker en BSOP Millions",
-          "fecha": "2026-11-26"
+          "id": "2026-12-02-8fe9470c",
+          "titulo": "Ax de Castro se proclama Campeón Brasileño de Poker 2026 tras BSOP Millions",
+          "fecha": "2026-12-02"
         }
       ],
       "nuevo": false
@@ -241,29 +236,6 @@
       "nuevo": false
     },
     {
-      "texto": "Jamie Gold",
-      "clave": "jamie gold",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-12-05",
-      "ultima": "2026-12-21",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-21-74360388",
-          "titulo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500",
-          "fecha": "2026-12-21"
-        },
-        {
-          "id": "2026-12-05-596f0079",
-          "titulo": "Jamie Gold será embajador del WSOP Super Circuit en Hard Rock Punta Cana enero 2027",
-          "fecha": "2026-12-05"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "Matías Cirigliano",
       "clave": "matias cirigliano",
       "apariciones": 2,
@@ -397,29 +369,6 @@
       "nuevo": false
     },
     {
-      "texto": "Renan Bruschi",
-      "clave": "renan bruschi",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-24",
-      "ultima": "2026-12-09",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-09-5c49eee3",
-          "titulo": "Belarmino de Souza lidera brasileños al Día 2 del GGMillion$ Championship en WSOP Paradise",
-          "fecha": "2026-12-09"
-        },
-        {
-          "id": "2026-11-24-7f8e6afd",
-          "titulo": "Kelvin Kerber, Brasil, gana el 250K Super High Roller del BSOP Millions por R$ 3.217.500",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "José Gil Rodriguez",
       "clave": "jose gil rodriguez",
       "apariciones": 1,
@@ -488,6 +437,42 @@
       "nuevo": false
     },
     {
+      "texto": "Masato Yokosawa",
+      "clave": "masato yokosawa",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-27",
+      "ultima": "2026-12-27",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-27-3b0d1323",
+          "titulo": "Yokosawa, Liu y Luther confirmadas para KPC Poker Jeju en enero",
+          "fecha": "2026-12-27"
+        }
+      ],
+      "nuevo": true
+    },
+    {
+      "texto": "Nikita Luther",
+      "clave": "nikita luther",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-27",
+      "ultima": "2026-12-27",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-27-3b0d1323",
+          "titulo": "Yokosawa, Liu y Luther confirmadas para KPC Poker Jeju en enero",
+          "fecha": "2026-12-27"
+        }
+      ],
+      "nuevo": true
+    },
+    {
       "texto": "Tobias Eichenseher",
       "clave": "tobias eichenseher",
       "apariciones": 1,
@@ -503,7 +488,7 @@
           "fecha": "2026-12-24"
         }
       ],
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Alisson Piekazewicz",
@@ -521,7 +506,7 @@
           "fecha": "2026-12-24"
         }
       ],
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Tom Wheaton",
@@ -592,10 +577,10 @@
     {
       "texto": "CLSOP Poker Festival",
       "clave": "clsop poker festival",
-      "apariciones": 8,
-      "dias": 6,
+      "apariciones": 7,
+      "dias": 5,
       "fuentes": 1,
-      "primera": "2026-11-26",
+      "primera": "2026-11-27",
       "ultima": "2026-12-02",
       "ejemplos": [
         {
@@ -618,42 +603,19 @@
       "nuevo": false
     },
     {
-      "texto": "EPT Prague 2026",
-      "clave": "ept prague 2026",
-      "apariciones": 3,
-      "dias": 3,
-      "fuentes": 3,
-      "primera": "2026-11-26",
-      "ultima": "2026-12-02",
-      "ejemplos": [
-        {
-          "id": "2026-12-02-dc388a61",
-          "titulo": "EPT Prague 2026 comienza el 2 de diciembre en el Hilton Praga",
-          "fecha": "2026-12-02"
-        },
-        {
-          "id": "2026-11-28-0d744ecc",
-          "titulo": "EPT Prague 2026 cierra la temporada con Main Event de €5.300 y múltiples high rollers",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-26-0edcfeb8",
-          "titulo": "EPT Prague 2026 presenta nuevos formatos de mixed games: Sviten Special y S.O.R.B.E.T.",
-          "fecha": "2026-11-26"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
       "texto": "Punta Cana",
       "clave": "punta cana",
-      "apariciones": 2,
-      "dias": 2,
+      "apariciones": 3,
+      "dias": 3,
       "fuentes": 2,
       "primera": "2026-12-03",
-      "ultima": "2026-12-21",
+      "ultima": "2026-12-27",
       "ejemplos": [
+        {
+          "id": "2026-12-27-d849b4d9",
+          "titulo": "WSOP Super Circuit Latam llega a Punta Cana del 24 de enero al 2 de febrero",
+          "fecha": "2026-12-27"
+        },
         {
           "id": "2026-12-21-74360388",
           "titulo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500",
@@ -669,23 +631,69 @@
       "nuevo": false
     },
     {
-      "texto": "ARIA Poker Open",
-      "clave": "aria poker open",
+      "texto": "EPT Prague 2026",
+      "clave": "ept prague 2026",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 3,
+      "primera": "2026-11-28",
+      "ultima": "2026-12-02",
+      "ejemplos": [
+        {
+          "id": "2026-12-02-dc388a61",
+          "titulo": "EPT Prague 2026 comienza el 2 de diciembre en el Hilton Praga",
+          "fecha": "2026-12-02"
+        },
+        {
+          "id": "2026-11-28-0d744ecc",
+          "titulo": "EPT Prague 2026 cierra la temporada con Main Event de €5.300 y múltiples high rollers",
+          "fecha": "2026-11-28"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "WSOP Super Circuit",
+      "clave": "wsop super circuit",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 2,
-      "primera": "2026-12-18",
-      "ultima": "2026-12-21",
+      "primera": "2026-12-05",
+      "ultima": "2026-12-27",
       "ejemplos": [
         {
-          "id": "2026-12-21-f1c06887",
-          "titulo": "Kfir Nahum [nacionalidad a confirmar] gana BetMGM Poker Open Championship del Aria Poker Open; su esposa Michal tercera",
-          "fecha": "2026-12-21"
+          "id": "2026-12-27-d849b4d9",
+          "titulo": "WSOP Super Circuit Latam llega a Punta Cana del 24 de enero al 2 de febrero",
+          "fecha": "2026-12-27"
         },
         {
-          "id": "2026-12-18-d03b760d",
-          "titulo": "Elvyn Bello cobra $29.881 en ARIA Poker Open; suma segundo resultado importante en 2026",
-          "fecha": "2026-12-18"
+          "id": "2026-12-05-596f0079",
+          "titulo": "Jamie Gold será embajador del WSOP Super Circuit en Hard Rock Punta Cana enero 2027",
+          "fecha": "2026-12-05"
+        }
+      ],
+      "origen": "frase",
+      "nuevo": false
+    },
+    {
+      "texto": "WSOP Europe 2027",
+      "clave": "wsop europe 2027",
+      "apariciones": 2,
+      "dias": 2,
+      "fuentes": 2,
+      "primera": "2026-12-24",
+      "ultima": "2026-12-27",
+      "ejemplos": [
+        {
+          "id": "2026-12-27-1d3eb33f",
+          "titulo": "WSOP Europe 2027 regresa a Praga con Main Event de €5.000",
+          "fecha": "2026-12-27"
+        },
+        {
+          "id": "2026-12-24-b51b6f0e",
+          "titulo": "WSOP Europe 2027 regresa a Praga en Semana Santa con mismo formato exitoso",
+          "fecha": "2026-12-24"
         }
       ],
       "origen": "frase",
@@ -715,54 +723,8 @@
       "nuevo": false
     },
     {
-      "texto": "Kevin Hart",
-      "clave": "kevin hart",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-24",
-      "ultima": "2026-12-04",
-      "ejemplos": [
-        {
-          "id": "2026-12-04-5465bc2e",
-          "titulo": "Kevin Hart casi pierde $5 millones en mano contra Michael Moncek con cartas descubiertas",
-          "fecha": "2026-12-04"
-        },
-        {
-          "id": "2026-11-24-46b953b1",
-          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "APT Championship 2026",
-      "clave": "apt championship 2026",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-11-24",
-      "ultima": "2026-11-28",
-      "ejemplos": [
-        {
-          "id": "2026-11-28-47e87f98",
-          "titulo": "APT Championship 2026 ratifica su posición en el calendario global de poker con 600 entradas en Main Event",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-24-f8f2dc56",
-          "titulo": "Vincent Huang y Chang Lee ganan los high rollers del APT Championship 2026 en Taipéi",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Posada Navideña",
-      "clave": "posada navidena",
+      "texto": "Casino Palace",
+      "clave": "casino palace",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
@@ -784,8 +746,8 @@
       "nuevo": false
     },
     {
-      "texto": "Casino Palace",
-      "clave": "casino palace",
+      "texto": "Posada Navideña",
+      "clave": "posada navidena",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
@@ -947,52 +909,6 @@
         }
       ],
       "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "Alex Arias La Varianza",
-      "clave": "alex arias la varianza",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-27",
-      "ultima": "2026-11-28",
-      "ejemplos": [
-        {
-          "id": "2026-11-28-0f196134",
-          "titulo": "Alex Arias \"La Varianza\" lidera Día 1A del Main Event del CLSOP Poker Festival y gana bono de $2.500",
-          "fecha": "2026-11-28"
-        },
-        {
-          "id": "2026-11-27-da7d3339",
-          "titulo": "Alex Arias \"La Varianza\" gana primer título del CLSOP Poker Festival con US$ 1.630 en República Dominicana",
-          "fecha": "2026-11-27"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "High Stakes Poker",
-      "clave": "high stakes poker",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-11-24",
-      "ultima": "2026-11-25",
-      "ejemplos": [
-        {
-          "id": "2026-11-25-3fb9c091",
-          "titulo": "Ryan Feldman remonta en High Stakes Poker tras perder US$ 900.000 en dos días",
-          "fecha": "2026-11-25"
-        },
-        {
-          "id": "2026-11-24-46b953b1",
-          "titulo": "Kevin Hart rechaza call en mano de más de US$ 5 millones en High Stakes Poker",
-          "fecha": "2026-11-24"
-        }
-      ],
-      "origen": "torneo",
       "nuevo": false
     }
   ]

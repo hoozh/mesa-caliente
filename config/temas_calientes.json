@@ -146,6 +146,14 @@
       ],
       "alta": "2026-12-18",
       "estado": "activo"
+    },
+    {
+      "nombre": "ARIA Poker Open",
+      "palabras_clave": [
+        "ARIA Poker Open"
+      ],
+      "alta": "2026-12-26",
+      "estado": "activo"
     }
   ]
 }
