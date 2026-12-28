@@ -32,7 +32,7 @@ LETRA = {"small": "S", "medium": "M", "large": "L"}
 # Si falta la configuración. La M se midió sobre las últimas 40 tarjetas del barrido (28 dic 2026).
 EXTENSION = {"small": {"parrafos": [0, 0], "palabras": [0, 0]},
              "medium": {"parrafos": [4, 6], "palabras": [170, 280]},
-             "large": {"parrafos": [6, 8], "palabras": [300, 420]}}
+             "large": {"parrafos": [8, 11], "palabras": [420, 600]}}
 
 SISTEMA_TARJETA = """Usted redacta una tarjeta de noticias de poker para Mesa Caliente, en español neutro, a partir de un hecho ya registrado y del texto de las notas que lo cuentan.
 
@@ -160,7 +160,7 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
         sistema = [{"type": "text", "text": docs["texto"], "cache_control": {"type": "ephemeral"}},
                    {"type": "text", "text": sistema}]
     nombre = modelo.modelo_configurado(ajustes)
-    texto, uso = (llamar or modelo.llamar_anthropic)(sistema, mensaje, nombre, conf.get("max_tokens", 3000))
+    texto, uso = (llamar or modelo.llamar_anthropic)(sistema, mensaje, nombre, conf.get("max_tokens", 4000))
     del docs, sistema
     uso = modelo._con_costo(uso, nombre, ajustes)
     datos = modelo._extraer_json(texto)

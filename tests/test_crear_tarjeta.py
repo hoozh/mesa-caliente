@@ -119,8 +119,8 @@ def test_medium_corta_se_marca_y_no_se_rellena(raiz_temporal, tmp_path):
 
 
 def test_tamanos_crecen_y_ninguno_pasa_su_tope(raiz_temporal, tmp_path):
-    pedido, t, _ = _crear(raiz_temporal, tmp_path, "large", _cuerpo(12, 40))
-    assert "de 6 a 8 párrafos cortos, 300 a 420 palabras" in pedido["sistema"] and len(t["cuerpo"].split("\n\n")) == 8
+    pedido, t, _ = _crear(raiz_temporal, tmp_path, "large", _cuerpo(14, 50))
+    assert "de 8 a 11 párrafos cortos, 420 a 600 palabras" in pedido["sistema"] and len(t["cuerpo"].split("\n\n")) == 11
     pedido, t, _ = _crear(raiz_temporal, tmp_path, "small", _cuerpo(3, 40))
     assert 'cuerpo": vacío' in pedido["sistema"] and "cuerpo" not in t
 
