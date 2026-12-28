@@ -144,7 +144,7 @@ def test_el_barrido_genera_la_base_sin_costo(raiz_temporal, descarga_ejemplo):
 
 def test_administrador_estadisticas_y_preparar():
     html = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
-    for texto in ('data-v="estadisticas"', "VISTAS.estadisticas", "data/base/noticias.json", "data/base/fuentes.json", "Confiabilidad por fuente",
+    for texto in ("['estadisticas', '", "VISTAS.estadisticas", "data/base/noticias.json", "data/base/fuentes.json", "Confiabilidad por fuente",
                   "data-prep=", "armarPaquete", "pedido_notas", "pieza.json para MULTI", "paquetes/", "estándar de notas §1.6 y §1.7"):
         assert texto in html, texto
     for dim in ("sala:", "jugador:", "pais:", "fuente:", "tipo_nota:", "semana:"):
