@@ -33,7 +33,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: main
+          ref: prueba-m
 
       - name: Descargar el repositorio privado
         if: env.TIENE_PRIVADO == 'true'
@@ -92,7 +92,7 @@ jobs:
           git add data docs
           git commit -m "Tarjeta creada desde el registro (oculta, $(date -u '+%Y-%m-%d %H:%M') UTC)"
           for intento in 1 2 3 4; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git pull --rebase origin prueba-m && git push origin HEAD:prueba-m && exit 0
             sleep $((intento * 5))
           done
           exit 1
