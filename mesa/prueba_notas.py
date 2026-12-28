@@ -72,7 +72,7 @@ FORMATO_TARJETA = (
     "inventa un antecedente.\n"
     "7. Todo el texto en español neutro (reglas comunes §2), también cuando la fuente en español usa formas de España "
     "o del Río de la Plata: nada de vosotros, os ni vuestro; nada de voseo ni «acá», «chequear», «recién»; vocabulario "
-    "general: «deja en pausa» y no «aparca», «pausa» y no «parón», «computadora» y no «ordenador». Una cita traducida "
+    "general: «deja en pausa» y no «aparca», «pausa» y no «parón», «computadora» y no «ordenador», «inscritos» y no «inscriptos». Una cita traducida "
     "también va en español neutro, como pide la Guía de traducción («Los quiero a todos», no «Os quiero a todos»): se "
     "traduce el sentido y la cita sigue atribuida a su autor.\n"
     "Una cita va dentro de un párrafo, con comillas curvas y su autor. Lo que no está en los hechos, en las fuentes ni "
@@ -361,6 +361,7 @@ def aplicar(raiz: Path, hoy: date, corrida: dict, tarjetas: list[dict], hechos_p
                                                                if u in f"{v['resumen']}\n{v['cuerpo']}"),
                                             "urls_ofrecidas": len({x["url"] for x in investigada["reacciones"] + investigada["contexto"]}), "busquedas": investigada["uso"].get("busquedas", 0),
                                             "lecturas": investigada["uso"].get("lecturas", 0),
+                                            "cortada": bool(investigada["uso"].get("sin_json")),
                                             "reacciones": len(investigada["reacciones"]), "contexto": len(investigada["contexto"]),
                                             "oficial": bool(investigada.get("oficial")),
                                             "hermanas": sum(1 for f in investigada["fuentes_extra"] if f.get("clase") == "hermana")}
