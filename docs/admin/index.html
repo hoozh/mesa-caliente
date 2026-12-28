@@ -45,6 +45,32 @@ td.titulo { min-width: 220px; }
   main.contenido { padding: 16px 14px 60px; }
 }
 </style>
+<style id="css-filtros">
+/* Noticias: filtros combinables, vistas y buscador (28 dic 2026). Colores de Bootstrap: sirven en claro y oscuro. */
+#n-vistas { display: flex; gap: 6px; overflow-x: auto; padding: 3px; margin: 0 -3px 8px; }
+#n-vistas button { flex: none; border-radius: 18px; }
+#n-fil { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; }
+.fi { position: relative; } .fi > button { width: 100%; text-align: left; display: flex; justify-content: space-between; gap: 6px; align-items: center; }
+.fi > button::after { content: ""; border: 5px solid transparent; border-top-color: currentColor; translate: 0 3px; flex: none; }
+.fi > button span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fi > button.con { border-color: var(--mc-red); box-shadow: inset 0 0 0 1px var(--mc-red); }
+.fi .pop { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; width: 300px; padding: 10px; border-radius: 8px; background: var(--bs-body-bg); border: 1px solid var(--bs-border-color); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+.fi:nth-child(n+6) .pop { left: auto; right: 0; }
+.fi .ops { max-height: 280px; overflow: auto; margin-top: 6px; } .fi .ops label { display: flex; gap: 9px; align-items: center; min-height: 36px; padding: 3px 5px; border-radius: 5px; }
+.fi .ops label:hover { background: var(--bs-tertiary-bg); } .fi .ops small { margin-left: auto; }
+.fi .ops input { flex: none; margin: 0; }
+#n-act { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+#n-b-fil { display: none; }
+#cab-busca { position: relative; flex: 1 1 200px; max-width: 460px; }
+#cab-res { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 30; max-height: 70vh; overflow: auto; padding: 6px; border-radius: 8px; background: var(--bs-body-bg); border: 1px solid var(--bs-border-color); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+#cab-res button { display: block; width: 100%; text-align: left; border: 0; background: none; color: inherit; padding: 8px 10px; border-radius: 6px; } #cab-res button:hover, #cab-res button:focus { background: var(--bs-tertiary-bg); }
+@media (max-width: 1250px) { #n-fil { grid-template-columns: repeat(4, minmax(0, 1fr)); } .fi:nth-child(n+6) .pop { left: 0; right: auto; } .fi:nth-child(4n) .pop, .fi:nth-child(4n+3) .pop { left: auto; right: 0; } }
+@media (max-width: 767px) {
+  #n-b-fil { display: inline-block; } #n-fil { display: none; grid-template-columns: 1fr; } #n-fil.abierto { display: grid; } #n-fil .pop { position: static; width: auto; box-shadow: none; margin-top: 4px; }
+  #n-tabla tr { display: grid; padding: 8px 0; border-bottom: 1px solid var(--bs-border-color); } #n-tabla td { border: 0; padding: 3px 0; } #n-tabla td.d-none { display: none !important; }
+  #cab-busca { order: 5; flex-basis: 100%; max-width: none; } header.cab { flex-wrap: wrap; }
+}
+</style>
 </head>
 <body>
 <div class="layout">
@@ -79,6 +105,7 @@ td.titulo { min-width: 220px; }
     <header class="cab">
       <button class="btn btn-sm btn-outline-secondary menu-movil" id="b-menu" type="button">Menú</button>
       <h1 id="titulo-vista" class="text-truncate">Noticias</h1>
+      <div id="cab-busca"><input class="form-control form-control-sm" id="cab-q" type="search" placeholder="Buscar noticia o herramienta" aria-label="Buscar noticia o herramienta" autocomplete="off"></div>
       <span class="ms-auto ayuda" id="estado-conexion">Sin conectar</span>
       <button class="btn btn-sm btn-mc" id="b-propuesta" type="button">+ Propuesta</button>
       <a class="btn btn-sm btn-outline-secondary" href="../index.html" target="_blank" rel="noopener">Ver página ↗</a>
@@ -234,42 +261,124 @@ td.titulo { min-width: 220px; }
     } catch (e) { cab.textContent = 'Error de conexión'; if (est) { est.className = 'estado-error'; est.textContent = e.message; } return false; }
   }
 
+  // ---------------------------------------------------------------- Filtros de Noticias
+  // Junta docs/datos/tarjetas.json (60 días, editables) con data/base/noticias.json (sala, jugadores, países, tipo de nota
+  // y las noticias anteriores, que solo se consultan) por el mismo id. No usa el modelo ni guarda nada en GitHub.
+  const TIPO_NOTA_FILTRO = { A: 'Industria y polémica', B: 'Anuncio de evento', C: 'Resultado individual', D: 'Resumen de festival', E: 'Obituario', F: 'Entrevista', G: 'Repaso de redes', H: 'Análisis de manos', I: 'Noticias de salas' };
+  const TIPO_FILTRO = { software: 'Software', oferta: 'Oferta', otro: 'Otras', resultado: 'Resultado individual', anuncio_evento: 'Anuncio de evento' };
+  const CLASIF_FILTRO = { confirmado: 'Confirmado', discusion: 'En discusión', rumor: 'Rumor' };
+  const SIN_DATO = 'Sin dato', PERIODOS = { ult: 'Último día con noticias', 7: 'Últimos 7 días', 30: 'Últimos 30 días', 60: 'Últimos 60 días', todo: 'Desde septiembre', entre: 'Entre fechas' };
+  const restaDias = (iso, n) => { const [y, m, d] = iso.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d - n)).toISOString().slice(0, 10); };
+  const recordar = (k, v) => { try { localStorage.setItem('mc-admin-' + k, JSON.stringify(v)); } catch (e) {} };
+  const recordado = (k, d) => { try { return JSON.parse(localStorage.getItem('mc-admin-' + k)) ?? d; } catch (e) { return d; } };
+  const filtroVacio = () => ({ q: '', per: '60', de: '', ha: '', v: {} });
+  function filasNoticias(tarjetas, base, secciones) {
+    const N = Object.fromEntries((base || []).map(n => [n.id, n])), nombre = Object.fromEntries((secciones || []).map(x => [x.id, x.nombre]));
+    const fila = (t, n, a) => { const vn = t.version_mostrada === 'notas' ? t.version_notas || {} : {};
+      const f = { t, id: t.id, dia: t.dia, editable: a, titulo: vn.titulo || t.titulo, secs: (t.secs || []).map(x => nombre[x] || x), notas: t.version_mostrada === 'notas',
+        tipo: t.seccion === 'tema' ? 'Tema caliente' : n.tipo_nota && n.tipo_nota !== 'A' ? TIPO_NOTA_FILTRO[n.tipo_nota] : TIPO_FILTRO[t.tipo] || TIPO_NOTA_FILTRO.A,
+        salas: n.salas || [], jugadores: (n.jugadores || []).map(j => j.nombre), paises: n.paises || [], clasif: CLASIF_FILTRO[t.clasificacion] || 'Sin clasificar' };
+      f.busca = norm([f.titulo, t.titulo, vn.resumen, t.resumen, String(vn.cuerpo || t.cuerpo || '').replace(/\]\([^)]*\)/g, ' '), n.torneo, n.torneo_normalizado, n.serie, ...f.salas, ...f.jugadores, ...f.paises, ...(t.fuentes || []).map(x => x.nombre)].join(' '));
+      return f; };
+    const REGLA = { general: ['mundial'], latam: ['latam'], europa: ['europa'] }, ids = new Set(tarjetas.map(t => t.id));
+    return [...tarjetas.map(t => fila(t, N[t.id] || {}, true)),
+      ...(base || []).filter(n => !ids.has(n.id)).map(n => fila({ id: n.id, dia: n.fecha, titulo: n.titulo, seccion: n.seccion, tipo: n.tipo, clasificacion: n.clasificacion, fuentes: n.fuentes, secs: n.secciones || REGLA[n.seccion] || [] }, n, false))]
+      .sort((a, b) => a.dia < b.dia ? 1 : a.dia > b.dia ? -1 : 0);
+  }
+
   // ---------------------------------------------------------------- Noticias
   const SECC = { general: 'Escena mundial', latam: 'Latinoamérica', tema: 'Tema caliente' };
+  let cerrarFiltro = () => {}, aplicarBusqueda = null;
+  document.addEventListener('click', e => { if (e.target.isConnected && !e.target.closest('#n-fil')) cerrarFiltro(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { const b = cerrarFiltro(); if (b) b.focus(); } });
+  // Buscador de la cabecera: herramientas por nombre y, con lo escrito, las noticias.
+  const cabQ = document.getElementById('cab-q'), cerrarRes = () => { const x = document.getElementById('cab-res'); if (x) x.remove(); };
+  const buscarNoticias = async q => { cabQ.value = ''; cerrarRes(); if (location.hash === '#noticias' && aplicarBusqueda && document.getElementById('n-fil')) return aplicarBusqueda(q); recordar('filtros', { ...filtroVacio(), per: 'todo', q }); await ir('noticias'); };
+  cabQ.oninput = cabQ.onfocus = () => { cerrarRes(); const q = cabQ.value.trim(), h = Object.entries(TITULOS).filter(x => norm(x[1]).includes(norm(q)));
+    const d = document.createElement('div'); d.id = 'cab-res';
+    d.innerHTML = (q ? `<button type="button" data-noticias><b>Buscar «${esc(q)}» en Noticias</b></button>` : '') + h.map(x => `<button type="button" data-her="${x[0]}">${esc(x[1])}</button>`).join('');
+    if (!d.innerHTML) return; document.getElementById('cab-busca').appendChild(d);
+    d.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.her) { cabQ.value = ''; cerrarRes(); ir(b.dataset.her); } else buscarNoticias(q); }; };
+  cabQ.onkeydown = e => { if (e.key === 'Enter' && cabQ.value.trim()) { e.preventDefault(); buscarNoticias(cabQ.value.trim()); } if (e.key === 'Escape') cerrarRes(); };
+  document.addEventListener('click', e => { if (!e.target.closest('#cab-busca')) cerrarRes(); });
   VISTAS.noticias = async () => {
     const [tj, ed, st] = await Promise.all([leerJSON('docs/datos/tarjetas.json', { tarjetas: [] }), leerJSON('data/ediciones.json', { tarjetas: {} }),
       leerJSON('config/sitio.json', { secciones: [], botones: [] })]);
+    let sinBase = false;
+    const base = await leerJSON('data/base/noticias.json', { noticias: [] }).then(x => Array.isArray(x.datos) ? x.datos : x.datos.noticias || []).catch(() => { sinBase = true; return []; });
     let SITIO = st.datos, shaSitio = st.sha;
     const T = tj.datos.tarjetas; let E = ed.datos; let sha = ed.sha;
-    const dias = [...new Set(T.map(t => t.dia))].sort().reverse();
+    const FILAS = filasNoticias(T, base, SITIO.secciones), HOY = FILAS.length ? FILAS[0].dia : hoyISO();
     vista.innerHTML = `
-    <div class="bloque"><div class="bh"><h2>Noticias publicadas</h2>
-      <select class="form-select form-select-sm w-auto" id="n-dia"><option value="">Últimos 60 días</option>${dias.map(d => `<option value="${d}">${fechaLarga(d)}</option>`).join('')}</select>
-      <select class="form-select form-select-sm w-auto" id="n-sec"><option value="">Todo el barrido</option><option value="general">Escena mundial</option><option value="latam">Latinoamérica</option><option value="europa">Europa</option><option value="tema">Temas calientes</option></select>
-      <select class="form-select form-select-sm w-auto" id="n-secc"><option value="">Todas las secciones del sitio</option>${(SITIO.secciones || []).map(sc => `<option value="${esc(sc.id)}">${esc(sc.nombre)}</option>`).join('')}</select>
-      <input class="form-control form-control-sm w-auto flex-grow-1" id="n-q" type="search" placeholder="Buscar…">
-      <select class="form-select form-select-sm w-auto" id="n-est"><option value="">Todas</option><option value="ed">Editadas</option><option value="ocu">Ocultas</option><option value="ig">Marcadas para Instagram</option><option value="rev">Para revisar</option></select>
-    </div><div class="bc"><p class="ayuda">Haga clic en «Editar» para corregir título, resumen o texto de la noticia, cambiar la foto, destacarla, ocultarla o marcarla para Instagram. Cada corrección queda registrada con el texto original, para que SEI aprenda de ella. La página se actualiza sola en uno o dos minutos.</p>
-    <div class="tabla-wrap"><table class="table table-hover align-middle mb-0"><thead><tr><th class="d-none d-md-table-cell">Fecha</th><th class="d-none d-md-table-cell">Sección</th><th>Título</th><th class="d-none d-md-table-cell">Estado</th><th></th></tr></thead><tbody id="n-filas"></tbody></table></div></div></div>
+    <div id="n-vistas" role="group" aria-label="Vistas"></div>
+    <div class="d-flex gap-2 mb-2"><input class="form-control" id="n-q" type="search" placeholder="Buscar en título, texto, jugadores, salas y fuentes" aria-label="Buscar noticias"><button class="btn btn-outline-secondary text-nowrap" id="n-b-fil" type="button" aria-expanded="false" aria-controls="n-fil">Filtros</button></div>
+    <div id="n-fil"></div><div id="n-act"></div>
+    <div class="bloque mt-3"><div class="bh"><h2>Noticias</h2><span class="ayuda" id="n-cuenta" role="status"></span></div><div class="bc"><p class="ayuda">«Editar» corrige título, resumen, texto, fotos y secciones, y permite destacar, ocultar o marcar para Instagram. Cada corrección queda registrada con el texto original. La página se actualiza en uno o dos minutos.${sinBase ? ' <b>No se pudo leer la base: los filtros de sala, jugador y país no tienen datos.</b>' : ''}</p>
+    <div class="tabla-wrap"><table class="table table-hover align-middle mb-0" id="n-tabla"><thead class="d-none d-md-table-header-group"><tr><th>Fecha</th><th>Tipo</th><th>Título</th><th>Estado</th><th></th></tr></thead><tbody id="n-filas"></tbody></table></div><button class="btn btn-outline-secondary mt-3" id="n-mas" type="button" hidden></button></div></div>
     <div class="modal fade" id="m-ed" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
       <div class="modal-header"><h5 class="modal-title">Editar noticia</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
       <div class="modal-body" id="m-cuerpo"></div>
       <div class="modal-footer"><button class="btn btn-outline-secondary me-auto" id="m-restaurar" type="button">Volver al original</button><button class="btn btn-outline-secondary" data-bs-dismiss="modal" type="button">Cancelar</button><button class="btn btn-mc" id="m-guardar" type="button">Guardar</button></div>
     </div></div></div>`;
     const filas = document.getElementById('n-filas');
-    const pintar = () => {
-      const secc = document.getElementById('n-secc').value;
-      const dia = document.getElementById('n-dia').value, sec = document.getElementById('n-sec').value, q = norm(document.getElementById('n-q').value), est = document.getElementById('n-est').value;
-      const r = T.filter(t => (!secc || (t.secs || []).includes(secc) || ((E.tarjetas[t.id] || {}).secciones || []).includes(secc)) && (!dia || t.dia === dia) && (!sec || (sec === 'europa' ? t.region === 'europa' : t.seccion === sec)) &&
-        (!q || norm(t.titulo + ' ' + (t.resumen || '')).includes(q)) && (!est || (est === 'rev' ? (t.revisar || []).length && !(E.tarjetas[t.id] || {}).revisada : est === 'ed' ? E.tarjetas[t.id] : est === 'ocu' ? (E.tarjetas[t.id] || {}).oculta : (E.tarjetas[t.id] || {}).instagram)));
-      filas.innerHTML = r.slice(0, 300).map(t => { const e = E.tarjetas[t.id] || {};
-        const estado = [(t.revisar || []).length && !e.revisada && `<span class="badge text-bg-warning" title="${esc(t.revisar.join(' · '))}">Revisar</span>`, e.oculta && '<span class="badge text-bg-secondary">Oculta</span>', e.destacada && '<span class="badge text-bg-danger">Destacada</span>', e.instagram && '<span class="badge text-bg-info">Instagram</span>', Object.keys(e).length && !e.oculta && '<span class="badge text-bg-light border">Editada</span>'].filter(Boolean).join(' ');
-        const sec = esc(t.region === 'europa' ? 'Europa' : SECC[t.seccion] || t.seccion);
-        return `<tr><td class="text-nowrap d-none d-md-table-cell">${esc(fechaLarga(t.dia))}</td><td class="d-none d-md-table-cell"><span class="badge text-bg-light border badge-sec">${sec}</span></td>
-          <td class="titulo"><a href="../n/${esc(t.id)}.html" target="_blank" rel="noopener">${esc(e.titulo || t.titulo)}</a><div class="d-md-none ayuda mt-1">${esc(fechaLarga(t.dia))} · ${sec} ${estado}</div></td><td class="d-none d-md-table-cell">${estado}</td>
-          <td class="text-nowrap"><button class="btn btn-sm btn-outline-dark" data-id="${esc(t.id)}" type="button">Editar</button> <button class="btn btn-sm btn-mc" data-prep="${esc(t.id)}" type="button" title="Menú: elija qué preparar para esta noticia">Preparar</button></td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros.</td></tr>';
-    };
-    ['n-dia', 'n-sec', 'n-secc', 'n-q', 'n-est'].forEach(id => document.getElementById(id).addEventListener('input', pintar));
+    const ed1 = f => E.tarjetas[f.id] || {}, oculta = f => ed1(f).oculta ?? !!f.t.oculta, revisar = f => (f.t.revisar || []).length && !ed1(f).revisada;
+    const editada = f => Object.keys(ed1(f)).some(k => ['titulo', 'resumen', 'cuerpo', 'imagen', 'imagenes', 'secciones', 'etiqueta'].includes(k));
+    const estados = f => !f.editable ? ['Más de 60 días'] : [oculta(f) ? 'Oculta' : 'Publicada', revisar(f) && 'Para revisar', ed1(f).destacada && 'Destacada', ed1(f).instagram && 'Instagram', ed1(f).video && 'Video', editada(f) && 'Editada', f.notas ? 'Redacción de NOTAS' : 'Redacción anterior'].filter(Boolean);
+    const nombreSec = id => ((SITIO.secciones || []).find(x => x.id === id) || {}).nombre || id;
+    const FIL = [['sec', 'Sección', f => [...new Set([...f.secs, ...(ed1(f).secciones || []).map(nombreSec)])]], ['tipo', 'Tipo', f => [f.tipo]], ['sala', 'Sala', f => f.salas], ['jug', 'Jugador', f => f.jugadores], ['pais', 'País', f => f.paises], ['clas', 'Clasificación', f => [f.clasif]], ['est', 'Estado', estados]];
+    const valores = (d, f) => { const v = d[2](f); return v.length ? v : [SIN_DATO]; };
+    const VISTAS_N = [['Todas', {}], ['Último día', { per: 'ult' }], ['Últimos 7 días', { per: '7' }], ['Para revisar', { v: { est: ['Para revisar'] } }], ['Ocultas', { v: { est: ['Oculta'] } }], ['Para Instagram', { v: { est: ['Instagram'] } }], ['Para video', { v: { est: ['Video'] } }], ['Latinoamérica', { v: { sec: [nombreSec('latam')] } }], ['En discusión', { v: { clas: ['En discusión'] } }]];
+    let F = { ...filtroVacio(), ...recordado('filtros', {}) }, mias = recordado('vistas', []), abierto = '', qop = '', tope = 60;
+    const completo = x => ({ ...filtroVacio(), ...JSON.parse(JSON.stringify(x)) });
+    const firma = f => JSON.stringify([f.q, f.per, f.de, f.ha, Object.entries(f.v).filter(x => x[1].length).map(([k, v]) => [k, [...v].sort()]).sort()]);
+    const rango = () => F.per === 'ult' ? [HOY, HOY] : F.per === 'todo' ? ['', '9'] : F.per === 'entre' ? [F.de, F.ha || '9'] : F.per === '60' ? ['60', '9'] : [restaDias(HOY, +F.per - 1), '9'];
+    const filtrar = menos => { const [a, b] = rango(), q = norm(F.q).split(/\s+/).filter(Boolean); // «60»: las que siguen en la página
+      return FILAS.filter(f => (a === '60' ? f.editable : f.dia >= a && f.dia <= b) && q.every(w => f.busca.includes(w) || norm(ed1(f).titulo).includes(w)) && FIL.every(d => d[0] === menos || !(F.v[d[0]] || []).length || valores(d, f).some(x => F.v[d[0]].includes(x)))); };
+    const caja = document.getElementById('n-fil');
+    const pintarFil = () => { const n = k => (F.v[k] || []).length;
+      const pop = d => { const c = {}; filtrar(d[0]).forEach(f => new Set(valores(d, f)).forEach(x => { c[x] = (c[x] || 0) + 1; })); (F.v[d[0]] || []).forEach(x => { c[x] = c[x] || 0; });
+        const todas = Object.entries(c).sort((x, y) => (x[0] === SIN_DATO) - (y[0] === SIN_DATO) || y[1] - x[1] || x[0].localeCompare(y[0])), op = todas.filter(x => norm(x[0]).includes(norm(qop)));
+        return `<div class="pop">${todas.length > 9 ? `<input class="form-control form-control-sm" id="n-qop" type="search" placeholder="Buscar ${d[1].toLowerCase()}" aria-label="Buscar ${d[1].toLowerCase()}" value="${esc(qop)}">` : ''}<div class="ops">${op.slice(0, 80).map(x => `<label><input class="form-check-input" type="checkbox" data-op="${esc(x[0])}" ${(F.v[d[0]] || []).includes(x[0]) ? 'checked' : ''}>${esc(x[0])}<small class="ayuda">${x[1]}</small></label>`).join('') || '<p class="ayuda mb-0 p-2">Sin coincidencias.</p>'}${op.length > 80 ? `<p class="ayuda mb-0 p-2">Hay ${op.length - 80} más: escriba para encontrarlos.</p>` : ''}</div></div>`; };
+      const min = FILAS.length ? FILAS[FILAS.length - 1].dia : '', fecha = `<div class="pop"><div class="ops">${['ult', '7', '30', '60', 'todo', 'entre'].map(k => `<label><input class="form-check-input" type="radio" name="n-per" value="${k}" ${F.per === k ? 'checked' : ''}>${PERIODOS[k]}</label>`).join('')}</div>${F.per === 'entre' ? `<div class="row g-2 mt-1"><label class="col-6 small">Desde<input class="form-control form-control-sm" type="date" id="n-de" min="${min}" max="${HOY}" value="${esc(F.de)}"></label><label class="col-6 small">Hasta<input class="form-control form-control-sm" type="date" id="n-ha" min="${min}" max="${HOY}" value="${esc(F.ha)}"></label></div>` : ''}</div>`;
+      const boton = (k, texto, con, p) => `<div class="fi" data-f="${k}"><button class="btn btn-sm btn-outline-secondary ${con ? 'con' : ''}" type="button" aria-expanded="${abierto === k}"><span>${texto}</span></button>${abierto === k ? p() : ''}</div>`;
+      caja.innerHTML = boton('fecha', F.per === '60' ? 'Fecha' : PERIODOS[F.per], F.per !== '60', () => fecha) + FIL.map(d => boton(d[0], d[1] + (n(d[0]) ? ` (${n(d[0])})` : ''), n(d[0]), () => pop(d))).join('');
+      const t = Object.values(F.v).flat().length + (F.per !== '60'); document.getElementById('n-b-fil').textContent = 'Filtros' + (t ? ` (${t})` : ''); };
+    const pintar = () => { recordar('filtros', F); pintarFil();
+      const actual0 = firma(F), vs = [...VISTAS_N, ...mias], esVista = vs.some(x => firma(completo(x[1])) === actual0);
+      document.getElementById('n-vistas').innerHTML = vs.map((x, i) => `<button class="btn btn-sm ${firma(completo(x[1])) === actual0 ? 'btn-mc' : 'btn-outline-secondary'}" type="button" data-vista="${i}" aria-pressed="${firma(completo(x[1])) === actual0}">${esc(x[0])}</button>`).join('') +
+        (mias.length && vs.findIndex(x => firma(completo(x[1])) === actual0) >= VISTAS_N.length ? '<button class="btn btn-sm btn-link" type="button" data-borrar-vista>Quitar esta vista</button>' : '');
+      const act = []; if (F.per !== '60') act.push(['per', '', F.per === 'entre' ? `${F.de ? fechaLarga(F.de) : 'inicio'} a ${F.ha ? fechaLarga(F.ha) : 'hoy'}` : PERIODOS[F.per]]);
+      FIL.forEach(d => (F.v[d[0]] || []).forEach(x => act.push([d[0], x, d[1] + ': ' + x]))); if (F.q) act.push(['q', '', '«' + F.q + '»']);
+      document.getElementById('n-act').innerHTML = act.map(a => `<button class="btn btn-sm btn-secondary" type="button" data-quita="${a[0]}" data-valor="${esc(a[1])}" aria-label="Quitar ${esc(a[2])}">${esc(a[2])} ×</button>`).join('') + (act.length ? '<button class="btn btn-sm btn-link" type="button" data-quita="todo">Limpiar</button>' + (esVista ? '' : '<button class="btn btn-sm btn-link" type="button" data-guardar-vista>Guardar esta vista</button>') : '');
+      const r = filtrar(); document.getElementById('n-cuenta').textContent = `${r.length} ${r.length === 1 ? 'noticia' : 'noticias'}`;
+      filas.innerHTML = r.slice(0, tope).map(f => { const t = f.t, e = ed1(f), titulo = esc(e.titulo || f.titulo);
+        const estado = [revisar(f) && `<span class="badge text-bg-warning" title="${esc(t.revisar.join(' · '))}">Revisar</span>`, oculta(f) && '<span class="badge text-bg-secondary">Oculta</span>', e.destacada && '<span class="badge text-bg-danger">Destacada</span>', e.instagram && '<span class="badge text-bg-info">Instagram</span>', e.video && '<span class="badge text-bg-info">Video</span>', editada(f) && '<span class="badge text-bg-light border">Editada</span>', f.clasif === 'En discusión' && '<span class="badge text-bg-warning">En discusión</span>', !f.editable && '<span class="badge text-bg-light border">Más de 60 días</span>'].filter(Boolean).join(' ');
+        const datos = [f.salas.slice(0, 2).join(', '), f.jugadores.slice(0, 3).join(', '), f.secs.join(', ')].filter(Boolean).map(esc).join(' · ');
+        return `<tr><td class="text-nowrap d-none d-md-table-cell">${esc(fechaLarga(f.dia))}</td><td class="d-none d-md-table-cell">${esc(f.tipo)}</td>
+          <td class="titulo"><a href="../n/${esc(f.id)}.html" target="_blank" rel="noopener">${titulo}</a><div class="ayuda mt-1"><span class="d-md-none">${esc(fechaLarga(f.dia))} · ${esc(f.tipo)} · </span>${datos}</div><div class="d-md-none">${estado}</div></td><td class="d-none d-md-table-cell">${estado}</td>
+          <td class="text-nowrap">${f.editable ? `<button class="btn btn-sm btn-outline-dark" data-id="${esc(f.id)}" type="button">Editar</button> <button class="btn btn-sm btn-mc" data-prep="${esc(f.id)}" type="button" title="Menú: elija qué preparar para esta noticia">Preparar</button>` : '<span class="ayuda">Solo consulta</span>'}</td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros. Quite alguno o amplíe la fecha.</td></tr>';
+      const mas = document.getElementById('n-mas'); mas.hidden = r.length <= tope; mas.textContent = `Mostrar ${Math.min(60, r.length - tope)} más de ${r.length - tope}`; };
+    const nuevo = f => { F = f; tope = 60; document.getElementById('n-q').value = F.q; pintar(); };
+    document.getElementById('n-q').value = F.q;
+    document.getElementById('n-q').oninput = e => { F.q = e.target.value; tope = 60; pintar(); };
+    document.getElementById('n-mas').onclick = () => { tope += 60; pintar(); };
+    document.getElementById('n-b-fil').onclick = e => e.target.setAttribute('aria-expanded', caja.classList.toggle('abierto'));
+    document.getElementById('n-vistas').onclick = e => { const b = e.target.closest('[data-vista]');
+      if (b) return nuevo(completo([...VISTAS_N, ...mias][+b.dataset.vista][1]));
+      if (e.target.closest('[data-borrar-vista]')) { mias = mias.filter(x => firma(completo(x[1])) !== firma(F)); recordar('vistas', mias); pintar(); } };
+    document.getElementById('n-act').onclick = e => { const b = e.target.closest('[data-quita]');
+      if (b) { const k = b.dataset.quita; return nuevo(k === 'todo' ? filtroVacio() : k === 'q' ? { ...F, q: '' } : k === 'per' ? { ...F, per: '60', de: '', ha: '' } : { ...F, v: { ...F.v, [k]: F.v[k].filter(x => x !== b.dataset.valor) } }); }
+      if (e.target.closest('[data-guardar-vista]')) { document.getElementById('n-act').insertAdjacentHTML('beforeend', '<form class="d-flex gap-2" id="n-form-vista"><input class="form-control form-control-sm" id="n-nombre-vista" maxlength="40" placeholder="Nombre de la vista" aria-label="Nombre de la vista" required><button class="btn btn-sm btn-mc">Guardar</button></form>');
+        e.target.closest('[data-guardar-vista]').remove(); document.getElementById('n-nombre-vista').focus();
+        document.getElementById('n-form-vista').onsubmit = ev => { ev.preventDefault(); const nombre = document.getElementById('n-nombre-vista').value.trim(); if (!nombre) return; mias.push([nombre, completo(F)]); recordar('vistas', mias); pintar(); aviso('Vista guardada en este navegador.'); }; } };
+    caja.onclick = e => { const b = e.target.closest('.fi > button'); if (!b) return; const k = b.parentNode.dataset.f; abierto = abierto === k ? '' : k; qop = ''; pintarFil(); caja.querySelector(`[data-f="${k}"] > button`).focus(); };
+    caja.oninput = e => { if (e.target.id !== 'n-qop') return; qop = e.target.value; const p = e.target.selectionStart; pintarFil(); const i = document.getElementById('n-qop'); i.focus(); i.setSelectionRange(p, p); };
+    caja.onchange = e => { const x = e.target, k = x.closest('.fi').dataset.f, y = (caja.querySelector('.ops') || {}).scrollTop, op = x.dataset.op, id = x.id, per = x.name === 'n-per' && x.value;
+      if (op !== undefined) { const v = new Set(F.v[k] || []); if (x.checked) v.add(op); else v.delete(op); F.v = { ...F.v, [k]: [...v] }; } else if (per) F.per = per; else if (id === 'n-de') F.de = x.value; else if (id === 'n-ha') F.ha = x.value; else return;
+      tope = 60; pintar(); const o = caja.querySelector('.ops'); if (o) o.scrollTop = y;
+      const foco = op !== undefined ? [...caja.querySelectorAll('[data-op]')].find(i => i.dataset.op === op) : per ? caja.querySelector(`[value="${per}"]`) : document.getElementById(id); if (foco) foco.focus(); };
+    cerrarFiltro = () => { if (!abierto || !caja.isConnected) return; const k = abierto; abierto = ''; pintarFil(); return caja.querySelector(`[data-f="${k}"] > button`); };
+    aplicarBusqueda = q => nuevo({ ...filtroVacio(), per: 'todo', q });
     pintar();
     filas.addEventListener('click', e => { const b = e.target.closest('[data-prep]'); if (!b) return;
       const t = T.find(x => x.id === b.dataset.prep); prepararPaquete(t, E.tarjetas[t.id] || {}).catch(er => aviso(er.message, 'danger')); });
