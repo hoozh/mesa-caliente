@@ -396,11 +396,20 @@ td.titulo { min-width: 220px; }
   };
 
   // ---------------------------------------------------------------- Correr el barrido
+  // Costo real de un barrido: promedio de los últimos 7 días con barrido (selección, redacción, NOTAS e investigación).
+  function costoBarrido(corridas) {
+    const dias = {}, SUMA = ['', 'seleccion', 'redaccion', 'notas_tarjetas', 'investigacion_tarjetas'];
+    for (const c of corridas || []) { if (!SUMA.includes(c.tipo || '')) continue; const d = dias[c.fecha] = dias[c.fecha] || { usd: 0, notas: 0 }; d.usd += c.costo_usd || 0; if (c.tipo === 'notas_tarjetas') d.notas = 1; }
+    const u = Object.keys(dias).filter(f => dias[f].notas).sort().slice(-7).map(f => dias[f].usd);
+    return u.length ? u.reduce((a, b) => a + b, 0) / u.length : null;
+  }
   VISTAS.barrido = async () => {
+    let costo = null; try { costo = costoBarrido((await leerJSON('data/costos.json', { corridas: [] })).datos.corridas); } catch (e) { /* sin datos: se muestra la cifra medida el 28 dic 2026 */ }
+    const precio = 'US$ ' + (costo || 0.53).toFixed(2).replace('.', ',');
     vista.innerHTML = `<div class="bloque"><div class="bh"><h2>Correr el barrido ahora</h2></div><div class="bc">
-      <p class="ayuda">El barrido corre solo todas las mañanas. Úselo a mano solo si hace falta (por ejemplo, después de agregar una búsqueda urgente). Cada corrida cuesta unos US$ 0,03 de API. Solo usted puede hacerlo: la página pública no tiene este botón.</p>
+      <p class="ayuda">El barrido corre solo todas las mañanas. Úselo a mano solo si hace falta (por ejemplo, después de agregar una búsqueda urgente). Cada corrida cuesta unos ${precio} de API${costo ? ' (promedio de los últimos días: selección, redacción de NOTAS e investigación)' : ''}. Solo usted puede hacerlo: la página pública no tiene este botón.</p>
       <div id="r-paso"><button class="btn btn-mc" id="r-1" type="button">Correr el barrido</button></div></div></div>`;
-    document.getElementById('r-1').onclick = () => { document.getElementById('r-paso').innerHTML = '<p>¿Confirma? Se gastan unos US$ 0,03.</p><button class="btn btn-mc me-2" id="r-si" type="button">Sí, correrlo</button><button class="btn btn-outline-secondary" id="r-no" type="button">Cancelar</button>';
+    document.getElementById('r-1').onclick = () => { document.getElementById('r-paso').innerHTML = '<p>¿Confirma? Se gastan unos ' + precio + '.</p><button class="btn btn-mc me-2" id="r-si" type="button">Sí, correrlo</button><button class="btn btn-outline-secondary" id="r-no" type="button">Cancelar</button>';
       document.getElementById('r-no').onclick = VISTAS.barrido;
       document.getElementById('r-si').onclick = async () => { try { const r = await gh('/actions/workflows/barrido-diario.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
         if (r.status !== 204) throw new Error('GitHub no aceptó el pedido (' + r.status + ').');
