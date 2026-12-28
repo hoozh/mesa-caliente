@@ -242,153 +242,27 @@
       "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
       "ejemplo": "https://www.winamax.es/x-mas_fever",
       "origen": "automatica"
+    },
+    {
+      "nombre": "pokerstrategy.com",
+      "dominio": "pokerstrategy.com",
+      "detectada": "2026-12-27",
+      "detectada_texto": "detectada el 27 de diciembre de 2026",
+      "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
+      "ejemplo": "https://www.pokerstrategy.com/news/world-of-poker/368k-paid-out-to-satellite-and-free-ticket-winners-in-the-coinmillion/",
+      "origen": "automatica"
+    },
+    {
+      "nombre": "somuchpoker.com",
+      "dominio": "somuchpoker.com",
+      "detectada": "2026-12-27",
+      "detectada_texto": "detectada el 27 de diciembre de 2026",
+      "motivo": "Enlazada desde 3 artículos distintos en los últimos 14 días.",
+      "ejemplo": "https://somuchpoker.com/news/chenxiang-miao-wins-wpt-world-championship-2026",
+      "origen": "automatica"
     }
   ],
   "menciones": [
-    {
-      "dominio": "pokerstars.com",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/2026-ept-prague-main-event-becomes-second-largest/",
-      "enlace": "https://www.pokerstars.com/poker/learn/news/ept-prague-seven-figures-for-champion-in-second-biggest-main-event-ever/",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "opgr.org",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/2026-ept-prague-main-event-becomes-second-largest/",
-      "enlace": "https://opgr.org",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "enjoypuntadeleste.uy",
-      "articulo": "https://codigopoker.com/noticias/torneos/uruguay/enjoy-punta-del-este/sturzenegger-senior-gran-final-millonaria",
-      "enlace": "https://enjoypuntadeleste.uy/enjoypokertour/",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "thehendonmob.com",
-      "articulo": "https://codigopoker.com/entrevistas/gaspi-fernandez-destapa-el-lado-b",
-      "enlace": "https://Pokerdb.thehendonmob.com/Player.php?A=R&Amp;N=782385",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "ggpoker.com",
-      "articulo": "https://codigopoker.com/noticias/torneos/punta-cana/ggpoker-wsop-arturo-vidal",
-      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "legalsportsreport.com",
-      "articulo": "https://www.pokernewsdaily.com/stakeus-halt-us-registrations-cut-creator-49330/",
-      "enlace": "https://www.legalsportsreport.com/290655/report-stake-ending-us-customer-sign-ups-friday/",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "opgr.org",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/clubs-poker-brings-out-holiday-spirit-three-part/",
-      "enlace": "https://opgr.org",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1798771-australian-poker-tour-brings-high-stakes-action-back-to-melbourne",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "crownmelbourne.com.au",
-      "articulo": "https://www.cardplayer.com/poker-news/1798771-australian-poker-tour-brings-high-stakes-action-back-to-melbourne",
-      "enlace": "https://www.crownmelbourne.com.au/hotels/crown-metropol",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "australianpokertour.com.au",
-      "articulo": "https://www.cardplayer.com/poker-news/1798771-australian-poker-tour-brings-high-stakes-action-back-to-melbourne",
-      "enlace": "https://australianpokertour.com.au/Home",
-      "fecha": "2026-12-11"
-    },
-    {
-      "dominio": "bloomberg.com",
-      "articulo": "https://www.pokerlistings.com/news/stake-us-stops-accepting-new-poker-players",
-      "enlace": "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1799619-ben-bencb-rolle-takes-on-the-cash-game-elite",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "crownmelbourne.com.au",
-      "articulo": "https://www.pokermedia.com.au/2026/12/10/crown-releases-full-schedule-for-2027-aussie-millions-as-festival-expands-to-25-events/",
-      "enlace": "https://www.crownmelbourne.com.au/getmedia/d378a9fa-c648-432f-a016-9e0f72460c04/crown-melbourne-casino-aussie-millions-apr-may_tournament-calendar.pdf",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "pokerindustrypro.com",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/ggpoker-brings-back-100m-winter-giveaway-series/",
-      "enlace": "https://pokerindustrypro.com/news/article/220304-ggpokers-new-winter-series-comes-5-million-add-on",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "ggpoker.com",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/ggpoker-brings-back-100m-winter-giveaway-series/",
-      "enlace": "https://ggpoker.com/blog/over-46m-in-giveaway-prizes-across-ggpokers-end-of-year-and-new-year-promotions/",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "libsyn.com",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
-      "enlace": "http://pokernews.libsyn.com",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "podbean.com",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
-      "enlace": "https://www.podbean.com/podcast-detail/n9qrv-418bb/PokerNews-Podcast",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "player.fm",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
-      "enlace": "https://player.fm/series/pokernews-podcast",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "stitcher.com",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
-      "enlace": "https://www.stitcher.com/podcast/ibus-media/pokernews-podcast",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "soundcloud.com",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1021-jeff-platt-nick-palma-shaun-deeb-52994.htm",
-      "enlace": "https://soundcloud.com/pokernewspodcast",
-      "fecha": "2026-12-12"
-    },
-    {
-      "dominio": "pokernews.com",
-      "articulo": "https://www.pokernewsdaily.com/diamond-poker-series-unveils-23event-plo-49334/",
-      "enlace": "https://www.pokernews.com/news/2026/12/diamond-poker-series-plo-grand-slam-batumi-2027-52979.htm",
-      "fecha": "2026-12-13"
-    },
-    {
-      "dominio": "ggpoker.com",
-      "articulo": "https://codigopoker.com/noticias/torneos/wsop/negreanu-kabrhel-pelea-wsop",
-      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
-      "fecha": "2026-12-13"
-    },
-    {
-      "dominio": "ggpoker.com",
-      "articulo": "https://codigopoker.com/noticias/torneos/wsop/us50-millone-nuevo-moneymaker",
-      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
-      "fecha": "2026-12-13"
-    },
-    {
-      "dominio": "opgr.org",
-      "articulo": "https://pokerfuse.com/latest-news/2026/12/ggpoker-brings-back-100m-winter-giveaway-series/",
-      "enlace": "https://opgr.org",
-      "fecha": "2026-12-13"
-    },
     {
       "dominio": "pokercoaching.com",
       "articulo": "https://www.cardplayer.com/poker-news/1800274-jonas-hagstrom-wins-european-poker-tour-prague-main-event",
@@ -1042,6 +916,216 @@
       "articulo": "https://www.poker-red.com/noticias/cuanto-han-ganado-las-wsop-paradise-pese-a-sus-millonarios-overlays",
       "enlace": "https://pokerfuse.com/latest-news/2026/12/how-profitable-was-2026-wsop-paradise-festival/",
       "fecha": "2026-12-24"
+    },
+    {
+      "dominio": "copelandfuneralhomes.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/former-full-tilt-poker-pro-paul-wolfe-passes-away-53076.htm",
+      "enlace": "https://www.copelandfuneralhomes.com/obituary/Paul-Wolfe",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "thehendonmob.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/former-full-tilt-poker-pro-paul-wolfe-passes-away-53076.htm",
+      "enlace": "https://pokerdb.thehendonmob.com/player.php?a=r&n=14462&sort=prize&dir=desc",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.pokerlistings.com/news/pokerstars-live-2026-review-ept-2027-buy-in",
+      "enlace": "https://www.pokernews.com/news/2026/12/pokerstars-live-year-in-review-2026-52775.htm",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "pokerstarslive.com",
+      "articulo": "https://www.pokerlistings.com/news/pokerstars-live-2026-review-ept-2027-buy-in",
+      "enlace": "https://www.pokerstarslive.com/pokerstarsopen/campione/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "libsyn.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm",
+      "enlace": "http://pokernews.libsyn.com",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "podbean.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm",
+      "enlace": "https://www.podbean.com/podcast-detail/n9qrv-418bb/PokerNews-Podcast",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "player.fm",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm",
+      "enlace": "https://player.fm/series/pokernews-podcast",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "stitcher.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm",
+      "enlace": "https://www.stitcher.com/podcast/ibus-media/pokernews-podcast",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "soundcloud.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm",
+      "enlace": "https://soundcloud.com/pokernewspodcast",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "pokerstarslive.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/pokerstars-live-year-in-review-2026-52775.htm",
+      "enlace": "https://www.pokerstarslive.com/pokerstarsopen/campione/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "capoker.com.ar",
+      "articulo": "https://codigopoker.com/noticias/agustin-cairo-ya-piensa-en-el-cap-2027-ahora-voy-a-defender-lo-que-consegui",
+      "enlace": "https://capoker.com.ar",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "ggpoker.com",
+      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/ggpoker/felipe-boianovsky-ggmillion-diciembre",
+      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "bsop.com.br",
+      "articulo": "https://codigopoker.com/noticias/torneos/bsop/mejores-momentos-bsop",
+      "enlace": "https://bsop.com.br/em-heads-up-de-satelitados-do-pokerstars-kaio-camargo-vence-gustavo-nicoletti-e-conquista-main-event-do-bsop-floripa/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo",
+      "enlace": "https://es.pokernews.com/noticias/2008/01/entrevista-trallero-reiser-santi-torres-1512.htm",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "pokerstars.es",
+      "articulo": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo",
+      "enlace": "https://www.pokerstars.es/poker/news/news/sunday-million-20-aniversario-maceiras-turko-man/",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "pokerstrategy.com",
+      "articulo": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo",
+      "enlace": "https://www.pokerstrategy.com/es/video/?query=sobraoboy",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "educapoker.com",
+      "articulo": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo",
+      "enlace": "https://educapoker.com/noticias/entrevistas-10-aniversario-educapoker-raul-mestre",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "sky-crown-casino-online.net",
+      "articulo": "https://www.poker-red.com/noticias/shipitplz-convierte-una-entrada-gratuita-en-91.285-USD-en-el-coinmillion",
+      "enlace": "https://sky-crown-casino-online.net",
+      "fecha": "2026-12-25"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://www.pokerlistings.com/news/kpc-poker-jeju-january-2027-yokosawa-liu-luther",
+      "enlace": "https://www.pokernews.com/news/2026/12/kpc-poker-jeju-january-2027-confirmed-players-53073.htm",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "somuchpoker.com",
+      "articulo": "https://www.pokerlistings.com/news/kpc-poker-jeju-january-2027-yokosawa-liu-luther",
+      "enlace": "https://somuchpoker.com/news/kpc-poker-jeju-2027-players-trophies-promotions",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "cardplayer.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-6-industry-searches-for-answers-to-unreg-52941.htm",
+      "enlace": "https://www.cardplayer.com/poker-news/1646389-offshore-poker-sites-ordered-out-of-michigan",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "next.io",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-6-industry-searches-for-answers-to-unreg-52941.htm",
+      "enlace": "https://next.io/news/features/blask-which-enforcement-approaches-curb-offshore-gambling/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1809680-watch-poker-player-caught-swapping-cards-at-japan-card-club",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "ggpoker.com",
+      "articulo": "https://codigopoker.com/noticias/torneos/punta-cana/wsop-super-circuit-latam-un-mes",
+      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "gov.ar",
+      "articulo": "https://codigopoker.com/noticias/buenos-aires-apuestas-online-ilegales",
+      "enlace": "http://boletin.mseg.gba.gov.ar/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "pokerstars.es",
+      "articulo": "https://www.poker-red.com/noticias/historia-del-poker-espanol-ii-una-generacion-para-la-historia",
+      "enlace": "https://www.pokerstars.es/poker/news/news/historia-del-estrellas-poker-tour-madrid-2/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "wsop.com",
+      "articulo": "https://www.poker-red.com/noticias/historia-del-poker-espanol-ii-una-generacion-para-la-historia",
+      "enlace": "https://www.wsop.com/news/adrian-mateos-goes-on-a-heater-in-wsop-summer-solstice/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "educapoker.com",
+      "articulo": "https://www.poker-red.com/noticias/historia-del-poker-espanol-ii-una-generacion-para-la-historia",
+      "enlace": "https://educapoker.com/noticias/raul-mestre-firma-un-ept-montecarlo-para-el-recuerdo",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "pokerstrategy.com",
+      "articulo": "https://pokernoticias.com/coinpoker-expulsa-a-jugadores-que-usaban-inteligencia-2hd3/",
+      "enlace": "https://www.pokerstrategy.com/news/world-of-poker/coinpoker-bans-players-for-using-custom-built-llm-real-time-assistance/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "pokerlistings.com",
+      "articulo": "https://pokernoticias.com/coinpoker-expulsa-a-jugadores-que-usaban-inteligencia-2hd3/",
+      "enlace": "https://www.pokerlistings.com/news/hud-is-done-coinpoker-updated-policies-for-third-party-tools-software",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "somuchpoker.com",
+      "articulo": "https://pokernoticias.com/coinpoker-expulsa-a-jugadores-que-usaban-inteligencia-2hd3/",
+      "enlace": "https://somuchpoker.com/news/coinpoker-bans-bots-and-refunds",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "thehendonmob.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-7-whirlwind-year-for-maurice-hawkins-52949.htm",
+      "enlace": "https://pokerdb.thehendonmob.com/player.php?a=r&n=36583",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "pokernews.com",
+      "articulo": "https://pokernoticias.com/phil-hellmuth-y-tony-g-apuestan-us-100-000-cada-uno-al-f7r1/",
+      "enlace": "https://www.pokernews.com/news/2026/12/heated-rivalry-tony-g-phil-hellmuth-bet-on-nvidia-stock-53077.htm",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "stockanalysis.com",
+      "articulo": "https://pokernoticias.com/phil-hellmuth-y-tony-g-apuestan-us-100-000-cada-uno-al-f7r1/",
+      "enlace": "https://stockanalysis.com/stocks/nvda/history/",
+      "fecha": "2026-12-27"
+    },
+    {
+      "dominio": "wsop.com",
+      "articulo": "https://codigopoker.com/noticias/wsop-paradise-hammer-polemica-garantizados",
+      "enlace": "https://www.wsop.com/",
+      "fecha": "2026-12-27"
     }
   ]
 }

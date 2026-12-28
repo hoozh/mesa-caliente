@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tema: Lucas Jumalon · Mesa Caliente</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../noticia.css">
+<script>try { var tema = localStorage.getItem('mc-tema'); if (tema) document.documentElement.setAttribute('data-theme', tema); } catch (e) {}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap top">
+    <a class="logo" href="../index.html"><span class="chip" aria-hidden="true"></span><b>Mesa Caliente</b></a>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="b-tema" type="button" aria-label="Cambiar entre tema claro y oscuro">◐</button>
+  </div>
+</header>
+
+<main class="wrap nota">
+  <p class="sec">Tema caliente</p>
+  <h1>Tema: Lucas Jumalon</h1>
+  <p class="fecha">25 de diciembre de 2026</p>
+
+
+  <div class="cuerpo">
+  </div>
+
+  <h2>Novedades</h2>
+  <ul class="novedades">
+    <li>Alex Foxen ganó el Super Main Event de WSOP Paradise en Nassau, Bahamas, el 17 de diciembre, con buy-in de US$26.000, 2.033 entradas y pozo de US$50.825.000; cobró US$8.000.000, es su quinto brazalete, ganó el título de Jugador del Año de la WSOP 2026 y lidera el Global Poker Index con US$17.988.440 en ganancias en vivo del año. <a href="https://pokernoticias.com/es-alex-foxen-el-mejor-del-mundo-us-8-millones-quinto-cgko/" target="_blank" rel="noopener">Poker Noticias ↗</a></li>
+    <li>El nuevo formato del WSOP POY suma puntos de WSOP Las Vegas, WSOP Europe y WSOP Paradise en un mismo ranking; solo cuentan los mejores 15 cobros de cada jugador y se consideran factores como el tamaño del buy-in y del field para recompensar high stakes. <a href="https://codigopoker.com/noticias/torneos/wsop/alex-foxen-wsop-poy-2026" target="_blank" rel="noopener">Código Poker ↗</a></li>
+  </ul>
+
+  <p class="volver"><a href="../index.html">← Volver a Mesa Caliente</a></p>
+</main>
+<script>
+document.getElementById('b-tema').onclick = function () {
+  var r = document.documentElement, actual = r.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  var nuevo = actual === 'dark' ? 'light' : 'dark'; r.setAttribute('data-theme', nuevo);
+  try { localStorage.setItem('mc-tema', nuevo); } catch (e) {}
+};
+</script>
+</body>
+</html>

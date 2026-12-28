@@ -1,0 +1,1298 @@
+{
+  "fecha": "2026-12-25",
+  "titulo": "25 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-25T12:00:31Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "25 dic 2026",
+          "titulo": "Paul Wolfe, pro de Full Tilt Poker durante la época de bonanza",
+          "resumen": "Acumuló $378,957 en ganancias en torneos en vivo.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-25",
+              "url": "https://www.pokernews.com/news/2026/12/former-full-tilt-poker-pro-paul-wolfe-passes-away-53076.htm",
+              "hora": "02:00"
+            }
+          ],
+          "cuerpo": "Wolfe descubrió su pasión por el poker en sus cuarenta años y construyó una carrera profesional con Full Tilt Poker, donde pasó más de una década viajando por Estados Unidos y el mundo para jugar en torneos. Según The Hendon Mob, acumuló $378,957 en ganancias en torneos en vivo desde 2002, con su último cobro en 2014. Su mejor resultado fue un cuarto puesto en el Main Event de $10,000 de Showdown at the Sands en Atlantic City en 2003, por el cual cobró $106,700.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/ddbdb94baf.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/ddbdb94baf.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/former-full-tilt-poker-pro-paul-wolfe-passes-away-53076.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Paul Wolfe, pro de Full Tilt Poker durante la época de bonanza",
+            "resumen": "Acumuló $378,957 en ganancias en torneos en vivo.",
+            "cuerpo": "Wolfe descubrió su pasión por el poker en sus cuarenta años y construyó una carrera profesional con Full Tilt Poker, donde pasó más de una década viajando por Estados Unidos y el mundo para jugar en torneos. Según The Hendon Mob, acumuló $378,957 en ganancias en torneos en vivo desde 2002, con su último cobro en 2014. Su mejor resultado fue un cuarto puesto en el Main Event de $10,000 de Showdown at the Sands en Atlantic City en 2003, por el cual cobró $106,700."
+          },
+          "version_notas": {
+            "titulo": "Falleció Paul Wolfe, exprofesional de Full Tilt Poker, a los 63 años",
+            "resumen": "Paul Wolfe, conocido como profesional de Full Tilt Poker durante la época de bonanza del poker, falleció el 21 de noviembre a los 63 años. En torneos en vivo acumuló $378,957 en ganancias.",
+            "cuerpo": "Wolfe murió tras una dura batalla contra el cáncer, de acuerdo con el [obituario](https://www.copelandfuneralhomes.com/obituary/Paul-Wolfe) que publicó la funeraria Copeland Funeral Homes. Había nacido el 25 de junio de 1963 en el condado de Delaware, Pennsylvania, creció en West Chester y se graduó de West Chester East High School en 1982.\nEmpezó su carrera adquiriendo un negocio en la costa de Jersey y luego se mudó a Key West, Florida. Descubrió la pasión por el poker en sus cuarenta y pasó más de una década viajando por Estados Unidos y el mundo para jugar torneos como profesional de Full Tilt Poker.\nSus resultados en vivo suman $378,957 desde 2002, de acuerdo con The Hendon Mob, como recoge [PokerNews](https://www.pokernews.com/news/2026/12/former-full-tilt-poker-pro-paul-wolfe-passes-away-53076.htm). Su mejor resultado fue un cuarto lugar en el Showdown at the Sands $10,000 Main Event de 2003 en Atlantic City, por $106,700, y su última ganancia en efectivo en un torneo en vivo llegó en 2014.\nWolfe también era una figura habitual en Full Tilt Poker online, una sala que perdió su [licencia el 30 de junio de 2011](https://en.wikipedia.org/wiki/Howard_Lederer) y dejó de aceptar jugadores internacionales. En 2007 escribió una columna de Tips From the Full Tilt Pros. Sobre el juego, Wolfe afirmaba que “con frecuencia el poker no se trata tanto de las cartas que tienes, sino de saber cómo juega tu rival”, y que “la autoconciencia es una parte importante de cualquier empeño, pero en el poker saber de tu rival es tan importante como conocerte a ti mismo”.\nEstuvo casado 20 años con Dawn Dunstan, fue padre de Kaley y abuelo de Jovie, nacida en 2012, y amaba a los Eagles y a los Flyers. El obituario lo describe así: “Paul era un emprendedor de corazón, siempre astuto, carismático y ambicioso”, y añade que “vivió la vida a su manera y siempre fue genuinamente él mismo”. La celebración de su vida será el 30 de enero de 2027 en Bethlehem Church, en Thornton, PA: la velación comenzará a las 10:00 a.m. y el servicio, a las 11:00 a.m.",
+            "tipo_nota": "E",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 2,
+            "por_confirmar": [
+              "Nacionalidad de Paul Wolfe: las fuentes dan su lugar de nacimiento y residencia, pero no la nacionalidad, y no se escribió.",
+              "Año del fallecimiento: las fuentes dan el 21 de noviembre y la edad (63 años), pero no el año; la fecha de la noticia (25 de diciembre de 2026) no es la fecha del hecho.",
+              "Lugar del fallecimiento: no figura en las fuentes recibidas.",
+              "Origen de las dos citas de Wolfe sobre el juego: PokerNews las atribuye a él, pero no indica en qué texto o fecha las dijo; no se vinculan a la columna de 2007.",
+              "The Hendon Mob no se enlazó porque no es una fuente recibida."
+            ],
+            "costo_usd": 0.14723
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "25 dic 2026",
+          "titulo": "PokerStars Live cierra 2026 con récord de fields; EPT 2027 con buy-in mínimo de €5.000",
+          "resumen": "PokerStars Live finalizó 2026 con el EPT Praga en diciembre registrando campos récord. El calendario del EPT para 2027 será completamente europeo, con el Main Event del Irish Open atrayendo 5.003 entradas.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2026-12-25",
+              "url": "https://www.pokerlistings.com/news/pokerstars-live-2026-review-ept-2027-buy-in",
+              "hora": "05:05"
+            }
+          ],
+          "cuerpo": "PokerStars Live cerró 2026 con el EPT Praga en diciembre, acumulando resultados a lo largo de 12 meses en cuatro continentes. El Irish Open en Dublín, celebrado del 26 de marzo al 6 de abril, registró 5.003 entradas en su Main Event de €1.150, superando ampliamente la garantía de €2.500.000 y generando un pozo de €4.852.910. Narcis Nedelcu ganó el torneo tras un acuerdo de cinco vías, cobrando €336.798.\n\nEl circuito PokerStars también marcó récords en España. Málaga atrajo 1.753 entradas, superando los 1.636 del año anterior, con un pozo de €1.682.880. Oskar Bilstad se llevó el título y €178.840 en un acuerdo de tres vías.\n\nPara 2027, el calendario del EPT se concentrará completamente en Europa, continuando con el formato que ha demostrado su éxito en 2026."
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "24 dic 2026",
+          "titulo": "WSOP 2026 marca hito con cobertura en ESPN y nueva producción",
+          "resumen": "Las World Series of Poker regresaron a ESPN en 2026 tras un rediseño importante, que incluyó un nuevo escenario, nuevo equipo de producción y mejor formato de cobertura de la mesa final.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-24",
+              "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-8-wsop-overhaul-welcomed-main-event-espn-52884.htm",
+              "hora": "14:00"
+            }
+          ],
+          "cuerpo": "La cobertura de la mesa final del Main Event también fue reformada, brindando a los televidentes una experiencia mejorada. Los cambios marcaron un hito importante en la difusión televisiva del poker profesional en la región.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/bd1668ed85.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/bd1668ed85.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-8-wsop-overhaul-welcomed-main-event-espn-52884.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "WSOP 2026 marca hito con cobertura en ESPN y nueva producción",
+            "resumen": "Las World Series of Poker regresaron a ESPN en 2026 tras un rediseño importante, que incluyó un nuevo escenario, nuevo equipo de producción y mejor formato de cobertura de la mesa final.",
+            "cuerpo": "La cobertura de la mesa final del Main Event también fue reformada, brindando a los televidentes una experiencia mejorada. Los cambios marcaron un hito importante en la difusión televisiva del poker profesional en la región."
+          },
+          "version_notas": {
+            "titulo": "Las WSOP vuelven a ESPN en 2026 con un escenario nuevo y una producción renovada",
+            "resumen": "Las World Series of Poker regresaron a ESPN en 2026 con una producción renovada y un nuevo escenario de 25.000 pies cuadrados, llamado “mothership stage”. La mesa final del Main Event se transmitió con retraso.",
+            "cuerpo": "El regreso a ESPN llegó con cambios en la puesta en escena. El nuevo escenario, el “mothership stage”, mide 25.000 pies cuadrados, y la cobertura sumó una producción renovada, según detalla [PokerNews](https://www.pokernews.com/news/2026/12/top-stories-of-2026-8-wsop-overhaul-welcomed-main-event-espn-52884.htm) en su repaso de las historias del año.\nEn la cabina siguieron dos voces conocidas: Lon McEachern y Norman Chad regresaron como comentaristas. El programa previo al evento es nuevo y se llama The Countdown, conducido por Jeff Platt. David Williams participó en ese espacio y también visitó la cabina de comentarios.\nLa mesa final del Main Event se emitió con retraso. En agosto, Bruce Buffer fue el anunciador del “Shuffle Up and Deal” de esa mesa final.\nLa WSOP y ESPN firmaron en marzo un acuerdo de varios años. Sobre el regreso, Ty Stewart dijo que volver a ESPN permite mostrar “el drama humano del Main Event como nunca”. La cobertura del Main Event quedó tras un muro de pago.\nComo contexto, la cobertura de la serie estuvo en CBS desde 2021, de modo que 2026 marca un cambio de cadena.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 1,
+            "por_confirmar": [
+              "Nacionalidad de Lon McEachern, Norman Chad, Jeff Platt, David Williams, Bruce Buffer y Ty Stewart (la fuente recibida no la da).",
+              "Cargo de Ty Stewart (la fuente recibida no lo indica).",
+              "Fecha exacta del acuerdo de marzo y de la mesa final del Main Event en agosto; la fuente recibida da solo el mes.",
+              "Cuánto fue el retraso de la transmisión de la mesa final del Main Event.",
+              "Plataforma y precio del muro de pago de la cobertura del Main Event.",
+              "Sede del escenario “mothership stage” (no figura en los hechos).",
+              "Cómo es el “mejor formato de cobertura de la mesa final” que menciona la bajada: la fuente solo confirma la transmisión con retraso."
+            ],
+            "costo_usd": 0.044256
+          }
+        },
+        {
+          "clasificacion": "discusion",
+          "fecha": "25 dic 2026",
+          "titulo": "Garrett Adelstein reavive polémica de Robbi Jade Lew con análisis de cinco horas",
+          "resumen": "Cuatro años después de que dividiera a la comunidad, Garrett Adelstein publicó un documental de casi cinco horas en YouTube analizando la polémica mano contra Robbi Jade Lew del 29 de septiembre de 2022 en Hustler Casino Live.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-25",
+              "url": "https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew"
+            }
+          ],
+          "cuerpo": "Garrett Adelstein volvió a la controvertida mano que enfrentó contra Robbi Jade Lew en Hustler Casino Live el 29 de septiembre de 2022, publicando un documental de casi cinco horas titulado \"Did Robbi CHEAT?!\" en su canal de YouTube.\n\nEn aquella mano, Adelstein estaba all-in en el turn con 8♣ 7♣ (un proyecto de escalera y color abiertos) en un board de T♥ T♣ 9♣ 3♥. Robbi pagó los $109,000 restantes con J♣ 4♥ (jota alta). Se jugó el river dos veces y Adelstein no mejoró su mano, perdiendo un bote de $269,000. Tras el enfrentamiento, Adelstein recuperó $135,000 que había invertido en la mano.\n\nEl análisis de Adelstein mantiene su posición respecto al incidente, que sigue siendo materia de debate en la comunidad del poker cuatro años después.",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/image-hd%20%286%29.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/image-hd%20%286%29.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Garrett Adelstein reavive polémica de Robbi Jade Lew con análisis de cinco horas",
+            "resumen": "Cuatro años después de que dividiera a la comunidad, Garrett Adelstein publicó un documental de casi cinco horas en YouTube analizando la polémica mano contra Robbi Jade Lew del 29 de septiembre de 2022 en Hustler Casino Live.",
+            "cuerpo": "Garrett Adelstein volvió a la controvertida mano que enfrentó contra Robbi Jade Lew en Hustler Casino Live el 29 de septiembre de 2022, publicando un documental de casi cinco horas titulado \"Did Robbi CHEAT?!\" en su canal de YouTube.\n\nEn aquella mano, Adelstein estaba all-in en el turn con 8♣ 7♣ (un proyecto de escalera y color abiertos) en un board de T♥ T♣ 9♣ 3♥. Robbi pagó los $109,000 restantes con J♣ 4♥ (jota alta). Se jugó el river dos veces y Adelstein no mejoró su mano, perdiendo un bote de $269,000. Tras el enfrentamiento, Adelstein recuperó $135,000 que había invertido en la mano.\n\nEl análisis de Adelstein mantiene su posición respecto al incidente, que sigue siendo materia de debate en la comunidad del poker cuatro años después."
+          },
+          "version_notas": {
+            "titulo": "Garrett Adelstein reaviva la polémica con Robbi Jade Lew con un documental de casi cinco horas",
+            "resumen": "Garrett Adelstein publicó en YouTube “Did Robbi CHEAT?!”, un documental de casi cinco horas sobre su polémica mano contra Robbi Jade Lew, jugada el 29 de septiembre de 2022 en Hustler Casino Live.",
+            "cuerpo": "La mano se jugó en las mesas de Hustler Casino Live. Adelstein fue all-in en el turn con 8c 7c en un board Th Tc 9c 3h, con un combo draw de escalera a doble punta y color. Lew pagó con Jc 4h los $109,000 que le quedaban por detrás. Ambos acordaron correr dos veces el river y Adelstein no mejoró su mano en ninguna. El bote era de $269,000.\nDespués de conversar fuera de cámaras, Adelstein recuperó los $135,000 que había invertido y abandonó la partida. Esa salida es el origen de una discusión que, según recoge [Poker Red](https://www.poker-red.com/noticias/garrett-adelstein-dedica-casi-cinco-horas-a-la-polemica-con-robbi-jade-lew), el jugador retoma ahora en su documental.\nLa productora de Hustler Casino Live encargó entonces una investigación independiente. Las cámaras de seguridad captaron a Bryan Sagbigsal, empleado de la productora, retirando $15,000 en fichas del stack de Lew. Jacob 'Rip' Chavez, que compartía mesa esa noche, respaldaba a la jugadora. El informe, publicado en diciembre de 2022, concluyó que no existían pruebas concluyentes de trampas en esa mano ni en otra de la sesión. Lew llegó a someterse a un detector de mentiras.\nEn el documental, Adelstein pone en duda una de las explicaciones de Lew: que hubiera confundido su cuatro con un tres. También expone una teoría sobre la posible implicación de otros participantes y empleados del programa, un punto que Poker Red incluye entre lo nuevo del video.\nAdelstein ya había vuelto sobre el tema en 2025, cuando publicó el libro “Beneath the Cards”. Recordemos que el informe de 2022 no halló pruebas concluyentes de trampas, de modo que el análisis del documental es la versión del propio Adelstein.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha de publicación del documental en YouTube (la fecha de la noticia, 25 dic 2026, no es la del video).",
+              "Nacionalidad de Garrett Adelstein, Robbi Jade Lew, Jacob 'Rip' Chavez y Bryan Sagbigsal: la fuente no la da.",
+              "Enlace al video de YouTube y duración exacta del documental.",
+              "Quién realizó la investigación independiente y el enlace al informe de diciembre de 2022.",
+              "Qué participantes y empleados señala la teoría de Adelstein: la fuente no lo detalla.",
+              "Si el cuatro y el tres de la explicación de Lew corresponden a la mano mostrada: la fuente solo menciona la explicación.",
+              "Antecedentes de Poker Red y cualquier tarjeta anterior sobre esta polémica: no se recibieron."
+            ],
+            "costo_usd": 0.037863
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "24 dic 2026",
+          "titulo": "Snoop Dogg hace su debut en poker en el WPT World Championship de Wynn",
+          "resumen": "El Snoop Dogg hizo su debut en poker en el WPT World Championship disputado en Wynn Las Vegas, jugando contra figuras como Phil Ivey, Alexandra Botez y Doug Polk.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-24",
+              "url": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm",
+              "hora": "16:00"
+            }
+          ],
+          "cuerpo": "Snoop Dogg realizó su debut en poker en el World Poker Tour World Championship disputado en Wynn Las Vegas. El artista jugó contra conocidas figuras de la comunidad, incluyendo al Hall de la Fama Phil Ivey, la streamer Alexandra Botez y Doug Polk.\n\nEl evento también contó con múltiples ganadores de lado. Entre los campeones de side events se encontraban Marco Johnson, Clemen Deng, Taylor Paur, Bill Klein, Andrew Lichtenberger y Allen Kessler.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/d3c02b56b2.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/d3c02b56b2.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Snoop Dogg hace su debut en poker en el WPT World Championship de Wynn",
+            "resumen": "El Snoop Dogg hizo su debut en poker en el WPT World Championship disputado en Wynn Las Vegas, jugando contra figuras como Phil Ivey, Alexandra Botez y Doug Polk.",
+            "cuerpo": "Snoop Dogg realizó su debut en poker en el World Poker Tour World Championship disputado en Wynn Las Vegas. El artista jugó contra conocidas figuras de la comunidad, incluyendo al Hall de la Fama Phil Ivey, la streamer Alexandra Botez y Doug Polk.\n\nEl evento también contó con múltiples ganadores de lado. Entre los campeones de side events se encontraban Marco Johnson, Clemen Deng, Taylor Paur, Bill Klein, Andrew Lichtenberger y Allen Kessler."
+          },
+          "version_notas": {
+            "titulo": "Snoop Dogg hace su debut en poker en el WPT World Championship, disputado en Wynn Las Vegas",
+            "resumen": "Snoop Dogg hizo su debut en poker en el WPT World Championship, disputado en Wynn Las Vegas, donde se enfrentó a Phil Ivey, Alexandra Botez y Doug Polk.",
+            "cuerpo": "El WPT World Championship se disputó en Wynn Las Vegas y allí Snoop Dogg jugó sus primeras manos en un torneo de poker. En la mesa tuvo enfrente a Phil Ivey, Alexandra Botez y Doug Polk.\nEl debut se comenta en el episodio 1.029 del [PokerNews Podcast](https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-1029-wpt-snoop-dogg-tony-dunst-53075.htm), que hace un repaso del WPT World Championship.\nEl mismo episodio repasa a los ganadores del WPT Prime, del WPT World Championship, del Ladies Championship y del WPT Bay 101 Shooting Star.\nEntre los ganadores de eventos secundarios figuran Marco Johnson, Clemen Deng, Taylor Paur, Bill Klein, Andrew Lichtenberger y Allen Kessler.\nComo contexto, el 16 de diciembre de 2026 [PokerListings](https://www.pokerlistings.com/news/snoop-dogg-joins-wpt-brand-ambassador) informó que Snoop Dogg se unía como embajador del World Poker Tour y que jugaba cash con Phil Ivey.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha del WPT World Championship (la fuente no la da; la fecha de la noticia, 25 dic 2026, no es la del evento)",
+              "Nacionalidad de Snoop Dogg, Phil Ivey, Alexandra Botez y Doug Polk (la fuente no la indica)",
+              "Evento o mesa exacta en que Snoop Dogg jugó contra Ivey, Botez y Polk, y el resultado de su debut",
+              "Fecha de publicación del episodio 1.029 del PokerNews Podcast",
+              "Tipo de nota: la tarjeta sugiere B (anuncio de evento), pero los hechos describen un evento ya disputado y un repaso en podcast, por eso se usó A (industria, breve)"
+            ],
+            "costo_usd": 0.028925
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "24 dic 2026",
+          "titulo": "PokerStars Live 2026: récords de pozos y ganancias en 12 meses en cuatro continentes",
+          "resumen": "PokerStars Live finalizó 2026 con un año de récords, incluyendo el PokerStars Open Campione en Suiza que comenzó el año con 1.583 entradas en el Main Event de €1.100, y la promesa de repetir la sede en 2027.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-24",
+              "url": "https://www.pokernews.com/news/2026/12/pokerstars-live-year-in-review-2026-52775.htm",
+              "hora": "13:00"
+            }
+          ],
+          "cuerpo": "PokerStars Live completó un año en 2026, recorriendo 12 meses y cuatro continentes con eventos que superaron expectativas en campo y premios. El PokerStars Open Campione en Casino di Campione, Italia, abrió la temporada del 23 de enero al 1 de febrero con su segundo año consecutivo estableciendo nuevos estándares.\n\nEl Main Event de €1.100 reunió 1.583 entradas, superando ampliamente la garantía inicial. Elvir Nuhiu ganó el torneo, llevándose €200.640 como primer campeón del año de PokerStars Live. El éxito del evento confirmó el retorno de la parada a Lake Lugano para 2027, del 8 al 17 de enero.\n\nEl circuito continuó con el EPT París y otros hitos clave a lo largo del año, cerrando 2026 como el año más exitoso en términos de campos y premios para PokerStars Live.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/1dcfb324df.png",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/1dcfb324df.png",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/pokerstars-live-year-in-review-2026-52775.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "PokerStars Live 2026: récords de pozos y ganancias en 12 meses en cuatro continentes",
+            "resumen": "PokerStars Live finalizó 2026 con un año de récords, incluyendo el PokerStars Open Campione en Suiza que comenzó el año con 1.583 entradas en el Main Event de €1.100, y la promesa de repetir la sede en 2027.",
+            "cuerpo": "PokerStars Live completó un año en 2026, recorriendo 12 meses y cuatro continentes con eventos que superaron expectativas en campo y premios. El PokerStars Open Campione en Casino di Campione, Italia, abrió la temporada del 23 de enero al 1 de febrero con su segundo año consecutivo estableciendo nuevos estándares.\n\nEl Main Event de €1.100 reunió 1.583 entradas, superando ampliamente la garantía inicial. Elvir Nuhiu ganó el torneo, llevándose €200.640 como primer campeón del año de PokerStars Live. El éxito del evento confirmó el retorno de la parada a Lake Lugano para 2027, del 8 al 17 de enero.\n\nEl circuito continuó con el EPT París y otros hitos clave a lo largo del año, cerrando 2026 como el año más exitoso en términos de campos y premios para PokerStars Live."
+          },
+          "version_notas": {
+            "titulo": "PokerStars Live cierra 2026 con récords en cuatro continentes y volverá a Campione del 8 al 17 de enero de 2027",
+            "resumen": "PokerStars Live terminó 2026 con un año de récords en cuatro continentes, y el PokerStars Open regresará al Lago de Lugano del 8 al 17 de enero de 2027. La segunda edición en Campione, entre el 23 de enero y el 1 de febrero, reunió 1.583 entradas en el Main Event.",
+            "cuerpo": "La segunda edición del PokerStars Open Campione se jugó del 23 de enero al 1 de febrero en el Casino di Campione. Su Main Event, con buy-in de €1,100 y un garantizado de €1,000,000, sumó 1.583 entradas, y el campeón fue Elvir Nuhiu, de Suiza, que se llevó €200,640. El balance del año que publicó [PokerNews](https://www.pokernews.com/news/2026/12/pokerstars-live-year-in-review-2026-52775.htm) abre con esta cifra y confirma que la serie volverá a la misma sede.\nEn el EPT, Jorge Abreu ganó €1,148,600 en el Main Event de €5,300 de París, Roman Stoica cobró €825,000 en el de Monte Carlo y Manuel Ferrari se quedó con €1,002,488 en Barcelona, donde hubo 1.823 entradas. El resumen del año también recoge el Irish Open, con 5.003 entradas en el Main Event de €1,150 y un prize pool de €4,852,910; allí Narcis Nedelcu ganó €336,798 tras un acuerdo de cinco vías.\nEntre los PokerStars Open, Koen De Visscher ganó €220,800 en Namur, con 1.572 jugadores, y Oskar Bilstad se llevó €178,840 en Málaga, con 1.753 entradas. En Aix-en-Provence, Christopher Marcadet cobró €130,000 por el título del Main Event.\nEn el continente americano, Michael Linster ganó $126,705 en el Main Event de $1,100 del PokerStars Open Philadelphia, con 896 entradas. En Brasil, Aloísio Dourado ganó el Main Event del BSOP Summer Costa do Sauípe por R$550,000 ($99,000) tras un acuerdo heads-up, e Iago Botelho se llevó R$3 millones ($540,000) al ganar el BSOP Championship dentro del BSOP Millions Rio Quente.\nEn Asia, Mike Takayama ganó ₱15,530,000 (unos $255,533) en el APPT Manila. Otro dato del año fue el de Malte Henniges, de Alemania, que clasificó con un Gold Pass de $11 y llegó a la mesa final del Main Event del EPT Praga: es el primer ganador de un Gold Pass en alcanzar una mesa final de un Main.",
+            "tipo_nota": "D",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 5,
+            "por_confirmar": [
+              "Nacionalidad de Jorge Abreu, Michael Linster, Aloísio Dourado, Narcis Nedelcu, Roman Stoica, Koen De Visscher, Oskar Bilstad, Mike Takayama, Manuel Ferrari, Christopher Marcadet e Iago Botelho: la fuente no la da y no se escribió.",
+              "Fechas de todos los torneos distintos de Campione (EPT París, Monte Carlo, Barcelona y Praga, Irish Open, Namur, Málaga, Aix-en-Provence, Philadelphia, BSOP, APPT Manila): la fuente recibida no las da.",
+              "Puesto final de Malte Henniges en la mesa final del EPT Praga y premio que cobró.",
+              "Datos concretos que sustentan «récords» (pozos y ganancias) más allá de lo citado: la fuente recibida sólo lo afirma en general.",
+              "Tipo de nota: la tarjeta sugería B (anuncio), pero los hechos son un balance del año (D); el regreso a Campione 2027 va en el lead como dato de anuncio, sin más detalles de sede ni buy-ins.",
+              "Torneo o serie y jugadores de la tarjeta sin dato; se completaron las etiquetas a partir de la fuente."
+            ],
+            "costo_usd": 0.038334
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "25 dic 2026",
+          "titulo": "Historia del poker español (I): Una década que transformó el juego",
+          "resumen": "Poker Red publica una serie especial sobre la historia del poker en España en las últimas dos décadas, comenzando con 2011 y la mesa final del EPT Barcelona donde Tomeu Gomila \"Amatos\" disputó el título.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2026-12-25",
+              "url": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo"
+            }
+          ],
+          "cuerpo": "Poker Red publica un especial dividido en dos entregas que recorre dos décadas de historia del poker español, destacando momentos clave y protagonistas que moldearon el juego en el país.\n\nLa primera entrega comienza el 1 de septiembre de 2011, con una mesa final del EPT Barcelona en la que dos de los principales educadores del poker español en casa competían por el título. Tomeu Gomila, conocido por su alias \"Amatos\", fue uno de los primeros en mostrar sus cartas públicamente a través de videos educativos, explicando su estrategia de apertura y planes de apuesta.",
+          "region": "europa",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/00-Portada-Pastor-16x9.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/00-Portada-Pastor-16x9.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Historia del poker español (I): Una década que transformó el juego",
+            "resumen": "Poker Red publica una serie especial sobre la historia del poker en España en las últimas dos décadas, comenzando con 2011 y la mesa final del EPT Barcelona donde Tomeu Gomila \"Amatos\" disputó el título.",
+            "cuerpo": "Poker Red publica un especial dividido en dos entregas que recorre dos décadas de historia del poker español, destacando momentos clave y protagonistas que moldearon el juego en el país.\n\nLa primera entrega comienza el 1 de septiembre de 2011, con una mesa final del EPT Barcelona en la que dos de los principales educadores del poker español en casa competían por el título. Tomeu Gomila, conocido por su alias \"Amatos\", fue uno de los primeros en mostrar sus cartas públicamente a través de videos educativos, explicando su estrategia de apertura y planes de apuesta."
+          },
+          "version_notas": {
+            "titulo": "Poker Red inicia una serie sobre la historia del poker español con el EPT Barcelona de 2011",
+            "resumen": "Poker Red publica una serie especial sobre la historia del poker en España, y su primera entrega parte de la mesa final del EPT Barcelona del 1° de septiembre de 2011, en la que Tomeu Gomila 'Amatos' tenía el stack más grande.",
+            "cuerpo": "La primera parte de la serie, que [Poker Red](https://www.poker-red.com/noticias/historia-del-poker-espanol-i-una-decada-que-lo-cambio-todo) titula “Una década que lo cambió todo”, se detiene en la mesa final del EPT Barcelona, jugada el 1° de septiembre de 2011. Tomeu Gomila 'Amatos' llegó a esa mesa final con el stack más grande, y entre sus rivales estaba Raúl Mestre.\nEl repaso retrocede hasta mayo de 2001, cuando Carlos Mortensen se impuso a Dewey Tomko en el heads-up del Main Event de las WSOP. Mortensen superó un field de 613 jugadores, ganó $1,500,000 y se convirtió en el primer español en conquistar ese torneo.\nDespués llegó el efecto Moneymaker: Chris Moneymaker ganó el Main Event de las WSOP en el Binion's Horseshoe de Las Vegas, con un field de 839 jugadores y un premio de $2,500,000. Al año siguiente, el torneo pasó de esos 839 jugadores a 2.576.\nEn septiembre de 2004, el Casino Barcelona acogió la primera parada del European Poker Tour. Su primer Main Event reunió a 229 jugadores con una entrada de €1,000, y el sueco Alexander Stevic fue el primer campeón. Stevic perdió en poker online, en el aeropuerto de Copenhague, los €80,000 que había ganado y otros €11,000 de su bolsillo. Las retransmisiones del EPT en Eurosport y después en Antena 3 tuvieron como voz a Juan Manuel Pastor.\nLa serie también recuerda el 8 de julio de 2007, cuando Juan Maceiras ganó el Sunday Million de PokerStars con el nick “vietcong01” y se llevó $192,352.20. Ese mismo año, May Maceiras ganó la Gran Final del CEP y fue la primera persona en conquistar dos títulos del circuito. En diciembre de 2007, Armando Romano 'SobraoBoY' compartió sus sesiones de cash en video en PokerStrategy.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Nacionalidad de Tomeu Gomila 'Amatos' y de Raúl Mestre: la fuente no la da, por eso no se escribe.",
+              "Nacionalidad de Juan Maceiras, May Maceiras, Armando Romano y Juan Manuel Pastor: la fuente no la da.",
+              "Resultado final de Amatos en la mesa final del EPT Barcelona 2011: no está en los hechos recibidos.",
+              "Fecha de publicación de la serie y número de entregas previstas: la fuente recibida no los indica; la fecha de la noticia no se usa como fecha del evento.",
+              "Significado de la sigla CEP y año de la Gran Final ganada por May Maceiras: la fuente recibida no lo precisa (se ubica en 2007 según los hechos).",
+              "Tipo de nota: se mantiene A por tratarse de una publicación de medio sobre la historia del poker; no encaja en resultado ni anuncio de evento."
+            ],
+            "costo_usd": 0.059735
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "23 dic 2026",
+            "titulo": "888LIVE abre su temporada 2027 en Madrid con diez torneos desde €100",
+            "resumen": "El festival 888LIVE de Madrid, primera parada de 2027, se juega del 9 al 17 de enero en Casino Gran Via con buy-ins desde €100 y incluye un Main Event, eventos knockout y un High Roller de €1.500.",
+            "fuentes": [
+              {
+                "nombre": "PokerNews Brasil",
+                "fecha": "2026-12-23",
+                "url": "https://br.pokernews.com/noticias/2026/12/888live-madri-2027-programacao-68527.htm",
+                "hora": "15:30"
+              }
+            ],
+            "cuerpo": "888LIVE inicia su calendario 2027 en Madrid, del 9 al 17 de enero, en el Casino Gran Via, con diez eventos diseñados para atraer a jugadores de todos los niveles. El Opening Event de €220 comienza con clasificatorios los días 9 y 11 de enero, concluyendo el 12.\n\nEl programa incluye torneos knockout de múltiples buy-ins: el KO Rumble de €165 y el Mid Shot KO de €220 el 11 y 14 de enero respectivamente. Entre ambos se disputa el Mystery Bounty de €330, un torneo de dos días donde casi la mitad del buy-in financia los mystery bounties. Además, hay un Pot-Limit Omaha de €165 el viernes 15 de enero.\n\nEl High Roller de €1.500 es el único evento de cuatro dígitos, disputándose los dos últimos días del festival. La estructura promete atracciones competitivas para profesionales y recreacionales.",
+            "imagen": "https://pnimg.net/w/articles/0/6b2/900e490e48.png",
+            "imagenes": [
+              {
+                "url": "https://pnimg.net/w/articles/0/6b2/900e490e48.png",
+                "fuente": "PokerNews Brasil",
+                "enlace": "https://br.pokernews.com/noticias/2026/12/888live-madri-2027-programacao-68527.htm"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "888LIVE abre su temporada 2027 en Madrid con diez torneos desde €100",
+              "resumen": "El festival 888LIVE de Madrid, primera parada de 2027, se juega del 9 al 17 de enero en Casino Gran Via con buy-ins desde €100 y incluye un Main Event, eventos knockout y un High Roller de €1.500.",
+              "cuerpo": "888LIVE inicia su calendario 2027 en Madrid, del 9 al 17 de enero, en el Casino Gran Via, con diez eventos diseñados para atraer a jugadores de todos los niveles. El Opening Event de €220 comienza con clasificatorios los días 9 y 11 de enero, concluyendo el 12.\n\nEl programa incluye torneos knockout de múltiples buy-ins: el KO Rumble de €165 y el Mid Shot KO de €220 el 11 y 14 de enero respectivamente. Entre ambos se disputa el Mystery Bounty de €330, un torneo de dos días donde casi la mitad del buy-in financia los mystery bounties. Además, hay un Pot-Limit Omaha de €165 el viernes 15 de enero.\n\nEl High Roller de €1.500 es el único evento de cuatro dígitos, disputándose los dos últimos días del festival. La estructura promete atracciones competitivas para profesionales y recreacionales."
+            },
+            "version_notas": {
+              "titulo": "888LIVE abre su temporada 2027 en Madrid del 9 al 17 de enero con buy-ins desde €100",
+              "resumen": "El festival 888LIVE de Madrid, primera parada de 2027, se juega del 9 al 17 de enero en el Casino Gran Via. Los buy-ins van desde €100 e incluyen un Main Event de €888 y un High Roller de €1,500.",
+              "cuerpo": "El programa que publicó [PokerNews Brasil](https://br.pokernews.com/noticias/2026/12/888live-madri-2027-programacao-68527.htm) arranca con el Opening Event, de €220. Después vienen dos eventos knockout, el KO Rumble (€165) y el Mid Shot KO (€220), además del Mystery Bounty, de €330, y un Pot-Limit Omaha de €165.\nEn la parte alta del cronograma está el High Roller, con un buy-in de €1,500 y 80.000 fichas de stack inicial. El Big Shot cuesta €300 y el Closer, de €100, es el torneo más económico del festival.\nEl Main Event tiene un buy-in de €888, y todos los inscritos reciben 50.000 fichas.\nQuienes quieran clasificarse online tienen los satélites de $109, que se juegan los domingos y lunes hasta el 5 de enero.\nComo antecedente, Gorka Akerreta ganó el Main Event de enero de 2026 y cobró €50,000, tras clasificarse online por €55. Jake Collins se llevó €10,300 por el séptimo lugar en ese mismo torneo.",
+              "tipo_nota": "B",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Nacionalidad de Gorka Akerreta y de Jake Collins: la fuente no la da, por eso no se escribe.",
+                "Cantidad de torneos: el titular de la tarjeta dice «diez», pero la fuente recibida lista 9 eventos (8 más el Main Event); no se usó la cifra en el titular.",
+                "Fecha de cada torneo dentro del festival, incluida la del Main Event: la fuente recibida no las da.",
+                "Sede de la edición de enero de 2026: la fuente recibida no dice dónde se jugó.",
+                "Plataforma de los satélites de $109 y año de la fecha límite del 5 de enero: la fuente recibida no los especifica.",
+                "Torneo o serie: la tarjeta no trae dato; no hay enlace a la reseña de 888 porque no se recibió una URL verificada."
+              ],
+              "costo_usd": 0.03119
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "25 dic 2026",
+            "titulo": "BSOP 2026: cinco momentos que definieron la temporada y qué esperar en 2027",
+            "resumen": "El Circuito Brasileño de Poker 2026 fue marcado por momentos clave: el regreso a Florianópolis, el Main Event Summer con 854 entradas en Costa do Sauípe ganado por Aloisio Dourado sobre Jorge Romero de Chile, y el cierre con el Millions en San Pablo.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-25",
+                "url": "https://codigopoker.com/noticias/torneos/bsop/mejores-momentos-bsop"
+              }
+            ],
+            "cuerpo": "El BSOP 2026 abarcó desde su inicio junto al mar en Costa do Sauípe hasta su gran cierre en San Pablo con el BSOP Millions. La temporada incluyó el regreso esperado a Florianópolis, múltiples récords de asistencia y momentos para el circuito.\n\nEl Main Event del BSOP Summer reunió 854 entradas de R$5.000 en Costa do Sauípe. El chileno Jorge Romero fue el único extranjero en la mesa final, compuesta por ocho brasileños. Romero empezó quinto en fichas, llegó al heads-up y comenzó el duelo final con una leve ventaja. Aloisio Dourado se llevó el título y cobró R$600.000, mientras que Romero como runner-up recibió R$400.000. El pozo de R$3.577.772 fue el mayor para un torneo de este tipo fuera de San Pablo.\n\nDourado continuó su carrera ganadora en la temporada, consolidando su posición como uno de los mejores jugadores del circuito brasileño.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/23035448/Los-5-mejores-momentos-del-BSOP-que-dejo-el-2026.jpg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/23035448/Los-5-mejores-momentos-del-BSOP-que-dejo-el-2026.jpg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/bsop/mejores-momentos-bsop"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "BSOP 2026: cinco momentos que definieron la temporada y qué esperar en 2027",
+              "resumen": "El Circuito Brasileño de Poker 2026 fue marcado por momentos clave: el regreso a Florianópolis, el Main Event Summer con 854 entradas en Costa do Sauípe ganado por Aloisio Dourado sobre Jorge Romero de Chile, y el cierre con el Millions en San Pablo.",
+              "cuerpo": "El BSOP 2026 abarcó desde su inicio junto al mar en Costa do Sauípe hasta su gran cierre en San Pablo con el BSOP Millions. La temporada incluyó el regreso esperado a Florianópolis, múltiples récords de asistencia y momentos para el circuito.\n\nEl Main Event del BSOP Summer reunió 854 entradas de R$5.000 en Costa do Sauípe. El chileno Jorge Romero fue el único extranjero en la mesa final, compuesta por ocho brasileños. Romero empezó quinto en fichas, llegó al heads-up y comenzó el duelo final con una leve ventaja. Aloisio Dourado se llevó el título y cobró R$600.000, mientras que Romero como runner-up recibió R$400.000. El pozo de R$3.577.772 fue el mayor para un torneo de este tipo fuera de San Pablo.\n\nDourado continuó su carrera ganadora en la temporada, consolidando su posición como uno de los mejores jugadores del circuito brasileño."
+            },
+            "version_notas": {
+              "titulo": "BSOP 2026: Aloisio Dourado ganó el Main Event Summer y el Millions cerró la temporada en San Pablo",
+              "resumen": "Aloisio Dourado se llevó el título del Main Event del BSOP Summer y R$600,000, por delante de Jorge Romero (Chile), que cobró R$400,000. Ese fue uno de los momentos de una temporada 2026 que pasó por Florianópolis y terminó con el Millions en San Pablo.",
+              "cuerpo": "El Main Event del BSOP Summer reunió 854 entradas de R$5,000 en Costa do Sauípe y formó un pozo de R$3,577,772. Dourado ganó el título y R$600,000, mientras que Romero se quedó con R$400,000 y fue el único extranjero en una mesa final con ocho brasileños, como repasa [Código Poker](https://codigopoker.com/noticias/torneos/bsop/mejores-momentos-bsop) en su resumen de la temporada.\nOtro de los hitos fue el regreso del circuito a Florianópolis en septiembre, ocho años después de su última parada en esa ciudad. Kaio Camargo ganó allí el Main Event, de R$4,000, que contó con 892 entradas.\nEl cierre llegó con el BSOP Millions, que sumó 5.051 entradas de 1.871 jugadores distintos. Neymar Jr. ganó el 1-Day High Roller y cobró R$380,000, e Iago Botelho se impuso en el BSOP Championship y se llevó R$3,000,000 tras vencer a Yago Simplício. En el ranking general, Ax de Castro superó a Dourado en el tramo final y se quedó con el primer lugar.\nLa temporada 2027 tendrá ocho paradas. Arrancará con el BSOP Summer, del 22 al 30 de enero en Costa do Sauípe, Bahía, y cerrará con el BSOP Millions, del 12 al 27 de noviembre en San Pablo.\nPara ese primer festival del año, Código Poker informó el 19 de diciembre de que la grilla del BSOP Summer 2027 tendrá [53 eventos](https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027) en Costa do Sauípe.",
+              "tipo_nota": "D",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 4,
+              "por_confirmar": [
+                "Nacionalidad de Aloisio Dourado, Kaio Camargo, Iago Botelho, Yago Simplício, Ax de Castro y Neymar Jr.: la fuente no la da de forma directa, por eso no se escribe.",
+                "Fecha del Main Event del BSOP Summer 2026 y fechas del BSOP Millions 2026: la fuente recibida no las da.",
+                "Fecha exacta de la parada de Florianópolis en septiembre (solo se sabe el mes).",
+                "Tipo de nota: se usó D (resumen de temporada) y no C, porque los hechos cubren varios eventos y no un solo resultado individual."
+              ],
+              "costo_usd": 0.036962
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 16759,
+        "tokens_cache_escritura": 33008,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 7128,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.093659
+      },
+      "recoleccion": {
+        "corte": "2026-12-24T09:00:30Z",
+        "motivo_corte": "última corrida exitosa (2026-12-24 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 142,
+            "por_orden": 101,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 2,
+            "por_tematica": 15
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 16,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 4
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 11,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "GamblingNews": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 10,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 2,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 1,
+              "enviados": 1
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 6,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 4,
+              "enviados": 0
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 23,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 24,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 7
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 21,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 3
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 276,
+        "titulares_nuevos": 16,
+        "titulares_enviados": 16,
+        "pendientes_enviados": 16,
+        "articulos_abiertos": 18,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 17,
+        "fuentes_con_fallo": 1,
+        "fuentes_en_pausa": 3,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 4,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 16,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 4
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 11,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 0,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": true,
+            "prioritarios": 0,
+            "por_tematica": 10,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 5,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 4,
+            "por_fecha": 2,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 1,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 6,
+            "por_fecha": 6,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 4,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "fallo",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 1,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 23,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 7,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 24,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 7
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 3,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 21,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 16,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 4
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 11,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 10,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 2,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 1,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 6,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 4,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 23,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 24,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 7
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 21,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "Fallece Paul Wolfe, pro de Full Tilt Poker durante la época de bonanza",
+          "motivo": "nombre corregido: «Fallece Paul Wolfe» → «Paul Wolfe» (se quitó: Fallece)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Fallece Paul Wolfe, pro de Full Tilt Poker durante la época de bonanza",
+          "motivo": "edad no indicada por la fuente quitada (63 años)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Paul Wolfe, pro de Full Tilt Poker durante la época de bonanza",
+          "motivo": "párrafo del cuerpo sin respaldo en la fuente (quitado)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "WSOP 2026 marca hito con cobertura en ESPN y nueva producción",
+          "motivo": "párrafo del cuerpo sin respaldo en la fuente (quitado)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Tom Goldstein, abogado estelar, condenado a seis años de cárcel por fraude fiscal en poker",
+          "motivo": "cargo no indicado por la fuente en el título (fiscal)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Snoop Dogg hace su debut en poker en el WPT World Championship de Wynn",
+          "motivo": "superlativo quitado: «legendario»",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Agustín Cairó, Jugador del Año del Circuito Argentino de Poker 2026, enfocado en defender su corona en 2027",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "Agustín Cairó es Player of the Year del Circuito Argentino de Poker 2026"
+        },
+        {
+          "titulo": "Felipe Boianovsky, runner-up en el GGMillion$ High Roller de GGPoker",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título"
+        },
+        {
+          "titulo": "Jamie Gold anuncia WSOP Super Circuit Latin America en Punta Cana desde enero",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "Jamie Gold [nacionalidad a confirmar] anuncia WSOP Super Circuit Latin America en Punta Cana con paquete de viaje de $7,500"
+        },
+        {
+          "titulo": "\"Shipitplz\" convierte entrada gratuita en US$91.285 en el CoinMillion de CoinPoker",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "motivo": "formato de dólares corregido en 2 tarjeta(s) (US$/USD → $)"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «Winamax»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «Winamax»"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 10,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4198,
+        "tokens_salida": 479,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.006593
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 14,
+        "enviadas": 30,
+        "archivo": 14,
+        "rescatada": false,
+        "costo_usd": 0.006593,
+        "salas": 2
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 90930,
+        "aviso": ""
+      },
+      "temas": [
+        {
+          "tema": "Tema: Lucas Jumalon",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "Alex Foxen ganó el Super Main Event de WSOP Paradise en Nassau, Bahamas, el 17 de diciembre, con buy-in de US$26.000, 2.033 entradas y pozo de US$50.825.000; cobró US$8.000.000, es su quinto brazalete, ganó el título de Jugador del Año de la WSOP 2026 y lidera el Global Poker Index con US$17.988.440 en ganancias en vivo del año.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-25",
+              "url": "https://pokernoticias.com/es-alex-foxen-el-mejor-del-mundo-us-8-millones-quinto-cgko/",
+              "fuente": "Poker Noticias"
+            },
+            {
+              "aporta": "El nuevo formato del WSOP POY suma puntos de WSOP Las Vegas, WSOP Europe y WSOP Paradise en un mismo ranking; solo cuentan los mejores 15 cobros de cada jugador y se consideran factores como el tamaño del buy-in y del field para recompensar high stakes.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-25",
+              "url": "https://codigopoker.com/noticias/torneos/wsop/alex-foxen-wsop-poy-2026",
+              "fuente": "Código Poker"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 12561,
+        "tokens_salida": 6649,
+        "tokens_cache_escritura": 33008,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.087066
+      },
+      "registro": {
+        "hechos": 10,
+        "cambios_salas": 0,
+        "paises_confirmados": 0
+      },
+      "notas_tarjetas": {
+        "tarjetas": 9,
+        "hechas": 8,
+        "listas": 8,
+        "saltadas": {},
+        "costo_usd": 0.424495,
+        "investigacion_usd": 0.071253
+      }
+    }
+  ]
+}
