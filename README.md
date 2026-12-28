@@ -17,6 +17,7 @@ Clave: en GitHub, foto → **Settings** → **Developer settings** → **Persona
 
 | Sección | Qué edita |
 |---|---|
+| Herramientas | Todas las pantallas por grupo (la lista del menú sale de `GRUPOS`). El tema (automático, claro u oscuro) se elige arriba y se recuerda en el navegador. |
 | Menú y secciones | `config/sitio.json`: marca, secciones (nombre, orden, en el menú, en portada, cantidad, regla por sección del barrido, región, tipo o palabras) y botones con enlace. |
 | Instagram | Repositorio privado (`instagram/`): marca de prueba, cuentas y accesos (sin contraseñas), posteos con vista previa 1080×1350 e imagen descargable. Sin fotos de medios. |
 | Videos | Repositorio privado (`videos/`): noticias propuestas para video, guion por escenas editable a mano con vista previa instantánea (`docs/video/reproductor.html`), «Pedirle cambios a Claude» y versiones en MP4 1080×1920. Los genera el flujo **Generar video** (`mesa/video.py`): Claude escribe o corrige el guion (unos US$ 0,01; las cifras se controlan contra la noticia) y Chromium + ffmpeg lo renderizan. Voz en off con Piper (voces libres en español, sin costo), música propia, videos propios de fondo, marca y formato de video (`instagram/formatos.json`, lista editable) por video; botón «+ Nuevo video» para elegir cualquier noticia. Fotos propias en `instagram/imagenes/`. |

@@ -147,3 +147,16 @@ def test_correr_el_barrido_anuncia_el_costo_real():
     assert "US$ 0,03" not in vista and vista.count("precio") >= 3
     for tipo in ("seleccion", "redaccion", "notas_tarjetas", "investigacion_tarjetas"):
         assert f"'{tipo}'" in vista
+
+
+def test_menu_y_herramientas_conservan_todas_las_direcciones():
+    """Menú por grupos y vista «Herramientas» (28 dic 2026): ninguna dirección cambia ni falta."""
+    import re
+    from mesa.util import RAIZ
+    admin = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
+    grupos = admin[admin.index("const GRUPOS = ["):admin.index("const TITULOS")]
+    menu = re.findall(r"^      \['([a-z]+)', '", grupos, re.M)
+    vistas = set(re.findall(r"VISTAS\.([a-z]+) = ", admin))
+    assert set(menu) - {"historial"} == vistas - {"herramientas"} and len(menu) == len(set(menu)) == 19
+    assert "const HISTORIAL = '../historial.html'" in admin
+    assert 'id="b-propuesta"' in admin and 'href="../index.html"' in admin
