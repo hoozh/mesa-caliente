@@ -137,3 +137,13 @@ def test_redaccion_pide_formato_gipsyteam_y_tarjetas_con_secciones(raiz_temporal
     pagina.generar(raiz_temporal, AHORA.date(), AHORA)
     datos = {t["id"]: t for t in leer_json(raiz_temporal / "docs" / "datos" / "tarjetas.json")["tarjetas"]}
     assert datos[nid]["secs"] == ["reglas"]
+
+
+def test_correr_el_barrido_anuncia_el_costo_real():
+    """El administrador calcula el costo con data/costos.json; no lleva una cifra fija vieja (28 dic 2026)."""
+    from mesa.util import RAIZ
+    admin = (RAIZ / "docs" / "admin" / "index.html").read_text(encoding="utf-8")
+    vista = admin[admin.index("function costoBarrido"):admin.index("VISTAS.personalidades = async")]
+    assert "US$ 0,03" not in vista and vista.count("precio") >= 3
+    for tipo in ("seleccion", "redaccion", "notas_tarjetas", "investigacion_tarjetas"):
+        assert f"'{tipo}'" in vista

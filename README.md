@@ -7,7 +7,7 @@ Barrido diario de noticias de poker. Todos los días, de forma automática:
 3. Hace **una sola consulta** al modelo de Claude más económico (por defecto `claude-haiku-4-5`) con titulares, fecha, fuente y primera línea. El modelo elige hasta 12 hechos, los agrupa, los clasifica como **Confirmado**, **En discusión** o **Rumor** y escribe un resumen corto. También llena la sección **Escena argentina y latinoamericana**.
 4. Guarda el resultado del día en `data/dias/AAAA-MM-DD.json` y regenera la página `docs/index.html`, que publica GitHub Pages.
 
-El costo estimado es de unos US$ 0,02 a 0,03 por día (alrededor de US$ 1 por mes). El pie de la página muestra los tokens y el costo de la última corrida y del mes.
+El costo es de unos US$ 0,53 por día (promedio del 21 al 27 dic 2026, con el flujo de NOTAS y la investigación; alrededor de US$ 16 por mes). El pie de la página muestra los tokens y el costo de la última corrida y del mes.
 
 ## Administrador (desde el 26 nov 2026)
 
@@ -26,7 +26,7 @@ Clave: en GitHub, foto → **Settings** → **Developer settings** → **Persona
 | Noticias | `data/ediciones.json`: título, bajada, texto de la noticia, imágenes con fuente, secciones (y secciones nuevas), encabezado, destacar, ocultar, marcar para Instagram. Guarda el texto original y el historial con el motivo de cada corrección (material para que SEI aprenda). Al guardar, el flujo **Aplicar ediciones** regenera la página sin usar el modelo (sin costo). El dato del día (`data/dias/`) no se toca. |
 | Palabras clave prioritarias | `config/temas_calientes.json` (los temas calientes). |
 | Búsquedas activas | `config/busquedas.json`: consulta, alta, hasta, estado. |
-| Correr el barrido | Dispara **Barrido diario** (unos US$ 0,03), con confirmación. |
+| Correr el barrido | Dispara **Barrido diario**, con confirmación y el costo promedio de los últimos días (`data/costos.json`; unos US$ 0,53 al 28 dic 2026). |
 | Personalidades | `config/personalidades.json` (público): id, nombre, alias, histórica, resumen corto. Perfil completo en el repositorio privado (`personalidades/<id>.md`), con sus resultados archivados y sus noticias publicadas. |
 | Consultar registros | Búsqueda en el archivo de resultados (privado), `hechos.jsonl` y `cambios_salas.jsonl`. |
 | Archivos de SEI | Sube .md, .txt, .csv o .json a `archivos/` del repositorio privado. |
