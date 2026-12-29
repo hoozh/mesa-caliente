@@ -94,6 +94,14 @@ td.titulo { min-width: 220px; }
 .rap:hover { background: var(--bs-tertiary-bg); color: var(--bs-body-color); } .rap:focus-visible { outline: 2px solid var(--mc-red); outline-offset: 1px; }
 .rap[aria-pressed="true"] { background: #d2232a; color: #fff; }
 .rap.ok { color: var(--mc-ok); }
+.panel-tabs { flex: 0 0 auto; flex-wrap: nowrap; overflow-x: auto; padding: 0 1rem; gap: 2px; }
+.panel-tabs .nav-link { white-space: nowrap; color: var(--mc-ink2); border: 0; border-bottom: 3px solid transparent; border-radius: 0; padding: 10px 14px; }
+.panel-tabs .nav-link.active { color: var(--bs-body-color); font-weight: 600; background: none; border-bottom-color: #d2232a; }
+.panel-tabs .nav-link:focus-visible { outline: 2px solid var(--mc-red); outline-offset: -2px; }
+.leer { max-width: 740px; margin: 0 auto; } .leer h4 { font-weight: 700; line-height: 1.25; } .leer .bajada { font-weight: 600; font-size: 1.05rem; } .leer p { line-height: 1.6; }
+.leer img { display: block; max-width: 100%; max-height: 340px; border-radius: 8px; margin-bottom: 4px; }
+.ver-col { border: 1px solid var(--bs-border-color); border-radius: 8px; padding: 14px; height: 100%; } .ver-col.en-pagina { border-color: #d2232a; }
+#m-panel .modal-title { overflow-wrap: anywhere; }
 #cab-busca { position: relative; flex: 1 1 200px; max-width: 460px; }
 #cab-res { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 30; max-height: 70vh; overflow: auto; padding: 6px; border-radius: 8px; background: var(--bs-body-bg); border: 1px solid var(--bs-border-color); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
 #cab-res button { display: block; width: 100%; text-align: left; border: 0; background: none; color: inherit; padding: 8px 10px; border-radius: 6px; } #cab-res button:hover, #cab-res button:focus { background: var(--bs-tertiary-bg); }
@@ -328,6 +336,8 @@ td.titulo { min-width: 220px; }
 
   // El texto que muestra la página: si salió la versión de NOTAS, esa; la redacción anterior queda en «anterior».
   // «Editar» y «Preparar» parten de aquí (28 dic 2026: antes abrían la redacción anterior y al guardar pisaban la de NOTAS).
+  const parrafos = t => String(t || '').split('\n').filter(x => x.trim()).map(p => `<p>${esc(p).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')}</p>`).join('');
+  const palabras = t => (String(t || '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').match(/\S+/g) || []).length;
   function loPublicado(t) { const v = t.version_mostrada === 'notas' && t.version_notas; if (!v) return t;
     return { ...t, titulo: v.titulo, resumen: v.resumen, cuerpo: String(v.cuerpo || '').replace(/\n+/g, '\n\n'), anterior: { titulo: t.titulo, resumen: t.resumen, cuerpo: t.cuerpo } }; }
 
@@ -387,10 +397,14 @@ td.titulo { min-width: 220px; }
     <div id="n-fil"></div><div id="n-act"></div>
     <div class="bloque mt-3"><div class="bh"><h2>Noticias</h2><span class="ayuda" id="n-cuenta" role="status"></span></div><div class="bc"><p class="ayuda">Los botones de cada fila destacan, marcan para Instagram o video, ocultan y dan por revisada una noticia con un clic; se guardan solos. «Editar» corrige título, resumen, texto, fotos y secciones. Cada corrección queda registrada con el texto original. La página se actualiza en uno o dos minutos.${sinBase ? ' <b>No se pudo leer la base: los filtros de sala, jugador y país no tienen datos.</b>' : ''}</p>
     <div class="tabla-wrap"><table class="table table-hover align-middle mb-0" id="n-tabla"><thead class="d-none d-md-table-header-group"><tr><th>Fecha</th><th>Tipo</th><th>Título</th><th>Estado</th><th></th></tr></thead><tbody id="n-filas"></tbody></table></div><button class="btn btn-outline-secondary mt-3" id="n-mas" type="button" hidden></button></div></div>
-    <div class="modal fade" id="m-ed" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
-      <div class="modal-header"><h5 class="modal-title">Editar noticia</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-      <div class="modal-body" id="m-cuerpo"></div>
-      <div class="modal-footer"><button class="btn btn-outline-secondary me-auto" id="m-restaurar" type="button">Volver al original</button><button class="btn btn-outline-secondary" data-bs-dismiss="modal" type="button">Cancelar</button><button class="btn btn-mc" id="m-guardar" type="button">Guardar</button></div>
+    <div class="modal fade" id="m-panel" tabindex="-1" aria-labelledby="p-titulo"><div class="modal-dialog modal-xl modal-dialog-scrollable modal-fullscreen-md-down"><div class="modal-content">
+      <div class="modal-header"><div class="flex-grow-1" style="min-width:0"><div class="ayuda" id="p-meta"></div><h5 class="modal-title" id="p-titulo"></h5></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="nav nav-tabs panel-tabs" role="tablist" aria-label="Qué hacer con la noticia" id="p-tabs">${[['leer', 'Leer'], ['editar', 'Editar'], ['preparar', 'Preparar'], ['versiones', 'Versiones']].map(([k, n]) => `<button class="nav-link" type="button" role="tab" id="p-tab-${k}" data-tab="${k}" aria-controls="p-${k}">${n}</button>`).join('')}</div>
+      <div class="modal-body"><div id="p-leer" role="tabpanel" aria-labelledby="p-tab-leer"></div><div id="p-editar" role="tabpanel" aria-labelledby="p-tab-editar" hidden><div id="m-cuerpo"></div></div>
+        <div id="p-preparar" role="tabpanel" aria-labelledby="p-tab-preparar" hidden></div><div id="p-versiones" role="tabpanel" aria-labelledby="p-tab-versiones" hidden></div></div>
+      <div class="modal-footer"><a class="btn btn-outline-secondary me-auto" id="p-abrir" data-pie="leer versiones" target="_blank" rel="noopener">Abrir la página ↗</a><button class="btn btn-outline-secondary" data-pie="leer versiones" data-bs-dismiss="modal" type="button">Cerrar</button>
+        <button class="btn btn-outline-secondary me-auto" id="m-restaurar" data-pie="editar" type="button">Volver al original</button><button class="btn btn-outline-secondary" data-pie="editar" data-bs-dismiss="modal" type="button">Cancelar</button><button class="btn btn-mc" id="m-guardar" data-pie="editar" type="button">Guardar</button>
+        <span class="ayuda me-auto" id="pq-estado" data-pie="preparar"></span><button class="btn btn-mc" id="pq-guardar" data-pie="preparar" type="button" disabled>Guardar el paquete</button></div>
     </div></div></div>`;
     const filas = document.getElementById('n-filas');
     // ---- Acciones de un clic: destacar, Instagram, video, ocultar y revisada, sin abrir «Editar».
@@ -454,6 +468,7 @@ td.titulo { min-width: 220px; }
       const boton = (k, texto, con, p) => `<div class="fi" data-f="${k}"><button class="btn btn-sm btn-outline-secondary ${con ? 'con' : ''}" type="button" aria-expanded="${abierto === k}"><span>${texto}</span></button>${abierto === k ? p() : ''}</div>`;
       caja.innerHTML = boton('fecha', F.per === '60' ? 'Fecha' : PERIODOS[F.per], F.per !== '60', () => fecha) + FIL.map(d => boton(d[0], d[1] + (n(d[0]) ? ` (${n(d[0])})` : ''), n(d[0]), () => pop(d))).join('');
       const t = Object.values(F.v).flat().length + (F.per !== '60'); document.getElementById('n-b-fil').textContent = 'Filtros' + (t ? ` (${t})` : ''); };
+    const estadoDe = f => [revisar(f) && `<span class="badge text-bg-warning" title="${esc(f.t.revisar.join(' · '))}">Revisar</span>`, oculta(f) && '<span class="badge text-bg-secondary">Oculta</span>', ed1(f).destacada && '<span class="badge text-bg-danger">Destacada</span>', ed1(f).instagram && '<span class="badge text-bg-info">Instagram</span>', ed1(f).video && '<span class="badge text-bg-info">Video</span>', editada(f) && '<span class="badge text-bg-light border">Editada</span>', f.clasif === 'En discusión' && '<span class="badge text-bg-warning">En discusión</span>', !f.editable && '<span class="badge text-bg-light border">Más de 60 días</span>'].filter(Boolean).join(' ');
     const pintar = () => { recordar('filtros', F); pintarFil();
       const actual0 = firma(F), vs = [...VISTAS_N, ...mias], esVista = vs.some(x => firma(completo(x[1])) === actual0);
       document.getElementById('n-vistas').innerHTML = vs.map((x, i) => `<button class="btn btn-sm ${firma(completo(x[1])) === actual0 ? 'btn-mc' : 'btn-outline-secondary'}" type="button" data-vista="${i}" aria-pressed="${firma(completo(x[1])) === actual0}">${esc(x[0])}</button>`).join('') +
@@ -463,10 +478,10 @@ td.titulo { min-width: 220px; }
       document.getElementById('n-act').innerHTML = act.map(a => `<button class="btn btn-sm btn-secondary" type="button" data-quita="${a[0]}" data-valor="${esc(a[1])}" aria-label="Quitar ${esc(a[2])}">${esc(a[2])} ×</button>`).join('') + (act.length ? '<button class="btn btn-sm btn-link" type="button" data-quita="todo">Limpiar</button>' + (esVista ? '' : '<button class="btn btn-sm btn-link" type="button" data-guardar-vista>Guardar esta vista</button>') : '');
       const r = filtrar(); document.getElementById('n-cuenta').textContent = `${r.length} ${r.length === 1 ? 'noticia' : 'noticias'}`;
       filas.innerHTML = r.slice(0, tope).map(f => { const t = f.t, e = ed1(f), titulo = esc(e.titulo || f.titulo);
-        const estado = [revisar(f) && `<span class="badge text-bg-warning" title="${esc(t.revisar.join(' · '))}">Revisar</span>`, oculta(f) && '<span class="badge text-bg-secondary">Oculta</span>', e.destacada && '<span class="badge text-bg-danger">Destacada</span>', e.instagram && '<span class="badge text-bg-info">Instagram</span>', e.video && '<span class="badge text-bg-info">Video</span>', editada(f) && '<span class="badge text-bg-light border">Editada</span>', f.clasif === 'En discusión' && '<span class="badge text-bg-warning">En discusión</span>', !f.editable && '<span class="badge text-bg-light border">Más de 60 días</span>'].filter(Boolean).join(' ');
+        const estado = estadoDe(f);
         const datos = [f.salas.slice(0, 2).join(', '), f.jugadores.slice(0, 3).join(', '), f.secs.join(', ')].filter(Boolean).map(esc).join(' · ');
         return `<tr><td class="text-nowrap d-none d-md-table-cell">${esc(fechaLarga(f.dia))}</td><td class="d-none d-md-table-cell">${esc(f.tipo)}</td>
-          <td class="titulo"><a href="../n/${esc(f.id)}.html" target="_blank" rel="noopener">${titulo}</a><div class="ayuda mt-1"><span class="d-md-none">${esc(fechaLarga(f.dia))} · ${esc(f.tipo)} · </span>${datos}</div><div class="d-md-none">${estado}</div></td><td class="d-none d-md-table-cell">${estado}</td>
+          <td class="titulo"><a href="../n/${esc(f.id)}.html" target="_blank" rel="noopener"${f.editable ? ` data-leer="${esc(f.id)}" title="Leer la noticia aquí (con Ctrl o Cmd se abre la página)"` : ''}>${titulo}</a><div class="ayuda mt-1"><span class="d-md-none">${esc(fechaLarga(f.dia))} · ${esc(f.tipo)} · </span>${datos}</div><div class="d-md-none">${estado}</div></td><td class="d-none d-md-table-cell">${estado}</td>
           <td>${f.editable ? `<div class="acc"><span class="rapidas">${botonesRapidos(f)}</span><button class="btn btn-sm btn-outline-dark" data-id="${esc(f.id)}" type="button">Editar</button> <button class="btn btn-sm btn-mc" data-prep="${esc(f.id)}" type="button" title="Menú: elija qué preparar para esta noticia">Preparar</button></div>` : f.t.seccion === 'tema' ? '<span class="ayuda">Solo consulta</span>' : `<div class="acc"><span class="ayuda">Solo consulta</span><button class="btn btn-sm btn-outline-dark" data-crear-de="${esc(f.id)}" type="button" title="Crear una tarjeta nueva con los datos de esta noticia">Crear tarjeta</button></div>`}</td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros. Quite alguno o amplíe la fecha.</td></tr>';
       const mas = document.getElementById('n-mas'); mas.hidden = r.length <= tope; mas.textContent = `Mostrar ${Math.min(60, r.length - tope)} más de ${r.length - tope}`; };
     const nuevo = f => { F = f; tope = 60; document.getElementById('n-q').value = F.q; pintar(); };
@@ -496,12 +511,56 @@ td.titulo { min-width: 220px; }
     filas.addEventListener('click', e => { const b = e.target.closest('[data-rap]'); if (!b) return;
       const t = T.find(x => x.id === b.dataset.de), campo = b.dataset.rap; cambiarRapida(t, campo, b.getAttribute('aria-pressed') !== 'true');
       const otro = [...filas.querySelectorAll('[data-rap]')].find(x => x.dataset.de === t.id && x.dataset.rap === campo); if (otro) otro.focus(); });
-    filas.addEventListener('click', e => { const b = e.target.closest('[data-prep]'); if (!b) return;
-      const t = T.find(x => x.id === b.dataset.prep); prepararPaquete(t, E.tarjetas[t.id] || {}).catch(er => aviso(er.message, 'danger')); });
-    const modal = new bootstrap.Modal(document.getElementById('m-ed'));
-    let actual = null;
-    filas.addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (!b) return;
-      actual = T.find(t => t.id === b.dataset.id); const x = E.tarjetas[actual.id] || {};
+    // ---- Panel único de la noticia (29 dic 2026): Leer, Editar, Preparar y Versiones en una sola ventana con pestañas.
+    // «Editar» y «Preparar» de la fila abren su pestaña; el título abre «Leer». Nada se pide ni se guarda al cambiar de pestaña.
+    const panel = document.getElementById('m-panel'), modal = new bootstrap.Modal(panel), pid = id => document.getElementById(id);
+    const PESTANAS = ['leer', 'editar', 'preparar', 'versiones'];
+    let actual = null, pestana = 'leer', prepDe = null, turnoPrep = 0, alturas = {};
+    const cuerpoPanel = () => panel.querySelector('.modal-body');
+    const verPestana = p => { alturas[pestana] = cuerpoPanel().scrollTop; pestana = p;
+      PESTANAS.forEach(k => { const b = pid('p-tab-' + k), on = k === p; pid('p-' + k).hidden = !on; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
+      panel.querySelectorAll('[data-pie]').forEach(x => { x.hidden = !x.dataset.pie.split(' ').includes(p); });
+      if (p === 'preparar' && prepDe !== actual.id) cargarPreparar();
+      cuerpoPanel().scrollTop = alturas[p] || 0;
+      // Si el foco quedó en un botón que se acaba de esconder, pasa a la pestaña: así Escape y el teclado siguen andando.
+      const foco = document.activeElement; if (panel.classList.contains('show') && (!panel.contains(foco) || foco.closest('[hidden]'))) pid('p-tab-' + p).focus(); };
+    const cargarPreparar = () => { const t = actual, turno = ++turnoPrep, caja = pid('p-preparar'); prepDe = t.id;
+      caja.innerHTML = '<p class="ayuda"><span class="spinner-border spinner-border-sm me-2" aria-hidden="true"></span>Leyendo el paquete de la noticia…</p>'; pid('pq-estado').textContent = ''; pid('pq-guardar').disabled = true;
+      prepararPaquete(t, E.tarjetas[t.id] || {}, caja, () => turno === turnoPrep && actual === t).catch(er => { if (turno !== turnoPrep) return; prepDe = null;
+        caja.innerHTML = `<div class="alert alert-danger">${esc(er.message)} <button class="btn btn-sm btn-outline-danger ms-2" type="button" id="p-reintentar">Reintentar</button></div>`; pid('p-reintentar').onclick = cargarPreparar; }); };
+    const textoDe = t => { const x = E.tarjetas[t.id] || {}; return { titulo: x.titulo || t.titulo, resumen: x.resumen || t.resumen || '', cuerpo: x.cuerpo || t.cuerpo || '', imagenes: x.imagenes || t.imagenes || (x.imagen || t.imagen ? [{ url: x.imagen || t.imagen }] : []) }; };
+    const pintarCabecera = () => { const f = FILAS.find(x => x.id === actual.id), v = textoDe(actual);
+      pid('p-titulo').textContent = v.titulo; pid('p-meta').innerHTML = `${esc(fechaLarga(actual.dia))} · ${esc(f.tipo)} ${estadoDe(f)}`; pid('p-abrir').href = `../n/${encodeURIComponent(actual.id)}.html`; };
+    const pintarLeer = () => { const f = FILAS.find(x => x.id === actual.id), x = E.tarjetas[actual.id] || {}, v = textoDe(actual), im = v.imagenes[0];
+      const datos = [['Sala', f.salas], ['Jugadores', f.jugadores], ['Secciones', f.secs], ['Clasificación', [f.clasif].filter(Boolean)]].filter(d => d[1].length).map(d => `<b>${d[0]}:</b> ${esc(d[1].join(', '))}`).join(' · ');
+      pid('p-leer').innerHTML = `<div class="leer">
+        ${revisar(f) ? `<div class="alert alert-warning py-2"><b>Para revisar:</b> ${actual.revisar.map(esc).join(' · ')}</div>` : ''}
+        ${editada(f) ? '<p class="ayuda">Con sus correcciones. La página las muestra uno o dos minutos después de guardar.</p>' : ''}
+        ${im && im.url ? `<figure class="mb-3"><img src="${esc(im.url)}" alt="" loading="lazy" referrerpolicy="no-referrer">${im.fuente || im.pie ? `<figcaption class="ayuda">${esc([im.pie, im.fuente && 'Foto: ' + im.fuente].filter(Boolean).join(' · '))}</figcaption>` : ''}</figure>` : ''}
+        <h4>${esc(v.titulo)}</h4><p class="bajada">${parrafos(v.resumen).replace(/^<p>|<\/p>$/g, '')}</p>${parrafos(v.cuerpo) || '<p class="ayuda">Sin texto propio: la página usa la bajada.</p>'}
+        <hr><p class="ayuda mb-1"><b>Fuentes:</b> ${(actual.fuentes || []).map(u => `<a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.nombre)}</a>`).join(', ') || 'sin fuentes'}</p>
+        <p class="ayuda mb-1">${datos}</p><p class="ayuda mb-0">${palabras(v.cuerpo)} palabras en el texto${v.imagenes.length > 1 ? ` · ${v.imagenes.length} imágenes` : ''}${x.etiqueta ? ' · encabezado: ' + esc(x.etiqueta) : ''}</p></div>`;
+      pid('p-leer').querySelectorAll('img').forEach(i => i.addEventListener('error', () => i.closest('figure').remove())); };
+    const pintarVersiones = () => { const x = E.tarjetas[actual.id] || {}, vn = actual.version_notas, notas = actual.version_mostrada === 'notas';
+      const hoy = actual.anterior || { titulo: actual.titulo, resumen: actual.resumen, cuerpo: actual.cuerpo };
+      const col = (rotulo, v, enPagina, extra) => `<div class="col-lg-6"><div class="ver-col${enPagina ? ' en-pagina' : ''}"><h6 class="text-uppercase small fw-bold">${rotulo}${enPagina ? ' <span class="badge text-bg-danger">En la página</span>' : ''}</h6>
+        <h5>${esc(v.titulo || '')}</h5><p class="fw-bold">${parrafos(v.resumen).replace(/^<p>|<\/p>$/g, '')}</p>${parrafos(v.cuerpo)}<p class="ayuda mb-0">${palabras(v.cuerpo)} palabras${extra || ''}</p></div></div>`;
+      const H = (x.historial || []).slice().reverse(), CAMPO = { titulo: 'título', resumen: 'bajada', cuerpo: 'texto', imagen: 'imagen', imagenes: 'imágenes', secciones: 'secciones', etiqueta: 'encabezado', destacada: 'destacada', oculta: 'oculta', instagram: 'Instagram', video: 'video', revisada: 'revisada' };
+      pid('p-versiones').innerHTML = (vn ? `<h6 class="fw-bold">Las dos redacciones</h6><div class="row g-3 mb-4">${col('Redacción del barrido', hoy, !notas)}${col(`NOTAS · tipo ${esc(vn.tipo_nota || '')} · ${esc(vn.estado || '')}`, vn, notas, (vn.por_confirmar || []).length ? '<br><b>Por confirmar:</b> ' + vn.por_confirmar.map(esc).join('; ') : '')}</div>`
+          : '<p class="ayuda">Esta noticia tiene una sola redacción: no pasó por el flujo de NOTAS.</p>') +
+        `<h6 class="fw-bold">Sus correcciones</h6>` + (H.length || x.original ? `${editada({ id: actual.id }) && x.original ? `<p class="mb-2"><span class="ayuda">Título original:</span> ${esc(x.original.titulo || '')}</p>` : ''}
+          <ul class="list-unstyled mb-2">${H.map(h => `<li class="border-bottom py-2"><b>${esc(h.fecha || '')}</b> · ${(h.campos || []).map(c => CAMPO[c] || c).map(esc).join(', ') || 'sin cambios de contenido'}${h.motivo ? `<div class="ayuda">${esc(h.motivo)}</div>` : ''}</li>`).join('')}</ul>
+          <p class="ayuda mb-0">«Volver al original», en la pestaña «Editar», quita todas las correcciones de esta noticia.</p>` : '<p class="ayuda mb-0">Sin correcciones manuales.</p>'); };
+    const abrirPanel = (id, p) => { actual = T.find(t => t.id === id); if (!actual) return; prepDe = null; turnoPrep++; alturas = {}; pestana = p; pid('p-preparar').innerHTML = '';
+      pintarCabecera(); pintarLeer(); pintarEditar(); pintarVersiones(); verPestana(p); modal.show(); };
+    const refrescarPanel = () => { pintar(); pintarCabecera(); pintarLeer(); pintarEditar(); pintarVersiones(); alturas = {}; verPestana('leer'); };
+    pid('p-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) verPestana(b.dataset.tab); });
+    pid('p-tabs').addEventListener('keydown', e => { const paso = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!paso) return; e.preventDefault();
+      const k = PESTANAS[(PESTANAS.indexOf(pestana) + paso + PESTANAS.length) % PESTANAS.length]; verPestana(k); pid('p-tab-' + k).focus(); });
+    filas.addEventListener('click', e => { const a = e.target.closest('[data-leer]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return; e.preventDefault(); abrirPanel(a.dataset.leer, 'leer'); });
+    filas.addEventListener('click', e => { const b = e.target.closest('[data-prep]'); if (b) abrirPanel(b.dataset.prep, 'preparar'); });
+    filas.addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) abrirPanel(b.dataset.id, 'editar'); });
+    const pintarEditar = () => { const x = E.tarjetas[actual.id] || {};
       document.getElementById('m-cuerpo').innerHTML = `
         ${(actual.revisar || []).length ? `<div class="alert alert-warning py-2"><b>Para revisar:</b><ul class="mb-1">${actual.revisar.map(m => `<li>${esc(m)}</li>`).join('')}</ul><label class="form-check mb-0"><input class="form-check-input" type="checkbox" id="e-revisada" ${x.revisada ? 'checked' : ''}> <span class="form-check-label">Revisada (quita la marca)</span></label></div>` : ''}
         <p class="ayuda mb-3">${esc(fechaLarga(actual.dia))} · Fuentes: ${actual.fuentes.map(f => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a>`).join(', ')}</p>
@@ -536,8 +595,7 @@ td.titulo { min-width: 220px; }
           shaSitio = await guardar('config/sitio.json', json(SITIO), f.sha, 'Sección nueva: ' + nombre);
           document.getElementById('e-secs').insertAdjacentHTML('beforeend', `<label class="form-check"><input class="form-check-input" type="checkbox" value="${esc(id)}" checked> <span class="form-check-label">${esc(nombre)}</span></label>`);
           document.getElementById('e-sec-nueva').value = ''; aviso('Sección creada (con botón en el menú). Guarde la noticia para asignarla.'); }
-        catch (e) { aviso(e.message, 'danger'); } };
-      modal.show(); });
+        catch (e) { aviso(e.message, 'danger'); } }; };
     const persistir = async (nuevo, mensaje) => {
       const fresco = await leerJSON('data/ediciones.json', { tarjetas: {} }); E = fresco.datos; sha = fresco.sha; E.tarjetas = E.tarjetas || {};
       if (nuevo !== null && pend[actual.id]) delete pend[actual.id]; // «Editar» ya guarda las casillas de esta noticia
@@ -564,10 +622,10 @@ td.titulo { min-width: 220px; }
       if (document.getElementById('e-revisada') && c('e-revisada')) nuevo.revisada = true;
       nuevo.historial.push({ fecha: new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC', motivo: v('e-mot'),
         campos: ['titulo', 'resumen', 'cuerpo', 'imagen', 'imagenes', 'secciones', 'etiqueta', 'destacada', 'oculta', 'instagram', 'video'].filter(k => nuevo[k] !== undefined && JSON.stringify(nuevo[k]) !== JSON.stringify(previo[k])) });
-      try { await persistir(nuevo, 'Edición: ' + actual.titulo.slice(0, 60)); modal.hide(); aviso('Guardado. La página se actualiza en uno o dos minutos.'); pintar(); }
+      try { await persistir(nuevo, 'Edición: ' + actual.titulo.slice(0, 60)); aviso('Guardado. La página se actualiza en uno o dos minutos.'); refrescarPanel(); }
       catch (e) { aviso(e.message, 'danger'); } };
     document.getElementById('m-restaurar').onclick = async () => {
-      try { await persistir(null, 'Edición quitada: ' + actual.titulo.slice(0, 60)); modal.hide(); aviso('Se volvió al original.'); pintar(); }
+      try { await persistir(null, 'Edición quitada: ' + actual.titulo.slice(0, 60)); aviso('Se volvió al original.'); refrescarPanel(); }
       catch (e) { aviso(e.message, 'danger'); } };
   };
 
@@ -804,7 +862,8 @@ td.titulo { min-width: 220px; }
     const boton = o.estado === 'activa' ? `<button class="btn btn-sm ${est ? 'btn-outline-dark' : 'btn-mc'}" type="button" data-pedir="${esc(o.id)}"${est && est.estado === 'pedida' ? ' disabled' : ''}>${est ? 'Pedir de nuevo' : 'Pedir'}</button>` : '<span class="badge text-bg-light border">propuesta</span>';
     return `<div class="border rounded p-2 mb-2 bg-white d-flex gap-2 align-items-start"><div class="flex-grow-1"><b>${esc(o.nombre)}</b>${b ? ` <span class="badge ${b[0]}">${b[1]}</span>` : ''}<div class="ayuda">${esc(o.descripcion || '')}</div>${detalle}</div><div class="text-nowrap">${boton}</div></div>`;
   }
-  async function prepararPaquete(t, e) {
+  // Se pinta dentro del panel de la noticia (pestaña «Preparar»). «vigente» dice si el panel sigue en esta noticia.
+  async function prepararPaquete(t, e, caja, vigente) {
     const [bn, bf, cfg] = await Promise.all([leerJSON('data/base/noticias.json', { noticias: [] }), leerJSON('data/base/fuentes.json', { fuentes: [] }), leerJSON('config/preparar.json', { opciones: [] })]);
     const P = armarPaquete(t, e, bn.datos.noticias.find(x => x.id === t.id) || null, bf.datos.fuentes);
     const ruta = 'paquetes/' + t.id + '.json';
@@ -812,18 +871,15 @@ td.titulo { min-width: 220px; }
     const guardado = previo.texto ? JSON.parse(previo.texto) : null;
     P.opciones = (guardado && guardado.opciones) || {};
     const OPC = cfg.datos.opciones || [];
-    let m = document.getElementById('m-prep'); if (m) m.remove();
-    document.body.insertAdjacentHTML('beforeend', `<div class="modal fade" id="m-prep" tabindex="-1"><div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
-      <div class="modal-header"><h5 class="modal-title">Preparar: ${esc(P.noticia.titulo)}</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
-      <div class="modal-body"><p class="ayuda">Tipo ${P.tipo_nota.letra} (${esc(P.tipo_nota.nombre)}; ${esc(P.tipo_nota.origen)}) · ${P.hechos.length} hechos · ${P.fuentes.length} fuente${P.fuentes.length === 1 ? '' : 's'} · ${P.cifras.length} cifra${P.cifras.length === 1 ? '' : 's'}${P.duplicado_de ? ' · <b>repite la noticia ' + esc(P.duplicado_de) + '</b>' : ''}.${P.falta.length ? ' <b>Falta:</b> ' + esc(P.falta.join('; ')) + '.' : ''}</p>
+    if (!vigente()) return;
+    caja.innerHTML = `<p class="ayuda">Tipo ${P.tipo_nota.letra} (${esc(P.tipo_nota.nombre)}; ${esc(P.tipo_nota.origen)}) · ${P.hechos.length} hechos · ${P.fuentes.length} fuente${P.fuentes.length === 1 ? '' : 's'} · ${P.cifras.length} cifra${P.cifras.length === 1 ? '' : 's'}${P.duplicado_de ? ' · <b>repite la noticia ' + esc(P.duplicado_de) + '</b>' : ''}.${P.falta.length ? ' <b>Falta:</b> ' + esc(P.falta.join('; ')) + '.' : ''}</p>
         <h6 class="text-uppercase fw-bold small">Qué preparar</h6><p class="ayuda">Cada opción se pide sola y corre en GitHub con su propio costo, fuera del tope del barrido. El resultado queda en el repositorio privado; nada se publica.</p>
         <div id="pq-menu"></div>
         <details class="mt-3"><summary class="fw-bold">Paquete base (sin modelo): pedido para NOTAS y pieza.json para MULTI</summary>
         <label class="form-label fw-bold mt-2" for="pq-pedido">Pedido para NOTAS</label><textarea class="form-control font-monospace mb-3" id="pq-pedido" rows="14" style="font-size:12.5px"></textarea>
         <label class="form-label fw-bold" for="pq-pieza">pieza.json para MULTI (borrador: los textos salen de la tarjeta; acórtelos si hace falta)</label><textarea class="form-control font-monospace" id="pq-pieza" rows="12" style="font-size:12.5px"></textarea>
-        <div class="mt-2"><button class="btn btn-sm btn-outline-dark" id="pq-c1" type="button">Copiar pedido</button> <button class="btn btn-sm btn-outline-dark" id="pq-c2" type="button">Copiar pieza.json</button></div></details></div>
-      <div class="modal-footer"><span class="ayuda me-auto" id="pq-estado"></span><button class="btn btn-mc" id="pq-guardar" type="button">Guardar el paquete</button></div></div></div></div>`);
-    m = document.getElementById('m-prep'); document.getElementById('pq-pedido').value = P.pedido_notas; document.getElementById('pq-pieza').value = JSON.stringify(P.pieza, null, 2);
+        <div class="mt-2"><button class="btn btn-sm btn-outline-dark" id="pq-c1" type="button">Copiar pedido</button> <button class="btn btn-sm btn-outline-dark" id="pq-c2" type="button">Copiar pieza.json</button></div></details>`;
+    document.getElementById('pq-pedido').value = P.pedido_notas; document.getElementById('pq-pieza').value = JSON.stringify(P.pieza, null, 2); document.getElementById('pq-guardar').disabled = false;
     const est = document.getElementById('pq-estado');
     const pintarMenu = () => { document.getElementById('pq-menu').innerHTML = OPC.map(o => filaOpcion(o, P.opciones[o.id])).join('') || '<p class="ayuda">Falta config/preparar.json.</p>'; };
     const copiar = async id => { const el = document.getElementById(id); try { await navigator.clipboard.writeText(el.value); aviso('Copiado.'); } catch (er) { el.focus(); el.select(); aviso('No se pudo copiar: quedó seleccionado para copiarlo a mano.', 'warning'); } };
@@ -848,12 +904,11 @@ td.titulo { min-width: 220px; }
           const rr = await gh('/actions/workflows/preparar.yml/runs?per_page=1&t=' + Date.now()).catch(() => null); if (!rr || !rr.ok) return;
           const run = ((await rr.json()).workflow_runs || [])[0]; if (!run || Date.parse(run.created_at) < inicio - 60000 || run.status !== 'completed') return;
           clearInterval(reloj); const nuevo = await leer(ruta, true).catch(() => ({ texto: null }));
-          if (nuevo.texto) { P.opciones = JSON.parse(nuevo.texto).opciones || P.opciones; if (document.getElementById('pq-menu')) pintarMenu(); }
+          if (nuevo.texto) { P.opciones = JSON.parse(nuevo.texto).opciones || P.opciones; if (vigente() && caja.isConnected) pintarMenu(); }
           const e2 = P.opciones[oid] || {};
           aviso(run.conclusion === 'success' && e2.estado !== 'fallida' ? `«${nombre}»: ${ESTADO_OPC[e2.estado] ? ESTADO_OPC[e2.estado][1] : 'terminó'}. Vuelva a abrir «Preparar» en la noticia para descargarla.` : `«${nombre}» no se pudo preparar. Detalle: ${run.html_url}`, run.conclusion === 'success' && e2.estado === 'lista' ? 'success' : 'warning'); }, 15000);
       } catch (er) { b.disabled = false; aviso(er.message, 'danger'); } };
     pintarMenu();
-    new bootstrap.Modal(m).show();
   }
 
   // ---------------------------------------------------------------- Estadísticas (data/base/, armada por el barrido sin modelo)
