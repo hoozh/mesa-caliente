@@ -88,7 +88,7 @@ td.titulo { min-width: 220px; }
 /* Acciones de un clic en la fila (29 dic 2026) */
 .acc { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; justify-content: flex-end; } .rapidas { display: flex; gap: 2px; }
 @media (min-width: 1250px) { .acc { flex-wrap: nowrap; } }
-@media (max-width: 1249px) { #n-tabla td.text-nowrap { white-space: normal; } }
+@media (max-width: 1249px) { #n-tabla td.text-nowrap { white-space: normal !important; } }
 .rap { width: 34px; height: 32px; padding: 0; border: 0; border-radius: 6px; background: none; color: var(--mc-ink2); display: inline-grid; place-items: center; }
 .rap svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .rap:hover { background: var(--bs-tertiary-bg); color: var(--bs-body-color); } .rap:focus-visible { outline: 2px solid var(--mc-red); outline-offset: 1px; }
