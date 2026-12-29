@@ -240,14 +240,12 @@ td.titulo { min-width: 220px; }
   }
   document.addEventListener('click', e => { const b = e.target.closest('button[data-v]');
     if (b) return ir(b.dataset.v);
-    const a = e.target.closest('button[data-ir]'); if (a) return a.dataset.ir === 'crear' ? irACrear() : ir(a.dataset.ir);
+    const a = e.target.closest('button[data-ir]'); if (a) return a.dataset.ir === 'crear' ? ventanaCrear().catch(er => aviso(er.message, 'danger')) : ir(a.dataset.ir);
     if (!e.target.closest('#side, #b-menu')) cerrarMenu(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrarMenu(); });
   document.getElementById('b-menu').onclick = () => document.getElementById('b-menu').setAttribute('aria-expanded', document.getElementById('side').classList.toggle('abierto'));
   // Los enlaces guardados, «Atrás» y «Adelante» del navegador también cambian de herramienta.
   window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (VISTAS[v] && v !== vistaActual) ir(v); });
-  // «Crear tarjeta»: abre el registro de noticias, donde están los botones S, M y L.
-  async function irACrear() { await ir('bases'); const d = document.getElementById('d-base'); if (d) { d.value = 'hechos'; d.dispatchEvent(new Event('change')); (document.getElementById('d-q') || d).focus(); } }
   const TEMAS = { auto: 'Tema: automático', light: 'Tema: claro', dark: 'Tema: oscuro' };
   const bTema = document.getElementById('b-tema'), pintarTema = () => { bTema.textContent = TEMAS[mcTema.leer()]; };
   bTema.onclick = () => { const k = Object.keys(TEMAS); try { localStorage.setItem('mc-admin-tema', k[(k.indexOf(mcTema.leer()) + 1) % 3]); } catch (e) {} mcTema.aplicar(); pintarTema(); };
@@ -469,7 +467,7 @@ td.titulo { min-width: 220px; }
         const datos = [f.salas.slice(0, 2).join(', '), f.jugadores.slice(0, 3).join(', '), f.secs.join(', ')].filter(Boolean).map(esc).join(' · ');
         return `<tr><td class="text-nowrap d-none d-md-table-cell">${esc(fechaLarga(f.dia))}</td><td class="d-none d-md-table-cell">${esc(f.tipo)}</td>
           <td class="titulo"><a href="../n/${esc(f.id)}.html" target="_blank" rel="noopener">${titulo}</a><div class="ayuda mt-1"><span class="d-md-none">${esc(fechaLarga(f.dia))} · ${esc(f.tipo)} · </span>${datos}</div><div class="d-md-none">${estado}</div></td><td class="d-none d-md-table-cell">${estado}</td>
-          <td>${f.editable ? `<div class="acc"><span class="rapidas">${botonesRapidos(f)}</span><button class="btn btn-sm btn-outline-dark" data-id="${esc(f.id)}" type="button">Editar</button> <button class="btn btn-sm btn-mc" data-prep="${esc(f.id)}" type="button" title="Menú: elija qué preparar para esta noticia">Preparar</button></div>` : '<span class="ayuda">Solo consulta</span>'}</td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros. Quite alguno o amplíe la fecha.</td></tr>';
+          <td>${f.editable ? `<div class="acc"><span class="rapidas">${botonesRapidos(f)}</span><button class="btn btn-sm btn-outline-dark" data-id="${esc(f.id)}" type="button">Editar</button> <button class="btn btn-sm btn-mc" data-prep="${esc(f.id)}" type="button" title="Menú: elija qué preparar para esta noticia">Preparar</button></div>` : f.t.seccion === 'tema' ? '<span class="ayuda">Solo consulta</span>' : `<div class="acc"><span class="ayuda">Solo consulta</span><button class="btn btn-sm btn-outline-dark" data-crear-de="${esc(f.id)}" type="button" title="Crear una tarjeta nueva con los datos de esta noticia">Crear tarjeta</button></div>`}</td></tr>`; }).join('') || '<tr><td colspan="5" class="ayuda">No hay noticias con estos filtros. Quite alguno o amplíe la fecha.</td></tr>';
       const mas = document.getElementById('n-mas'); mas.hidden = r.length <= tope; mas.textContent = `Mostrar ${Math.min(60, r.length - tope)} más de ${r.length - tope}`; };
     const nuevo = f => { F = f; tope = 60; document.getElementById('n-q').value = F.q; pintar(); };
     document.getElementById('n-q').value = F.q;
@@ -493,6 +491,8 @@ td.titulo { min-width: 220px; }
     cerrarFiltro = () => { if (!abierto || !caja.isConnected) return; const k = abierto; abierto = ''; pintarFil(); return caja.querySelector(`[data-f="${k}"] > button`); };
     aplicarBusqueda = q => nuevo({ ...filtroVacio(), per: 'todo', q });
     pintar();
+    filas.addEventListener('click', e => { const b = e.target.closest('[data-crear-de]'); if (!b) return;
+      const f = FILAS.find(x => x.id === b.dataset.crearDe); ventanaCrear({ id: f.id, titulo: f.titulo }).catch(er => aviso(er.message, 'danger')); });
     filas.addEventListener('click', e => { const b = e.target.closest('[data-rap]'); if (!b) return;
       const t = T.find(x => x.id === b.dataset.de), campo = b.dataset.rap; cambiarRapida(t, campo, b.getAttribute('aria-pressed') !== 'true');
       const otro = [...filas.querySelectorAll('[data-rap]')].find(x => x.dataset.de === t.id && x.dataset.rap === campo); if (otro) otro.focus(); });
@@ -995,17 +995,88 @@ td.titulo { min-width: 220px; }
   // ---------------------------------------------------------------- Crear tarjeta desde el registro (Consultar registros y Candidatos)
   const claveArchivo = async x => { const h = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(`${x.fecha || ''}|${x.titulo || ''}`));
     return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 12); };
-  const crearTarjeta = async (k, x, tam) => {
+  // Pide la tarjeta al flujo «Crear tarjeta desde el registro» y avisa cuando termina. alCambiar('pedida' | 'lista' | 'fallo', detalle)
+  // deja que la ventana «Crear tarjeta» muestre el avance; si devuelve true, la ventana ya lo mostró y no hace falta el aviso.
+  const pedirTarjeta = async (k, x, tam, alCambiar = () => false) => {
     try { const clave = k === 'hechos' ? x.id : await claveArchivo(x);
       const r = await gh('/actions/workflows/crear-tarjeta.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { origen: k, clave, tamano: tam } }) });
       if (r.status !== 204) throw new Error('GitHub no aceptó el pedido (' + r.status + '). ¿Está fusionado el flujo «Crear tarjeta desde el registro»?');
-      aviso(`Creando la tarjeta (${tam}): tarda uno o dos minutos. Quedará oculta en «Noticias».`, 'info');
+      if (!alCambiar('pedida')) aviso(`Creando la tarjeta (${tam}): tarda uno o dos minutos. Quedará oculta en «Noticias».`, 'info');
       const inicio = Date.now(); const t = setInterval(async () => {
         const rr = await gh('/actions/workflows/crear-tarjeta.yml/runs?per_page=1&t=' + Date.now()).catch(() => null); if (!rr || !rr.ok) return;
         const run = ((await rr.json()).workflow_runs || [])[0]; if (!run || Date.parse(run.created_at) < inicio - 60000 || run.status !== 'completed') return;
-        clearInterval(t); if (run.conclusion === 'success') aviso('Tarjeta creada y oculta: revísela en «Noticias» con el filtro «Ocultas» y publíquela quitando «Ocultar».');
-        else aviso('No se pudo crear la tarjeta. Detalle: ' + run.html_url, 'danger'); }, 10000);
-    } catch (e) { aviso(e.message, 'danger'); } };
+        clearInterval(t);
+        if (run.conclusion === 'success') { if (!alCambiar('lista', run)) aviso('Tarjeta creada y oculta: revísela en «Noticias» con la vista «Ocultas» y muéstrela con el botón del ojo.'); }
+        else if (!alCambiar('fallo', run)) aviso('No se pudo crear la tarjeta. Detalle: ' + run.html_url, 'danger'); }, 10000);
+    } catch (e) { if (!alCambiar('fallo', { mensaje: e.message })) aviso(e.message, 'danger'); } };
+  const crearTarjeta = (k, x, tam) => pedirTarjeta(k, x, tam);
+
+  // ---------------------------------------------------------------- Ventana «Crear tarjeta» (29 dic 2026)
+  // Elegir la noticia, el tamaño y seguir el avance sin salir de la pantalla en la que se está. Usa el mismo flujo de
+  // siempre (crear-tarjeta.yml): no cambia qué se crea ni cuánto cuesta. Los botones S, M y L de «Consultar registros» y de
+  // «Candidatos del día» siguen funcionando igual.
+  const TAM_CREAR = [['small', 'S'], ['medium', 'M'], ['large', 'L']];
+  const ORIGEN_CREAR = { hechos: ['Registro de noticias', 'data/registro/hechos.jsonl', false], archivo: ['Archivo de resultados (privado)', RUTA_ARCHIVO, true] };
+  let cacheCrear = {}, trabajoCrear = null;
+  async function ventanaCrear(pre = null) { // pre: { id, titulo } de una noticia del registro para dejarla elegida
+    let m = document.getElementById('m-crear');
+    if (!m) { document.body.insertAdjacentHTML('beforeend', `<div class="modal fade" id="m-crear" tabindex="-1" aria-labelledby="c-titulo"><div class="modal-dialog modal-lg modal-dialog-scrollable modal-fullscreen-sm-down"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" id="c-titulo">Crear tarjeta</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body" id="c-cuerpo"></div><div class="modal-footer" id="c-pie"></div></div></div></div>`); m = document.getElementById('m-crear'); }
+    const cuerpo = document.getElementById('c-cuerpo'), pie = document.getElementById('c-pie'), modal = bootstrap.Modal.getOrCreateInstance(m);
+    modal.show();
+    if (trabajoCrear && ['enviando', 'pedida'].includes(trabajoCrear.estado)) return pintarAvance(); // hay una en marcha: se muestra su avance
+    trabajoCrear = null;
+    cuerpo.innerHTML = '<p class="ayuda">Cargando el registro…</p>'; pie.innerHTML = '';
+    let aj = {}; try { aj = (await leerJSON('config/ajustes.json', {})).datos.crear_tarjeta || {}; } catch (e) { /* sin la configuración se muestran los tamaños sin cifras */ }
+    const descr = k => { const t = (aj.tamanos || {})[k]; if (k === 'small') return 'Título y bajada.'; if (!t) return k === 'medium' ? 'Como las tarjetas del barrido.' : 'Más larga que las del barrido.';
+      return `De ${t.parrafos[0]} a ${t.parrafos[1]} párrafos, ${t.palabras[0]} a ${t.palabras[1]} palabras.${k === 'medium' ? ' Como las tarjetas del barrido.' : ''}`; };
+    let origen = 'hechos', elegido = null, q = pre ? '' : '';
+    cuerpo.innerHTML = `<div class="row g-2 mb-2"><div class="col-12 col-sm-5"><label class="form-label small mb-1" for="c-origen">Buscar en</label><select class="form-select" id="c-origen">${Object.entries(ORIGEN_CREAR).map(([k, o]) => `<option value="${k}">${o[0]}</option>`).join('')}</select></div>
+        <div class="col-12 col-sm-7"><label class="form-label small mb-1" for="c-q">Noticia</label><input class="form-control" id="c-q" type="search" placeholder="Título, jugador, sala, torneo o fuente" autocomplete="off"></div></div>
+      <div class="ayuda mb-1" id="c-n" role="status"></div><div class="list-group mb-3" id="c-lista" style="max-height:38vh;overflow:auto"></div>
+      <div class="fw-bold mb-1">Extensión</div><div class="list-group mb-3" id="c-tam">${TAM_CREAR.map(([k, l]) => `<label class="list-group-item d-flex gap-3 align-items-center"><input class="form-check-input flex-shrink-0 m-0" type="radio" name="c-tam" value="${k}" ${k === 'medium' ? 'checked' : ''}><b style="width:1.2em">${l}</b><span>${descr(k)}</span></label>`).join('')}</div>
+      <p class="ayuda mb-0">Usa la API de pago, fuera del tope del barrido: unos US$ 0,05 a 0,18 por tarjeta${aj.max_costo_usd ? ` (tope de US$ ${(+aj.max_costo_usd).toFixed(2).replace('.', ',')})` : ''}. La escribe el mismo flujo de NOTAS del barrido y queda oculta hasta que usted la revise.</p>`;
+    pie.innerHTML = '<span class="ayuda me-auto" id="c-elegida"></span><button class="btn btn-outline-secondary" data-bs-dismiss="modal" type="button">Cancelar</button><button class="btn btn-mc" id="c-crear" type="button" disabled>Crear tarjeta</button>';
+    const lista = document.getElementById('c-lista'), clave = x => x.id || `${x.fecha}|${x.titulo}`;
+    const pintarLista = () => { const todas = cacheCrear[origen] || [], pal = norm(q).split(/\s+/).filter(Boolean), r = todas.filter(x => pal.every(w => x._b.includes(w)));
+      const pos = r.indexOf(elegido); if (elegido && (pos < 0 || pos >= 30)) { if (pos >= 0) r.splice(pos, 1); r.unshift(elegido); } // la elegida siempre a la vista
+      document.getElementById('c-n').textContent = `${r.length} de ${todas.length}` + (r.length > 30 ? '. Se muestran 30: escriba para acotar.' : '');
+      lista.innerHTML = r.slice(0, 30).map(x => `<button type="button" class="list-group-item list-group-item-action${x === elegido ? ' active' : ''}" data-clave="${esc(clave(x))}" aria-pressed="${x === elegido}">${esc(x.titulo)}<span class="d-block small opacity-75">${esc([fechaLarga(x.fecha), x.tipo, x.torneo, (x.fuentes || []).map(f => f.nombre).slice(0, 2).join(', ')].filter(Boolean).join(' · '))}</span></button>`).join('') || '<div class="list-group-item ayuda">Sin coincidencias.</div>';
+      document.getElementById('c-crear').disabled = !elegido; document.getElementById('c-elegida').textContent = elegido ? '' : 'Elija una noticia de la lista.'; };
+    const cargar = async () => { lista.innerHTML = '<div class="list-group-item ayuda">Cargando…</div>';
+      try { if (!cacheCrear[origen] || Date.now() - cacheCrear[origen].leido > 120000) { const o = ORIGEN_CREAR[origen];
+          const filas = (await leerJSONL(o[1], o[2])).reverse().filter(x => x.seccion !== 'tema'); filas.forEach(x => { x._b = norm([x.titulo, x.fecha, x.tipo, x.torneo, (x.salas || []).join(' '), (x.jugadores || []).map(j => j.nombre).join(' '), (x.fuentes || []).map(f => f.nombre).join(' ')].join(' ')); });
+          filas.leido = Date.now(); cacheCrear[origen] = filas; }
+        pintarLista(); } catch (e) { lista.innerHTML = `<div class="list-group-item text-danger">${esc(e.message)}</div>`; } };
+    document.getElementById('c-origen').onchange = e => { origen = e.target.value; elegido = null; cargar(); };
+    document.getElementById('c-q').oninput = e => { q = e.target.value; pintarLista(); };
+    lista.onclick = e => { const b = e.target.closest('[data-clave]'); if (!b) return; const x = (cacheCrear[origen] || []).find(y => clave(y) === b.dataset.clave); elegido = elegido === x ? null : x; const y = lista.scrollTop; pintarLista(); lista.scrollTop = y;
+      const de = [...lista.querySelectorAll('[data-clave]')].find(z => z.dataset.clave === b.dataset.clave); if (de) de.focus(); };
+    document.getElementById('c-crear').onclick = () => { const tam = cuerpo.querySelector('[name="c-tam"]:checked').value;
+      trabajoCrear = { estado: 'enviando', titulo: elegido.titulo, tam, letra: TAM_CREAR.find(t => t[0] === tam)[1], inicio: Date.now() }; const mio = trabajoCrear; pintarAvance();
+      pedirTarjeta(origen, elegido, tam, (estado, det) => { mio.estado = estado; mio.detalle = det || {}; if (estado === 'pedida') mio.inicio = Date.now();
+        const visible = trabajoCrear === mio && m.classList.contains('show'); if (visible) pintarAvance(); return visible; }); };
+    await cargar();
+    if (pre) { elegido = (cacheCrear.hechos || []).find(x => x.id === pre.id) || null; if (!elegido) { q = pre.titulo || ''; document.getElementById('c-q').value = q; } pintarLista();
+      const de = lista.querySelector('.active'); if (de) de.scrollIntoView({ block: 'nearest' }); }
+    else document.getElementById('c-q').focus();
+  }
+  function pintarAvance() { const w = trabajoCrear, cuerpo = document.getElementById('c-cuerpo'), pie = document.getElementById('c-pie'); if (!w || !cuerpo) return;
+    clearInterval(pintarAvance.reloj);
+    const cab = `<p class="mb-1 ayuda">Tarjeta ${w.letra}</p><p class="fw-bold">${esc(w.titulo)}</p>`, otra = '<button class="btn btn-outline-secondary" id="c-otra" type="button">Crear otra</button>';
+    if (w.estado === 'enviando' || w.estado === 'pedida') {
+      cuerpo.innerHTML = cab + `<div class="d-flex align-items-center gap-3 border rounded p-3" role="status"><div class="spinner-border spinner-border-sm flex-shrink-0" aria-hidden="true"></div><div><b>${w.estado === 'enviando' ? 'Enviando el pedido…' : 'Escribiendo la tarjeta'}</b> <span id="c-reloj"></span><div class="ayuda">Tarda uno o dos minutos. Puede cerrar esta ventana: el aviso llega igual y la tarjeta queda oculta en «Noticias».</div></div></div>`;
+      pie.innerHTML = '<button class="btn btn-outline-secondary" data-bs-dismiss="modal" type="button">Cerrar</button>';
+      const reloj = () => { const el = document.getElementById('c-reloj'); if (!el || trabajoCrear !== w || w.estado !== 'pedida') return; const seg = Math.floor((Date.now() - w.inicio) / 1000); el.textContent = `· ${Math.floor(seg / 60)}:${String(seg % 60).padStart(2, '0')}`; };
+      reloj(); pintarAvance.reloj = setInterval(reloj, 1000); return; }
+    if (w.estado === 'lista') { cuerpo.innerHTML = cab + '<div class="alert alert-success mb-0"><b>Lista.</b> Quedó oculta para que la revise. En «Noticias», vista «Ocultas», puede leerla, corregirla y mostrarla con el botón del ojo.</div>';
+      pie.innerHTML = otra + '<button class="btn btn-mc" id="c-ver" type="button">Verla en Noticias</button>';
+      document.getElementById('c-ver').onclick = () => { recordar('filtros', { ...filtroVacio(), v: { est: ['Oculta'] } }); bootstrap.Modal.getInstance(document.getElementById('m-crear')).hide(); ir('noticias'); }; }
+    else { const d = w.detalle || {}; cuerpo.innerHTML = cab + `<div class="alert alert-danger mb-0"><b>No se pudo crear.</b> ${esc(d.mensaje || 'El flujo terminó con error.')}${d.html_url ? ` <a class="alert-link" href="${esc(d.html_url)}" target="_blank" rel="noopener">Ver el detalle en GitHub ↗</a>` : ''}</div>`;
+      pie.innerHTML = '<button class="btn btn-outline-secondary" data-bs-dismiss="modal" type="button">Cerrar</button>' + otra.replace('Crear otra', 'Intentar de nuevo').replace('btn-outline-secondary', 'btn-mc'); }
+    document.getElementById('c-otra').onclick = () => { trabajoCrear = null; ventanaCrear(); };
+  }
 
   // ---------------------------------------------------------------- Candidatos del día (los arma el barrido, sin modelo)
   VISTAS.candidatos = async () => {
@@ -1081,7 +1152,7 @@ td.titulo { min-width: 220px; }
       <select class="form-select form-select-sm w-auto" id="d-base">${Object.entries(BASES).map(([k, b]) => `<option value="${k}">${b.n}</option>`).join('')}</select>
       <select class="form-select form-select-sm w-auto" id="d-secc"><option value="">Todas las secciones</option></select>
       <input class="form-control form-control-sm w-auto flex-grow-1" id="d-q" type="search" placeholder="Buscar jugador, torneo, sala, fuente…"><span class="ayuda" id="d-n"></span></div>
-      <div class="bc"><p class="ayuda">El archivo de resultados guarda los resultados que no se publican (con sus fuentes), para tenerlos a mano en una investigación; está en el repositorio privado. Los gráficos de arriba usan los mismos filtros que la tabla y no cuestan nada. Se muestran hasta 300 filas, las más recientes primero. «Crear tarjeta» escribe una tarjeta con los datos y las fuentes de esa fila (S: titular y bajada; M: como las tarjetas del barrido, de 4 a 6 párrafos y 170 a 280 palabras; L: de 8 a 11 párrafos y 420 a 600 palabras), con el mismo flujo de NOTAS que usa el barrido (unos US$ 0,05 a 0,18 cada una); queda oculta para revisarla en «Noticias» (filtro «Ocultas»).</p><div class="border rounded p-2 mb-2 d-flex flex-wrap gap-2 align-items-center bg-light"><b class="small text-uppercase">Gráficos</b>
+      <div class="bc"><p class="ayuda">El archivo de resultados guarda los resultados que no se publican (con sus fuentes), para tenerlos a mano en una investigación; está en el repositorio privado. Los gráficos de arriba usan los mismos filtros que la tabla y no cuestan nada. Se muestran hasta 300 filas, las más recientes primero. «Crear tarjeta» escribe una tarjeta con los datos y las fuentes de esa fila (S: titular y bajada; M: como las tarjetas del barrido, de 4 a 6 párrafos y 170 a 280 palabras; L: de 8 a 11 párrafos y 420 a 600 palabras), con el mismo flujo de NOTAS que usa el barrido (unos US$ 0,05 a 0,18 cada una); queda oculta para revisarla en «Noticias» (vista «Ocultas»). El botón «Crear tarjeta» de arriba abre lo mismo en una ventana, desde cualquier pantalla.</p><div class="border rounded p-2 mb-2 d-flex flex-wrap gap-2 align-items-center bg-light"><b class="small text-uppercase">Gráficos</b>
         <select class="form-select form-select-sm w-auto" id="g-dias" aria-label="Período de los gráficos">${[[7, 'Últimos 7 días'], [14, 'Últimos 14 días'], [30, 'Últimos 30 días'], [90, 'Últimos 90 días'], [0, 'Todo']].map(([n, t]) => `<option value="${n}"${n === 30 ? ' selected' : ''}>${t}</option>`).join('')}</select>
         <label class="small">Contar por <select class="form-select form-select-sm d-inline-block w-auto" id="g-dim"></select></label>
         <label class="small">Desglosar por <select class="form-select form-select-sm d-inline-block w-auto" id="g-desg"></select></label>
