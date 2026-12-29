@@ -1,0 +1,399 @@
+{
+  "fecha": "2026-12-29",
+  "corridas": [
+    {
+      "id": "2026-12-29T12:00:38Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/poker-players-and-personalities-who-passed-away-in-2026-53080.htm",
+          "titular": "Remembering Those Poker Players and Personalities Who Passed Away in 2026",
+          "primera_frase": "Among those to pass away in 2026 were David Sklansky, Brent Carter, and Pierre Neuville."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/tough-call-podcast-ron-west-business-built-on/",
+          "titular": "Tough Call Podcast With Ron West: A Business Built on Failure",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/in-memoriam-jugadores-personalidades-poker-nos-dejaron-2026-54655.htm",
+          "titular": "In Memoriam: los jugadores y personalidades del póker que nos dejaron en 2026",
+          "primera_frase": "Recordamos a quienes nos han dejado a lo largo de este año."
+        },
+        {
+          "n": 4,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/mis-propositos-de-poker-para-2027-cuatro-promesas-que-todo-pt07/",
+          "titular": "Mis propósitos de poker para 2027: cuatro promesas que todo jugador rompe",
+          "primera_frase": ""
+        },
+        {
+          "n": 5,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/dia-de-los-inocentes-poker-bluff",
+          "titular": "Día de los Inocentes: cuando el poker también hace su bluff",
+          "primera_frase": ""
+        },
+        {
+          "n": 6,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/donk-orleone-sale-en-defensa-de-schyllae-y-niega-que-utilizase-rta",
+          "titular": "Donk Orleone sale en defensa de «Schyllae» y niega que utilizase RTA",
+          "primera_frase": "Cash Game World Championship"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/borgata-poker-year-in-review-52939.htm",
+          "titular": "Big Names, Bigger Guarantees: The Best of Borgata Poker 2026",
+          "primera_frase": "It was another year of big fields and big prizes in Borgata tournaments."
+        },
+        {
+          "n": 8,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/tu-pagas-aqui-yeyo-alvarez-un-trio-de-dieces-y-500-000-jfw1/",
+          "titular": "¿Tú pagas aquí? Yeyo Álvarez, un trío de dieces y 500.000 fichas en el river",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/bryn-kenney-100-millones",
+          "titular": "Bryn Kenney, el hombre que está cerca de los US$100 millones en cobros",
+          "primera_frase": ""
+        },
+        {
+          "n": 10,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/coinpoker-banea-supuestamente-a-mateo-urretavizcaya-schyllae-por-utilizar-software-prohibido",
+          "titular": "CoinPoker banea supuestamente a Mateo Urretavizcaya «Schyllae» por utilizar software prohibido",
+          "primera_frase": "Cash Game World Championship"
+        },
+        {
+          "n": 11,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-4-poker-hall-of-fame-inducts-single-play-52883.htm",
+          "titular": "Top Stories of 2026; #4: Despite Tweaks, Poker Hall of Fame Inducts Single Player",
+          "primera_frase": "Jason Koon was the only 2026 inductee as many questioned the PHOF voting process..."
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-cierra-un-torneo-de-1",
+          "titular": "BCPoker cierra el año con un torneo de US$1, $2.027 garantizados y todo el espíritu navideño",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/steve-enriquez-y-ggpoker",
+          "titular": "Steve Enríquez y GGPoker cerraron su vínculo después de 3 años y medio",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/apuestas-sospechosas-ataque-cuba",
+          "titular": "Las sospechosas apuestas que anticiparon el ataque a Cuba",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/paul-wolfe-muerte-full-tilt-poker",
+          "titular": "Murió un histórico profesional de Full Tilt Poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/virginia-legalizacion-apuestas-online-2027",
+          "titular": "Virginia renueva su apuesta por legalizar las apuestas online",
+          "primera_frase": ""
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/software-prohibido-baneado",
+          "titular": "Estaba jugando con un software prohibido, lo descubrieron y lo banearon",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kelvin-kerber-ggmillion",
+          "titular": "Kelvin Kerber llega entre los líderes a la mesa final del último GGMillion$ del año",
+          "primera_frase": ""
+        },
+        {
+          "n": 19,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/beyond-the-felt-21-years-of-building-a-legacy-for-women-53079.htm",
+          "titular": "Beyond the Felt: 21 Years of Building a Legacy for Women in Las Vegas Poker",
+          "primera_frase": "Lupe Soto reflects on 21 Years of building a legacy for women in Las Vegas poker."
+        },
+        {
+          "n": 20,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/rungood-tokyo-colossus-diamond-poker-series-batumi",
+          "titular": "RunGood Colossus opens in Tokyo; Diamond Series sets Batumi dates",
+          "primera_frase": "The RunGood Poker Series is scheduled to open its year-end Colossus in Tokyo today, December 28, with PokerNews reporting a ¥15,000 no-limit hold'em buy-in at Belle Salle Takadanobaba in Shinjuku.…"
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/costa-rica-poker-festival-2027-fechas-precios-y-como-entrar-7s6j/",
+          "titular": "Costa Rica Poker Festival 2027: fechas, precios y cómo entrar desde US$70",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/eventos-en-vivo-satelites-online",
+          "titular": "BSOP y WSOP-C: los grandes eventos en vivo a los que puedes llegar con un satélite online",
+          "primera_frase": ""
+        },
+        {
+          "n": 23,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/historia-del-poker-espanol-y-emprendimiento-en-el-programa-407-ya-en-ivoox",
+          "titular": "Historia del poker español y emprendimiento en el programa 407, ya en iVoox",
+          "primera_frase": "MarcaPóker"
+        },
+        {
+          "n": 24,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/online-poker-revenue-pennsylvania-november",
+          "titular": "Online Poker Generated Over $2m in Pennsylvania in November, Down From October",
+          "primera_frase": "Online poker generated over $2 million in revenue in Pennsylvania in November, slightly down from $2.2 million in October."
+        },
+        {
+          "n": 25,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/coinpoker-expulsa-a-jugadores-que-usaban-inteligencia-2hd3/",
+          "titular": "CoinPoker expulsa a jugadores que usaban inteligencia artificial para obtener ventaja en sus mesas",
+          "primera_frase": "Poker Online 25 de diciembre de 2026"
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/holiday-series-de-ignition-poker",
+          "titular": "Las Holiday Series de Ignition Poker prepara su mayor regalo de poker para enero: US$227K garantizados",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ggpoker-prepara-su-desembarco-en-espana-para-febrero-de-2027",
+          "titular": "GGPoker prepara su desembarco en España para febrero de 2027",
+          "primera_frase": "GGpoker"
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/app-de-pagos-para-poker",
+          "titular": "¿Qué buscan hoy los jugadores en una app de pagos para poker? Comodidad, rapidez y control desde el celular",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/praga-vuelve-a-repartir-brazaletes-la-wsop-europe-2027-ya-tiene-fecha",
+          "titular": "¡Praga vuelve a repartir brazaletes! La WSOP Europe 2027 ya tiene fecha",
+          "primera_frase": ""
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/poker-sueno-3",
+          "titular": "Del sueño a la bancarrota: por qué tantos jugadores profesionales de poker fracasan en tres años",
+          "primera_frase": ""
+        },
+        {
+          "n": 31,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/apuestas-insolitas-navidad-2026-polymarket",
+          "titular": "Las apuestas más insólitas en Navidad: desde los regalos de Papá Noel a la llegada de Jesús",
+          "primera_frase": ""
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/dealer-acusado-poker-casino-clandestino",
+          "titular": "Era dealer de un casino y lo acusan de organizar poker clandestino en su casa",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-29T12:00:38Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/lucas-jumalon-wsop-champion-ambassador-2026",
+          "titular": "Lucas Jumalon closes 2026 as WSOP champion and ambassador",
+          "primera_frase": "Lucas Jumalon turned 2026 into the biggest year of his young career.",
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 2,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/alex-foxen-2026-wsop-player-year-8m-super-main/",
+          "titular": "Alex Foxen Wins 2026 WSOP Player of the Year and Earns Career-Best $8 Million Prize",
+          "primera_frase": "Alex Foxen is the 2026 WSOP Player of the Year, clinching the first POY title of his career at WSOP Paradise in The Bahamas this December.",
+          "tema": "WSOP Paradise"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/tony-g-phil-hellmuth-aposta-acao-68543.htm",
+          "titular": "Tony G e Phil Hellmuth fazem aposta de US$ 100 mil sobre preço de ação; entenda",
+          "primera_frase": "A dupla está apostando sobre o desempenho da empresa Nvidia no mercado de ações",
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 4,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/alan-keating-hustler-casino-live",
+          "titular": "Alan Keating ganó un pozo de casi medio millón en la sesión navideña de Hustler Casino Live",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Hustler Casino Live"
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/poker-players-and-personalities-who-passed-away-in-2026-53080.htm",
+          "titular": "Remembering Those Poker Players and Personalities Who Passed Away in 2026",
+          "primera_frase": "Among those to pass away in 2026 were David Sklansky, Brent Carter, and Pierre Neuville.",
+          "con_extracto": true
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/in-memoriam-jugadores-personalidades-poker-nos-dejaron-2026-54655.htm",
+          "titular": "In Memoriam: los jugadores y personalidades del póker que nos dejaron en 2026",
+          "primera_frase": "Recordamos a quienes nos han dejado a lo largo de este año."
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/bryn-kenney-100-millones",
+          "titular": "Bryn Kenney, el hombre que está cerca de los US$100 millones en cobros",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 8,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-4-poker-hall-of-fame-inducts-single-play-52883.htm",
+          "titular": "Top Stories of 2026; #4: Despite Tweaks, Poker Hall of Fame Inducts Single Player",
+          "primera_frase": "Jason Koon was the only 2026 inductee as many questioned the PHOF voting process...",
+          "con_extracto": true
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/beyond-the-felt-21-years-of-building-a-legacy-for-women-53079.htm",
+          "titular": "Beyond the Felt: 21 Years of Building a Legacy for Women in Las Vegas Poker",
+          "primera_frase": "Lupe Soto reflects on 21 Years of building a legacy for women in Las Vegas poker.",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/wsop/praga-vuelve-a-repartir-brazaletes-la-wsop-europe-2027-ya-tiene-fecha",
+          "titular": "¡Praga vuelve a repartir brazaletes! La WSOP Europe 2027 ya tiene fecha",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/donk-orleone-sale-en-defensa-de-schyllae-y-niega-que-utilizase-rta",
+          "titular": "Donk Orleone sale en defensa de «Schyllae» y niega que utilizase RTA",
+          "primera_frase": "Cash Game World Championship",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/coinpoker-banea-supuestamente-a-mateo-urretavizcaya-schyllae-por-utilizar-software-prohibido",
+          "titular": "CoinPoker banea supuestamente a Mateo Urretavizcaya «Schyllae» por utilizar software prohibido",
+          "primera_frase": "Cash Game World Championship"
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/software-prohibido-baneado",
+          "titular": "Estaba jugando con un software prohibido, lo descubrieron y lo banearon",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/coinpoker-expulsa-a-jugadores-que-usaban-inteligencia-2hd3/",
+          "titular": "CoinPoker expulsa a jugadores que usaban inteligencia artificial para obtener ventaja en sus mesas",
+          "primera_frase": "Poker Online 25 de diciembre de 2026",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ggpoker-prepara-su-desembarco-en-espana-para-febrero-de-2027",
+          "titular": "GGPoker prepara su desembarco en España para febrero de 2027",
+          "primera_frase": "GGpoker",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/steve-enriquez-y-ggpoker",
+          "titular": "Steve Enríquez y GGPoker cerraron su vínculo después de 3 años y medio",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kelvin-kerber-ggmillion",
+          "titular": "Kelvin Kerber llega entre los líderes a la mesa final del último GGMillion$ del año",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-cierra-un-torneo-de-1",
+          "titular": "BCPoker cierra el año con un torneo de US$1, $2.027 garantizados y todo el espíritu navideño",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/holiday-series-de-ignition-poker",
+          "titular": "Las Holiday Series de Ignition Poker prepara su mayor regalo de poker para enero: US$227K garantizados",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/online-poker-revenue-pennsylvania-november",
+          "titular": "Online Poker Generated Over $2m in Pennsylvania in November, Down From October",
+          "primera_frase": "Online poker generated over $2 million in revenue in Pennsylvania in November, slightly down from $2.2 million in October.",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

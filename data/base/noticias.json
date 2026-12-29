@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29 00:37 UTC",
+  "generado": "2026-12-29 12:06 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,341 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-29-a86662eb",
+      "fecha": "2026-12-29",
+      "semana": "2026-W53",
+      "titulo": "CoinPoker expulsa a jugadores por usar inteligencia artificial; Donk Orleone defiende a Schyllae",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "CoinPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Mateo Urretavizcaya",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/donk-orleone-sale-en-defensa-de-schyllae-y-niega-que-utilizase-rta",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/coinpoker-banea-supuestamente-a-mateo-urretavizcaya-schyllae-por-utilizar-software-prohibido",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/software-prohibido-baneado",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 3,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [
+        "comillas « » (van comillas curvas “ ”, reglas comunes §3)"
+      ],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-29-a47489c8",
+      "fecha": "2026-12-29",
+      "semana": "2026-W53",
+      "titulo": "Jason Koon entra al Salón de la Fama del Poker tras reforma del sistema de votación",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Jason Koon",
+          "pais": "Estados Unidos",
+          "personalidad": "jason-koon"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-4-poker-hall-of-fame-inducts-single-play-52883.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-29-81c73f88",
+      "fecha": "2026-12-29",
+      "semana": "2026-W53",
+      "titulo": "GGPoker prepara desembarco en España para febrero de 2027 con licencia propia",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa",
+        "polemicas"
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "España",
+      "paises": [
+        "España"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/ggpoker-prepara-su-desembarco-en-espana-para-febrero-de-2027",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-29-7890f235",
+      "fecha": "2026-12-29",
+      "semana": "2026-W53",
+      "titulo": "Lupe Soto refleja 21 años de legado para las mujeres en el poker de Las Vegas",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Lupe Soto",
+          "pais": ""
+        }
+      ],
+      "torneo": "LIPS Tour Women in Poker Winter Festival",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/beyond-the-felt-21-years-of-building-a-legacy-for-women-53079.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-29-5ccec40a",
+      "fecha": "2026-12-29",
+      "semana": "2026-W53",
+      "titulo": "CoinPoker endurece lucha contra IA: expulsiones y confiscación total de fondos",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "CoinPoker"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Noticias",
+          "url": "https://pokernoticias.com/coinpoker-expulsa-a-jugadores-que-usaban-inteligencia-2hd3/",
+          "dominio": "pokernoticias.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Noticias",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-29-4449a79d",
+      "fecha": "2026-12-29",
+      "semana": "2026-W53",
+      "titulo": "El poker recuerda a David Sklansky y otras personalidades que partieron en 2026",
+      "tipo": "obituario",
+      "tipo_nota": "E",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "David Sklansky",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Brent Carter",
+          "pais": ""
+        },
+        {
+          "nombre": "Pierre Neuville",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$800",
+          "valor": 800.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/poker-players-and-personalities-who-passed-away-in-2026-53080.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/in-memoriam-jugadores-personalidades-poker-nos-dejaron-2026-54655.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
     {
       "id": "2026-12-28-f30e506f",
       "fecha": "2026-12-28",
@@ -36698,10 +37033,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -36721,24 +37053,6 @@
           "valor": 119600.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$5.300",
-          "valor": 5300.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$20,3 millones",
-          "valor": 20300000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "92 entradas",
-          "valor": 92.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -36785,10 +37099,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36843,10 +37154,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -36919,10 +37227,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -36968,10 +37273,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -36992,24 +37294,6 @@
           "valor": 50.0,
           "unidad": "jugadores",
           "campo": "titulo"
-        },
-        {
-          "texto": "$250 millones",
-          "valor": 250000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$530",
-          "valor": 530.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$5 millones",
-          "valor": 5000000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37047,10 +37331,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "Irish Open",
@@ -37071,12 +37352,6 @@
           "valor": 36.0,
           "unidad": "eventos",
           "campo": "titulo"
-        },
-        {
-          "texto": "€1.155",
-          "valor": 1155.0,
-          "moneda": "€",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37113,10 +37388,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -37130,32 +37402,7 @@
         "Colombia"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$150.000.000",
-          "valor": 150000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1.300.000",
-          "valor": 1300000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$42 millones",
-          "valor": 42000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "241 entradas",
-          "valor": 241.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -37194,10 +37441,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "Borgata Fall Poker Open 2026",
@@ -37210,12 +37454,6 @@
           "valor": 4000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$2.700",
-          "valor": 2700.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -37253,10 +37491,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -37282,24 +37517,6 @@
           "valor": 1000000.0,
           "moneda": "£",
           "campo": "titulo"
-        },
-        {
-          "texto": "£2 millones",
-          "valor": 2000000.0,
-          "moneda": "£",
-          "campo": "resumen"
-        },
-        {
-          "texto": "£1.500",
-          "valor": 1500.0,
-          "moneda": "£",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$5,000",
-          "valor": 5000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [

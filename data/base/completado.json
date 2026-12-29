@@ -18485,6 +18485,99 @@
       "hechos_con_fuente": 17,
       "citas_con_autor": 5,
       "choques": 0
+    },
+    "2026-12-29-4449a79d": {
+      "jugadores": [
+        {
+          "nombre": "David Sklansky",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Gary Lucci",
+          "pais": "Canadá"
+        },
+        {
+          "nombre": "Valter Farina",
+          "pais": "Italia"
+        },
+        {
+          "nombre": "Barney Frank",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Charles \"Doc\" Hanson",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Andreas Hoivold",
+          "pais": "Noruega"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-29",
+      "hechos": 20,
+      "hechos_con_fuente": 20,
+      "citas_con_autor": 1,
+      "choques": 1
+    },
+    "2026-12-29-a47489c8": {
+      "jugadores": [
+        {
+          "nombre": "Jason Koon",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-29",
+      "hechos": 15,
+      "hechos_con_fuente": 15,
+      "citas_con_autor": 4,
+      "choques": 0
+    },
+    "2026-12-29-7890f235": {
+      "serie_propuesta": "LIPS Tour",
+      "festival": "LIPS Tour Women in Poker Winter Festival",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-29",
+      "hechos": 13,
+      "hechos_con_fuente": 13,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-29-a86662eb": {
+      "jugadores": [
+        {
+          "nombre": "Mateo Urretavizcaya «Schyllae»",
+          "pais": "Argentina"
+        },
+        {
+          "nombre": "Sergio «DonkOrleone»",
+          "pais": "España"
+        }
+      ],
+      "evento": "Cash Game World Championship",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-29",
+      "hechos": 23,
+      "hechos_con_fuente": 23,
+      "citas_con_autor": 2,
+      "choques": 1
+    },
+    "2026-12-29-5ccec40a": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-29",
+      "hechos": 14,
+      "hechos_con_fuente": 14,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2026-12-29-81c73f88": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-29",
+      "hechos": 12,
+      "hechos_con_fuente": 12,
+      "citas_con_autor": 0,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -18588,6 +18681,7 @@
     "Posadas Navideñas en Casino Palace": 1,
     "PokerStars Live": 1,
     "KPC Poker Series": 1,
-    "Japan Open Poker Tour": 1
+    "Japan Open Poker Tour": 1,
+    "LIPS Tour": 1
   }
 }

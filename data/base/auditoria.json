@@ -1,15 +1,15 @@
 {
-  "generado": "2026-12-29 00:37 UTC",
+  "generado": "2026-12-29 12:06 UTC",
   "fecha": "2026-12-29",
   "desde": "2026-09-21",
-  "hasta": "2026-12-28",
-  "noticias": 881,
-  "temas_fuera_de_la_base": 97,
+  "hasta": "2026-12-29",
+  "noticias": 887,
+  "temas_fuera_de_la_base": 100,
   "duplicadas": 9,
-  "completas": 145,
+  "completas": 151,
   "sin_fecha": 0,
   "sin_fuente": 0,
-  "con_una_sola_fuente": 708,
+  "con_una_sola_fuente": 712,
   "sin_texto": 656,
   "fuente_es_portada": 6,
   "faltan": {
@@ -21,19 +21,19 @@
     "enlace propio (la fuente es una portada)": 6,
     "jugadores": 3
   },
-  "jugadores": 1462,
-  "jugadores_con_pais": 463,
+  "jugadores": 1468,
+  "jugadores_con_pais": 465,
   "por_seccion": {
-    "general": 610,
+    "general": 615,
     "latam": 246,
-    "europa": 16
+    "europa": 17
   },
   "por_tipo_nota": {
-    "A": 206,
+    "A": 211,
     "B": 198,
     "C": 395,
     "D": 22,
-    "E": 10,
+    "E": 11,
     "F": 17,
     "G": 2,
     "H": 10,
@@ -41,12 +41,12 @@
   },
   "tipo_nota_a_revisar": 15,
   "por_pais_evento": {
-    "(sin país)": 602,
+    "(sin país)": 607,
     "Estados Unidos": 32,
     "Panamá": 27,
     "Bahamas": 26,
     "Brasil": 22,
-    "España": 15,
+    "España": 16,
     "Chipre": 14,
     "Argentina": 14,
     "República Dominicana": 13,
@@ -67,7 +67,7 @@
     "México": 3,
     "Japón": 2
   },
-  "completadas_por_lote": 646,
+  "completadas_por_lote": 649,
   "por_serie": {
     "WSOP Circuit": 74,
     "BSOP": 34,
@@ -195,8 +195,8 @@
   ],
   "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
   "archivo_privado": {
-    "lineas": 331,
-    "notas": 398,
+    "lineas": 345,
+    "notas": 412,
     "repetidas": 103,
     "sin_titular": 0,
     "ya_publicadas": 25
