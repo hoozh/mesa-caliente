@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "ventana_dias": 30,
-  "hechos_revisados": 201,
+  "hechos_revisados": 205,
   "personalidades": [
     {
       "texto": "Xuan Liu",
@@ -474,7 +474,7 @@
           "fecha": "2026-12-28"
         }
       ],
-      "nuevo": true
+      "nuevo": false
     },
     {
       "texto": "Masato Yokosawa",
@@ -686,8 +686,8 @@
       "nuevo": false
     },
     {
-      "texto": "Posada Navideña",
-      "clave": "posada navidena",
+      "texto": "Casino Palace",
+      "clave": "casino palace",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
@@ -709,8 +709,8 @@
       "nuevo": false
     },
     {
-      "texto": "Casino Palace",
-      "clave": "casino palace",
+      "texto": "Posada Navideña",
+      "clave": "posada navidena",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,

@@ -1,0 +1,350 @@
+{
+  "fecha": "2026-12-30",
+  "corridas": [
+    {
+      "id": "2026-12-30T12:00:40Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/play-can-you-beat-the-ultimate-poker-quiz-of-2026-53081.htm",
+          "titular": "PLAY: Can You Beat the Ultimate Poker Quiz of 2026?",
+          "primera_frase": "Think you followed poker in 2026? Test your knowledge with 50 questions in our big quiz."
+        },
+        {
+          "n": 2,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810287-coinpoker-launches-lightning-fast-fold-cash-games-across-three-poker-formats",
+          "titular": "CoinPoker Launches Lightning Fast-Fold Cash Games Across Three Poker Formats",
+          "primera_frase": "CoinPoker has launched Lightning fast-fold cash games."
+        },
+        {
+          "n": 3,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/michael-wilklow-wins-mspt-season-17-player-year/",
+          "titular": "Michael Wilklow Wins MSPT Season 17 Player of the Year",
+          "primera_frase": "Minneapolis pro Michael Wilklow is the Major Series of Poker: The Tour (MSPT) Season 17 Player of the Year, the MSPT announced December 14."
+        },
+        {
+          "n": 4,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/juan-pardo-despide-2026-con-un-premio-de-110-240-en-el-ggmil-54666.htm",
+          "titular": "Juan Pardo despide 2026 con un premio de 110.240 $ en el GGMillion$",
+          "primera_frase": "El malagueño terminó sexto en la última edición del año del torneo de GGPoker."
+        },
+        {
+          "n": 5,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/wpt-global-error-reparto-cartas-treboles",
+          "titular": "Insólito: WPT Global admitió que ¡los tréboles salían menos que los demás palos!",
+          "primera_frase": ""
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-global-shuffling-bug-clubs-dealt-less-often-53083.htm",
+          "titular": "WPT Global Admits Software Bug Dealt Clubs Less Often in MTTs",
+          "primera_frase": "WPT Global takes \"full responsibility\" for \"serious issue...\""
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/wpt-global-admite-error-barajado-mtt-treboles-salian-menos-54665.htm",
+          "titular": "WPT Global admite un error en el barajado de sus torneos: los tréboles salían con menos frecuencia",
+          "primera_frase": "La sala también ha bloqueado 9.300 cuentas por sospechas de uso de bots e IA."
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kadabra-el-curioso-formato",
+          "titular": "KADABRA: el curioso formato televisivo donde ni siquiera puedes mirar tus cartas",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna",
+          "titular": "¡De Chile para el mundo! PokerDNA llega para revolucionar el entrenamiento de poker en Latinoamérica",
+          "primera_frase": ""
+        },
+        {
+          "n": 10,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/casino-gold-spike-las-vegas-regreso",
+          "titular": "El histórico casino de Las Vegas que podría renacer después de 13 años",
+          "primera_frase": ""
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/arunas-sapitavicius-ggmillion-del-ano",
+          "titular": "Arunas Sapitavicius fue el último campeón del GGMillion$ del año",
+          "primera_frase": ""
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/pokerstars-abandona-austria",
+          "titular": "PokerStars le dice adiós a Austria y no será la única sala en irse",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/esfandiari-perkins-prop-bet",
+          "titular": "Prop bets de año nuevo: el día que Antonio Esfandiari fue expulsado de un torneo por orinar en una botella",
+          "primera_frase": ""
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/zeros-contra-las-leyendas",
+          "titular": "Zeros contra las leyendas: una batalla estratégica por US$928K en Montenegro",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/borgata-poker-year-in-review-52939.htm",
+          "titular": "Big Names, Bigger Guarantees: The Best of Borgata Poker 2026",
+          "primera_frase": "It was another year of big fields and big prizes in Borgata tournaments."
+        },
+        {
+          "n": 16,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/tough-call-podcast-ron-west-business-built-on/",
+          "titular": "Tough Call Podcast With Ron West: A Business Built on Failure",
+          "primera_frase": ""
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/mis-propositos-de-poker-para-2027-cuatro-promesas-que-todo-pt07/",
+          "titular": "Mis propósitos de poker para 2027: cuatro promesas que todo jugador rompe",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/historia-del-poker-femenino-en-las-vegas",
+          "titular": "De un torneo a una revolución: 21 años cambiando la historia del poker femenino en Las Vegas",
+          "primera_frase": ""
+        },
+        {
+          "n": 19,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/tu-pagas-aqui-yeyo-alvarez-un-trio-de-dieces-y-500-000-jfw1/",
+          "titular": "¿Tú pagas aquí? Yeyo Álvarez, un trío de dieces y 500.000 fichas en el river",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/donde-jugar-poker-online-real",
+          "titular": "¿Dónde jugar poker online real por primera vez en 2027?",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/costa-rica-poker-festival-2027-fechas-precios-y-como-entrar-7s6j/",
+          "titular": "Costa Rica Poker Festival 2027: fechas, precios y cómo entrar desde US$70",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-cierra-un-torneo-de-1",
+          "titular": "BCPoker cierra el año con un torneo de US$1, $2.027 garantizados y todo el espíritu navideño",
+          "primera_frase": ""
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/steve-enriquez-y-ggpoker",
+          "titular": "Steve Enríquez y GGPoker cerraron su vínculo después de 3 años y medio",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/dia-de-los-inocentes-poker-bluff",
+          "titular": "Día de los Inocentes: cuando el poker también hace su bluff",
+          "primera_frase": ""
+        },
+        {
+          "n": 25,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/bryn-kenney-100-millones",
+          "titular": "Bryn Kenney, el hombre que está cerca de los US$100 millones en cobros",
+          "primera_frase": ""
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/apuestas-sospechosas-ataque-cuba",
+          "titular": "Las sospechosas apuestas que anticiparon el ataque a Cuba",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/paul-wolfe-muerte-full-tilt-poker",
+          "titular": "Murió un histórico profesional de Full Tilt Poker",
+          "primera_frase": ""
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/virginia-legalizacion-apuestas-online-2027",
+          "titular": "Virginia renueva su apuesta por legalizar las apuestas online",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kelvin-kerber-ggmillion",
+          "titular": "Kelvin Kerber llega entre los líderes a la mesa final del último GGMillion$ del año",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-30T12:00:40Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/pgt-championship-preview-53082.htm",
+          "titular": "Alex Foxen Seeks Another POY Title With PGT $1 Million Freeroll Forthcoming",
+          "primera_frase": "It's going to be an exciting tournament.",
+          "con_extracto": true,
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/acr-poker-phil-nagy-withdrawal-delays-statement-53084.htm",
+          "titular": "ACR Poker \"Not Going Anywhere,\" But No Payout Timeline Says CEO Phil Nagy",
+          "primera_frase": "ACR Poker CEO Phil Nagy finally speaks out on the site's payout problems...",
+          "tema": "Tema: Phil Nagy"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-3-superuser-controversy-rocks-online-pok-52948.htm",
+          "titular": "Top Stories of 2026; #3: Superuser Controversy Rocks Online Poker",
+          "primera_frase": "A superuser scandal left high-stakes online poker players counting six-figure losses.",
+          "tema": "Caso Paul Gregg (malware MeshAgent)"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/acr-poker-ceo-apologizes-payout-delays-pros-leave",
+          "titular": "ACR Poker CEO apologizes for payout delays as team pros leave",
+          "primera_frase": "ACR Poker CEO Phil Nagy ended weeks of silence on December 29 with a public apology for withdrawal delays, PokerNews reported.",
+          "tema": "Tema: Phil Nagy"
+        },
+        {
+          "n": 5,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810134-the-10-biggest-poker-tournament-paydays-of-2026",
+          "titular": "The 10 Biggest Poker Tournament Paydays Of 2026",
+          "primera_frase": "It took over $4.3M to crack the top 10 poker tournament scores of 2026, led by Lucas Jumalon, Alex Foxen, Joao Simao, and Adrian Mateos.",
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/phil-nagy-asegura-acr-poker-no-cerrara-sus-puertas-54664.htm",
+          "titular": "Phil Nagy asegura que ACR Poker no cerrará sus puertas, pero sigue sin dar plazos de pago",
+          "primera_frase": "El CEO de ACR rompe su silencio mientras varios embajadores abandonan la sala.",
+          "tema": "Tema: Phil Nagy"
+        },
+        {
+          "n": 7,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rui-cao-phil-ivey-anecdota",
+          "titular": "«¡Rui, despierta!»: la noche en la que Rui Cao le ganó US$1M a Phil Ivey casi sin darse cuenta",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Tema: Triton North Cyprus"
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/negreanu-destapa-el-negocio-del-poker",
+          "titular": "Daniel Negreanu destapa el negocio del poker: fortunas, patrocinios y partidas de US$30 millones",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Tema: Lucas Jumalon"
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-global-shuffling-bug-clubs-dealt-less-often-53083.htm",
+          "titular": "WPT Global Admits Software Bug Dealt Clubs Less Often in MTTs",
+          "primera_frase": "WPT Global takes \"full responsibility\" for \"serious issue...\"",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/wpt-global-admite-error-barajado-mtt-treboles-salian-menos-54665.htm",
+          "titular": "WPT Global admite un error en el barajado de sus torneos: los tréboles salían con menos frecuencia",
+          "primera_frase": "La sala también ha bloqueado 9.300 cuentas por sospechas de uso de bots e IA."
+        },
+        {
+          "n": 11,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810287-coinpoker-launches-lightning-fast-fold-cash-games-across-three-poker-formats",
+          "titular": "CoinPoker Launches Lightning Fast-Fold Cash Games Across Three Poker Formats",
+          "primera_frase": "CoinPoker has launched Lightning fast-fold cash games.",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/juan-pardo-despide-2026-con-un-premio-de-110-240-en-el-ggmil-54666.htm",
+          "titular": "Juan Pardo despide 2026 con un premio de 110.240 $ en el GGMillion$",
+          "primera_frase": "El malagueño terminó sexto en la última edición del año del torneo de GGPoker.",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/steve-enriquez-y-ggpoker",
+          "titular": "Steve Enríquez y GGPoker cerraron su vínculo después de 3 años y medio",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/bryn-kenney-100-millones",
+          "titular": "Bryn Kenney, el hombre que está cerca de los US$100 millones en cobros",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/paul-wolfe-muerte-full-tilt-poker",
+          "titular": "Murió un histórico profesional de Full Tilt Poker",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kelvin-kerber-ggmillion",
+          "titular": "Kelvin Kerber llega entre los líderes a la mesa final del último GGMillion$ del año",
+          "primera_frase": "",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

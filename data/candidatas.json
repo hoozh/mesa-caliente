@@ -264,66 +264,6 @@
   ],
   "menciones": [
     {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1800856-fatima-nanji-wins-world-poker-tour-ladies-championship",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "prnewswire.com",
-      "articulo": "https://www.pokerlistings.com/news/snoop-dogg-joins-wpt-brand-ambassador",
-      "enlace": "https://www.prnewswire.com/news-releases/snoop-dogg-partners-with-trivelta-to-launch-the-free-to-play-dogg-house-casino-302662731.html",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1800809-john-anthony-tops-largest-field-in-world-poker-tour-history",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "texas.gov",
-      "articulo": "https://www.pokerlistings.com/news/governor-elect-gina-hinojosa-lays-out-conditions-for-texas-casino-legalization",
-      "enlace": "https://capitol.texas.gov/tlodocs/90R/billtext/pdf/HJ00052I.pdf",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "capoker.com.ar",
-      "articulo": "https://codigopoker.com/torneos-argentina/yemel-abu-aiach-gran-final-cap",
-      "enlace": "https://capoker.com.ar",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "ggpoker.com",
-      "articulo": "https://codigopoker.com/noticias/industria/kevin-martin-salud-mental-wsop-paradise",
-      "enlace": "https://promo-latam.ggpoker.com/free-bonus-landing-page-test/?qtag=a42689_t9885_c13746Q20260601123822209690_s&#038;incoming_url=",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "coinpoker.com",
-      "articulo": "https://www.poker-red.com/noticias/manu-saavedra-se-mete-en-el-podio-del-cgwc-y-amenaza-el-liderato-de-sunni92",
-      "enlace": "https://coinpoker.com/promotions/cgwc/high-stakes/",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "vip-grinders.com",
-      "articulo": "https://www.poker-red.com/noticias/manu-saavedra-se-mete-en-el-podio-del-cgwc-y-amenaza-el-liderato-de-sunni92",
-      "enlace": "https://www.vip-grinders.com/news/cash-game-pros-vs-tournament-pros/",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "sixers.es",
-      "articulo": "https://www.poker-red.com/noticias/ellistorc-se-toma-la-revancha-en-la-final-de-sixers-y-se-ira-a-las-vegas",
-      "enlace": "https://sixers.es/sixers-ya-tiene-calendario-para-2027/",
-      "fecha": "2026-12-16"
-    },
-    {
-      "dominio": "freegamesaz.io",
-      "articulo": "https://www.poker-red.com/noticias/ellistorc-se-toma-la-revancha-en-la-final-de-sixers-y-se-ira-a-las-vegas",
-      "enlace": "https://freegamesaz.io",
-      "fecha": "2026-12-16"
-    },
-    {
       "dominio": "virginia.gov",
       "articulo": "https://www.pokerlistings.com/news/virginia-online-poker-bill-targets-2027-legislative-session",
       "enlace": "https://lis.virginia.gov/bill-details/20271/SB880/text/SB880",
@@ -1072,6 +1012,12 @@
       "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/holiday-series-de-ignition-poker",
       "enlace": "https://www.ignitionpoker.com/es/poker?referral=vMmuEnLGkTgHt2ATjx-ES2Nd7ZgqdRLk&#038;affid=21938&#038;utm_medium=nota&#038;utm_source=21938&#038;m_id=&#038;b_id=21&#038;referrer=&#038;utm_campaign=nota",
       "fecha": "2026-12-29"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1810287-coinpoker-launches-lightning-fast-fold-cash-games-across-three-poker-formats",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-30"
     }
   ]
 }

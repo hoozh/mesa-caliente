@@ -1,0 +1,1024 @@
+{
+  "fecha": "2026-12-30",
+  "titulo": "30 de diciembre de 2026",
+  "corridas": [
+    {
+      "id": "2026-12-30T12:00:40Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "29-30 dic 2026",
+          "titulo": "WPT Global admite error en su software: los tréboles salían con menor frecuencia en torneos",
+          "resumen": "WPT Global anunció el 29 de diciembre un defecto en su algoritmo de barajado que causó que los tréboles se repartieran con menor frecuencia que otros palos en torneos multimesa. La sala también bloqueó 9.300 cuentas sospechosas de usar bots o inteligencia artificial asistida y redistribuyó $600.000 a jugadores afectados.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-29",
+              "url": "https://www.pokernews.com/news/2026/12/wpt-global-shuffling-bug-clubs-dealt-less-often-53083.htm",
+              "hora": "15:55"
+            },
+            {
+              "nombre": "PokerNews en español",
+              "fecha": "2026-12-30",
+              "url": "https://es.pokernews.com/noticias/2026/12/wpt-global-admite-error-barajado-mtt-treboles-salian-menos-54665.htm",
+              "hora": "06:21"
+            }
+          ],
+          "cuerpo": "WPT Global comunicó un fallo de software en su plataforma que afectó la distribución de naipes en torneos multimesa. Según el Game Integrity Update del 29 de diciembre, el defecto en el algoritmo de barajado provocó que los tréboles fuesen repartidos con menor frecuencia que los otros palos.\n\nLa sala tomó responsabilidad total por el incidente y confirmó que el bug ha sido resuelto. WPT Global aseguró que realizará una auditoría para asegurar que el problema no vuelva a ocurrir y reafirmó su compromiso con la integridad y seguridad del juego.\n\nEn el mismo comunicado, WPT Global informó que bloqueó aproximadamente 9.300 cuentas tras una revisión de seis meses en la que se detectó actividad de bots o juego asistido por inteligencia artificial. Más del 90% de la actividad de juego de estas cuentas se concentró en torneos multimesa. Como consecuencia, $600.000 serán redistribuidos a jugadores que fueron afectados por estas cuentas.",
+          "imagen": "https://pnimg.net/w/articles/0/6b3/3c5b851b7b.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b3/3c5b851b7b.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/wpt-global-shuffling-bug-clubs-dealt-less-often-53083.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "WPT Global admite error en su software: los tréboles salían con menor frecuencia en torneos",
+            "resumen": "WPT Global anunció el 29 de diciembre un defecto en su algoritmo de barajado que causó que los tréboles se repartieran con menor frecuencia que otros palos en torneos multimesa. La sala también bloqueó 9.300 cuentas sospechosas de usar bots o inteligencia artificial asistida y redistribuyó $600.000 a jugadores afectados.",
+            "cuerpo": "WPT Global comunicó un fallo de software en su plataforma que afectó la distribución de naipes en torneos multimesa. Según el Game Integrity Update del 29 de diciembre, el defecto en el algoritmo de barajado provocó que los tréboles fuesen repartidos con menor frecuencia que los otros palos.\n\nLa sala tomó responsabilidad total por el incidente y confirmó que el bug ha sido resuelto. WPT Global aseguró que realizará una auditoría para asegurar que el problema no vuelva a ocurrir y reafirmó su compromiso con la integridad y seguridad del juego.\n\nEn el mismo comunicado, WPT Global informó que bloqueó aproximadamente 9.300 cuentas tras una revisión de seis meses en la que se detectó actividad de bots o juego asistido por inteligencia artificial. Más del 90% de la actividad de juego de estas cuentas se concentró en torneos multimesa. Como consecuencia, $600.000 serán redistribuidos a jugadores que fueron afectados por estas cuentas."
+          },
+          "version_notas": {
+            "titulo": "WPT Global admite un error en el barajado de sus torneos multimesa: los tréboles salían menos",
+            "resumen": "WPT Global anunció el 29 de diciembre un error en el algoritmo de barajado de sus torneos multimesa, que hacía que los tréboles se repartieran con menor frecuencia que los otros palos. La sala asegura que el defecto ya fue subsanado y que además bloqueó unas 9.300 cuentas sospechosas de usar bots o inteligencia artificial.",
+            "cuerpo": "El fallo afectaba a los torneos multimesa (MTT), mientras que las partidas de cash no se vieron afectadas, como recogen [PokerNews](https://www.pokernews.com/news/2026/12/wpt-global-shuffling-bug-clubs-dealt-less-often-53083.htm) y [PokerNews en español](https://es.pokernews.com/noticias/2026/12/wpt-global-admite-error-barajado-mtt-treboles-salian-menos-54665.htm). La propia sala dio a conocer el problema y afirmó que ya está corregido.\nSobre el error, WPT Global fue directa: “Se trata de un problema grave y asumimos toda la responsabilidad por ello”, señaló la sala en su comunicado.\nEn paralelo, la sala bloqueó unas 9.300 cuentas sospechosas de usar bots o asistencia de inteligencia artificial. La revisión analizó la actividad de los últimos seis meses y reveló que más del 90% de la actividad de esas cuentas tuvo lugar en torneos multimesa.\nWPT Global redistribuirá unos $600,000 entre los jugadores que compartieron mesa con esas cuentas. Las compensaciones se calcularán según los buy-ins y el número de manos jugadas contra ellas, y la lista detallada de los pagos se publicará próximamente.\nComo contexto, en septiembre una investigación de ciberseguridad había revelado un posible acceso a las cartas privadas de jugadores de High Stakes de la sala, con una primera estimación de una treintena de jugadores potencialmente afectados.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Cuándo empezó el fallo de barajado, cuántos torneos afectó y cuánto menos salían los tréboles: WPT Global no dio estos datos ni cifras por palo (según el contexto encontrado, sin fuente enlazable entre las recibidas).",
+              "Si habrá una compensación específica por el error de barajado, separada de los $600,000 por las cuentas bloqueadas: el comunicado no la anuncia.",
+              "Fecha de publicación de la lista detallada de pagos: solo se dice «próximamente».",
+              "Fecha exacta y desenlace de la investigación de ciberseguridad de septiembre sobre las cartas privadas de High Stakes; no se afirma relación con el error de barajado.",
+              "Reacciones (analista anónimo en X, John Daniels, Vojtěch Červinka) y el dato de las 575 cuentas reportadas en septiembre: no se incluyen porque sus enlaces no son fuentes de la noticia ni de los antecedentes; Červinka midió que el total de tréboles quedó dentro del 0,04% de lo previsto, lo que choca con la tesis del error y conviene verificar.",
+              "Nacionalidad de las personas mencionadas: la tarjeta no da jugadores y la fuente no precisa ninguna."
+            ],
+            "costo_usd": 0.151767
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "30 dic 2026",
+          "titulo": "Bryn Kenney se acerca a los $100 millones en premios acumulados en torneos de poker",
+          "resumen": "El estadounidense Bryn Kenney continúa liderando el all-time money list con $92.135.830 acumulados y es el principal candidato para convertirse en el primer jugador en la historia en superar los $100 millones en premios de torneos en vivo.",
+          "fuentes": [
+            {
+              "nombre": "Código Poker",
+              "fecha": "2026-12-30",
+              "url": "https://codigopoker.com/noticias/industria/bryn-kenney-100-millones"
+            }
+          ],
+          "cuerpo": "Bryn Kenney mantiene su posición en la cima del all-time money list del poker profesional con $92.135.830 en ganancias acumuladas en torneos en vivo. El estadounidense es actualmente el principal candidato para hacer historia al convertirse en el primer jugador de todos los tiempos en superar la barrera de los $100 millones.\n\nActualmente, apenas 11 jugadores en el mundo han superado los $60 millones en premios de torneos. El crecimiento de los high rollers y la proliferación de festivales con buy-ins de hasta un millón de dólares han transformado el ranking en años recientes.\n\nKenney también ostenta el récord del mayor premio individual en un torneo de poker: $20.606.421, obtenidos en el Triton Million Charity Invitational de 2019. Curiosamente, Kenney no ganó aquel torneo, sino que negoció un acuerdo económico durante el heads-up final que le permitió llevarse esa suma superior al primer premio.",
+          "imagen": "https://images.codigopoker.com/wp-content/uploads/2019/02/09230726/bryn-kenney-aussie-millions-main-event.jpg",
+          "imagenes": [
+            {
+              "url": "https://images.codigopoker.com/wp-content/uploads/2019/02/09230726/bryn-kenney-aussie-millions-main-event.jpg",
+              "fuente": "Código Poker",
+              "enlace": "https://codigopoker.com/noticias/industria/bryn-kenney-100-millones"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Bryn Kenney se acerca a los $100 millones en premios acumulados en torneos de poker",
+            "resumen": "El estadounidense Bryn Kenney continúa liderando el all-time money list con $92.135.830 acumulados y es el principal candidato para convertirse en el primer jugador en la historia en superar los $100 millones en premios de torneos en vivo.",
+            "cuerpo": "Bryn Kenney mantiene su posición en la cima del all-time money list del poker profesional con $92.135.830 en ganancias acumuladas en torneos en vivo. El estadounidense es actualmente el principal candidato para hacer historia al convertirse en el primer jugador de todos los tiempos en superar la barrera de los $100 millones.\n\nActualmente, apenas 11 jugadores en el mundo han superado los $60 millones en premios de torneos. El crecimiento de los high rollers y la proliferación de festivales con buy-ins de hasta un millón de dólares han transformado el ranking en años recientes.\n\nKenney también ostenta el récord del mayor premio individual en un torneo de poker: $20.606.421, obtenidos en el Triton Million Charity Invitational de 2019. Curiosamente, Kenney no ganó aquel torneo, sino que negoció un acuerdo económico durante el heads-up final que le permitió llevarse esa suma superior al primer premio."
+          },
+          "version_notas": {
+            "titulo": "Bryn Kenney lidera el all-time money list con $92,135,830 y va por los $100 millones",
+            "resumen": "Bryn Kenney encabeza el all-time money list con $92,135,830 acumulados y es el principal candidato a convertirse en el primer jugador en superar los $100 millones en premios, según [Código Poker](https://codigopoker.com/noticias/industria/bryn-kenney-100-millones).",
+            "cuerpo": "Apenas 11 jugadores han superado los $60 millones en cobros, y Kenney está muy por delante de todos. Además, tiene el récord del mayor premio individual en un torneo de poker: $20,606,421, que consiguió en el Triton Million Charity Invitational de 2019.\nKenney no ganó ese torneo. Un acuerdo durante el heads-up le permitió llevarse más dinero que el campeón, Aaron Zang.\nStephen Chidwick es el segundo del ranking, con $83,647,975, 419 cobros y 45 títulos registrados. En el repaso de Código Poker aparece también Jason Koon, integrante del Poker Hall of Fame, que ha conseguido más de $40 millones en las Triton Poker Series.\nAdrián Mateos ocupa la sexta posición con más de $74 millones acumulados, y solo $32,497 lo separan de Alex Foxen. Mateos ganó el Triton Montenegro Invitational de $200,000 de entrada y se embolsó $6,370,000. Foxen, por su parte, conquistó el Super Main Event de la WSOP Paradise 2026, donde se llevó $8 millones y su quinto brazalete dorado.\nLa All Time Money List contabiliza premios brutos: no descuenta entradas, reentradas, gastos, impuestos ni acuerdos de financiación. El calendario internacional de 2027 está a punto de comenzar, y con él la carrera de Kenney por la barrera de los $100 millones.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Nacionalidad de Bryn Kenney: la bajada de la tarjeta y el perfil interno dicen Estados Unidos, pero F1 no la da; no se escribió en el texto.",
+              "Fecha de corte de la cifra de $92,135,830: F1 no la indica.",
+              "Discrepancia de cifras: el perfil de The Hendon Mob muestra $90,849,206 (última premiación registrada el 2026-09-13). Verificar la diferencia antes de publicar.",
+              "Posición de Alex Foxen en el ranking: F1 solo da la diferencia con Mateos.",
+              "Fecha del Triton Montenegro Invitational: F1 no la da.",
+              "Si el ranking se limita a torneos en vivo (la bajada lo dice, F1 no lo precisa en los hechos recibidos).",
+              "El premio de Kenney en Jeju (julio de 2026) tiene cifras distintas según las fuentes ($1,654,000 frente a $1,954,000); no se usó."
+            ],
+            "costo_usd": 0.039144
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "30 dic 2026",
+            "titulo": "Juan Pardo cierra 2026 con un sexto puesto de $110.240 en el GGMillion$ High Roller de GGPoker",
+            "resumen": "El español Juan Pardo «Malaka$tyle» terminó sexto en la última edición del año del GGMillion$ High Roller de $10.000 de GGPoker, llevándose un premio de $110.240 después de una mesa final con 206 entradas.",
+            "fuentes": [
+              {
+                "nombre": "PokerNews en español",
+                "fecha": "2026-12-30",
+                "url": "https://es.pokernews.com/noticias/2026/12/juan-pardo-despide-2026-con-un-premio-de-110-240-en-el-ggmil-54666.htm",
+                "hora": "06:38"
+              }
+            ],
+            "imagen": "https://pnimg.net/w/articles/0/6b3/4a80cdc5ae.jpg",
+            "imagenes": [
+              {
+                "url": "https://pnimg.net/w/articles/0/6b3/4a80cdc5ae.jpg",
+                "fuente": "PokerNews en español",
+                "enlace": "https://es.pokernews.com/noticias/2026/12/juan-pardo-despide-2026-con-un-premio-de-110-240-en-el-ggmil-54666.htm"
+              }
+            ],
+            "revisar": [
+              "comillas « » (van comillas curvas “ ”, reglas comunes §3)"
+            ],
+            "version_hoy": {
+              "titulo": "Juan Pardo cierra 2026 con un sexto puesto de $110.240 en el GGMillion$ High Roller de GGPoker",
+              "resumen": "El español Juan Pardo «Malaka$tyle» terminó sexto en la última edición del año del GGMillion$ High Roller de $10.000 de GGPoker, llevándose un premio de $110.240 después de una mesa final con 206 entradas.",
+              "cuerpo": ""
+            },
+            "version_notas": {
+              "titulo": "Juan Pardo cierra 2026 con un sexto puesto de $110,240 en el GGMillion$ High Roller de GGPoker",
+              "resumen": "Juan Pardo terminó sexto en la última edición del año del GGMillion$ High Roller de $10,000 de GGPoker y se llevó $110,240. El torneo reunió 206 entradas y no alcanzó los $2,000,000 garantizados.",
+              "cuerpo": "Pardo llegó a la mesa final desde la cuarta posición provisional. La última edición del año contó con 206 entradas, una cifra que dejó el premio por debajo de los $2,000,000 que la sala garantizaba, según detalló [PokerNews en español](https://es.pokernews.com/noticias/2026/12/juan-pardo-despide-2026-con-un-premio-de-110-240-en-el-ggmil-54666.htm).\nSu recorrido terminó cuando Simon Beckmann lo eliminó al ligar un trío de jotas en el river. Con esa mano, Pardo se quedó con el sexto puesto y el premio de $110,240.\nEl título fue para Arunas Sapitavicius, que se impuso a Beckmann en el heads-up final y se llevó $404,362. Fue su segundo GGMillion$ en apenas tres semanas.\nPara Pardo, este resultado llega después de que en noviembre de 2026 perdiera el heads-up de este mismo torneo ante Vladimir Minko, que ganó con 202 entradas y cobró cerca de $440k según [PokerListings](https://www.pokerlistings.com/news/vladimir-minko-wins-his-second-ggmillion-title-beating-juan-pardo-heads-up-for-440k). Un año antes, en noviembre de 2025, había ganado cuatro High Roller de $10k en la GG Million$ Week y sumado [5 títulos y $615k en GGPoker en 8 días](https://latam.gipsyteam.com/news/26-11-2025/juan-pardo-obtuvo-5-titulos-615k-en-ggpoker-en-8dias).",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Tipo de nota: se redactó como C (resultado individual), no como D, porque los hechos tratan de un solo torneo y un solo jugador, no de un festival con varios ganadores.",
+                "Nacionalidad de Juan Pardo: la bajada de la tarjeta dice «español», pero F1 no la da en los hechos recibidos y un antecedente de PokerNews la marca como pendiente; no se escribió.",
+                "Fecha del torneo: F1 no la indica en los hechos recibidos (la fecha de la noticia es 2026-12-30 y un antecedente de Poker Red habla del 29 de diciembre); no se escribió.",
+                "Apodo «Malaka$tyle»: aparece en la bajada de la tarjeta, pero no en los hechos de F1; no se incluyó.",
+                "Nacionalidades de Beckmann y Sapitavicius: F1 no las da; no se escribieron.",
+                "Fuentes secundarias mencionan a «Juan Dominguez» como el jugador que perdió el heads-up ante Minko, mientras que los antecedentes dicen Juan Pardo: verificar el nombre antes de usar esos datos.",
+                "La bajada habla de «mesa final con 206 entradas»: los 206 son las entradas del torneo, no de la mesa final; así se redactó."
+              ],
+              "costo_usd": 0.0424
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "30 dic 2026",
+            "titulo": "Kelvin Kerber [nacionalidad a confirmar] avanza a la mesa final del último GGMillion$ High Roller del año como segundo chipleader",
+            "resumen": "Kelvin Kerber, sudamericano, llegó como segundo chipleader a la mesa final de nueve jugadores del último GGMillion$ High Roller de 2026 con un stack de 3.618.164 fichas, tras Arunas Sapitavicius quien encabeza con 4.620.272.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2026-12-30",
+                "url": "https://codigopoker.com/noticias/kelvin-kerber-ggmillion"
+              }
+            ],
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2025/12/12095007/kelvin-kerber-wsop-super.webp",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2025/12/12095007/kelvin-kerber-wsop-super.webp",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/kelvin-kerber-ggmillion"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Kelvin Kerber [nacionalidad a confirmar] avanza a la mesa final del último GGMillion$ High Roller del año como segundo chipleader",
+              "resumen": "Kelvin Kerber, sudamericano, llegó como segundo chipleader a la mesa final de nueve jugadores del último GGMillion$ High Roller de 2026 con un stack de 3.618.164 fichas, tras Arunas Sapitavicius quien encabeza con 4.620.272.",
+              "cuerpo": ""
+            },
+            "version_notas": {
+              "titulo": "Kelvin Kerber sigue en carrera: segundo en fichas en la mesa final del último GGMillion$ High Roller del año",
+              "resumen": "Kelvin Kerber sigue en carrera en la mesa final de nueve jugadores del último GGMillion$ High Roller del año en GGPoker: es segundo en fichas, con 3.618.164, detrás de Arunas Sapitavicius (4.620.272), y el campeón se llevará $404,362.",
+              "cuerpo": "Kelvin Kerber avanzó a la mesa final del último GGMillion$ High Roller del año, que se juega en la sala online GGPoker. Llega con 3.618.164 fichas, el segundo stack más grande de los nueve finalistas, según informó [Código Poker](https://codigopoker.com/noticias/kelvin-kerber-ggmillion).\nEl chipleader es Arunas Sapitavicius, con 4.620.272 fichas, es decir, casi un millón más que Kerber. Renat Bohdanov tiene 2.663.708 fichas. La mesa final se disputará el martes 29 de diciembre y el campeón se llevará $404,362.\nEl torneo tuvo un buy-in de $10,000 y registró 206 inscripciones. Tenía un pozo garantizado de $2,000,000, que terminó con un overlay de $1,800, y se reparte entre los 20 mejores puestos.\nComo contexto, Kerber ya había ganado el 250K Super High Roller del BSOP Millions, algo que [Código Poker](https://codigopoker.com/brazilian-series-of-poker/kerber-250k-shr-bsop-millions) publicó el 23 de noviembre de 2026.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 4,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Nacionalidad de Kelvin Kerber: la fuente solo dice «sudamericano», que no es un país (el perfil interno indica Brasil, pero la fuente no lo confirma); por eso no se escribe en el texto.",
+                "Nacionalidad de Arunas Sapitavicius y de Renat Bohdanov: la fuente no la da.",
+                "Resultado de la mesa final: la fecha de la noticia es el 30 de diciembre y la fuente solo habla de la mesa final del martes 29 de diciembre; confirmar si ya se jugó y quién ganó, para actualizar la nota.",
+                "Puesto exacto de Renat Bohdanov en el conteo: la fuente da sus fichas pero no su posición.",
+                "Nombre completo del torneo o serie dentro de GGMillion$ (el registro no trae dato).",
+                "Fecha del evento del 250K Super High Roller del BSOP Millions: la fecha disponible (23 de noviembre de 2026) es la de la nota de Código Poker, no la del torneo.",
+                "Posible conflicto de datos: el perfil habla de un título en el R$500,000 de BSOP Millions 2026 y el antecedente, del 250K Super High Roller; confirmar si son el mismo evento.",
+                "Cifras del pozo: con 206 inscripciones de $10,000 y un overlay de $1,800, confirmar con la fuente que los números cuadran."
+              ],
+              "costo_usd": 0.044107
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 13536,
+        "tokens_cache_escritura": 35510,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 3758,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.076714
+      },
+      "recoleccion": {
+        "corte": "2026-12-29T09:00:38Z",
+        "motivo_corte": "última corrida exitosa (2026-12-29 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 123,
+            "por_orden": 78,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 1,
+            "por_tematica": 6
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 5
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 1,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 1,
+              "enviados": 1
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 3,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 5,
+              "enviados": 2
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 9,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 16,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 3
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 24,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 21,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 10
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 230,
+        "titulares_nuevos": 22,
+        "titulares_enviados": 22,
+        "pendientes_enviados": 15,
+        "articulos_abiertos": 10,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 14,
+        "fuentes_con_fallo": 3,
+        "fuentes_en_pausa": 4,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 5,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 3,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 5
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "fallo",
+            "motivo": "sin contenido (no se encontraron titulares)"
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 3,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 2,
+            "por_fecha": 1,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 1,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 5,
+            "por_fecha": 3,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 5,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "fallo",
+            "motivo": "verificación anti-bots (HTTP 202 sin contenido)"
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 9,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 3,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 16,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 3
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 24,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 10,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 21,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 2,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 10
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "fallo",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 5
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 1,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 1,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 3,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 5,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 9,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 16,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 3
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 24,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 21,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 10
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "Falleció Paul Wolfe, histórico profesional de Full Tilt Poker durante su época de bonanza",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "Paul Wolfe, pro de Full Tilt Poker durante la época de bonanza"
+        },
+        {
+          "titulo": "Steve Enríquez se despide de GGPoker tras tres años y medio como embajador",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "Steve Enríquez se despide de GGPoker tras tres años y medio como embajador"
+        },
+        {
+          "titulo": "Kelvin Kerber avanza a la mesa final del último GGMillion$ High Roller del año como segundo chipleader",
+          "motivo": "nacionalidad no indicada por la fuente quitada (Lituania)",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Kelvin Kerber [nacionalidad a confirmar] avanza a la mesa final del último GGMillion$ High Roller del año como segundo chipleader",
+          "motivo": "marca de nacionalidad agregada",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Juan Pardo cierra 2026 con un sexto puesto de $110.240 en el GGMillion$ High Roller de GGPoker",
+          "motivo": "para revisar: comillas « » (van comillas curvas “ ”, reglas comunes §3)"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 8,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4451,
+        "tokens_salida": 373,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.006316
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 6,
+        "enviadas": 29,
+        "archivo": 6,
+        "rescatada": false,
+        "costo_usd": 0.006316,
+        "salas": 1
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 98238,
+        "aviso": ""
+      },
+      "temas": [
+        {
+          "tema": "Tema: Phil Nagy",
+          "linea": "El CEO de ACR Poker, Phil Nagy, rompió el silencio el 29 de diciembre con un comunicado en el que aseguró que la sala «no cerrará sus puertas», pero sin ofrecer plazos concretos de pago a los jugadores afectados por retrasos en retiros; varios embajadores han abandonado la sala.",
+          "novedades": [
+            {
+              "aporta": "Phil Nagy se pronuncia públicamente después de semanas de silencio, disculpándose por los retrasos en pagos.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-29",
+              "url": "https://www.pokernews.com/news/2026/12/acr-poker-phil-nagy-withdrawal-delays-statement-53084.htm",
+              "hora": "19:30",
+              "fuente": "PokerNews"
+            },
+            {
+              "aporta": "Confirmación de la disculpa pública del CEO y mención de que varios team pros han dejado la sala.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-30",
+              "url": "https://www.pokerlistings.com/news/acr-poker-ceo-apologizes-payout-delays-pros-leave",
+              "hora": "04:35",
+              "fuente": "PokerListings"
+            },
+            {
+              "aporta": "ACR Poker no cerrará según el CEO, aunque no hay plazos de pago definidos; embajadores continúan abandonando la sala.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-30",
+              "url": "https://es.pokernews.com/noticias/2026/12/phil-nagy-asegura-acr-poker-no-cerrara-sus-puertas-54664.htm",
+              "hora": "06:05",
+              "fuente": "PokerNews en español"
+            }
+          ]
+        },
+        {
+          "tema": "Tema: Lucas Jumalon",
+          "linea": "Lucas Jumalon encabeza los diez mayores premios de torneos de poker en 2026, con ingresos que requirieron superar los $4,3 millones para entrar en el ranking; también Alex Foxen y João Simão figuran entre los mejores ganadores del año.",
+          "novedades": [
+            {
+              "aporta": "Lucas Jumalon lidera el ranking de los 10 mayores premios de torneos de 2026, con más de $4,3 millones como umbral mínimo.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-29",
+              "url": "https://www.cardplayer.com/poker-news/1810134-the-10-biggest-poker-tournament-paydays-of-2026",
+              "hora": "16:39",
+              "fuente": "CardPlayer"
+            },
+            {
+              "aporta": "Alex Foxen es WSOP Player of the Year 2026 y ganador de $8 millones en el WSOP Paradise Super Main Event; busca otro título de Player of the Year en la serie PGT Last Chance que corre del 4 al 12 de enero de 2027.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-30",
+              "url": "https://www.pokernews.com/news/2026/12/pgt-championship-preview-53082.htm",
+              "hora": "02:00",
+              "fuente": "PokerNews"
+            },
+            {
+              "aporta": "Daniel Negreanu revela en entrevista con MasterClass que la mayoría de sus ingresos no proviene de resultados en mesa sino de acuerdos comerciales y publicitarios; menciona partidas privadas de hasta $30 millones.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-30",
+              "url": "https://codigopoker.com/noticias/negreanu-destapa-el-negocio-del-poker",
+              "fuente": "Código Poker"
+            }
+          ]
+        },
+        {
+          "tema": "Tema: Triton North Cyprus",
+          "linea": "Rui Cao, jugador franco-chino residente en Londres y especialista en cash games, ganó aproximadamente $1 millón a Phil Ivey en una partida privada de high stakes short deck con Tom Dwan y Timofey «Trueller» Kuznetsov.",
+          "novedades": [
+            {
+              "aporta": "Rui Cao cuenta una anécdota de una mano en partida privada de high stakes short deck contra Phil Ivey, Tom Dwan y Timofey Kuznetsov, en la que ganó aproximadamente $1 millón; la fuente no proporciona fecha del evento.",
+              "clasificacion": "discusion",
+              "fecha": "2026-12-30",
+              "url": "https://codigopoker.com/noticias/rui-cao-phil-ivey-anecdota",
+              "fuente": "Código Poker"
+            }
+          ]
+        },
+        {
+          "tema": "Caso Paul Gregg (malware MeshAgent)",
+          "linea": "PokerNews incluye un escándalo de superusuario en 2026 como una de las tres historias principales del año, en el que jugadores de high stakes en poker online sufrieron pérdidas de seis cifras.",
+          "novedades": [
+            {
+              "aporta": "Un escándalo de superusuario en poker online dejó pérdidas de seis cifras a jugadores de high stakes y fue seleccionado como la tercera historia principal de 2026 por PokerNews.",
+              "clasificacion": "confirmado",
+              "fecha": "2026-12-29",
+              "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-3-superuser-controversy-rocks-online-pok-52948.htm",
+              "hora": "14:00",
+              "fuente": "PokerNews"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 9085,
+        "tokens_salida": 3385,
+        "tokens_cache_escritura": 35510,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.070398
+      },
+      "registro": {
+        "hechos": 8,
+        "cambios_salas": 1,
+        "paises_confirmados": 0
+      },
+      "notas_tarjetas": {
+        "tarjetas": 4,
+        "hechas": 4,
+        "listas": 4,
+        "saltadas": {},
+        "costo_usd": 0.277418,
+        "investigacion_usd": 0.072408
+      }
+    }
+  ]
+}

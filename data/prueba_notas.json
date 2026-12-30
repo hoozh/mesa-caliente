@@ -98,6 +98,15 @@
       "listas": 6,
       "saltadas": {},
       "costo_usd": 0.348422
+    },
+    {
+      "fecha": "2026-12-30",
+      "corrida": "2026-12-30T12:00:40Z",
+      "tarjetas": 4,
+      "hechas": 4,
+      "listas": 4,
+      "saltadas": {},
+      "costo_usd": 0.277418
     }
   ]
 }

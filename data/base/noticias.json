@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29 22:14 UTC",
+  "generado": "2026-12-30 12:04 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,291 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-30-b84bc638",
+      "fecha": "2026-12-30",
+      "semana": "2026-W53",
+      "titulo": "Kelvin Kerber [nacionalidad a confirmar] avanza a la mesa final del último GGMillion$ High Roller del año como segundo chipleader",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Kelvin Kerber",
+          "pais": "",
+          "personalidad": "kelvin-kerber"
+        },
+        {
+          "nombre": "Arunas Sapitavicius",
+          "pais": ""
+        }
+      ],
+      "torneo": "GGMillion$",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kelvin-kerber-ggmillion",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": false,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "GGMillion$",
+      "premio": "US$404.362",
+      "completado": [
+        "torneo"
+      ],
+      "faltan": [
+        "texto de la noticia",
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-30-af76793b",
+      "fecha": "2026-12-30",
+      "semana": "2026-W53",
+      "titulo": "Juan Pardo cierra 2026 con un sexto puesto de $110.240 en el GGMillion$ High Roller de GGPoker",
+      "tipo": "resultado",
+      "tipo_nota": "D",
+      "tipo_nota_origen": "varios ganadores o cierre de festival (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [
+        "GGPoker"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Juan Pardo",
+          "pais": "España",
+          "personalidad": "juan-pardo"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "España"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$110.240",
+          "valor": 110240.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$10.000",
+          "valor": 10000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "206 entradas",
+          "valor": 206.0,
+          "unidad": "entradas",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/juan-pardo-despide-2026-con-un-premio-de-110-240-en-el-ggmil-54666.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews en español",
+      "con_texto": false,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [
+        "comillas « » (van comillas curvas “ ”, reglas comunes §3)"
+      ],
+      "serie": "",
+      "premio": "404.362 $",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [
+        "texto de la noticia",
+        "torneo o serie",
+        "país del evento",
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-30-476ec68a",
+      "fecha": "2026-12-30",
+      "semana": "2026-W53",
+      "titulo": "WPT Global admite error en su software: los tréboles salían con menor frecuencia en torneos",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "WPT Global"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$600.000",
+          "valor": 600000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/wpt-global-shuffling-bug-clubs-dealt-less-often-53083.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/wpt-global-admite-error-barajado-mtt-treboles-salian-menos-54665.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-30-2fe98ecc",
+      "fecha": "2026-12-30",
+      "semana": "2026-W53",
+      "titulo": "Bryn Kenney se acerca a los $100 millones en premios acumulados en torneos de poker",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Bryn Kenney",
+          "pais": "Estados Unidos",
+          "personalidad": "bryn-kenney"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$100 millones",
+          "valor": 100000000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$92.135.830",
+          "valor": 92135830.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$60 millones",
+          "valor": 60000000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$20.606.421",
+          "valor": 20606421.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "11 jugadores",
+          "valor": 11.0,
+          "unidad": "jugadores",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/industria/bryn-kenney-100-millones",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
     {
       "id": "2026-12-29-a86662eb",
       "fecha": "2026-12-29",
@@ -36276,10 +36561,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36310,36 +36592,6 @@
           "valor": 77000.0,
           "moneda": "€",
           "campo": "titulo"
-        },
-        {
-          "texto": "€2.500",
-          "valor": 2500.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€302.445",
-          "valor": 302445.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€49.400",
-          "valor": 49400.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€32.900",
-          "valor": 32900.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "143 entradas",
-          "valor": 143.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -36380,10 +36632,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36395,32 +36644,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "€1.100",
-          "valor": 1100.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$25,000",
-          "valor": 25000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$35,000",
-          "valor": 35000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$600",
-          "valor": 600.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -36458,9 +36682,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36495,20 +36717,7 @@
         "Estados Unidos"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$25",
-          "valor": 25.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$50",
-          "valor": 50.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -36546,10 +36755,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36563,20 +36769,7 @@
         "España"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$1,622,471",
-          "valor": 1622471.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€1.500",
-          "valor": 1500.0,
-          "moneda": "€",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews en español",
@@ -36599,7 +36792,8 @@
         "torneo"
       ],
       "faltan": [
-        "texto de la noticia"
+        "texto de la noticia",
+        "premio"
       ],
       "torneo_normalizado": "WSOP Circuit Madrid",
       "completa": false
@@ -36614,10 +36808,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -36672,10 +36863,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [
         "PokerStars"
       ],
@@ -36721,10 +36909,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "WSOP Circuit Middelkerke",
@@ -36735,26 +36920,7 @@
       "temas": [
         "Tema: No-Limit Hold'em"
       ],
-      "cifras": [
-        {
-          "texto": "€300",
-          "valor": 300.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€550",
-          "valor": 550.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€2.500",
-          "valor": 2500.0,
-          "moneda": "€",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
@@ -36791,10 +36957,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36808,38 +36971,7 @@
         "Colombia"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$41.000.000",
-          "valor": 41000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$2.200.000",
-          "valor": 2200000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$43.200.000",
-          "valor": 43200000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1.300.000",
-          "valor": 1300000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$269.920.000",
-          "valor": 269920000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -36877,10 +37009,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36973,9 +37102,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36989,14 +37116,7 @@
       "temas": [
         "Tema: Hendon Mob"
       ],
-      "cifras": [
-        {
-          "texto": "$19 millones",
-          "valor": 19000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "PokerNews",
