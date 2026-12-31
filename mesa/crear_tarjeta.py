@@ -271,7 +271,8 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
     imagenes = modelo.imagenes_de_fuentes(items[1:])
     if imagenes:
         tarjeta["imagen"], tarjeta["imagenes"] = imagenes[0]["url"], imagenes
-    estilo.aplicar(raiz, ahora.date().isoformat(), f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", [tarjeta])
+    estilo.aplicar(raiz, ahora.date().isoformat(), f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", [tarjeta],
+                   estilo.contexto(raiz, ahora.date(), recoleccion.descargar_http))
     revision.marcar([tarjeta])
     hoy_dol = ahora.date()
     dolares.corregir_y_anotar(raiz, hoy_dol.isoformat(), f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", [tarjeta])

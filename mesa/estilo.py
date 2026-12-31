@@ -7,6 +7,7 @@ estaba en la tarjeta. Reglas comunes de SEI §3 y §4:
   Los montos abreviados llevan coma decimal: «€1.8M» → «€1,8M».
 - Cantidades que no son dinero, con punto de miles: «54,000 fichas» → «54.000 fichas».
 - Comillas rectas y « » → “ ”; el apodo dentro de un nombre, con comillas simples: Alejandro 'Papo MC' Lococo.
+- Otras monedas con su conversión a dólares (mesa/monedas.py) y horarios en UTC-3 (mesa/horarios.py).
 
 Se corrigen el título, la bajada y el cuerpo de la tarjeta y de su versión de NOTAS. Nada se toca dentro de una
 dirección web. Cada corrección queda en data/registro/correcciones_estilo.jsonl (fecha, corrida, tarjeta, versión,
@@ -24,7 +25,7 @@ from .dolares import _cifra
 CAMPOS = ("titulo", "resumen", "cuerpo")
 RUTA = Path("data") / "registro" / "correcciones_estilo.jsonl"
 NOMBRES = {"poker": "«poker» sin tilde", "miles_dinero": "miles en montos", "miles_cantidad": "miles en cantidades",
-           "comillas": "comillas"}
+           "comillas": "comillas", "conversion": "conversión a dólares", "horario": "horario a UTC-3"}
 
 _PROTEGIDO = re.compile(r"\]\([^)\s]*\)|https?://[^\s)\]]+|www\.[^\s)\]]+")
 
@@ -75,6 +76,8 @@ def _monto(numero: str, mult: str) -> str:
     («entre $1,3 y $1,4 millones») es ambiguo y no se toca."""
     if not mult.strip() and re.fullmatch(r"\d+[.,]\d", numero):
         return numero
+    if mult.strip() and re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", numero):  # «3.600 millones» → «3,600 millones»
+        return f"{int(re.sub(r'[.,]', '', numero)):,}"
     return _cifra(numero, bool(mult.strip()))
 
 
@@ -124,13 +127,15 @@ def paso_estilo(texto: str, ctx: dict) -> tuple[str, list[dict], list[str]]:
     return texto, cambios, motivos
 
 
-# Cada paso recibe el texto de un campo y devuelve (texto, correcciones, motivos para «revisar»).
-PASOS = [paso_estilo]
+def pasos() -> list:
+    """Cada paso recibe el texto de un campo y devuelve (texto, correcciones, motivos para «revisar»)."""
+    from . import horarios, monedas
+    return [paso_estilo, monedas.paso_monedas, horarios.paso_horarios]
 
 
 def corregir_texto(texto: str, ctx: dict | None = None) -> tuple[str, list[dict], list[str]]:
     cambios, motivos = [], []
-    for paso in PASOS:
+    for paso in pasos():
         texto, c, m = paso(texto, ctx or {})
         cambios += c
         motivos += m
@@ -161,6 +166,14 @@ def corregir(tarjeta: dict, ctx: dict | None = None, cuales: tuple[str, ...] = (
             salida += [{"version": nombre, "campo": campo, **c} for c in cambios]
             agregar_revisar(tarjeta, [f"{m} ({'título' if campo == 'titulo' else 'bajada' if campo == 'resumen' else 'texto'})" for m in motivos])
     return salida
+
+
+def contexto(raiz: Path, hoy, descargar=None) -> dict:
+    """Lo que necesitan los pasos: el tipo de cambio vigente (se consulta una vez por día si hay con qué descargar)."""
+    from . import monedas
+    cfg = monedas.configuracion(raiz)
+    guardado = monedas.actualizar(raiz, hoy, descargar, cfg) if descargar else None
+    return {"monedas_config": cfg, "tipo_cambio": monedas.vigentes(raiz, hoy, cfg, guardado)}
 
 
 def aplicar(raiz: Path, fecha: str, corrida_id: str, tarjetas: list[dict], ctx: dict | None = None,

@@ -1,0 +1,28 @@
+{
+  "descripcion": "Conversión de otras monedas a dólares en las tarjetas (H 29 y 31 dic 2026; estándar de notas §1.4: «€1,5M ($1,7M)»). El barrido consulta el tipo de cambio una vez por día, sin clave ni costo, y lo guarda en data/tipo_cambio.json. Si la consulta falla, usa el último guardado hasta dias_validez días; pasado ese plazo no convierte y la tarjeta queda para revisar.",
+  "activa": true,
+  "fuente": {"nombre": "Frankfurter (frankfurter.dev): tipos de referencia de bancos centrales", "url": "https://api.frankfurter.dev/v2/rates?base=usd&quotes={monedas}"},
+  "respaldo": {"nombre": "ExchangeRate-API, acceso abierto (exchangerate-api.com)", "url": "https://open.er-api.com/v6/latest/USD"},
+  "dias_validez": 7,
+  "revisar": {"ARS": "conversión de pesos argentinos con el tipo de cambio oficial"},
+  "monedas": {
+    "EUR": {"simbolos": ["€"], "palabras": ["euros", "euro"]},
+    "GBP": {"simbolos": ["£"], "palabras": ["libras esterlinas", "libras"]},
+    "BRL": {"simbolos": ["R$"], "palabras": ["reales"]},
+    "MXN": {"simbolos": ["MX$"], "palabras": ["pesos mexicanos"]},
+    "ARS": {"simbolos": ["AR$"], "palabras": ["pesos argentinos"]},
+    "CLP": {"simbolos": ["CL$"], "palabras": ["pesos chilenos"]},
+    "COP": {"simbolos": ["COL$"], "palabras": ["pesos colombianos"]},
+    "UYU": {"simbolos": [], "palabras": ["pesos uruguayos"]},
+    "PEN": {"simbolos": ["S/"], "palabras": ["soles"]},
+    "CAD": {"simbolos": ["C$"], "palabras": ["dólares canadienses"]},
+    "AUD": {"simbolos": ["A$"], "palabras": ["dólares australianos"]},
+    "HKD": {"simbolos": ["HK$"], "palabras": ["dólares de Hong Kong"]},
+    "KRW": {"simbolos": ["₩"], "palabras": ["wones"]},
+    "JPY": {"simbolos": ["¥"], "palabras": ["yenes"]},
+    "CNY": {"simbolos": [], "palabras": ["yuanes"]},
+    "INR": {"simbolos": ["₹"], "palabras": ["rupias"]},
+    "CZK": {"simbolos": [], "palabras": ["coronas checas"]},
+    "CHF": {"simbolos": [], "palabras": ["francos suizos"]}
+  }
+}

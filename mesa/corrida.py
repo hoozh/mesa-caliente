@@ -657,9 +657,16 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                     corrida["controles"].append({"motivo": f"formato de dólares corregido en {n_dol} tarjeta(s) (US$/USD → $)"})
                 # Estilo sin modelo (31 dic 2026): «poker», miles y comillas. Va antes del registro, porque el id de la
                 # tarjeta sale de su título.
+                ctx_estilo = {}
                 if (ajustes.get("estilo_automatico") or {}).get("activo", True):
+                    try:  # tipo de cambio del día para la conversión a dólares: sin clave ni costo; si falla, el guardado
+                        ctx_estilo = estilo.contexto(raiz, hoy, descargar)
+                        tc = ctx_estilo.get("tipo_cambio")
+                        corrida["tipo_cambio"] = {"fecha": tc["fecha"], "fuente": tc["fuente"]} if tc else {"aviso": "sin tipo de cambio vigente: no se convierten otras monedas"}
+                    except Exception as e:
+                        corrida["tipo_cambio"] = {"aviso": f"no se pudo leer el tipo de cambio: {type(e).__name__}"}
                     linea = estilo.control(estilo.aplicar(raiz, hoy.isoformat(), corrida["id"],
-                                                          resultado["tarjetas"] + resultado["escena_latam"], cuales=("tarjeta",)))
+                                                          resultado["tarjetas"] + resultado["escena_latam"], ctx_estilo, cuales=("tarjeta",)))
                     if linea:
                         corrida["controles"].append(linea)
                 corrida["controles"] += revision.marcar(resultado["tarjetas"] + resultado["escena_latam"])
@@ -702,7 +709,7 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                 try:
                     if (ajustes.get("estilo_automatico") or {}).get("activo", True):
                         linea = estilo.control(estilo.aplicar(raiz, hoy.isoformat(), corrida["id"],
-                                                              resultado["tarjetas"] + resultado["escena_latam"], cuales=("notas",)))
+                                                              resultado["tarjetas"] + resultado["escena_latam"], ctx_estilo, cuales=("notas",)))
                         if linea:
                             corrida["controles"].append({"motivo": linea["motivo"] + " en la versión de NOTAS"})
                 except Exception as e:

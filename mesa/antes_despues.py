@@ -67,7 +67,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--hasta", required=True)
     p.add_argument("--salida")
     a = p.parse_args(argv)
-    texto = informe(simular(tarjetas_del_periodo(RAIZ, a.desde, a.hasta)), a.desde, a.hasta)
+    from datetime import date
+    ctx = estilo.contexto(RAIZ, date.today())
+    texto = informe(simular(tarjetas_del_periodo(RAIZ, a.desde, a.hasta), ctx), a.desde, a.hasta)
+    tc = ctx.get("tipo_cambio")
+    if tc:
+        texto += f"\n\nTipo de cambio usado: {tc['fecha']}, {tc['fuente']}.\n"
     if a.salida:
         Path(a.salida).write_text(texto, encoding="utf-8")
     else:

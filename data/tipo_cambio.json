@@ -1,0 +1,7 @@
+{
+  "fecha": "2026-12-31",
+  "consultado": "2026-12-31T05:20:00Z",
+  "fuente": "Frankfurter (frankfurter.dev): tipos de referencia de bancos centrales",
+  "base": "USD",
+  "tipos": {"EUR": 0.94005, "GBP": 0.78452, "BRL": 5.6777, "MXN": 19.9374, "ARS": 1629.02, "CLP": 1025.24, "COP": 3432.82, "UYU": 41.399, "PEN": 3.5036, "CAD": 1.44, "AUD": 1.5401, "HKD": 7.8453, "KRW": 1333.29, "JPY": 162.66, "CNY": 6.6674, "INR": 93.53, "CZK": 23.051, "CHF": 0.86719}
+}
