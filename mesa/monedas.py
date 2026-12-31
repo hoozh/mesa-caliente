@@ -159,10 +159,10 @@ def paso_monedas(texto: str, ctx: dict):
         return texto, [], []
     from .estilo import _fuera, _zonas
     antes, despues, mapa = _patrones(cfg)
-    zonas, cambios, motivos, hechos, cortes = _zonas(texto), [], [], set(), []
+    zonas, cambios, motivos, hechos, cortes, hallados = _zonas(texto), [], [], set(), [], []
     for patron, orden in ((antes, "antes"), (despues, "despues")):
         for m in patron.finditer(texto):
-            if not _fuera(zonas, *m.span()) or _YA.match(texto[m.end():]) or texto[max(0, m.start() - 1):m.start()] == "(":
+            if not _fuera(zonas, *m.span()) or texto[max(0, m.start() - 1):m.start()] == "(":
                 continue
             if orden == "antes":
                 marca, numero, mult = m.group(1).strip(), m.group(2), m.group(3)
@@ -171,19 +171,26 @@ def paso_monedas(texto: str, ctx: dict):
                 numero, mult, marca = m.group(1), m.group(2), re.sub(r"^de\s", "", m.group(3).strip(), flags=re.I)
                 codigo = mapa["simbolo"].get(marca) or mapa["palabra"].get(re.sub(r"\s+", " ", marca.lower())) or (marca.upper() if marca.upper() in cfg["monedas"] else None)
             valor = _valor(numero, mult)
-            if not codigo or valor is None or (codigo, valor) in hechos:
+            if not codigo or valor is None:
                 continue
-            hechos.add((codigo, valor))
-            tipo = ((tc or {}).get("tipos") or {}).get(codigo)
-            if not tipo:
-                motivos.append(f"monto en {NOMBRE.get(codigo, codigo)} sin conversión a dólares: no hay tipo de cambio vigente")
-                continue
-            dolares = en_dolares(valor / tipo, mult)
-            cortes.append((m.end(), f" ({dolares})"))
-            cambios.append({"regla": "conversion", "antes": m.group(0), "despues": f"{m.group(0)} ({dolares})", "moneda": codigo,
-                            "tipo": tipo, "fecha_tipo": tc.get("fecha"), "fuente_tipo": tc.get("fuente")})
-            if codigo in (cfg.get("revisar") or {}):
-                motivos.append(f"{cfg['revisar'][codigo]} ({tipo:,.0f} por dólar, {tc.get('fecha')})")
+            if _YA.match(texto[m.end():]):
+                hechos.add((codigo, valor))  # ya trae la conversión: ese monto no se vuelve a convertir en este campo
+            else:
+                hallados.append((m, codigo, valor, mult))
+    for m, codigo, valor, mult in sorted(hallados, key=lambda h: h[0].start()):
+        if (codigo, valor) in hechos:
+            continue
+        hechos.add((codigo, valor))
+        tipo = ((tc or {}).get("tipos") or {}).get(codigo)
+        if not tipo:
+            motivos.append(f"monto en {NOMBRE.get(codigo, codigo)} sin conversión a dólares: no hay tipo de cambio vigente")
+            continue
+        dolares = en_dolares(valor / tipo, mult)
+        cortes.append((m.end(), f" ({dolares})"))
+        cambios.append({"regla": "conversion", "antes": m.group(0), "despues": f"{m.group(0)} ({dolares})", "moneda": codigo,
+                        "tipo": tipo, "fecha_tipo": tc.get("fecha"), "fuente_tipo": tc.get("fuente")})
+        if codigo in (cfg.get("revisar") or {}):
+            motivos.append(f"{cfg['revisar'][codigo]} ({tipo:,.0f} por dólar, {tc.get('fecha')})")
     for pos, agregado in sorted(cortes, reverse=True):
         texto = texto[:pos] + agregado + texto[pos:]
     return texto, cambios, list(dict.fromkeys(motivos))

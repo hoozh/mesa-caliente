@@ -37,6 +37,11 @@ def test_cada_monto_una_vez_por_campo_y_queda_registrado():
     assert [c["moneda"] for c in cambios] == ["EUR", "GBP"] and cambios[0]["tipo"] == 0.94 and cambios[0]["fecha_tipo"] == "2026-12-31" and cambios[0]["fuente_tipo"] == "prueba"
 
 
+def test_una_segunda_pasada_no_cambia_nada():
+    una = m("€220 de entrada y €165 de rake; después otra vez €220 y €165, y 300 euros")[0]
+    assert m(una) == (una, [], [])
+
+
 def test_pesos_argentinos_quedan_para_revisar_y_sin_tipo_vigente_no_convierte():
     texto, _, motivos = m("2,500,000 pesos argentinos")
     assert texto == "2,500,000 pesos argentinos ($1,530)" and "tipo de cambio oficial" in motivos[0]
