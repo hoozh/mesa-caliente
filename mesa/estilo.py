@@ -25,7 +25,8 @@ from .dolares import _cifra
 CAMPOS = ("titulo", "resumen", "cuerpo")
 RUTA = Path("data") / "registro" / "correcciones_estilo.jsonl"
 NOMBRES = {"poker": "«poker» sin tilde", "miles_dinero": "miles en montos", "miles_cantidad": "miles en cantidades",
-           "comillas": "comillas", "conversion": "conversión a dólares", "horario": "horario a UTC-3"}
+           "comillas": "comillas", "conversion": "conversión a dólares", "horario": "horario a UTC-3",
+           "faltante": "dato faltante fuera del texto"}
 
 _PROTEGIDO = re.compile(r"\]\([^)\s]*\)|https?://[^\s)\]]+|www\.[^\s)\]]+")
 

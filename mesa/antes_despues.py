@@ -10,7 +10,7 @@ import argparse
 import copy
 from pathlib import Path
 
-from . import estilo
+from . import estilo, faltantes, pagina
 from .util import RAIZ, leer_json
 
 CAMPO = {"titulo": "título", "resumen": "bajada", "cuerpo": "texto"}
@@ -22,13 +22,20 @@ def tarjetas_del_periodo(raiz: Path, desde: str, hasta: str) -> list[dict]:
                   key=lambda t: (t["dia"], t["id"]))
 
 
-def simular(tarjetas: list[dict], ctx: dict | None = None) -> list[dict]:
-    """Una fila por tarjeta: correcciones de estilo y motivos nuevos para «revisar»."""
+def simular(tarjetas: list[dict], ctx: dict | None = None, base: dict | None = None) -> list[dict]:
+    """Una fila por tarjeta: correcciones de estilo, datos faltantes que salen del texto y motivos nuevos para «revisar»."""
     filas = []
     for t in tarjetas:
         copia = copy.deepcopy(t)
         antes = list(copia.get("revisar") or [])
-        cambios = estilo.corregir(copia, {**(ctx or {}), "fecha": t["dia"]})
+        # Dato faltante: primero lo que la base ya sabe («Nombre (País)»); lo que quede sale del texto y va a «revisar».
+        previo = {(v, c): (copia if v == "tarjeta" else copia.get("version_notas") or {}).get(c) for v in ("tarjeta", "notas") for c in estilo.CAMPOS}
+        pagina.publicar_sin_faltantes(pagina.aplicar_base(copia, (base or {}).get(t["id"])))
+        copia.pop("datos_base", None)
+        quitados = [{"version": v, "campo": c, "regla": "faltante", "antes": m.group(0).strip(), "despues": "(sale del texto; va a «revisar»)"}
+                    for (v, c), texto in previo.items() if texto and texto != (copia if v == "tarjeta" else copia.get("version_notas") or {}).get(c)
+                    for m in [faltantes._NACIONALIDAD.search(texto) or faltantes._MONEDA.search(texto) or faltantes._CORCHETE.search(texto)] if m]
+        cambios = quitados + estilo.corregir(copia, {**(ctx or {}), "fecha": t["dia"]})
         nuevos = [m for m in copia.get("revisar") or [] if m not in antes]
         en_pagina = "notas" if t.get("version_mostrada") == "notas" else "tarjeta"
         filas.append({"id": t["id"], "dia": t["dia"], "titulo": (t.get("version_notas") or {}).get("titulo") if en_pagina == "notas" else t["titulo"],
@@ -69,7 +76,7 @@ def main(argv: list[str] | None = None) -> int:
     a = p.parse_args(argv)
     from datetime import date
     ctx = estilo.contexto(RAIZ, date.today())
-    texto = informe(simular(tarjetas_del_periodo(RAIZ, a.desde, a.hasta), ctx), a.desde, a.hasta)
+    texto = informe(simular(tarjetas_del_periodo(RAIZ, a.desde, a.hasta), ctx, pagina.cargar_base(RAIZ)), a.desde, a.hasta)
     tc = ctx.get("tipo_cambio")
     if tc:
         texto += f"\n\nTipo de cambio usado: {tc['fecha']}, {tc['fuente']}.\n"

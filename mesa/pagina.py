@@ -16,6 +16,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 
+from . import faltantes
 from . import modelo
 from . import registro
 from . import temas as temas_mod
@@ -296,9 +297,11 @@ def aplicar_base(x: dict, b: dict | None) -> dict:
         if not j.get("pais") or not j.get("nombre"):
             continue
         patron = re.compile(re.escape(j["nombre"]) + r"\s*" + re.escape(MARCA_NACIONALIDAD))
-        for campo in ("titulo", "resumen", "cuerpo"):
-            if isinstance(x.get(campo), str) and MARCA_NACIONALIDAD in x[campo]:
-                x[campo] = patron.sub(f"{j['nombre']} ({j['pais']})", x[campo])
+        for donde, campos in ((x, ("titulo", "resumen", "cuerpo", "original_titulo", "original_resumen", "original_cuerpo")),
+                              (x.get("version_notas") or {}, ("titulo", "resumen", "cuerpo"))):
+            for campo in campos:
+                if isinstance(donde.get(campo), str) and MARCA_NACIONALIDAD in donde[campo]:
+                    donde[campo] = patron.sub(f"{j['nombre']} ({j['pais']})", donde[campo])
     datos = []
     if b.get("serie"):
         datos.append(("Serie", b["serie"]))
@@ -348,7 +351,20 @@ def preparar_tarjeta(t: dict, nid: str, seccion: str, fecha: str, ediciones: dic
     if "oculta" in ed:
         x["oculta"] = bool(ed["oculta"])
     x["editada"] = bool(ed)
-    return aplicar_base(x, (base or {}).get(nid))
+    if vn:
+        x["version_notas"] = dict(vn)  # copia: lo que sigue no cambia el dato del día
+    return publicar_sin_faltantes(aplicar_base(x, (base or {}).get(nid)))
+
+
+def publicar_sin_faltantes(x: dict) -> dict:
+    """El dato faltante no sale al público (H 31 dic 2026): las marcas que la base no pudo completar se quitan del texto
+    que se publica y del que leen el administrador y MULTI, y el faltante se anota en «revisar»."""
+    motivos = faltantes.limpiar(x) + faltantes.limpiar(x, ("original_titulo", "original_resumen", "original_cuerpo"))
+    if x.get("version_notas"):
+        motivos += faltantes.limpiar(x["version_notas"])
+    if motivos:
+        x["revisar"] = list(dict.fromkeys([*(x.get("revisar") or []), *motivos]))
+    return x
 
 
 def contexto(raiz: Path, hoy: date, generado: datetime) -> dict:
