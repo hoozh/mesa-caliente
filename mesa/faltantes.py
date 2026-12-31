@@ -28,10 +28,11 @@ def _ordenar(texto: str) -> str:
 
 
 def limpiar_texto(texto: str, campo: str = "cuerpo") -> tuple[str, list[str]]:
-    """Quita las marcas de dato faltante. Devuelve el texto y los motivos para «revisar»."""
-    if not texto or ("[" not in texto and "(moneda a confirmar)" not in texto):
+    """Quita las marcas de dato faltante. Devuelve el texto y los motivos para «revisar».
+    Un texto sin marcas vuelve idéntico; los párrafos se conservan."""
+    if not texto or not (_NACIONALIDAD.search(texto) or _MONEDA.search(texto) or _CORCHETE.search(texto)):
         return texto, []
-    motivos, abria = [], texto.lstrip()[:1] == "["
+    motivos, donde = [], _NOMBRE_CAMPO.get(campo, campo)
 
     def nacionalidad(m: re.Match) -> str:
         nombre = (m.group(1) or "").strip()
@@ -42,28 +43,33 @@ def limpiar_texto(texto: str, campo: str = "cuerpo") -> tuple[str, list[str]]:
         motivos.append(f"moneda sin confirmar en «{m.group(1)}»: la fuente sólo indica «$»" if m.group(1) else "moneda sin confirmar: la fuente sólo indica «$»")
         return m.group(1) or ""
 
-    texto = _MONEDA.sub(moneda, _NACIONALIDAD.sub(nacionalidad, texto))
-    donde = _NOMBRE_CAMPO.get(campo, campo)
-    oraciones = re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡“\"])", texto) if campo != "titulo" else [texto]
-    salida = []
-    for o in oraciones:
-        marcas = _CORCHETE.findall(o)
-        if not marcas:
-            salida.append(o)
+    parrafos = []
+    for parrafo in texto.split("\n"):
+        if not (_NACIONALIDAD.search(parrafo) or _MONEDA.search(parrafo) or _CORCHETE.search(parrafo)):
+            parrafos.append(parrafo)
             continue
-        limpia = _ordenar(_CORCHETE.sub("", o))
-        marca = marcas[0].strip()
-        if _COLGADA.search(limpia) and campo != "titulo" and len(oraciones) > 1:
-            motivos.append(f"dato por confirmar en {'la' if donde == 'bajada' else 'el'} {donde} ({marca}): se quitó la oración «{limpia[:90]}»")
-            continue
-        motivos.append(f"dato por confirmar en {'la' if donde == 'bajada' else 'el'} {donde} ({marca})"
-                       + (": la frase puede haber quedado incompleta" if _COLGADA.search(limpia) else ""))
-        salida.append(limpia)
-    limpio = _ordenar(" ".join(salida) if campo != "titulo" else salida[0])
-    if limpio[:1].islower() and abria:  # la marca abría la frase: quedó sin sujeto
-        limpio = limpio[0].upper() + limpio[1:]
-        motivos.append(f"{'la' if donde == 'bajada' else 'el'} {donde} empezaba con un dato por confirmar: puede haber quedado sin sujeto")
-    return limpio, list(dict.fromkeys(motivos))
+        abria = parrafo.lstrip()[:1] == "["
+        parrafo = _MONEDA.sub(moneda, _NACIONALIDAD.sub(nacionalidad, parrafo))
+        oraciones = re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡“\"])", parrafo) if campo != "titulo" else [parrafo]
+        salida = []
+        for o in oraciones:
+            marcas = _CORCHETE.findall(o)
+            if not marcas:
+                salida.append(o)
+                continue
+            limpia, marca = _ordenar(_CORCHETE.sub("", o)), marcas[0].strip()
+            if _COLGADA.search(limpia) and campo != "titulo" and len(oraciones) > 1:
+                motivos.append(f"dato por confirmar en {'la' if donde == 'bajada' else 'el'} {donde} ({marca}): se quitó la oración «{limpia[:90]}»")
+                continue
+            motivos.append(f"dato por confirmar en {'la' if donde == 'bajada' else 'el'} {donde} ({marca})"
+                           + (": la frase puede haber quedado incompleta" if _COLGADA.search(limpia) else ""))
+            salida.append(limpia)
+        limpio = _ordenar(" ".join(salida))
+        if limpio[:1].islower() and abria:  # la marca abría la frase: quedó sin sujeto
+            limpio = limpio[0].upper() + limpio[1:]
+            motivos.append(f"{'la' if donde == 'bajada' else 'el'} {donde} empezaba con un dato por confirmar: puede haber quedado sin sujeto")
+        parrafos.append(limpio)
+    return "\n".join(parrafos), list(dict.fromkeys(motivos))
 
 
 def limpiar(x: dict, campos: tuple[str, ...] = CAMPOS) -> list[str]:

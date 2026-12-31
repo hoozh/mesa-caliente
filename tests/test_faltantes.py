@@ -41,5 +41,12 @@ def test_la_pagina_publica_sin_marcas_y_el_dato_del_dia_no_cambia():
     assert "[nacionalidad a confirmar]" in t["titulo"] and "(moneda a confirmar)" in t["version_notas"]["resumen"]  # el dato del día queda igual
 
 
+def test_conserva_los_parrafos_y_no_toca_un_texto_sin_marcas():
+    texto = "Primer párrafo con [un enlace](https://a.b/c). Otra oración.\n\nSegundo párrafo.\nTercero."
+    assert faltantes.limpiar_texto(texto) == (texto, [])
+    con = "Primer párrafo. Juan Pérez [nacionalidad a confirmar] ganó.\n\nSegundo párrafo con [un enlace](https://a.b/c)."
+    assert faltantes.limpiar_texto(con)[0] == "Primer párrafo. Juan Pérez ganó.\n\nSegundo párrafo con [un enlace](https://a.b/c)."
+
+
 def test_sin_modelo():
     assert "anthropic" not in (RAIZ / "mesa" / "faltantes.py").read_text(encoding="utf-8")
