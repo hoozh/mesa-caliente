@@ -1,0 +1,341 @@
+{
+  "fecha": "2026-12-31",
+  "corridas": [
+    {
+      "id": "2026-12-31T12:00:37Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/grosvenor-poker-national-poker-league-results-53086.htm",
+          "titular": "Bryan Taylor Dominates to Become 2026 National Poker League Champion",
+          "primera_frase": "Bryan Taylor leads the winners as Grosvenor's 2026 National Poker League concludes."
+        },
+        {
+          "n": 2,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810468-not-playing-with-a-full-deck-poker-site-explains-missing-clubs",
+          "titular": "Not Playing With A Full Deck: Poker Site Explains Missing Clubs",
+          "primera_frase": "Players on poker platform WPT Global were seeing less clubs recently due to what the company said was an algorithm error."
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-cep-inicia-nueva-etapa-en-2027-con-barcelona-gran-final-54671.htm",
+          "titular": "El CEP inicia una nueva etapa en 2027 con Barcelona como sede de la Gran Final",
+          "primera_frase": "El circuito celebrará cuatro etapas presenciales y una online en 2027"
+        },
+        {
+          "n": 4,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wpt-global-congela-contas-admite-bug-68560.htm",
+          "titular": "WPT Global congela 9.300 contas suspeitas e admite bug em embaralhamento",
+          "primera_frase": "O site publicou um comunicado para explicar a situação"
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/damon-jones-quiso-ser-la-cara-de-partidas-de-poker-amanadas-l23u/",
+          "titular": "Damon Jones quiso ser “la cara” de partidas de poker amañadas, según la Fiscalía",
+          "primera_frase": ""
+        },
+        {
+          "n": 6,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/escandalo-trampas-redes-sociales",
+          "titular": "Un amigo defendió en redes al jugador baneado por trampas y encendió el debate",
+          "primera_frase": ""
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/bryn-kenney-poker-all-time-leader-53078.htm",
+          "titular": "Bryn Kenney Will Be Chasing $100 Million Poker Tournament Milestone in 2027",
+          "primera_frase": "Kenney's pulling away from the competition."
+        },
+        {
+          "n": 8,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810906-coinpoker-launches-35m-millions-series-with-5m-dream-tournament",
+          "titular": "CoinPoker Launches $35M Millions Series With $5M Dream Tournament",
+          "primera_frase": "CoinPoker kicks off 2027 with Millions, a $35 million guaranteed series featuring 31 events and The Dream, a $5 million guaranteed tournament."
+        },
+        {
+          "n": 9,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/online-el-precio-de-la-libertad",
+          "titular": "Vivir del poker online: el precio de la libertad y las claves para no perderla",
+          "primera_frase": ""
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-2-legends-show-they-ve-still-got-it-52947.htm",
+          "titular": "Top Stories of 2026; #2: Legends Show They've Still Got It Amidst Young Poker Talent",
+          "primera_frase": "These veterans and seasoned pros showed poker's young guns how it's done during 2026."
+        },
+        {
+          "n": 11,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810900-win-up-to-100-in-daily-rewards-with-jackpoker-flops-challenge",
+          "titular": "Win Up To $100 In Daily Rewards With JackPoker Flops Challenge",
+          "primera_frase": "JackPoker's Flops Challenge gives cash game players opportunities to earn up to $100 in daily Instant Cash rewards through Jan."
+        },
+        {
+          "n": 12,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/el-cep-2027-barcelona",
+          "titular": "El CEP cambia las reglas del calendario: Barcelona será el epicentro del poker español en 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/triton-poker-2026-in-review-more-than-473-million-awarded-53048.htm",
+          "titular": "Triton Poker 2026 in Review: More Than $473 Million Awarded",
+          "primera_frase": "Triton Poker paid out more than $473 million across 97 events in 2026."
+        },
+        {
+          "n": 14,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/play-can-you-beat-the-ultimate-poker-quiz-of-2026-53081.htm",
+          "titular": "PLAY: Can You Beat the Ultimate Poker Quiz of 2026?",
+          "primera_frase": "Think you followed poker in 2026? Test your knowledge with 50 questions in our big quiz."
+        },
+        {
+          "n": 15,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810287-coinpoker-launches-lightning-fast-fold-cash-games-across-three-poker-formats",
+          "titular": "CoinPoker Launches Lightning Fast-Fold Cash Games Across Three Poker Formats",
+          "primera_frase": "CoinPoker has launched Lightning fast-fold cash games."
+        },
+        {
+          "n": 16,
+          "fuente": "tightpoker.com",
+          "url": "https://www.tightpoker.com/news/michael-wilklow-wins-mspt-season-17-player-year/",
+          "titular": "Michael Wilklow Wins MSPT Season 17 Player of the Year",
+          "primera_frase": "Minneapolis pro Michael Wilklow is the Major Series of Poker: The Tour (MSPT) Season 17 Player of the Year, the MSPT announced December 14."
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/mis-propositos-de-poker-para-2027-cuatro-promesas-que-todo-pt07/",
+          "titular": "Mis propósitos de poker para 2027: cuatro promesas que todo jugador rompe",
+          "primera_frase": ""
+        },
+        {
+          "n": 18,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/casino-gold-spike-las-vegas-regreso",
+          "titular": "El histórico casino de Las Vegas que podría renacer después de 13 años",
+          "primera_frase": ""
+        },
+        {
+          "n": 19,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/tu-pagas-aqui-yeyo-alvarez-un-trio-de-dieces-y-500-000-jfw1/",
+          "titular": "¿Tú pagas aquí? Yeyo Álvarez, un trío de dieces y 500.000 fichas en el river",
+          "primera_frase": ""
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/arunas-sapitavicius-ggmillion-del-ano",
+          "titular": "Arunas Sapitavicius fue el último campeón del GGMillion$ del año",
+          "primera_frase": ""
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/pokerstars-abandona-austria",
+          "titular": "PokerStars le dice adiós a Austria y no será la única sala en irse",
+          "primera_frase": ""
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kadabra-el-curioso-formato",
+          "titular": "KADABRA: el curioso formato televisivo donde ni siquiera puedes mirar tus cartas",
+          "primera_frase": ""
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/esfandiari-perkins-prop-bet",
+          "titular": "Prop bets de año nuevo: el día que Antonio Esfandiari fue expulsado de un torneo por orinar en una botella",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/zeros-contra-las-leyendas",
+          "titular": "Zeros contra las leyendas: una batalla estratégica por US$928K en Montenegro",
+          "primera_frase": ""
+        },
+        {
+          "n": 25,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/historia-del-poker-femenino-en-las-vegas",
+          "titular": "De un torneo a una revolución: 21 años cambiando la historia del poker femenino en Las Vegas",
+          "primera_frase": ""
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/donde-jugar-poker-online-real",
+          "titular": "¿Dónde jugar poker online real por primera vez en 2027?",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-cierra-un-torneo-de-1",
+          "titular": "BCPoker cierra el año con un torneo de US$1, $2.027 garantizados y todo el espíritu navideño",
+          "primera_frase": ""
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/steve-enriquez-y-ggpoker",
+          "titular": "Steve Enríquez y GGPoker cerraron su vínculo después de 3 años y medio",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2026-12-31T12:00:37Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/2027-wsop-circuit-marrakech-schedule-packages-53087.htm",
+          "titular": "Chase 14 WSOP Circuit Gold Rings in Marrakech This January",
+          "primera_frase": "WSOP Circuit Marrakech returns January 14-24",
+          "con_extracto": true,
+          "tema": "WSOP Circuit"
+        },
+        {
+          "n": 2,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/wsop-circuit-durant-calgary-january-2027-rings",
+          "titular": "WSOP Circuit hits Durant and Calgary January 6 with 36 rings",
+          "primera_frase": "The WSOP Circuit starts 2027 on January 6 with two simultaneous stops in North America, Choctaw Casino Resort in Durant, Oklahoma, and Deerfoot Inn & Casino in Calgary, Alberta.",
+          "tema": "WSOP Circuit"
+        },
+        {
+          "n": 3,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810295-more-big-winners-from-the-wpt-world-championships-final-week",
+          "titular": "More Big Winners From The WPT World Championship’s Final Week",
+          "primera_frase": "Taylor Paur ($450,145), Clemen Deng ($250,000), and Justin Smith ($234,280) all won big in the closing week of the WPT World Championship.",
+          "tema": "WPT World Championship"
+        },
+        {
+          "n": 4,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/phil-nagy-acr-poker",
+          "titular": "Phil Nagy rompe el silencio: «ACR Poker no cierra sus puertas, pero no haremos promesas que no podamos cumplir»",
+          "primera_frase": "",
+          "con_extracto": true,
+          "tema": "Tema: Phil Nagy"
+        },
+        {
+          "n": 5,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810468-not-playing-with-a-full-deck-poker-site-explains-missing-clubs",
+          "titular": "Not Playing With A Full Deck: Poker Site Explains Missing Clubs",
+          "primera_frase": "Players on poker platform WPT Global were seeing less clubs recently due to what the company said was an algorithm error.",
+          "con_extracto": true
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wpt-global-congela-contas-admite-bug-68560.htm",
+          "titular": "WPT Global congela 9.300 contas suspeitas e admite bug em embaralhamento",
+          "primera_frase": "O site publicou um comunicado para explicar a situação"
+        },
+        {
+          "n": 7,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/bryn-kenney-poker-all-time-leader-53078.htm",
+          "titular": "Bryn Kenney Will Be Chasing $100 Million Poker Tournament Milestone in 2027",
+          "primera_frase": "Kenney's pulling away from the competition.",
+          "con_extracto": true
+        },
+        {
+          "n": 8,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810906-coinpoker-launches-35m-millions-series-with-5m-dream-tournament",
+          "titular": "CoinPoker Launches $35M Millions Series With $5M Dream Tournament",
+          "primera_frase": "CoinPoker kicks off 2027 with Millions, a $35 million guaranteed series featuring 31 events and The Dream, a $5 million guaranteed tournament.",
+          "con_extracto": true
+        },
+        {
+          "n": 9,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/triton-poker-2026-in-review-more-than-473-million-awarded-53048.htm",
+          "titular": "Triton Poker 2026 in Review: More Than $473 Million Awarded",
+          "primera_frase": "Triton Poker paid out more than $473 million across 97 events in 2026.",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-cep-inicia-nueva-etapa-en-2027-con-barcelona-gran-final-54671.htm",
+          "titular": "El CEP inicia una nueva etapa en 2027 con Barcelona como sede de la Gran Final",
+          "primera_frase": "El circuito celebrará cuatro etapas presenciales y una online en 2027",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/el-cep-2027-barcelona",
+          "titular": "El CEP cambia las reglas del calendario: Barcelona será el epicentro del poker español en 2027",
+          "primera_frase": ""
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Noticias",
+          "url": "https://pokernoticias.com/damon-jones-quiso-ser-la-cara-de-partidas-de-poker-amanadas-l23u/",
+          "titular": "Damon Jones quiso ser “la cara” de partidas de poker amañadas, según la Fiscalía",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810287-coinpoker-launches-lightning-fast-fold-cash-games-across-three-poker-formats",
+          "titular": "CoinPoker Launches Lightning Fast-Fold Cash Games Across Three Poker Formats",
+          "primera_frase": "CoinPoker has launched Lightning fast-fold cash games.",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/pokerstars-abandona-austria",
+          "titular": "PokerStars le dice adiós a Austria y no será la única sala en irse",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-cierra-un-torneo-de-1",
+          "titular": "BCPoker cierra el año con un torneo de US$1, $2.027 garantizados y todo el espíritu navideño",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 16,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/rooms-y-plataformas/steve-enriquez-y-ggpoker",
+          "titular": "Steve Enríquez y GGPoker cerraron su vínculo después de 3 años y medio",
+          "primera_frase": "",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

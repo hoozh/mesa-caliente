@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30 23:25 UTC",
+  "generado": "2026-12-31 12:04 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,293 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2026-12-31-8dc1d6ab",
+      "fecha": "2026-12-31",
+      "semana": "2026-W53",
+      "titulo": "Damon Jones, exjugador de la NBA, se ofreció como rostro de partidas de póker amañadas",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Damon Jones",
+          "pais": ""
+        },
+        {
+          "nombre": "Chauncey Billups",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Noticias",
+          "url": "https://pokernoticias.com/damon-jones-quiso-ser-la-cara-de-partidas-de-poker-amanadas-l23u/",
+          "dominio": "pokernoticias.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Noticias",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-31-8c959e3c",
+      "fecha": "2026-12-31",
+      "semana": "2026-W53",
+      "titulo": "El Campeonato de España de Poker traslada su Gran Final a Barcelona en 2027",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "europa",
+      "secciones": [
+        "mundial",
+        "europa",
+        "eventos"
+      ],
+      "salas": [
+        "PokerStars"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Julen Palacios",
+          "pais": ""
+        },
+        {
+          "nombre": "Sergio Castillo",
+          "pais": ""
+        }
+      ],
+      "torneo": "Gran Final en Casino Barcelona",
+      "pais_evento": "España",
+      "paises": [
+        "España"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "€50.000",
+          "valor": 50000.0,
+          "moneda": "€",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews en español",
+          "url": "https://es.pokernews.com/noticias/2026/12/el-cep-inicia-nueva-etapa-en-2027-con-barcelona-gran-final-54671.htm",
+          "dominio": "es.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/el-cep-2027-barcelona",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "PokerNews en español",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "jugadores",
+        "torneo"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2026-12-31-6d3b8cff",
+      "fecha": "2026-12-31",
+      "semana": "2026-W53",
+      "titulo": "Triton Poker repartió más de $473 millones en premios durante 2026",
+      "tipo": "otro",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "sin tipo claro: A breve (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Daniel Dvoress",
+          "pais": "",
+          "personalidad": "daniel-dvoress"
+        },
+        {
+          "nombre": "Ben Tollerene",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$473 millones",
+          "valor": 473000000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$103,6 millones",
+          "valor": 103600000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "97 eventos",
+          "valor": 97.0,
+          "unidad": "eventos",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$20.000",
+          "valor": 20000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$150.000",
+          "valor": 150000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$100.000",
+          "valor": 100000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$1.380.000",
+          "valor": 1380000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "$3.766.000",
+          "valor": 3766000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "20 eventos",
+          "valor": 20.0,
+          "unidad": "eventos",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/triton-poker-2026-in-review-more-than-473-million-awarded-53048.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2026-12-31-2e12c459",
+      "fecha": "2026-12-31",
+      "semana": "2026-W53",
+      "titulo": "WPT Global reconoce error en su plataforma: los tréboles salían con menor frecuencia",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "WPT Global"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810468-not-playing-with-a-full-deck-poker-site-explains-missing-clubs",
+          "dominio": "cardplayer.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "PokerNews Brasil",
+          "url": "https://br.pokernews.com/noticias/2026/12/wpt-global-congela-contas-admite-bug-68560.htm",
+          "dominio": "br.pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "CardPlayer",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
     {
       "id": "2026-12-30-b84bc638",
       "fecha": "2026-12-30",
@@ -35808,10 +36095,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35831,20 +36115,7 @@
       "temas": [
         "Tema: No-Limit Hold'em"
       ],
-      "cifras": [
-        {
-          "texto": "$101,000",
-          "valor": 101000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "78 entradas",
-          "valor": 78.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "tightpoker.com",
@@ -35888,10 +36159,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "KKPoker"
       ],
@@ -35919,24 +36187,6 @@
           "valor": 10.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$700,000",
-          "valor": 700000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$100,000",
-          "valor": 100000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1 millón",
-          "valor": 1000000.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -35977,9 +36227,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36028,10 +36276,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [],
       "torneo": "Clubs Poker Championship",
@@ -36081,9 +36326,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36095,14 +36338,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "48 entradas",
-          "valor": 48.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "CardPlayer",
@@ -36140,10 +36376,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -36160,30 +36393,6 @@
           "valor": 20000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$15",
-          "valor": 15.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$10,000",
-          "valor": 10000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1 millón",
-          "valor": 1000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "450 torneos",
-          "valor": 450.0,
-          "unidad": "torneos",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -36221,10 +36430,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "polemicas"
-      ],
+      "secciones": [],
       "salas": [
         "Betsson"
       ],
@@ -36268,9 +36474,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [
         "CoinPoker"
       ],
@@ -36288,32 +36492,7 @@
       "pais_evento": "",
       "paises": [],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$3,194,301",
-          "valor": 3194301.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$2,483,059",
-          "valor": 2483059.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$500",
-          "valor": 500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$1,000",
-          "valor": 1000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "CardPlayer",
@@ -36337,7 +36516,8 @@
       "faltan": [
         "texto de la noticia",
         "torneo o serie",
-        "país del evento"
+        "país del evento",
+        "premio"
       ],
       "torneo_normalizado": "",
       "completa": false
@@ -36352,10 +36532,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36369,14 +36546,7 @@
       "temas": [
         "Tema: No-Limit Hold'em"
       ],
-      "cifras": [
-        {
-          "texto": "$5,000",
-          "valor": 5000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "WSOP.com",
@@ -36412,10 +36582,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [
         "GGPoker"
       ],
@@ -36437,12 +36604,6 @@
           "valor": 250000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$25",
-          "valor": 25.0,
-          "moneda": "$",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -36482,10 +36643,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36503,26 +36661,7 @@
         "Colombia"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$1.394.800.000",
-          "valor": 1394800000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$79.000.000",
-          "valor": 79000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "45 jugadores",
-          "valor": 45.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -36546,7 +36685,8 @@
       ],
       "faltan": [
         "texto de la noticia",
-        "país del evento"
+        "país del evento",
+        "premio"
       ],
       "torneo_normalizado": "Winner Poker Series Medellín",
       "completa": false

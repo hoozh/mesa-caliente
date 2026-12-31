@@ -264,30 +264,6 @@
   ],
   "menciones": [
     {
-      "dominio": "virginia.gov",
-      "articulo": "https://www.pokerlistings.com/news/virginia-online-poker-bill-targets-2027-legislative-session",
-      "enlace": "https://lis.virginia.gov/bill-details/20271/SB880/text/SB880",
-      "fecha": "2026-12-17"
-    },
-    {
-      "dominio": "casinoreports.com",
-      "articulo": "https://www.pokerlistings.com/news/virginia-online-poker-bill-targets-2027-legislative-session",
-      "enlace": "https://www.casinoreports.com/news/virginia-igaming-bill-prefiled-2027/",
-      "fecha": "2026-12-17"
-    },
-    {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1801663-chahn-jung-wins-wpt-bay-101-shooting-star",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-17"
-    },
-    {
-      "dominio": "capoker.com.ar",
-      "articulo": "https://codigopoker.com/torneos-argentina/mark-lacoste-super-high-roller",
-      "enlace": "https://capoker.com.ar",
-      "fecha": "2026-12-17"
-    },
-    {
       "dominio": "justice.gov",
       "articulo": "https://www.pokerlistings.com/news/damon-jones-sentencing-rigged-poker-nba-betting-scandals",
       "enlace": "https://www.justice.gov/usao-edny/media/1416616/dl",
@@ -1018,6 +994,42 @@
       "articulo": "https://www.cardplayer.com/poker-news/1810287-coinpoker-launches-lightning-fast-fold-cash-games-across-three-poker-formats",
       "enlace": "https://cardplayer.pokercoaching.com/courses",
       "fecha": "2026-12-30"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1810468-not-playing-with-a-full-deck-poker-site-explains-missing-clubs",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-31"
+    },
+    {
+      "dominio": "thehendonmob.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/bryn-kenney-poker-all-time-leader-53078.htm",
+      "enlace": "https://pokerdb.thehendonmob.com/player.php?a=r&n=182652",
+      "fecha": "2026-12-31"
+    },
+    {
+      "dominio": "tritonpokerphotos.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/triton-poker-2026-in-review-more-than-473-million-awarded-53048.htm",
+      "enlace": "https://tritonpokerphotos.com/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1810906-coinpoker-launches-35m-millions-series-with-5m-dream-tournament",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2026-12-31"
+    },
+    {
+      "dominio": "pokerstars-01.com",
+      "articulo": "https://codigopoker.com/noticias/pokerstars-abandona-austria",
+      "enlace": "https://www.pokerstars-01.com/es-419/?&no_redirect=1",
+      "fecha": "2026-12-31"
+    },
+    {
+      "dominio": "casinodemarrakech.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/2027-wsop-circuit-marrakech-schedule-packages-53087.htm",
+      "enlace": "https://casinodemarrakech.com/packages/",
+      "fecha": "2026-12-31"
     }
   ]
 }

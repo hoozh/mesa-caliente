@@ -18643,6 +18643,81 @@
       "hechos_con_fuente": 13,
       "citas_con_autor": 0,
       "choques": 0
+    },
+    "2026-12-31-2e12c459": {
+      "origen": "prueba_notas",
+      "fecha": "2026-12-31",
+      "hechos": 18,
+      "hechos_con_fuente": 18,
+      "citas_con_autor": 2,
+      "choques": 0
+    },
+    "2026-12-31-6d3b8cff": {
+      "jugadores": [
+        {
+          "nombre": "Joao Simao",
+          "pais": "Brasil"
+        },
+        {
+          "nombre": "Paulius Plausinaitis",
+          "pais": "Lituania"
+        },
+        {
+          "nombre": "Arsenii Karmatckii",
+          "pais": "Rusia"
+        },
+        {
+          "nombre": "Adrian Mateos",
+          "pais": "España"
+        }
+      ],
+      "serie_propuesta": "Triton Poker Super High Roller Series",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-31",
+      "hechos": 17,
+      "hechos_con_fuente": 17,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2026-12-31-8c959e3c": {
+      "pais_evento": "España",
+      "jugadores": [
+        {
+          "nombre": "Julen Palacios",
+          "pais": ""
+        },
+        {
+          "nombre": "Sergio Castillo",
+          "pais": ""
+        }
+      ],
+      "serie_propuesta": "Campeonato de España de Poker (CEP)",
+      "festival": "Gran Final en Casino Barcelona",
+      "evento": "Main Event",
+      "origen": "prueba_notas",
+      "fecha": "2026-12-31",
+      "hechos": 22,
+      "hechos_con_fuente": 22,
+      "citas_con_autor": 1,
+      "choques": 1
+    },
+    "2026-12-31-8dc1d6ab": {
+      "jugadores": [
+        {
+          "nombre": "Damon Jones",
+          "pais": ""
+        },
+        {
+          "nombre": "Chauncey Billups",
+          "pais": ""
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2026-12-31",
+      "hechos": 18,
+      "hechos_con_fuente": 18,
+      "citas_con_autor": 1,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -18747,6 +18822,8 @@
     "PokerStars Live": 1,
     "KPC Poker Series": 1,
     "Japan Open Poker Tour": 1,
-    "LIPS Tour": 1
+    "LIPS Tour": 1,
+    "Triton Poker Super High Roller Series": 1,
+    "Campeonato de España de Poker (CEP)": 1
   }
 }
