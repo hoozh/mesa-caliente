@@ -2349,7 +2349,7 @@
     },
     {
       "id": "msgbatch_01FBeqN3xH21uEW9vroAL9vC",
-      "estado": "enviado",
+      "estado": "recogido",
       "creado": "2026-12-30 23:25 UTC",
       "noticias": 13,
       "registro": 0,
@@ -2369,7 +2369,11 @@
         "a-c006af61d79fe2f9",
         "a-18956b82c2fbbd76",
         "a-572dbe567f32bd2b"
-      ]
+      ],
+      "recogido": "2026-12-31 21:52 UTC",
+      "costo_usd": 0.004126,
+      "errores": 0,
+      "motivos": {}
     }
   ]
 }
