@@ -65,6 +65,6 @@ def marcar(tarjetas: list[dict]) -> list[dict]:
     for t in tarjetas:
         m = motivos(t)
         if m:
-            t["revisar"] = m
+            t["revisar"] = list(dict.fromkeys([*(t.get("revisar") or []), *m]))  # suma: no pisa lo que marcaron otros controles
             controles += [{"titulo": t.get("titulo", ""), "motivo": f"para revisar: {x}"} for x in m]
     return controles

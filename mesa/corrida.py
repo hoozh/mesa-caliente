@@ -21,6 +21,7 @@ from . import candidatas as cand
 from . import base as base_mod
 from . import candidatos as candidatos_mod
 from . import dolares
+from . import estilo
 from . import temas as temas_mod
 from . import torneos
 from . import modelo, pagina, recoleccion, revision, sei
@@ -654,6 +655,13 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                 n_dol = dolares.corregir_y_anotar(raiz, hoy.isoformat(), corrida["id"], resultado["tarjetas"] + resultado["escena_latam"])
                 if n_dol:
                     corrida["controles"].append({"motivo": f"formato de dólares corregido en {n_dol} tarjeta(s) (US$/USD → $)"})
+                # Estilo sin modelo (31 dic 2026): «poker», miles y comillas. Va antes del registro, porque el id de la
+                # tarjeta sale de su título.
+                if (ajustes.get("estilo_automatico") or {}).get("activo", True):
+                    linea = estilo.control(estilo.aplicar(raiz, hoy.isoformat(), corrida["id"],
+                                                          resultado["tarjetas"] + resultado["escena_latam"], cuales=("tarjeta",)))
+                    if linea:
+                        corrida["controles"].append(linea)
                 corrida["controles"] += revision.marcar(resultado["tarjetas"] + resultado["escena_latam"])
                 if resultado.get("archivo"):
                     archivar_resultados(raiz, hoy, corrida["id"], resultado["archivo"])
@@ -689,6 +697,16 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                         corrida["notas_tarjetas"] = {"inactiva": motivo_prueba}
                 except Exception as e:
                     corrida["notas_tarjetas"] = {"error": f"{type(e).__name__}: {str(e)[:200]}"}
+                    traceback.print_exc()
+                # El mismo control de estilo sobre la versión de NOTAS, que es la que muestra la página.
+                try:
+                    if (ajustes.get("estilo_automatico") or {}).get("activo", True):
+                        linea = estilo.control(estilo.aplicar(raiz, hoy.isoformat(), corrida["id"],
+                                                              resultado["tarjetas"] + resultado["escena_latam"], cuales=("notas",)))
+                        if linea:
+                            corrida["controles"].append({"motivo": linea["motivo"] + " en la versión de NOTAS"})
+                except Exception as e:
+                    corrida["controles"].append({"motivo": f"el control de estilo de la versión de NOTAS falló: {type(e).__name__}"})
                     traceback.print_exc()
             corrida["uso"] = sumar_uso(corrida.get("uso_seleccion"), corrida.get("uso_medicion"), corrida.get("uso_redaccion"))
         corrida["meta"]["publicadas"] = tarjetas_publicadas_hoy(raiz, hoy, corrida)

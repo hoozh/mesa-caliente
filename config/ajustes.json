@@ -14,6 +14,10 @@
   "max_tarjetas": 14,
   "max_tarjetas_latam": 6,
   "meta_diaria": 10,
+  "estilo_automatico": {
+    "descripcion": "Correcciones sin modelo después de redactar (H 31 dic 2026): «poker» sin tilde, miles en montos y cantidades, comillas curvas. Registro: data/registro/correcciones_estilo.jsonl. Se apaga con activo: false.",
+    "activo": true
+  },
   "dias_titulos_previos": 5,
   "max_titulos_previos": 80,
   "dias_pausa_reintento": 7,
