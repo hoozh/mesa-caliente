@@ -7,10 +7,12 @@ No cambia nada: lee docs/datos/tarjetas.json, aplica los controles a una copia y
 from __future__ import annotations
 
 import argparse
+import re
 import copy
+from datetime import date, timedelta
 from pathlib import Path
 
-from . import estilo, faltantes, pagina
+from . import coherencia, estilo, faltantes, pagina, repetidas
 from .util import RAIZ, leer_json
 
 CAMPO = {"titulo": "título", "resumen": "bajada", "cuerpo": "texto"}
@@ -36,9 +38,18 @@ def simular(tarjetas: list[dict], ctx: dict | None = None, base: dict | None = N
                     for (v, c), texto in previo.items() if texto and texto != (copia if v == "tarjeta" else copia.get("version_notas") or {}).get(c)
                     for m in [faltantes._NACIONALIDAD.search(texto) or faltantes._MONEDA.search(texto) or faltantes._CORCHETE.search(texto)] if m]
         cambios = quitados + estilo.corregir(copia, {**(ctx or {}), "fecha": t["dia"]})
+        # Datos que no cierran, sobre el texto que muestra la página.
+        vista = {**copia, "version_notas": {**(copia.get("version_notas") or {}), "estado": "lista" if t.get("version_mostrada") == "notas" else "no"}}
+        estilo.agregar_revisar(copia, coherencia.motivos(vista))
+        # La misma noticia en los diez días anteriores.
+        desde = (date.fromisoformat(t["dia"]) - timedelta(days=10)).isoformat()
+        rep = repetidas.buscar(t, [p for p in tarjetas if desde <= p["dia"] < t["dia"]])
+        if rep:
+            estilo.agregar_revisar(copia, [("repetida: no se habría publicado; ya salió el " if rep["nivel"] == "repetida" else "posible repetición de la tarjeta del ")
+                                            + f"{rep['dia']}: «{rep['titulo'][:90]}» ({rep['id']})"])
         nuevos = [m for m in copia.get("revisar") or [] if m not in antes]
         en_pagina = "notas" if t.get("version_mostrada") == "notas" else "tarjeta"
-        filas.append({"id": t["id"], "dia": t["dia"], "titulo": (t.get("version_notas") or {}).get("titulo") if en_pagina == "notas" else t["titulo"],
+        filas.append({"repetida": rep, "id": t["id"], "dia": t["dia"], "titulo": (t.get("version_notas") or {}).get("titulo") if en_pagina == "notas" else t["titulo"],
                       "en_pagina": en_pagina, "oculta": bool(t.get("oculta")), "cambios": cambios, "revisar": nuevos, "despues": copia})
     return filas
 
@@ -56,6 +67,16 @@ def informe(filas: list[dict], desde: str, hasta: str) -> str:
          f"Tarjetas del período: {len(filas)}. Con alguna corrección en el texto que muestra la página: {len(visibles)}.", "",
          "## Correcciones por regla (texto que muestra la página)", ""]
     l += [f"- {estilo.NOMBRES.get(k, k)}: {v[0]} tarjetas, {v[1]} correcciones" for k, v in sorted(por_regla.items())] or ["- Ninguna."]
+    marcas: dict[str, int] = {}
+    for f in filas:
+        for m in f["revisar"]:
+            clave = re.split(r"[:(«]| de la tarjeta| de [A-ZÁÉÍÓÚ]", m)[0].strip()
+            marcas[clave] = marcas.get(clave, 0) + 1
+    l += ["", "## Marcas nuevas en «revisar»", ""] + ([f"- {k}: {n}" for k, n in sorted(marcas.items(), key=lambda x: -x[1])] or ["- Ninguna."])
+    reps = [f for f in filas if f["repetida"]]
+    l += ["", "## La misma noticia en días distintos", ""]
+    l += [f"- {'No se habría publicado' if f['repetida']['nivel'] == 'repetida' else 'Para revisar'}: {f['id']} «{f['titulo']}» repite {f['repetida']['id']} «{f['repetida']['titulo']}»"
+          for f in reps] or ["- Ninguna."]
     l += ["", "## Detalle por tarjeta", ""]
     for f in filas:
         cambios = [c for c in f["cambios"] if c["version"] == f["en_pagina"]]
@@ -74,7 +95,6 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--hasta", required=True)
     p.add_argument("--salida")
     a = p.parse_args(argv)
-    from datetime import date
     ctx = estilo.contexto(RAIZ, date.today())
     texto = informe(simular(tarjetas_del_periodo(RAIZ, a.desde, a.hasta), ctx, pagina.cargar_base(RAIZ)), a.desde, a.hasta)
     tc = ctx.get("tipo_cambio")

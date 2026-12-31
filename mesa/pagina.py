@@ -499,6 +499,7 @@ def escribir_noticias(entorno, ctx: dict, salida: Path, plantillas: Path, seccio
               "cuerpo": t.get("original_cuerpo") or "", "imagenes": t.get("original_imagenes") or [],
               "tipo": t.get("tipo") or "", "secs": (secciones_por_id or {}).get(t["nid"], []),
               "revisar": t.get("revisar") or [],
+              **({"repite": t["repite"]} if t.get("repite") else {}),
               **({"version_notas": t["version_notas"], "version_mostrada": t.get("version_mostrada", "hoy")} if t.get("version_notas") else {}),
               "fuentes": [{"nombre": f.get("nombre"), "url": f.get("url")} for f in t.get("fuentes", [])]
                          or [{"nombre": n.get("fuente"), "url": n.get("url")} for n in t.get("novedades", [])]}

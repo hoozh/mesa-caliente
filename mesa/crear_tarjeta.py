@@ -25,7 +25,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import calidad, control, dolares, modelo, recoleccion, registro, revision, sei
-from . import estilo
+from . import coherencia, estilo
 from .dias import agregar_corrida, cargar_dias
 from .util import RAIZ, escribir_json, leer_json, limpiar_texto
 
@@ -274,6 +274,7 @@ def crear(raiz: Path, privado: Path | None, origen: str, clave: str, tamano: str
     estilo.aplicar(raiz, ahora.date().isoformat(), f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", [tarjeta],
                    estilo.contexto(raiz, ahora.date(), recoleccion.descargar_http))
     revision.marcar([tarjeta])
+    coherencia.marcar([tarjeta])
     hoy_dol = ahora.date()
     dolares.corregir_y_anotar(raiz, hoy_dol.isoformat(), f"registro-{ahora.strftime('%Y%m%dT%H%M%S')}", [tarjeta])
     tarjeta["revisar"] = list(dict.fromkeys((tarjeta.get("revisar") or []) + ["tarjeta creada desde el registro"] + para_revisar))

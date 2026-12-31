@@ -18,6 +18,15 @@
     "descripcion": "Correcciones sin modelo después de redactar (H 31 dic 2026): «poker» sin tilde, miles en montos y cantidades, comillas curvas. Registro: data/registro/correcciones_estilo.jsonl. Se apaga con activo: false.",
     "activo": true
   },
+  "repetidas": {
+    "descripcion": "La misma noticia en días distintos (H 31 dic 2026), sin modelo y antes del flujo de NOTAS: si el título es casi el mismo de una tarjeta de los últimos días y no trae cifras nuevas, no se publica; si sólo se parece, se publica, queda para revisar y lleva el id de la anterior en «repite».",
+    "activo": true,
+    "dias": 10
+  },
+  "coherencia": {
+    "descripcion": "Datos que no cierran (H 31 dic 2026), sin modelo: monto del título ausente en el texto o junto al subcampeón, dos nombres para el subcampeón, tarjeta sin texto o con menos de tres oraciones. Sólo marca «revisar».",
+    "activo": true
+  },
   "dias_titulos_previos": 5,
   "max_titulos_previos": 80,
   "dias_pausa_reintento": 7,

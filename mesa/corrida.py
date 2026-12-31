@@ -21,7 +21,7 @@ from . import candidatas as cand
 from . import base as base_mod
 from . import candidatos as candidatos_mod
 from . import dolares
-from . import estilo
+from . import coherencia, estilo, repetidas
 from . import temas as temas_mod
 from . import torneos
 from . import modelo, pagina, recoleccion, revision, sei
@@ -651,6 +651,20 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                 corrida["uso_redaccion"] = resultado["uso"]
                 if resultado.get("salida_cortada"):
                     corrida["salida_cortada"] = resultado["salida_cortada"]  # aviso en el pie de la página
+                # La misma noticia en días distintos (31 dic 2026): sin modelo y antes del flujo de NOTAS, para no gastar en
+                # una tarjeta que no se va a publicar. Las dudosas se publican y quedan para revisar.
+                rep_cfg = ajustes.get("repetidas") or {}
+                if rep_cfg.get("activo", True):
+                    try:
+                        previas = repetidas.publicadas(raiz, hoy, int(rep_cfg.get("dias", 10)))
+                        for clave in ("tarjetas", "escena_latam"):
+                            resultado[clave], ctr = repetidas.filtrar(resultado[clave], previas)
+                            corrida["controles"] += ctr
+                        siguen = {id(t) for t in resultado["tarjetas"] + resultado["escena_latam"]}
+                        resultado["fichas"] = [f for f in resultado.get("fichas") or [] if "tema" in f or id(f.get("tarjeta")) in siguen]
+                    except Exception as e:
+                        corrida["controles"].append({"motivo": f"el control de repetidas falló: {type(e).__name__}"})
+                        traceback.print_exc()
                 corrida["tarjetas"] = resultado["tarjetas"]
                 n_dol = dolares.corregir_y_anotar(raiz, hoy.isoformat(), corrida["id"], resultado["tarjetas"] + resultado["escena_latam"])
                 if n_dol:
@@ -714,6 +728,13 @@ def ejecutar(raiz: Path, ahora: datetime, origen: str = "automatica",
                             corrida["controles"].append({"motivo": linea["motivo"] + " en la versión de NOTAS"})
                 except Exception as e:
                     corrida["controles"].append({"motivo": f"el control de estilo de la versión de NOTAS falló: {type(e).__name__}"})
+                    traceback.print_exc()
+                # Datos que no cierran (31 dic 2026): sobre el texto que muestra la página. Sólo marca «revisar».
+                try:
+                    if (ajustes.get("coherencia") or {}).get("activo", True):
+                        corrida["controles"] += coherencia.marcar(resultado["tarjetas"] + resultado["escena_latam"])
+                except Exception as e:
+                    corrida["controles"].append({"motivo": f"el control de datos que no cierran falló: {type(e).__name__}"})
                     traceback.print_exc()
             corrida["uso"] = sumar_uso(corrida.get("uso_seleccion"), corrida.get("uso_medicion"), corrida.get("uso_redaccion"))
         corrida["meta"]["publicadas"] = tarjetas_publicadas_hoy(raiz, hoy, corrida)
