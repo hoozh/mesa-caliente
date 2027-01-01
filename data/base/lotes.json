@@ -2374,6 +2374,32 @@
       "costo_usd": 0.004126,
       "errores": 0,
       "motivos": {}
+    },
+    {
+      "id": "msgbatch_012iGAjvU5kFEPVftrK3DKkH",
+      "estado": "enviado",
+      "creado": "2027-01-01 22:16 UTC",
+      "noticias": 15,
+      "registro": 0,
+      "archivo": 15,
+      "costo_maximo_usd": 0.009087,
+      "ids": [
+        "a-f8e9c3559e40931f",
+        "a-43bd4ab03c373a6b",
+        "a-2c0373519d2b4041",
+        "a-395b37e7d327a576",
+        "a-61aa102b6de4dc16",
+        "a-d24ac01501c32b65",
+        "a-83d954f1e6e900a7",
+        "a-9106aee50401d75c",
+        "a-2b67bdd4d24eb0a5",
+        "a-ea367d66c8ab4075",
+        "a-090f88557827b1a1",
+        "a-3636e85d4abdd9ef",
+        "a-266f8f3443e02453",
+        "a-3450a48c3153bfb1",
+        "a-f75f704825ef131d"
+      ]
     }
   ]
 }
