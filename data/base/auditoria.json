@@ -1,48 +1,48 @@
 {
-  "generado": "2026-12-31 21:52 UTC",
-  "fecha": "2026-12-31",
+  "generado": "2027-01-01 12:06 UTC",
+  "fecha": "2027-01-01",
   "desde": "2026-09-21",
-  "hasta": "2026-12-31",
-  "noticias": 895,
-  "temas_fuera_de_la_base": 105,
+  "hasta": "2027-01-01",
+  "noticias": 902,
+  "temas_fuera_de_la_base": 107,
   "duplicadas": 9,
-  "completas": 155,
+  "completas": 159,
   "sin_fecha": 0,
   "sin_fuente": 0,
-  "con_una_sola_fuente": 717,
+  "con_una_sola_fuente": 723,
   "sin_texto": 658,
   "fuente_es_portada": 6,
   "faltan": {
     "texto de la noticia": 658,
-    "país del evento": 398,
-    "torneo o serie": 71,
+    "país del evento": 400,
+    "torneo o serie": 72,
     "premio": 36,
-    "confirmar el tipo de nota": 18,
+    "confirmar el tipo de nota": 19,
     "enlace propio (la fuente es una portada)": 6,
     "jugadores": 3
   },
-  "jugadores": 1478,
-  "jugadores_con_pais": 467,
+  "jugadores": 1482,
+  "jugadores_con_pais": 470,
   "por_seccion": {
-    "general": 619,
-    "latam": 249,
+    "general": 623,
+    "latam": 252,
     "europa": 18
   },
   "por_tipo_nota": {
-    "A": 216,
-    "B": 199,
-    "C": 396,
+    "A": 220,
+    "B": 200,
+    "C": 397,
     "D": 23,
     "E": 11,
     "F": 17,
     "G": 2,
     "H": 10,
-    "I": 12
+    "I": 13
   },
-  "tipo_nota_a_revisar": 18,
+  "tipo_nota_a_revisar": 19,
   "por_pais_evento": {
-    "(sin país)": 614,
-    "Estados Unidos": 32,
+    "(sin país)": 619,
+    "Estados Unidos": 33,
     "Panamá": 27,
     "Bahamas": 26,
     "Brasil": 22,
@@ -67,7 +67,7 @@
     "México": 3,
     "Japón": 2
   },
-  "completadas_por_lote": 653,
+  "completadas_por_lote": 656,
   "por_serie": {
     "WSOP Circuit": 74,
     "BSOP": 34,
@@ -195,10 +195,10 @@
   ],
   "regla_confiabilidad": "Alta: fuente oficial, o medio con 10 noticias o más, al menos 15% corroboradas por otra fuente y menos de 15% en discusión o rumor. Baja: comunidad, 30% o más en discusión o rumor, o 20% o más corregidas por Hoozh. Sin datos: menos de 5 noticias. El resto, media. Es una señal para ordenar, no un veredicto.",
   "archivo_privado": {
-    "lineas": 350,
-    "notas": 425,
+    "lineas": 365,
+    "notas": 440,
     "repetidas": 103,
     "sin_titular": 0,
-    "ya_publicadas": 25
+    "ya_publicadas": 27
   }
 }

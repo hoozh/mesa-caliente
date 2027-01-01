@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "ventana_dias": 30,
-  "hechos_revisados": 201,
+  "hechos_revisados": 199,
   "personalidades": [
     {
       "texto": "Chauncey Billups",
@@ -800,29 +800,6 @@
           "id": "2026-12-09-f3f0ec04",
           "titulo": "Sergio Kun Agüero participa en Gran Final Millonaria de Enjoy Punta del Este",
           "fecha": "2026-12-09"
-        }
-      ],
-      "origen": "frase",
-      "nuevo": false
-    },
-    {
-      "texto": "CLSOP Poker Festival",
-      "clave": "clsop poker festival",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-12-01",
-      "ultima": "2026-12-02",
-      "ejemplos": [
-        {
-          "id": "2026-12-02-e6990c50",
-          "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
-          "fecha": "2026-12-02"
-        },
-        {
-          "id": "2026-12-01-9f39a34a",
-          "titulo": "CLSOP Poker Festival avanza: Álvaro Beitia y Daniel López lideran últimos vuelos del Main Event",
-          "fecha": "2026-12-01"
         }
       ],
       "origen": "frase",

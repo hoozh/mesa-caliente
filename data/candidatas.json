@@ -264,90 +264,6 @@
   ],
   "menciones": [
     {
-      "dominio": "justice.gov",
-      "articulo": "https://www.pokerlistings.com/news/damon-jones-sentencing-rigged-poker-nba-betting-scandals",
-      "enlace": "https://www.justice.gov/usao-edny/media/1416616/dl",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "cbc.ca",
-      "articulo": "https://www.pokerlistings.com/news/bet365-lawsuit-canada-unregulated-gambling",
-      "enlace": "https://www.cbc.ca/news/canada/manitoba/provincial-lottery-corporations-sue-bet365-9.7464822",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "abigaming.ca",
-      "articulo": "https://www.pokerlistings.com/news/bet365-lawsuit-canada-unregulated-gambling",
-      "enlace": "https://www.abigaming.ca/news/albertans-choosing-safe-regulated-igaming/",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "libsyn.com",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
-      "enlace": "http://pokernews.libsyn.com",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "podbean.com",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
-      "enlace": "https://www.podbean.com/podcast-detail/n9qrv-418bb/PokerNews-Podcast",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "player.fm",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
-      "enlace": "https://player.fm/series/pokernews-podcast",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "stitcher.com",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
-      "enlace": "https://www.stitcher.com/podcast/ibus-media/pokernews-podcast",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "soundcloud.com",
-      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/pokernews-podcast-jamie-dwan-bruce-buffer-maria-ho-gus-hanse-53049.htm",
-      "enlace": "https://soundcloud.com/pokernewspodcast",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "thehendonmob.com",
-      "articulo": "https://br.pokernews.com/noticias/2026/12/chahn-jung-vence-wpt-bay-101-shooting-start-championship-68489.htm",
-      "enlace": "https://pokerdb.thehendonmob.com/player.php?a=r&n=232888",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "wsop.com",
-      "articulo": "https://codigopoker.com/noticias/torneos/wsop/kabrhel-dibujante-sancion-wsop-paradise",
-      "enlace": "https://www.wsop.com/tournaments/2026-wsop-paradise/",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "gtolab.com",
-      "articulo": "https://www.pokernews.com/news/promotions/2026/12/gto-lab-promo-with-nick-petrangelo-53060.htm",
-      "enlace": "https://gtolab.com/",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "winamax.es",
-      "articulo": "https://www.poker-red.com/noticias/winamax-estrena-la-x-mas-fever-con-1.000.000-eu-garantizados",
-      "enlace": "https://www.winamax.es/x-mas_fever",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "thehendonmob.com",
-      "articulo": "https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos",
-      "enlace": "https://pokerdb.thehendonmob.com/player.php?n=257618",
-      "fecha": "2026-12-18"
-    },
-    {
-      "dominio": "pokernews.com",
-      "articulo": "https://www.poker-red.com/noticias/winamax-despide-2026-con-mas-de-4.268-millones-de-euros-repartidos",
-      "enlace": "https://www.pokernews.com/news/2026/09/lucas-archeny-wins-wpo-aix-les-bains-main-event-52479.htm",
-      "fecha": "2026-12-18"
-    },
-    {
       "dominio": "pokercoaching.com",
       "articulo": "https://www.cardplayer.com/poker-news/1804235-chahn-jung-wins-wpt-high-roller-days-after-bay-101-shooting-star-triumph",
       "enlace": "https://cardplayer.pokercoaching.com/courses",
@@ -1030,6 +946,72 @@
       "articulo": "https://www.pokernews.com/news/2026/12/2027-wsop-circuit-marrakech-schedule-packages-53087.htm",
       "enlace": "https://casinodemarrakech.com/packages/",
       "fecha": "2026-12-31"
+    },
+    {
+      "dominio": "grosvenorcasinos.com",
+      "articulo": "https://www.pokernews.com/news/2026/12/grosvenor-poker-national-poker-league-results-53086.htm",
+      "enlace": "https://www.grosvenorcasinos.com/poker/live-poker/2027-full-npl-event-schedule",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "raig.org",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-2-legends-show-they-ve-still-got-it-52947.htm",
+      "enlace": "https://www.raig.org/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "gamblingtherapy.org",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-2-legends-show-they-ve-still-got-it-52947.htm",
+      "enlace": "https://www.gamblingtherapy.org/en",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "responsiblegambling.org",
+      "articulo": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-2-legends-show-they-ve-still-got-it-52947.htm",
+      "enlace": "https://www.responsiblegambling.org/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "libsyn.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+      "enlace": "http://pokernews.libsyn.com",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "podbean.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+      "enlace": "https://www.podbean.com/podcast-detail/n9qrv-418bb/PokerNews-Podcast",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "player.fm",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+      "enlace": "https://player.fm/series/pokernews-podcast",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "stitcher.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+      "enlace": "https://www.stitcher.com/podcast/ibus-media/pokernews-podcast",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "soundcloud.com",
+      "articulo": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+      "enlace": "https://soundcloud.com/pokernewspodcast",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "pokercoaching.com",
+      "articulo": "https://www.cardplayer.com/poker-news/1810491-eugene-katchalov-wins-his-first-live-poker-title-in-over-a-decade",
+      "enlace": "https://cardplayer.pokercoaching.com/courses",
+      "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "pokerdna.cl",
+      "articulo": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna",
+      "enlace": "https://www.pokerdna.cl/",
+      "fecha": "2027-01-01"
     }
   ]
 }

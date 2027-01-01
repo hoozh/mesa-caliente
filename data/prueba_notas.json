@@ -116,6 +116,15 @@
       "listas": 4,
       "saltadas": {},
       "costo_usd": 0.296242
+    },
+    {
+      "fecha": "2027-01-01",
+      "corrida": "2027-01-01T12:00:36Z",
+      "tarjetas": 7,
+      "hechas": 7,
+      "listas": 7,
+      "saltadas": {},
+      "costo_usd": 0.371322
     }
   ]
 }

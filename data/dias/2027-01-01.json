@@ -1,0 +1,1271 @@
+{
+  "fecha": "2027-01-01",
+  "titulo": "1 de enero de 2027",
+  "corridas": [
+    {
+      "id": "2027-01-01T12:00:36Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "1 ene 2027",
+          "titulo": "WPT Global banea 9.300 cuentas de bots y reconoce fallo en su algoritmo de barajar cartas",
+          "resumen": "WPT Global bloqueó aproximadamente 9.300 cuentas sospechosas de usar bots o herramientas de inteligencia artificial y anunció que redistribuirá $600.000 entre jugadores afectados. Además, la sala admitió un error en su algoritmo que provocaba que los tréboles aparecieran con menor frecuencia en torneos multimesa.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2027-01-01",
+              "url": "https://www.poker-red.com/noticias/wpt-global-banea-9.300-bots-y-reconoce-que-las-picas-salen-mas-porque-los-treboles-salen-menos"
+            },
+            {
+              "nombre": "Código Poker",
+              "fecha": "2027-01-01",
+              "url": "https://codigopoker.com/noticias/wpt-global-error-reparto-cartas-treboles"
+            }
+          ],
+          "cuerpo": "WPT Global publicó un comunicado anunciando el bloqueo de aproximadamente 9.300 cuentas tras una revisión de la actividad de los últimos seis meses, incluyendo cuentas activas e inactivas. El equipo de seguridad de la sala identificó actividad sospechosa consistente con el uso de bots o herramientas de inteligencia artificial.\n\nMás del 90% de la actividad de estas cuentas sospechosas se concentraba en torneos multimesa (MTT). La sala redistribuirá aproximadamente $600.000 entre los jugadores que compartieron mesa con estas cuentas, con compensaciones calculadas en función de las inscripciones abonadas y del número de manos disputadas contra ellas. WPT Global publicará próximamente un listado detallado de los pagos.\n\nDe mayor sorpresa fue el descubrimiento de un fallo en el algoritmo de barajar cartas en los torneos de la sala. Durante el análisis de los historiales de juego, el equipo de WPT Global detectó que el algoritmo generaba una frecuencia ligeramente inferior en la aparición de cartas de tréboles en comparación con el resto de los palos.",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/WPT-Global-bots-barajado-16x9.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/WPT-Global-bots-barajado-16x9.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/wpt-global-banea-9.300-bots-y-reconoce-que-las-picas-salen-mas-porque-los-treboles-salen-menos"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "WPT Global banea 9.300 cuentas de bots y reconoce fallo en su algoritmo de barajar cartas",
+            "resumen": "WPT Global bloqueó aproximadamente 9.300 cuentas sospechosas de usar bots o herramientas de inteligencia artificial y anunció que redistribuirá $600.000 entre jugadores afectados. Además, la sala admitió un error en su algoritmo que provocaba que los tréboles aparecieran con menor frecuencia en torneos multimesa.",
+            "cuerpo": "WPT Global publicó un comunicado anunciando el bloqueo de aproximadamente 9.300 cuentas tras una revisión de la actividad de los últimos seis meses, incluyendo cuentas activas e inactivas. El equipo de seguridad de la sala identificó actividad sospechosa consistente con el uso de bots o herramientas de inteligencia artificial.\n\nMás del 90% de la actividad de estas cuentas sospechosas se concentraba en torneos multimesa (MTT). La sala redistribuirá aproximadamente $600.000 entre los jugadores que compartieron mesa con estas cuentas, con compensaciones calculadas en función de las inscripciones abonadas y del número de manos disputadas contra ellas. WPT Global publicará próximamente un listado detallado de los pagos.\n\nDe mayor sorpresa fue el descubrimiento de un fallo en el algoritmo de barajar cartas en los torneos de la sala. Durante el análisis de los historiales de juego, el equipo de WPT Global detectó que el algoritmo generaba una frecuencia ligeramente inferior en la aparición de cartas de tréboles en comparación con el resto de los palos."
+          },
+          "version_notas": {
+            "titulo": "WPT Global bloquea unas 9.300 cuentas por bots y admite un fallo en el barajado de cartas",
+            "resumen": "WPT Global bloqueó unas 9.300 cuentas sospechosas de usar bots o herramientas de inteligencia artificial y repartirá unos $600,000 entre los jugadores que compartieron mesa con ellas. La sala también reconoció que un fallo en su algoritmo de barajado hacía que los tréboles salieran con menor frecuencia en los torneos multimesa.",
+            "cuerpo": "La revisión de seguridad de WPT Global abarcó la actividad de los últimos seis meses y terminó con el bloqueo de unas 9.300 cuentas, según detalló [Poker Red](https://www.poker-red.com/noticias/wpt-global-banea-9.300-bots-y-reconoce-que-las-picas-salen-mas-porque-los-treboles-salen-menos). Entre las cuentas congeladas hay tanto activas como inactivas, de acuerdo con [Código Poker](https://codigopoker.com/noticias/wpt-global-error-reparto-cartas-treboles). Más del 90% de la actividad de las cuentas sospechosas se concentraba en torneos multimesa, y el comunicado de la sala se publicó el 29 de diciembre de 2026, como recoge [PokerNews Brasil](https://br.pokernews.com/noticias/2026/12/wpt-global-congela-contas-admite-bug-68560.htm).\nLos $600,000 se redistribuirán entre quienes jugaron contra esas cuentas. Cada compensación se calculará según las inscripciones abonadas y el número de manos disputadas frente a ellas. La sala publicará próximamente un listado detallado de los pagos.\nEl segundo punto del comunicado es el fallo en el algoritmo de barajar: hacía que los tréboles aparecieran con menor frecuencia en los torneos multimesa, aunque no afectó a las mesas de cash games. WPT Global asegura que el error ya fue subsanado y que hará una revisión completa. La compañía afirmó que “esto es un problema serio y asumimos plena responsabilidad por él”, una frase que reproduce [CardPlayer](https://www.cardplayer.com/poker-news/1810468-not-playing-with-a-full-deck-poker-site-explains-missing-clubs).\nQuedan varios datos sin aclarar. WPT Global no precisó durante cuánto tiempo estuvo presente el error ni la diferencia estadística en la frecuencia de los tréboles, y tampoco anunció una compensación específica por el reparto de cartas, según [Código Poker](https://codigopoker.com/noticias/wpt-global-error-reparto-cartas-treboles). El fallo ya se había conocido antes: el 30 de diciembre de 2026, [PokerNews](https://www.pokernews.com/news/2026/12/wpt-global-shuffling-bug-clubs-dealt-less-often-53083.htm) informó de que la sala admitía el error en su software.\nEntre las reacciones, el analista Vojtěch Červinka, que denunció a WPT Global 575 cuentas en septiembre, considera que las cuentas ahora sospechosas parecen más sofisticadas que las que él reportó unos seis meses antes. Sobre el barajado, sus propios datos no muestran nada que favorezca a ciertos jugadores en el reparto de tréboles. Por su parte, John Daniels, citado por Gambling911.com, sugiere que la sala pudo destacar su ofensiva contra los bots para desviar la atención del fallo, reconocido casi de pasada.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha en que se bloquearon las cuentas: solo consta la del comunicado (29 de diciembre de 2026, según PokerNews Brasil).",
+              "Nacionalidad de Vojtěch Červinka y de John Daniels: las fuentes no la dan, por eso no se escribe.",
+              "Cargo o perfil de John Daniels: la página que lo cita no lo identifica más.",
+              "Duración del fallo del barajado y diferencia estadística en la frecuencia de los tréboles.",
+              "Fecha de publicación del listado de pagos y criterio final del reparto de los $600,000.",
+              "Si habrá compensación específica por el fallo del barajado.",
+              "Las reacciones de Červinka y Daniels no llevan enlace porque sus URL no están entre las fuentes de la noticia ni entre los antecedentes; verificar y enlazar si se aprueba.",
+              "Contexto recibido sin usar (575 cuentas de septiembre con fuente propia, QQPK, $427,481 devueltos en 2025): sus URL no son fuentes de la noticia ni antecedentes."
+            ],
+            "costo_usd": 0.167362
+          }
+        },
+        {
+          "clasificacion": "discusion",
+          "fecha": "1 ene 2027",
+          "titulo": "ACR Poker despide a todo su Team Pro como medida para garantizar pagos a jugadores",
+          "resumen": "Chris Hunichen, miembro del Team Pro de ACR Poker, anunció que toda la estructura de embajadores de la sala fue despedida, incluyéndolo a él mismo. La sala justifica la medida como necesaria para reducir costos y garantizar que todos los jugadores puedan cobrar sus fondos.",
+          "fuentes": [
+            {
+              "nombre": "Poker Red",
+              "fecha": "2027-01-01",
+              "url": "https://www.poker-red.com/noticias/chris-hunichen-asegura-que-acr-ha-despedido-a-todo-su-team-pro"
+            }
+          ],
+          "cuerpo": "Apenas horas después de que Phil Nagy publicara un comunicado asegurando que ACR Poker no cerrará sus puertas, Chris Hunichen informó sobre el despido de todo el equipo profesional de la sala. El estadounidense aclaró que las salidas no fueron decisiones voluntarias ni consecuencia de la finalización de contratos.\n\n\"Hoy nadie ha decidido abandonar ACR ni dejar de renovar su contrato. ¡Todos han sido despedidos!\", escribió Hunichen. El anuncio generó reacciones en la comunidad internacional de poker, con profesionales como Mario Mosböck confirmando que también fueron afectados por la medida.\n\nHunichen explicó que se trata de una medida para reducir costos y garantizar que todos los jugadores puedan cobrar sus fondos. Sin embargo, cuando se le preguntó si realmente confiaba en que todos los jugadores acabarían recibiendo su dinero, dejó una respuesta que no inspiraba demasiada confianza, según reportes de la comunidad.",
+          "imagen": "https://www.poker-red.com/sites/default/files/images/announcements/Chris%20Hunichen%20y%20las%20sillas%20vac%C3%ADas.jpg",
+          "imagenes": [
+            {
+              "url": "https://www.poker-red.com/sites/default/files/images/announcements/Chris%20Hunichen%20y%20las%20sillas%20vac%C3%ADas.jpg",
+              "fuente": "Poker Red",
+              "enlace": "https://www.poker-red.com/noticias/chris-hunichen-asegura-que-acr-ha-despedido-a-todo-su-team-pro"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "ACR Poker despide a todo su Team Pro como medida para garantizar pagos a jugadores",
+            "resumen": "Chris Hunichen, miembro del Team Pro de ACR Poker, anunció que toda la estructura de embajadores de la sala fue despedida, incluyéndolo a él mismo. La sala justifica la medida como necesaria para reducir costos y garantizar que todos los jugadores puedan cobrar sus fondos.",
+            "cuerpo": "Apenas horas después de que Phil Nagy publicara un comunicado asegurando que ACR Poker no cerrará sus puertas, Chris Hunichen informó sobre el despido de todo el equipo profesional de la sala. El estadounidense aclaró que las salidas no fueron decisiones voluntarias ni consecuencia de la finalización de contratos.\n\n\"Hoy nadie ha decidido abandonar ACR ni dejar de renovar su contrato. ¡Todos han sido despedidos!\", escribió Hunichen. El anuncio generó reacciones en la comunidad internacional de poker, con profesionales como Mario Mosböck confirmando que también fueron afectados por la medida.\n\nHunichen explicó que se trata de una medida para reducir costos y garantizar que todos los jugadores puedan cobrar sus fondos. Sin embargo, cuando se le preguntó si realmente confiaba en que todos los jugadores acabarían recibiendo su dinero, dejó una respuesta que no inspiraba demasiada confianza, según reportes de la comunidad."
+          },
+          "version_notas": {
+            "titulo": "Chris Hunichen asegura que ACR Poker despidió a todo su Team Pro",
+            "resumen": "Chris Hunichen, miembro del Team Pro de ACR Poker, afirma que toda la estructura de embajadores de la sala fue despedida, incluido él. ACR no ha anunciado oficialmente la desaparición del equipo.",
+            "cuerpo": "Chris Hunichen ([@BigHuni](https://x.com/BigHuni)) anunció la desaparición del equipo de profesionales de ACR Poker, y las salidas no fueron voluntarias ni consecuencia del fin de sus contratos, como recoge [Poker Red](https://www.poker-red.com/noticias/chris-hunichen-asegura-que-acr-ha-despedido-a-todo-su-team-pro). Hunichen dijo que nadie decidió abandonar ACR ni dejó de renovar su contrato, y que todos fueron despedidos.\nMario Mosböck le preguntó a Hunichen si él también estaba entre los afectados. Hunichen confirmó que todos lo fueron y que ya no hay Team Pro. Según su explicación, la medida busca reducir costos y garantizar que todos los jugadores puedan cobrar sus fondos.\nEl propio Hunichen se mostró cauto sobre ese objetivo: dijo que cree que todos los jugadores cobrarán, pero que también ha creído muchas cosas que resultaron no ser ciertas.\nACR Poker no ha anunciado oficialmente la salida de su Team Pro. La decisión encajaría con los ajustes internos que Phil Nagy mencionaba en su comunicado, en el que aseguraba que la sala no iba a cerrar sus puertas y se comprometía a pagar a todos los jugadores, de acuerdo con Poker Red.\nComo contexto, el 23 de diciembre de 2026 [PokerListings](https://www.pokerlistings.com/news/acr-poker-payout-delays-players-nagy-silent) informó de que ACR enfrentaba retrasos de pagos de semanas mientras su CEO permanecía en silencio. Publicaremos cualquier novedad que confirme la sala.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha del anuncio de Hunichen y fecha del comunicado de Phil Nagy: F1 no las da.",
+              "Nacionalidad de Chris Hunichen y de Mario Mosböck: no constan en las fuentes recibidas.",
+              "Si ACR Poker confirma oficialmente la desaparición del Team Pro.",
+              "Lista de embajadores afectados: Gambling911 dice que la situación de Alex Foxen y Chris Moneymaker no estaba clara; no se incluyó.",
+              "Causa real de los despidos y de los retrasos de pago: el rumor de robo de criptomonedas (post sin verificar de Todd Witteles) y la teoría del bitcoin (PokerHeaven) no se escribieron.",
+              "Cargo de Phil Nagy (CEO) y su declaración del 29 dic 2026: solo constan en las reacciones recibidas, sin enlace de fuente aprobada para citarlo.",
+              "Texto exacto de las citas de Hunichen: F1 las da resumidas, por eso van en estilo indirecto."
+            ],
+            "costo_usd": 0.045288
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "31 dic 2026",
+          "titulo": "PokerNews Podcast #1.030: crisis de ACR, error de WPT Global y vista previa del WPT Showdown",
+          "resumen": "Chad Holloway y Mike Holtz discuten en el podcast de PokerNews los últimos desarrollos en el poker online: actualizaciones sobre retiros en ACR tras la declaración de Phil Nagy, el despido del Team, y el error de WPT Global con su algoritmo de barajar cartas.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-31",
+              "url": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+              "hora": "16:00"
+            }
+          ],
+          "cuerpo": "En el episodio #1.030 del PokerNews Podcast, los anfitriones Chad Holloway y Mike Holtz analizaron los últimos desarrollos en el panorama del poker online. La conversación incluyó actualizaciones sobre la situación de retiros de fondos en ACR Poker tras el comunicado de Phil Nagy y el anuncio del despido del equipo de profesionales de la sala.\n\nEl episodio también incluyó una vista previa del próximo WPT Poker Showdown en el Seminole Hard Rock Hollywood, así como un sorteo de un cómic autografiado de Jennifer Tilly.",
+          "imagen": "https://pnimg.net/w/articles/0/6b3/66daabf98a.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b3/66daabf98a.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "PokerNews Podcast #1.030: crisis de ACR, error de WPT Global y vista previa del WPT Showdown",
+            "resumen": "Chad Holloway y Mike Holtz discuten en el podcast de PokerNews los últimos desarrollos en el poker online: actualizaciones sobre retiros en ACR tras la declaración de Phil Nagy, el despido del Team, y el error de WPT Global con su algoritmo de barajar cartas.",
+            "cuerpo": "En el episodio #1.030 del PokerNews Podcast, los anfitriones Chad Holloway y Mike Holtz analizaron los últimos desarrollos en el panorama del poker online. La conversación incluyó actualizaciones sobre la situación de retiros de fondos en ACR Poker tras el comunicado de Phil Nagy y el anuncio del despido del equipo de profesionales de la sala.\n\nEl episodio también incluyó una vista previa del próximo WPT Poker Showdown en el Seminole Hard Rock Hollywood, así como un sorteo de un cómic autografiado de Jennifer Tilly."
+          },
+          "version_notas": {
+            "titulo": "PokerNews Podcast #1.030: los pagos de ACR, el error de WPT Global y el WPT Showdown",
+            "resumen": "El episodio #1.030 del [PokerNews Podcast](https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm), con Chad Holloway y Mike Holtz, repasa los últimos movimientos del poker online: los pagos de ACR, el despido de los pros del Team y el problema del algoritmo de barajado de WPT Global.",
+            "cuerpo": "Chad Holloway y Mike Holtz conducen el episodio #1.030 del podcast de PokerNews, centrado en la actualidad del poker online. El programa arranca con una actualización sobre los pagos de ACR, o la falta de ellos, tras una declaración de Phil Nagy.\nComo contexto, el 23 de diciembre de 2026 [PokerListings](https://www.pokerlistings.com/news/acr-poker-payout-delays-players-nagy-silent) informó de retrasos de pagos de semanas en ACR mientras su CEO permanecía en silencio. En el episodio también se trata el despido de los pros del Team.\nOtro de los temas es la Game Integrity Update de WPT Global, que los anfitriones vinculan con bots y con un algoritmo de barajado comprometido. Lo nuevo es ese análisis del podcast; el error ya se conocía desde el 30 de diciembre de 2026, cuando [PokerNews](https://www.pokernews.com/news/2026/12/wpt-global-shuffling-bug-clubs-dealt-less-often-53083.htm) contó que la sala admitió que los tréboles salían con menor frecuencia en sus torneos.\nEl episodio incluye además una vista previa del próximo WPT Poker Showdown, que se jugará en el Seminole Hard Rock Hollywood.\nComo cierre, el programa sortea un cómic autografiado de Jennifer Tilly.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Fecha de publicación del episodio #1.030 (la fuente recibida no la da; la fecha de la noticia no es la del episodio).",
+              "Qué dijo exactamente Phil Nagy en su declaración y cuál es su cargo (la fuente solo lo nombra; los antecedentes hablan del CEO de ACR sin dar el nombre en el texto).",
+              "De qué equipo son los pros despedidos (la fuente habla de «su equipo (Team)» sin precisar la sala).",
+              "Fechas del WPT Poker Showdown en el Seminole Hard Rock Hollywood.",
+              "Nacionalidad de Chad Holloway, Mike Holtz y Phil Nagy (no figura en la fuente; no se escribió).",
+              "Condiciones y plazo del sorteo del cómic de Jennifer Tilly."
+            ],
+            "costo_usd": 0.029128
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "31 dic 2026",
+          "titulo": "2026 en retrospectiva: la redada en The Lodge Card Room sacude al poker de Texas",
+          "resumen": "PokerNews eligió como la historia número uno de 2026 la redada del Texas Alcoholic Beverage Commission (TABC) en The Lodge Card Room, que capturó la atención y generó polémica en la comunidad de poker durante gran parte del año.",
+          "fuentes": [
+            {
+              "nombre": "PokerNews",
+              "fecha": "2026-12-31",
+              "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-1-lodge-poker-raid-52946.htm",
+              "hora": "14:00"
+            }
+          ],
+          "cuerpo": "En su conteo regresivo de los principales eventos de 2026, PokerNews identificó la redada realizada por la Comisión de Texas (TABC) en The Lodge Card Room como la historia del año. El operativo captó la atención de la comunidad de poker durante un periodo considerable y generó considerable fricción.\n\nEl medio señaló que 2026 fue posiblemente el año más lento en términos de grandes historias en el poker, sin los escándalos típicos como el \"Jack-Four scandal\", la controversia de Milly Maker, o las hazañas de Michael Mizrachi ganando múltiples títulos en el WSOP. Sin embargo, la redada en Texas logró generar una reacción significativa en la comunidad jugadora.",
+          "imagen": "https://pnimg.net/w/articles/0/6b2/f9e6fc7fb0.jpg",
+          "imagenes": [
+            {
+              "url": "https://pnimg.net/w/articles/0/6b2/f9e6fc7fb0.jpg",
+              "fuente": "PokerNews",
+              "enlace": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-1-lodge-poker-raid-52946.htm"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "2026 en retrospectiva: la redada en The Lodge Card Room sacude al poker de Texas",
+            "resumen": "PokerNews eligió como la historia número uno de 2026 la redada del Texas Alcoholic Beverage Commission (TABC) en The Lodge Card Room, que capturó la atención y generó polémica en la comunidad de poker durante gran parte del año.",
+            "cuerpo": "En su conteo regresivo de los principales eventos de 2026, PokerNews identificó la redada realizada por la Comisión de Texas (TABC) en The Lodge Card Room como la historia del año. El operativo captó la atención de la comunidad de poker durante un periodo considerable y generó considerable fricción.\n\nEl medio señaló que 2026 fue posiblemente el año más lento en términos de grandes historias en el poker, sin los escándalos típicos como el \"Jack-Four scandal\", la controversia de Milly Maker, o las hazañas de Michael Mizrachi ganando múltiples títulos en el WSOP. Sin embargo, la redada en Texas logró generar una reacción significativa en la comunidad jugadora."
+          },
+          "version_notas": {
+            "titulo": "PokerNews elige la redada en The Lodge como la historia número uno de 2026",
+            "resumen": "La redada de la Texas Alcoholic Beverage Commission (TABC) en The Lodge, que generó polémica en la comunidad del poker durante gran parte del año, fue elegida por [PokerNews](https://www.pokernews.com/news/2026/12/top-stories-of-2026-1-lodge-poker-raid-52946.htm) como la historia número uno de 2026. La sala reabrió tras más de dos meses de cierre.",
+            "cuerpo": "La TABC allanó The Lodge el 10 de marzo por sospecha de juego ilegal y lavado de dinero. La sala, que tenía más de 150 empleados, permaneció cerrada por más de dos meses.\nEn el operativo, la TABC incautó $1,35 millones en activos, en su mayoría efectivo. Tras conocerse la orden de registro, muchos aficionados al poker dijeron en redes sociales que la sala estaba “cocinada”.\nEl 28 de abril, un gran jurado del condado de Williamson votó “No Bill”. The Lodge reabrió casi un mes después de esa decisión, con una ceremonia de Grand Reopening.\nDoug Polk sigue como socio del club, pero ya no participa en la operación diaria.",
+            "tipo_nota": "A",
+            "estado": "lista",
+            "parrafos": 4,
+            "errores": 0,
+            "avisos": 0,
+            "por_confirmar": [
+              "Nombre exacto de la sala: el titular de la tarjeta dice «The Lodge Card Room» y el hecho de la fuente dice «The Lodge Card Club»; en la nota se usa «The Lodge».",
+              "Fecha exacta de la reapertura: la fuente sólo dice «casi un mes después» de la decisión del gran jurado.",
+              "Ciudad o ubicación de la sala (la fuente recibida no la da).",
+              "Nacionalidad de Doug Polk (la fuente recibida no la da; no se escribió).",
+              "Si hubo cargos o investigaciones pendientes tras el «No Bill» (no figura en los hechos)."
+            ],
+            "costo_usd": 0.030188
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "1 ene 2027",
+            "titulo": "Triton Poker repartió más de $473 millones en premios durante 2026, el mayor en su historia",
+            "resumen": "Triton Poker cerró su décimo aniversario repartiendo $473,1 millones en premios a lo largo de 2026, consolidando su posición como el circuito más exclusivo de super high roller del mundo con 97 eventos en cuatro festivales.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2027-01-01",
+                "url": "https://codigopoker.com/noticias/triton-repartio-mas-de-us473-millones"
+              }
+            ],
+            "cuerpo": "El Triton Poker Super High Roller Series confirma su posición como el epicentro del poker de super high stakes mundial tras repartir $473,1 millones en premios durante 2026. Esta cifra marca el mayor volumen de premios en la historia de la organización.\n\nEn el año de su décimo aniversario, Triton celebró 97 eventos distribuidos en cuatro festivales de su tradicional Super High Roller Series y dos ediciones de Triton ONE, una propuesta que amplía las oportunidades de competencia en el circuito de élite. Un total de 83 jugadores diferentes ganaron títulos durante la temporada.\n\nLos campeones acumularon más de $103,6 millones exclusivamente en premios de primeros puestos. El canadiense Daniel Dvoress fue uno de los grandes protagonistas al conquistar cinco títulos en la temporada, una demostración notable de regularidad considerando las altas entradas, la varianza y el nivel técnico extremo de los participantes. El desempeño de Dvoress adquiere especial relevancia al ganar cinco torneos en un circuito donde competir contra los mejores jugadores del mundo es prácticamente una obligación.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/11/02215328/triton1.png",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/11/02215328/triton1.png",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/triton-repartio-mas-de-us473-millones"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Triton Poker repartió más de $473 millones en premios durante 2026, el mayor en su historia",
+              "resumen": "Triton Poker cerró su décimo aniversario repartiendo $473,1 millones en premios a lo largo de 2026, consolidando su posición como el circuito más exclusivo de super high roller del mundo con 97 eventos en cuatro festivales.",
+              "cuerpo": "El Triton Poker Super High Roller Series confirma su posición como el epicentro del poker de super high stakes mundial tras repartir $473,1 millones en premios durante 2026. Esta cifra marca el mayor volumen de premios en la historia de la organización.\n\nEn el año de su décimo aniversario, Triton celebró 97 eventos distribuidos en cuatro festivales de su tradicional Super High Roller Series y dos ediciones de Triton ONE, una propuesta que amplía las oportunidades de competencia en el circuito de élite. Un total de 83 jugadores diferentes ganaron títulos durante la temporada.\n\nLos campeones acumularon más de $103,6 millones exclusivamente en premios de primeros puestos. El canadiense Daniel Dvoress fue uno de los grandes protagonistas al conquistar cinco títulos en la temporada, una demostración notable de regularidad considerando las altas entradas, la varianza y el nivel técnico extremo de los participantes. El desempeño de Dvoress adquiere especial relevancia al ganar cinco torneos en un circuito donde competir contra los mejores jugadores del mundo es prácticamente una obligación."
+            },
+            "version_notas": {
+              "titulo": "Triton repartió $473,1 millones en premios en 2026 y Daniel Dvoress ganó cinco títulos",
+              "resumen": "Triton Poker repartió cerca de $473,1 millones en premios durante 2026, en 97 eventos de cuatro festivales de su Super High Roller Series y dos ediciones de Triton ONE. El canadiense Daniel Dvoress fue el jugador con más títulos, cinco.",
+              "cuerpo": "El balance del año, que recoge [Código Poker](https://codigopoker.com/noticias/triton-repartio-mas-de-us473-millones), indica que 83 jugadores diferentes levantaron trofeos en los 97 eventos. Solo en premios de primeros puestos, los campeones acumularon más de $103,6 millones.\nDvoress conquistó cinco de esos títulos. En diciembre de 2026, CardPlayer informó de que ganó el Ivan Leow Player of the Year de Triton 2026, en una nota sobre su [dominio de la carrera](https://www.cardplayer.com/poker-news/1787949-daniel-dvoress-dominates-triton-player-of-the-year-race).\nEl mayor cobro individual del circuito en 2026 fue para el brasileño João Simão, con $7,250,000.\nLos cuatro festivales superaron por separado los $100 millones en premios. La primera parada de Jeju, en Corea del Sur, fue la más lucrativa, con más de $111 millones repartidos, y Montenegro y Chipre del Norte completaron la temporada. Los premios repartidos no equivalen a las ganancias netas de los jugadores.\nPara la próxima temporada, Jeju y Montenegro incluirán torneos de No-Limit Hold'em y Pot-Limit Omaha, habrá un Triton Invitational de $200,000 y regresará la carrera por el Ivan Leow Player of the Year. El circuito también prepara una nueva parada en 2027, en un país que nunca ha recibido a Triton, aunque todavía no tiene confirmación oficial.",
+              "tipo_nota": "D",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Tipo de nota: se usó D (resumen) en lugar de C, porque los hechos son el balance anual del circuito y no el resultado de un torneo individual; el tipo solo ordenó los datos.",
+                "Fechas de los cuatro festivales y de las dos ediciones de Triton ONE: la fuente no las da, por eso no se escriben.",
+                "Si $473,1 millones es el mayor total de la historia de Triton y si 2026 fue su décimo aniversario: aparece en el titular y la bajada de la tarjeta, pero no en los hechos de la fuente, por lo que no se afirma.",
+                "Sedes y fechas de los dos Triton ONE, y si Jeju tuvo otra parada además de la primera.",
+                "País de la nueva parada de 2027 y fechas del Triton Invitational de $200,000.",
+                "Torneo en el que João Simão cobró $7,250,000: la fuente no lo indica en los hechos recibidos."
+              ],
+              "costo_usd": 0.038623
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "1 ene 2027",
+            "titulo": "Iguazú Poker Tour de Carnaval agota alojamiento y busca alternativas para febrero de 2027",
+            "resumen": "El Iguazú Poker Tour de Carnaval (4 al 7 de febrero) con $200.000 garantizados en el City Center Iguazú ya agotó las 70 habitaciones gratuitas para jugadores y está gestionando alternativas de hospedaje con posible ayuda en dólares para quienes se hospeden en otros hoteles.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2027-01-01",
+                "url": "https://codigopoker.com/noticias/torneos/argentina/alojamiento-iguazu-poker-tour"
+              }
+            ],
+            "cuerpo": "El Iguazú Poker Tour anuncia una edición especial durante el Carnaval con fechas del 4 al 7 de febrero de 2027 en el City Center Iguazú. El festival ofrecerá $200.000 garantizados con un High Roller de $2.000 buy-in como torneo principal.\n\nLa organización había preparado 70 habitaciones gratuitas para los jugadores participantes, pero estas ya se encuentran completamente ocupadas. \"Estamos buscando alternativas pero es difícil por temporada alta ya que el Carnaval moviliza mucha gente a las Cataratas\", explicó Luis Losada, organizador del Iguazú Poker Tour, a Código Poker.\n\nFrente a esta situación, Losada anunció que la organización está evaluando ofrecer asistencia económica en dólares a los jugadores que se hospeden en otros hoteles por cuenta propia. \"Estamos evaluando dar alguna ayuda en dólares a los jugadores que vayan a otros hoteles por cuenta propia\", indicó para asegurar que la falta de alojamiento no afecte la participación en el festival.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/10/15160246/CityCenterIGUAZU-750x422.jpg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/10/15160246/CityCenterIGUAZU-750x422.jpg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/torneos/argentina/alojamiento-iguazu-poker-tour"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Iguazú Poker Tour de Carnaval agota alojamiento y busca alternativas para febrero de 2027",
+              "resumen": "El Iguazú Poker Tour de Carnaval (4 al 7 de febrero) con $200.000 garantizados en el City Center Iguazú ya agotó las 70 habitaciones gratuitas para jugadores y está gestionando alternativas de hospedaje con posible ayuda en dólares para quienes se hospeden en otros hoteles.",
+              "cuerpo": "El Iguazú Poker Tour anuncia una edición especial durante el Carnaval con fechas del 4 al 7 de febrero de 2027 en el City Center Iguazú. El festival ofrecerá $200.000 garantizados con un High Roller de $2.000 buy-in como torneo principal.\n\nLa organización había preparado 70 habitaciones gratuitas para los jugadores participantes, pero estas ya se encuentran completamente ocupadas. \"Estamos buscando alternativas pero es difícil por temporada alta ya que el Carnaval moviliza mucha gente a las Cataratas\", explicó Luis Losada, organizador del Iguazú Poker Tour, a Código Poker.\n\nFrente a esta situación, Losada anunció que la organización está evaluando ofrecer asistencia económica en dólares a los jugadores que se hospeden en otros hoteles por cuenta propia. \"Estamos evaluando dar alguna ayuda en dólares a los jugadores que vayan a otros hoteles por cuenta propia\", indicó para asegurar que la falta de alojamiento no afecte la participación en el festival."
+            },
+            "version_notas": {
+              "titulo": "Iguazú Poker Tour de Carnaval agota el alojamiento gratuito y busca alternativas para febrero de 2027",
+              "resumen": "El Iguazú Poker Tour de Carnaval se juega del 4 al 7 de febrero de 2027 en el City Center Iguazú, con $200,000 garantizados, y ya agotó las 70 habitaciones gratuitas para jugadores. La organización busca alternativas de hospedaje y evalúa una ayuda en dólares para quienes se alojen en otros hoteles.",
+              "cuerpo": "El Iguazú Poker Tour es la primera parada de 2027 y reparte $200,000 garantizados en el City Center Iguazú. Según detalló [Código Poker](https://codigopoker.com/noticias/torneos/argentina/alojamiento-iguazu-poker-tour), la organización agotó las 70 habitaciones gratuitas que tenía para jugadores y ahora busca otras opciones de alojamiento.\nLuis Losada explicó que encontrar alternativas es difícil por la temporada alta, porque el Carnaval moviliza a mucha gente hacia las Cataratas. Por eso se evalúa dar una ayuda en dólares a los jugadores que se hospeden por cuenta propia en otros hoteles.\nEl High Roller principal tiene un buy-in de $2,000 y $160,000 garantizados, es decir, el 80% del pozo asegurado de toda la serie. Admite reentradas de $1,000, con niveles de 40 minutos y stacks de 100.000 o 200.000 puntos según la modalidad.\nLa competencia principal empieza el jueves 4 de febrero a las 15, y la jornada de definición del torneo es el sábado 6 desde las 14.\nEl programa suma cuatro eventos secundarios con $10,000 garantizados cada uno. El Start Up se juega el jueves a las 21 con buy-in de $300, y el Progressive Knockout, el viernes a las 21 con entrada de $500. El Last Chance es el sábado a las 19, con buy-in de $600 y niveles de 20 minutos, y el One Day High Roller cierra el domingo 7 desde las 15, con inscripción de $1,000 y reentradas de $500.",
+              "tipo_nota": "B",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Nacionalidad de Luis Losada (la fuente no la da)",
+                "Cargo o rol de Luis Losada en la organización (no figura en los hechos)",
+                "País de la sede: no se escribió porque los hechos no lo dan",
+                "Monto y condiciones de la ayuda en dólares para quienes se alojen en otros hoteles",
+                "Fecha en que la organización definirá las alternativas de alojamiento",
+                "Modalidades del High Roller a las que corresponden los stacks de 100.000 y 200.000 puntos",
+                "Cita textual de Losada: la fuente se recibió solo como paráfrasis, por eso va en estilo indirecto"
+              ],
+              "costo_usd": 0.030518
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "1 ene 2027",
+            "titulo": "PokerDNA, nueva aplicación de educación en poker para jugadores hispanohablantes, lanzada desde Chile",
+            "resumen": "PokerDNA, una aplicación de entrenamiento de poker creada por Rodrigo Chávez, se lanzó en App Store y Google Play con contenidos en español diseñados para eliminar barreras idiomáticas y de costo para jugadores hispanohablantes.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2027-01-01",
+                "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna"
+              }
+            ],
+            "cuerpo": "Una nueva aplicación de educación en poker dirigida a jugadores latinoamericanos fue lanzada oficialmente en App Store y Google Play. PokerDNA, creada por Rodrigo Chávez, un jugador con 15 años de experiencia en torneos de Chile y el circuito sudamericano, busca convertirse en una escuela de poker digital para la comunidad hispanohablante.\n\nChávez explicó el génesis del proyecto: \"Cada vez que quise estudiar en serio me encontré con lo mismo: las buenas herramientas están en inglés, son caras y están repartidas en muchas aplicaciones distintas. Para un jugador de habla hispana que recién empieza, eso es una muralla\".\n\nPokerDNA integra más de 20 contenidos y herramientas, incluyendo rangos GTO para mesas de dos a nueve jugadores, clases narradas, calculadoras de probabilidades, analizadores de manos y más de 4.600 preguntas. La plataforma busca centralizar los recursos de entrenamiento en un solo lugar accesible y asequible para jugadores hispanohablantes.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/29190416/PokerDNA.png",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/29190416/PokerDNA.png",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "PokerDNA, nueva aplicación de educación en poker para jugadores hispanohablantes, lanzada desde Chile",
+              "resumen": "PokerDNA, una aplicación de entrenamiento de poker creada por Rodrigo Chávez, se lanzó en App Store y Google Play con contenidos en español diseñados para eliminar barreras idiomáticas y de costo para jugadores hispanohablantes.",
+              "cuerpo": "Una nueva aplicación de educación en poker dirigida a jugadores latinoamericanos fue lanzada oficialmente en App Store y Google Play. PokerDNA, creada por Rodrigo Chávez, un jugador con 15 años de experiencia en torneos de Chile y el circuito sudamericano, busca convertirse en una escuela de poker digital para la comunidad hispanohablante.\n\nChávez explicó el génesis del proyecto: \"Cada vez que quise estudiar en serio me encontré con lo mismo: las buenas herramientas están en inglés, son caras y están repartidas en muchas aplicaciones distintas. Para un jugador de habla hispana que recién empieza, eso es una muralla\".\n\nPokerDNA integra más de 20 contenidos y herramientas, incluyendo rangos GTO para mesas de dos a nueve jugadores, clases narradas, calculadoras de probabilidades, analizadores de manos y más de 4.600 preguntas. La plataforma busca centralizar los recursos de entrenamiento en un solo lugar accesible y asequible para jugadores hispanohablantes."
+            },
+            "version_notas": {
+              "titulo": "PokerDNA, una aplicación de entrenamiento creada en Chile, llega en español a App Store y Google Play",
+              "resumen": "PokerDNA, una aplicación de educación en poker creada por Rodrigo Chávez desde Concepción, Chile, se lanzó en App Store y Google Play con contenidos en español. La descarga es gratuita e incluye siete días de acceso a la versión Pro.",
+              "cuerpo": "La aplicación reúne más de 20 contenidos y herramientas, entre ellos rangos GTO para mesas de dos a nueve jugadores y más de 4.600 preguntas. También incorpora tres entrenadores virtuales con voz y personalidad propia, detalla [Código Poker](https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna).\nEl método apunta a la constancia: propone sesiones de entrenamiento de aproximadamente diez minutos diarios y desafíos diarios de 15 manos. Antes del lanzamiento, PokerDNA fue probada por más de 30 jugadores de distintos niveles.\nTras los siete días de prueba de la versión Pro, el plan mensual cuesta $9.90 y el anual, $89.90. La aplicación no incorpora apuestas ni juego con dinero real, y la hoja de ruta contempla una versión en portugués durante 2027.\nChávez cuenta con 15 años de experiencia disputando torneos en Chile y el circuito sudamericano. Explicó el origen del proyecto así: “Cada vez que quise estudiar en serio me encontré con lo mismo: las buenas herramientas están en inglés, son caras y están repartidas en muchas aplicaciones distintas”.\nSobre el diseño, el creador de la aplicación afirmó: “No te entrega una biblioteca para que te pierdas; te dice por dónde seguir”. Añadió que el mayor desafío fue garantizar la precisión del material educativo, según recoge [Código Poker](https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna).",
+              "tipo_nota": "A",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 0,
+              "por_confirmar": [
+                "Fecha del lanzamiento en App Store y Google Play: la fuente no la da (la fecha de la noticia no es la del lanzamiento).",
+                "Nacionalidad de Rodrigo Chávez: la fuente sólo indica que la aplicación nace desde Concepción, Chile, y que él juega torneos en Chile y Sudamérica.",
+                "Fecha de publicación de la fuente de Código Poker."
+              ],
+              "costo_usd": 0.030215
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 17156,
+        "tokens_cache_escritura": 36403,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 9343,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.109375
+      },
+      "recoleccion": {
+        "corte": "2026-12-31T09:00:37Z",
+        "motivo_corte": "última corrida exitosa (2026-12-31 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 141,
+            "por_orden": 98,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 0,
+            "por_tematica": 12
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 16,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 4
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 11,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "GamblingNews": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 10,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 1,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 6,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 2,
+              "enviados": 2
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 24,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 27,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 4
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 14,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 10
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 273,
+        "titulares_nuevos": 22,
+        "titulares_enviados": 22,
+        "pendientes_enviados": 15,
+        "articulos_abiertos": 19,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 17,
+        "fuentes_con_fallo": 1,
+        "fuentes_en_pausa": 3,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 4,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 16,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 4
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 11,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 0,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": true,
+            "prioritarios": 0,
+            "por_tematica": 10,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 2,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 2,
+            "por_fecha": 1,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 2,
+            "modo": "fecha",
+            "leidos": 8,
+            "por_fecha": 6,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 2,
+            "por_tope_total": 0,
+            "enviados": 2
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "fallo",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 24,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 4,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 27,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 4
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 10,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 14,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 10
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 16,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 4
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 11,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 10,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 1,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 6,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 2,
+          "enviados": 2
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 24,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 27,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 4
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 14,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 10
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "Bryan Taylor gana el National Poker League 2026 de Grosvenor con £54.560 en premios",
+          "motivo": "nacionalidad no indicada por la fuente quitada (Reino Unido)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "Bryn Kenney se acerca a $100 millones en ganancias históricas de torneos en vivo",
+          "motivo": "repetida",
+          "fuentes": [
+            "PokerNews"
+          ],
+          "previo": "Bryn Kenney se acerca a los $100 millones en premios acumulados en torneos de poker"
+        },
+        {
+          "titulo": "2026: el año en que veteranos del poker sorprendieron al talento joven con sus resultados",
+          "motivo": "superlativo quitado: «legendarios»",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "2026: el año en que veteranos del poker sorprendieron al talento joven con sus resultados",
+          "motivo": "superlativo quitado: «históricas»",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "PokerNews Podcast #1.030: crisis de ACR, error de WPT Global y vista previa del WPT Showdown",
+          "motivo": "nombre corregido: «Team Pro» → «Team» (se quitó: Pro)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "PokerNews Podcast #1.030: crisis de ACR, error de WPT Global y vista previa del WPT Showdown",
+          "motivo": "párrafo del cuerpo sin respaldo en la fuente (quitado)",
+          "fuentes": [
+            "PokerNews"
+          ]
+        },
+        {
+          "titulo": "2026: el año de PokerStars on FanDuel y desarrollos mayores en poker norteamericano",
+          "motivo": "oración quitada (lugar «estados unidos»): «2026 fue un año transformador en el poker norteamericano, ma»",
+          "fuentes": [
+            "Pokerfuse"
+          ]
+        },
+        {
+          "titulo": "2026: el año de PokerStars on FanDuel y desarrollos mayores en poker norteamericano",
+          "motivo": "resumen vacío tras quitar lo que no está en la fuente",
+          "fuentes": [
+            "Pokerfuse"
+          ]
+        },
+        {
+          "titulo": "Winamax Series 2027 abre enero con €36 millones garantizados y 396 torneos programados",
+          "motivo": "título con datos que no están en la fuente (cifra «396»)",
+          "fuentes": [
+            "Poker Red",
+            "Poker Red"
+          ]
+        },
+        {
+          "titulo": "Campeonato de España de Poker reestructura su calendario y traslada Gran Final a Barcelona",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Red"
+          ],
+          "previo": "El Campeonato de España de Poker traslada su Gran Final a Barcelona en 2027"
+        },
+        {
+          "titulo": "Yuri Martins Dzivielevski termina 2026 como mejor jugador de Latinoamérica en GPI POY",
+          "motivo": "nombre no presente en las fuentes: América Latina",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "Juan Pardo cierra 2026 con sexto puesto de $110.240 en GGMillion$ High Roller de GGPoker",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Red"
+          ],
+          "previo": "Juan Pardo cierra 2026 con un sexto puesto de $110.240 en el GGMillion$ High Roller de GGPoker"
+        },
+        {
+          "titulo": "Bryan Taylor gana el National Poker League 2026 de Grosvenor con £54.560 en premios",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "titulo": "2026: el año en que veteranos del poker sorprendieron al talento joven con sus resultados",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "titulo": "Eugene Katchalov gana su primer título en más de una década con victoria en Seminole Hard Rock",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "motivo": "cambio en sala descartado: el dato o la sala no figuran tal cual en la nota"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 9,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4827,
+        "tokens_salida": 530,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.007477
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 16,
+        "enviadas": 35,
+        "archivo": 15,
+        "rescatada": false,
+        "costo_usd": 0.007477,
+        "salas": 2
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 100701,
+        "aviso": ""
+      },
+      "temas": [
+        {
+          "tema": "WSOP Circuit",
+          "linea": "El WSOP Circuit Las Vegas abre el 1 de enero con un Main Event de $500k y se extiende hasta el 12 de enero.",
+          "novedades": [
+            {
+              "aporta": "Fechas del circuito (1 al 12 de enero), sede (Horseshoe Las Vegas) y buy-in del Main Event ($500k)",
+              "clasificacion": "confirmado",
+              "fecha": "2027-01-01",
+              "url": "https://www.pokerlistings.com/news/wsop-circuit-las-vegas-opens-january-500k-main-event",
+              "hora": "04:35",
+              "fuente": "PokerListings"
+            }
+          ]
+        },
+        {
+          "tema": "Tema: Phil Nagy",
+          "linea": "",
+          "novedades": [
+            {
+              "aporta": "Declaración oficial de Phil Nagy negando cierre de ACR; reconocimiento de dificultades imprevistas, errores en gestión y comunicación; compromiso de seguir operando",
+              "clasificacion": "discusion",
+              "fecha": "2027-01-01",
+              "url": "https://www.poker-red.com/noticias/phil-nagy-rompe-su-silencio-acr-no-va-a-cerrar-sus-puertas",
+              "fuente": "Poker Red"
+            }
+          ]
+        }
+      ],
+      "uso_redaccion": {
+        "tokens_entrada": 12329,
+        "tokens_salida": 8813,
+        "tokens_cache_escritura": 36403,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.101898
+      },
+      "registro": {
+        "hechos": 9,
+        "cambios_salas": 1,
+        "paises_confirmados": 0
+      },
+      "notas_tarjetas": {
+        "tarjetas": 7,
+        "hechas": 7,
+        "listas": 7,
+        "saltadas": {},
+        "costo_usd": 0.371322,
+        "investigacion_usd": 0.070301
+      }
+    }
+  ]
+}

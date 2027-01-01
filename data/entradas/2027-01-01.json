@@ -1,0 +1,437 @@
+{
+  "fecha": "2027-01-01",
+  "corridas": [
+    {
+      "id": "2027-01-01T12:00:36Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/olybet-poker-year-in-review-53089.htm",
+          "titular": "A Look Back at OlyBet Poker's Biggest Moments of 2026",
+          "primera_frase": "Record fields, new champions and another big year for poker in the Baltics."
+        },
+        {
+          "n": 2,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-2026-year-major/",
+          "titular": "PokerStars on FanDuel in 2026: The Year of Major Developments",
+          "primera_frase": ""
+        },
+        {
+          "n": 3,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810229-unbalancing-your-game-to-master-low-stakes-poker",
+          "titular": "Unbalancing Your Game To Master Low-Stakes Poker",
+          "primera_frase": "Live Poker Guide's Andreas Wagner says successful small-stakes poker play takes solid skills and an ability to exploit opponents' weaknesses."
+        },
+        {
+          "n": 4,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/gpi-2026-yuri-martins-lidera",
+          "titular": "Yuri Martins termina el 2026 como el mejor jugador de Latinoamérica",
+          "primera_frase": ""
+        },
+        {
+          "n": 5,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/tu-objetivo-para-2027-ya-depende-de-la-varianza-y-todavia-no-has-jugado-una-mano",
+          "titular": "Tu objetivo para 2027 ya depende de la varianza y todavía no has jugado una mano",
+          "primera_frase": "ASSES"
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/murakami-wins-rgps-golden-expedition-japan-53092.htm",
+          "titular": "Japan's Poker Cowboy Strikes Gold in $95 Tournament",
+          "primera_frase": "A gargantuan field of 1,767 entries turned up for the event."
+        },
+        {
+          "n": 7,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810491-eugene-katchalov-wins-his-first-live-poker-title-in-over-a-decade",
+          "titular": "Eugene Katchalov Wins His First Live Poker Title In Over A Decade",
+          "primera_frase": "Ending a 3,665-day title drought, WSOP bracelet winner Eugene Katchalov won a $1,100 event at Seminole Hard Rock for $52,805."
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/10-acontecimientos-marcaron-poker-2026",
+          "titular": "Los 10 hechos que marcaron al poker en 2026",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-arranca-2027-por-todo-lo-alto-con-el-space-new-year-el-mass-start-surprise-y-el-bono-de-las-series",
+          "titular": "Winamax arranca 2027 por todo lo alto con el Space New Year, el Mass Start Surprise y el bono de las Series",
+          "primera_frase": "Winamax"
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+          "titular": "Is this the End of ACR Poker? | PokerNews Podcast #1,030",
+          "primera_frase": "Plus, a preview of the upcoming WPT Poker Showdown at the Seminole Hard Rock Hollywood."
+        },
+        {
+          "n": 11,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/triton-repartio-mas-de-us473-millones",
+          "titular": "Triton Poker rompe la banca: repartió más de US$473 millones durante 2026",
+          "primera_frase": ""
+        },
+        {
+          "n": 12,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/seis-meses-de-records-brazaletes-y-polemicas",
+          "titular": "Seis meses de récords, brazaletes y polémicas",
+          "primera_frase": "resumen 2026"
+        },
+        {
+          "n": 13,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-1-lodge-poker-raid-52946.htm",
+          "titular": "Top Stories of 2026; #1: Lodge Poker Raid Stuns Texas Poker World",
+          "primera_frase": "A major poker room raid had the poker community captivated for quite some time."
+        },
+        {
+          "n": 14,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/fortunas-sobre-poker-2026",
+          "titular": "Fortunas sobre el paño: los 10 premios más millonarios del poker en 2026",
+          "primera_frase": ""
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-cep-reestructura-su-calendario-y-traslada-su-gran-final-a-barcelona",
+          "titular": "El CEP reestructura su calendario y traslada su Gran Final a Barcelona",
+          "primera_frase": "CEP"
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/un-primer-semestre-para-el-recuerdo",
+          "titular": "Un primer semestre para el recuerdo",
+          "primera_frase": "resumen 2026"
+        },
+        {
+          "n": 17,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/wpt-global-banea-9.300-bots-y-reconoce-que-las-picas-salen-mas-porque-los-treboles-salen-menos",
+          "titular": "WPT Global banea 9.300 bots y reconoce que las picas salen más porque los tréboles salen menos",
+          "primera_frase": "WPT Global"
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/chris-hunichen-asegura-que-acr-ha-despedido-a-todo-su-team-pro",
+          "titular": "Chris Hunichen asegura que ACR ha despedido a todo su Team Pro",
+          "primera_frase": "30/12/26 02:05"
+        },
+        {
+          "n": 19,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-cierra-el-ano-con-un-sexto-puesto-en-el-ggmillionUSD-por-110.240-USD",
+          "titular": "Juan Pardo cierra el año con un sexto puesto en el GGMillion$ por 110.240 $",
+          "primera_frase": "ggmillion$"
+        },
+        {
+          "n": 20,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-winamax-series-arrancan-2027-a-todo-gas-con-mas-de-36-millones-de-euros-garantizados",
+          "titular": "Las Winamax Series arrancan 2027 a todo gas con más de 36 millones de euros garantizados",
+          "primera_frase": "Winamax"
+        },
+        {
+          "n": 21,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/grosvenor-poker-national-poker-league-results-53086.htm",
+          "titular": "Bryan Taylor Dominates to Become 2026 National Poker League Champion",
+          "primera_frase": "Bryan Taylor leads the winners as Grosvenor's 2026 National Poker League concludes."
+        },
+        {
+          "n": 22,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810906-coinpoker-launches-35m-millions-series-with-5m-dream-tournament",
+          "titular": "CoinPoker Launches $35M Millions Series With $5M Dream Tournament",
+          "primera_frase": "CoinPoker kicks off 2027 with Millions, a $35 million guaranteed series featuring 31 events and The Dream, a $5 million guaranteed tournament."
+        },
+        {
+          "n": 23,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/online-el-precio-de-la-libertad",
+          "titular": "Vivir del poker online: el precio de la libertad y las claves para no perderla",
+          "primera_frase": ""
+        },
+        {
+          "n": 24,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/bryn-kenney-poker-all-time-leader-53078.htm",
+          "titular": "Bryn Kenney Will Be Chasing $100 Million Poker Tournament Milestone in 2027",
+          "primera_frase": "Kenney's pulling away from the competition."
+        },
+        {
+          "n": 25,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810900-win-up-to-100-in-daily-rewards-with-jackpoker-flops-challenge",
+          "titular": "Win Up To $100 In Daily Rewards With JackPoker Flops Challenge",
+          "primera_frase": "JackPoker's Flops Challenge gives cash game players opportunities to earn up to $100 in daily Instant Cash rewards through Jan."
+        },
+        {
+          "n": 26,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/escandalo-trampas-redes-sociales",
+          "titular": "Un amigo defendió en redes al jugador baneado por trampas y encendió el debate",
+          "primera_frase": ""
+        },
+        {
+          "n": 27,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-2-legends-show-they-ve-still-got-it-52947.htm",
+          "titular": "Top Stories of 2026; #2: Legends Show They've Still Got It Amidst Young Poker Talent",
+          "primera_frase": "These veterans and seasoned pros showed poker's young guns how it's done during 2026."
+        },
+        {
+          "n": 28,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/argentina/alojamiento-iguazu-poker-tour",
+          "titular": "El Iguazú Poker Tour de Carnaval ya agotó el alojamiento y va por más",
+          "primera_frase": ""
+        },
+        {
+          "n": 29,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/hollywood-mindet-poker",
+          "titular": "Perder el 82% de las veces y aun así ser exitoso: la cruda lección del poker y Hollywood",
+          "primera_frase": ""
+        },
+        {
+          "n": 30,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna",
+          "titular": "PokerDNA llega para revolucionar el entrenamiento de poker en Latinoamérica",
+          "primera_frase": ""
+        },
+        {
+          "n": 31,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/casino-gold-spike-las-vegas-regreso",
+          "titular": "El histórico casino de Las Vegas que podría renacer después de 13 años",
+          "primera_frase": ""
+        },
+        {
+          "n": 32,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/arunas-sapitavicius-ggmillion-del-ano",
+          "titular": "Arunas Sapitavicius fue el último campeón del GGMillion$ del año",
+          "primera_frase": ""
+        },
+        {
+          "n": 33,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/pokerstars-abandona-austria",
+          "titular": "PokerStars le dice adiós a Austria y no será la única sala en irse",
+          "primera_frase": ""
+        },
+        {
+          "n": 34,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/kadabra-el-curioso-formato",
+          "titular": "KADABRA: el curioso formato televisivo donde ni siquiera puedes mirar tus cartas",
+          "primera_frase": ""
+        },
+        {
+          "n": 35,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/wpt-global-error-reparto-cartas-treboles",
+          "titular": "Insólito: WPT Global admitió que ¡los tréboles salían menos que los demás palos!",
+          "primera_frase": ""
+        }
+      ],
+      "tipo": "seleccion"
+    },
+    {
+      "id": "2027-01-01T12:00:36Z",
+      "notas": [
+        {
+          "n": 1,
+          "fuente": "PokerListings",
+          "url": "https://www.pokerlistings.com/news/wsop-circuit-las-vegas-opens-january-500k-main-event",
+          "titular": "WSOP Circuit Las Vegas opens January 1 with $500K Main Event",
+          "primera_frase": "The WSOP Circuit stop at Horseshoe Las Vegas starts today, January 1, and runs through January 12.",
+          "tema": "WSOP Circuit"
+        },
+        {
+          "n": 2,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/phil-nagy-rompe-su-silencio-acr-no-va-a-cerrar-sus-puertas",
+          "titular": "Phil Nagy rompe su silencio: «ACR no va a cerrar sus puertas»",
+          "primera_frase": "ACR",
+          "con_extracto": true,
+          "tema": "Tema: Phil Nagy"
+        },
+        {
+          "n": 3,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/grosvenor-poker-national-poker-league-results-53086.htm",
+          "titular": "Bryan Taylor Dominates to Become 2026 National Poker League Champion",
+          "primera_frase": "Bryan Taylor leads the winners as Grosvenor's 2026 National Poker League concludes.",
+          "con_extracto": true
+        },
+        {
+          "n": 4,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810906-coinpoker-launches-35m-millions-series-with-5m-dream-tournament",
+          "titular": "CoinPoker Launches $35M Millions Series With $5M Dream Tournament",
+          "primera_frase": "CoinPoker kicks off 2027 with Millions, a $35 million guaranteed series featuring 31 events and The Dream, a $5 million guaranteed tournament.",
+          "con_extracto": true
+        },
+        {
+          "n": 5,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/bryn-kenney-poker-all-time-leader-53078.htm",
+          "titular": "Bryn Kenney Will Be Chasing $100 Million Poker Tournament Milestone in 2027",
+          "primera_frase": "Kenney's pulling away from the competition.",
+          "con_extracto": true
+        },
+        {
+          "n": 6,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-2-legends-show-they-ve-still-got-it-52947.htm",
+          "titular": "Top Stories of 2026; #2: Legends Show They've Still Got It Amidst Young Poker Talent",
+          "primera_frase": "These veterans and seasoned pros showed poker's young guns how it's done during 2026.",
+          "con_extracto": true
+        },
+        {
+          "n": 7,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/wpt-global-banea-9.300-bots-y-reconoce-que-las-picas-salen-mas-porque-los-treboles-salen-menos",
+          "titular": "WPT Global banea 9.300 bots y reconoce que las picas salen más porque los tréboles salen menos",
+          "primera_frase": "WPT Global",
+          "con_extracto": true
+        },
+        {
+          "n": 8,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/wpt-global-error-reparto-cartas-treboles",
+          "titular": "Insólito: WPT Global admitió que ¡los tréboles salían menos que los demás palos!",
+          "primera_frase": ""
+        },
+        {
+          "n": 9,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/chris-hunichen-asegura-que-acr-ha-despedido-a-todo-su-team-pro",
+          "titular": "Chris Hunichen asegura que ACR ha despedido a todo su Team Pro",
+          "primera_frase": "30/12/26 02:05",
+          "con_extracto": true
+        },
+        {
+          "n": 10,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+          "titular": "Is this the End of ACR Poker? | PokerNews Podcast #1,030",
+          "primera_frase": "Plus, a preview of the upcoming WPT Poker Showdown at the Seminole Hard Rock Hollywood.",
+          "con_extracto": true
+        },
+        {
+          "n": 11,
+          "fuente": "CardPlayer",
+          "url": "https://www.cardplayer.com/poker-news/1810491-eugene-katchalov-wins-his-first-live-poker-title-in-over-a-decade",
+          "titular": "Eugene Katchalov Wins His First Live Poker Title In Over A Decade",
+          "primera_frase": "Ending a 3,665-day title drought, WSOP bracelet winner Eugene Katchalov won a $1,100 event at Seminole Hard Rock for $52,805.",
+          "con_extracto": true
+        },
+        {
+          "n": 12,
+          "fuente": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-1-lodge-poker-raid-52946.htm",
+          "titular": "Top Stories of 2026; #1: Lodge Poker Raid Stuns Texas Poker World",
+          "primera_frase": "A major poker room raid had the poker community captivated for quite some time.",
+          "con_extracto": true
+        },
+        {
+          "n": 13,
+          "fuente": "Pokerfuse",
+          "url": "https://pokerfuse.com/latest-news/2026/12/pokerstars-on-fanduel-2026-year-major/",
+          "titular": "PokerStars on FanDuel in 2026: The Year of Major Developments",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 14,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/winamax-arranca-2027-por-todo-lo-alto-con-el-space-new-year-el-mass-start-surprise-y-el-bono-de-las-series",
+          "titular": "Winamax arranca 2027 por todo lo alto con el Space New Year, el Mass Start Surprise y el bono de las Series",
+          "primera_frase": "Winamax",
+          "con_extracto": true
+        },
+        {
+          "n": 15,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/las-winamax-series-arrancan-2027-a-todo-gas-con-mas-de-36-millones-de-euros-garantizados",
+          "titular": "Las Winamax Series arrancan 2027 a todo gas con más de 36 millones de euros garantizados",
+          "primera_frase": "Winamax"
+        },
+        {
+          "n": 16,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/el-cep-reestructura-su-calendario-y-traslada-su-gran-final-a-barcelona",
+          "titular": "El CEP reestructura su calendario y traslada su Gran Final a Barcelona",
+          "primera_frase": "CEP",
+          "con_extracto": true
+        },
+        {
+          "n": 17,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/gpi-2026-yuri-martins-lidera",
+          "titular": "Yuri Martins termina el 2026 como el mejor jugador de Latinoamérica",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 18,
+          "fuente": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/juan-pardo-cierra-el-ano-con-un-sexto-puesto-en-el-ggmillionUSD-por-110.240-USD",
+          "titular": "Juan Pardo cierra el año con un sexto puesto en el GGMillion$ por 110.240 $",
+          "primera_frase": "ggmillion$",
+          "con_extracto": true
+        },
+        {
+          "n": 19,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/triton-repartio-mas-de-us473-millones",
+          "titular": "Triton Poker rompe la banca: repartió más de US$473 millones durante 2026",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 20,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/argentina/alojamiento-iguazu-poker-tour",
+          "titular": "El Iguazú Poker Tour de Carnaval ya agotó el alojamiento y va por más",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 21,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna",
+          "titular": "PokerDNA llega para revolucionar el entrenamiento de poker en Latinoamérica",
+          "primera_frase": "",
+          "con_extracto": true
+        },
+        {
+          "n": 22,
+          "fuente": "Código Poker",
+          "url": "https://codigopoker.com/noticias/pokerstars-abandona-austria",
+          "titular": "PokerStars le dice adiós a Austria y no será la única sala en irse",
+          "primera_frase": "",
+          "con_extracto": true
+        }
+      ],
+      "tipo": "redaccion"
+    }
+  ]
+}

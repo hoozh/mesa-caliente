@@ -18718,6 +18718,89 @@
       "hechos_con_fuente": 18,
       "citas_con_autor": 1,
       "choques": 0
+    },
+    "2027-01-01-eb93a25c": {
+      "origen": "prueba_notas",
+      "fecha": "2027-01-01",
+      "hechos": 14,
+      "hechos_con_fuente": 14,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2027-01-01-79207198": {
+      "jugadores": [
+        {
+          "nombre": "Chris Hunichen",
+          "pais": "Estados Unidos"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2027-01-01",
+      "hechos": 11,
+      "hechos_con_fuente": 11,
+      "citas_con_autor": 3,
+      "choques": 0
+    },
+    "2027-01-01-2cab2b72": {
+      "origen": "prueba_notas",
+      "fecha": "2027-01-01",
+      "hechos": 7,
+      "hechos_con_fuente": 7,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2027-01-01-976e4e54": {
+      "pais_evento": "Estados Unidos",
+      "origen": "prueba_notas",
+      "fecha": "2027-01-01",
+      "hechos": 10,
+      "hechos_con_fuente": 10,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2027-01-01-ab28ba11": {
+      "jugadores": [
+        {
+          "nombre": "Daniel Dvoress",
+          "pais": "Canadá"
+        },
+        {
+          "nombre": "João Simão",
+          "pais": "Brasil"
+        }
+      ],
+      "serie_propuesta": "Triton Poker Super High Roller Series",
+      "premio": "US$7.250.000",
+      "origen": "prueba_notas",
+      "fecha": "2027-01-01",
+      "hechos": 14,
+      "hechos_con_fuente": 14,
+      "citas_con_autor": 0,
+      "choques": 0
+    },
+    "2027-01-01-b3ec9b9c": {
+      "festival": "Iguazú Poker Tour",
+      "evento": "High Roller",
+      "origen": "prueba_notas",
+      "fecha": "2027-01-01",
+      "hechos": 20,
+      "hechos_con_fuente": 20,
+      "citas_con_autor": 1,
+      "choques": 0
+    },
+    "2027-01-01-15cc721e": {
+      "jugadores": [
+        {
+          "nombre": "Rodrigo Chávez",
+          "pais": "Chile"
+        }
+      ],
+      "origen": "prueba_notas",
+      "fecha": "2027-01-01",
+      "hechos": 19,
+      "hechos_con_fuente": 19,
+      "citas_con_autor": 2,
+      "choques": 0
     }
   },
   "series_propuestas": {
@@ -18823,7 +18906,7 @@
     "KPC Poker Series": 1,
     "Japan Open Poker Tour": 1,
     "LIPS Tour": 1,
-    "Triton Poker Super High Roller Series": 1,
+    "Triton Poker Super High Roller Series": 2,
     "Campeonato de España de Poker (CEP)": 1
   }
 }

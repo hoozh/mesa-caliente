@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31 21:52 UTC",
+  "generado": "2027-01-01 12:06 UTC",
   "tipos_nota": {
     "A": "Industria, polémica o software",
     "B": "Anuncio de evento",
@@ -12,6 +12,415 @@
     "I": "Noticias de salas"
   },
   "noticias": [
+    {
+      "id": "2027-01-01-eb93a25c",
+      "fecha": "2027-01-01",
+      "semana": "2026-W53",
+      "titulo": "WPT Global banea 9.300 cuentas de bots y reconoce fallo en su algoritmo de barajar cartas",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "WPT Global"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$600.000",
+          "valor": 600000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/wpt-global-banea-9.300-bots-y-reconoce-que-las-picas-salen-mas-porque-los-treboles-salen-menos",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        },
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/wpt-global-error-reparto-cartas-treboles",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 2,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2027-01-01-b3ec9b9c",
+      "fecha": "2027-01-01",
+      "semana": "2026-W53",
+      "titulo": "Iguazú Poker Tour de Carnaval agota alojamiento y busca alternativas para febrero de 2027",
+      "tipo": "anuncio_evento",
+      "tipo_nota": "B",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "Iguazú Poker Tour de Carnaval",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$200.000",
+          "valor": 200000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$2.000",
+          "valor": 2000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/torneos/argentina/alojamiento-iguazu-poker-tour",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2027-01-01-ab28ba11",
+      "fecha": "2027-01-01",
+      "semana": "2026-W53",
+      "titulo": "Triton Poker repartió más de $473 millones en premios durante 2026, el mayor en su historia",
+      "tipo": "resultado",
+      "tipo_nota": "C",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam",
+        "eventos"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Daniel Dvoress",
+          "pais": "Canadá",
+          "personalidad": "daniel-dvoress"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Canadá"
+      ],
+      "temas": [],
+      "cifras": [
+        {
+          "texto": "$473 millones",
+          "valor": 473000000.0,
+          "moneda": "$",
+          "campo": "titulo"
+        },
+        {
+          "texto": "$473,1 millones",
+          "valor": 473100000.0,
+          "moneda": "$",
+          "campo": "resumen"
+        },
+        {
+          "texto": "97 eventos",
+          "valor": 97.0,
+          "unidad": "eventos",
+          "campo": "resumen"
+        },
+        {
+          "texto": "$103,6 millones",
+          "valor": 103600000.0,
+          "moneda": "$",
+          "campo": "cuerpo"
+        },
+        {
+          "texto": "83 jugadores",
+          "valor": 83.0,
+          "unidad": "jugadores",
+          "campo": "cuerpo"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/noticias/triton-repartio-mas-de-us473-millones",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "US$7.250.000",
+      "completado": [],
+      "faltan": [
+        "torneo o serie",
+        "país del evento"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2027-01-01-976e4e54",
+      "fecha": "2027-01-01",
+      "semana": "2026-W53",
+      "titulo": "2026 en retrospectiva: la redada en The Lodge Card Room sacude al poker de Texas",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "Estados Unidos",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/news/2026/12/top-stories-of-2026-1-lodge-poker-raid-52946.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais_evento"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2027-01-01-79207198",
+      "fecha": "2027-01-01",
+      "semana": "2026-W53",
+      "titulo": "ACR Poker despide a todo su Team Pro como medida para garantizar pagos a jugadores",
+      "tipo": "industria_polemica",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "discusion",
+      "seccion": "general",
+      "secciones": [
+        "mundial",
+        "polemicas"
+      ],
+      "salas": [
+        "ACR"
+      ],
+      "jugadores": [
+        {
+          "nombre": "Chris Hunichen",
+          "pais": "Estados Unidos"
+        },
+        {
+          "nombre": "Mario Mosböck",
+          "pais": ""
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [
+        "Estados Unidos"
+      ],
+      "temas": [
+        "Tema: Phil Nagy"
+      ],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Poker Red",
+          "url": "https://www.poker-red.com/noticias/chris-hunichen-asegura-que-acr-ha-despedido-a-todo-su-team-pro",
+          "dominio": "poker-red.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Poker Red",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "pais de jugador"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
+    {
+      "id": "2027-01-01-2cab2b72",
+      "fecha": "2027-01-01",
+      "semana": "2026-W53",
+      "titulo": "PokerNews Podcast #1.030: crisis de ACR, error de WPT Global y vista previa del WPT Showdown",
+      "tipo": "otro",
+      "tipo_nota": "I",
+      "tipo_nota_origen": "varias salas u oferta (a revisar)",
+      "clasificacion": "confirmado",
+      "seccion": "general",
+      "secciones": [
+        "mundial"
+      ],
+      "salas": [
+        "ACR",
+        "WPT Global"
+      ],
+      "jugadores": [],
+      "torneo": "",
+      "pais_evento": "",
+      "paises": [],
+      "temas": [
+        "Tema: Phil Nagy"
+      ],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "PokerNews",
+          "url": "https://www.pokernews.com/podcast/pokernews-podcast/is-this-the-end-of-acr-poker-pokernews-podcast-1030-53091.htm",
+          "dominio": "pokernews.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "PokerNews",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [],
+      "faltan": [
+        "confirmar el tipo de nota"
+      ],
+      "torneo_normalizado": "",
+      "completa": false
+    },
+    {
+      "id": "2027-01-01-15cc721e",
+      "fecha": "2027-01-01",
+      "semana": "2026-W53",
+      "titulo": "PokerDNA, nueva aplicación de educación en poker para jugadores hispanohablantes, lanzada desde Chile",
+      "tipo": "software",
+      "tipo_nota": "A",
+      "tipo_nota_origen": "tipo del registro",
+      "clasificacion": "confirmado",
+      "seccion": "latam",
+      "secciones": [
+        "latam"
+      ],
+      "salas": [],
+      "jugadores": [
+        {
+          "nombre": "Rodrigo Chávez",
+          "pais": "Chile"
+        }
+      ],
+      "torneo": "",
+      "pais_evento": "Chile",
+      "paises": [
+        "Chile"
+      ],
+      "temas": [],
+      "cifras": [],
+      "fuentes": [
+        {
+          "nombre": "Código Poker",
+          "url": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna",
+          "dominio": "codigopoker.com",
+          "clase": "medio",
+          "estado": "activa"
+        }
+      ],
+      "n_fuentes": 1,
+      "fuente_principal": "Código Poker",
+      "con_texto": true,
+      "corregida": false,
+      "oculta": false,
+      "revisar": [],
+      "serie": "",
+      "premio": "",
+      "completado": [
+        "jugadores"
+      ],
+      "faltan": [],
+      "torneo_normalizado": "",
+      "completa": true
+    },
     {
       "id": "2026-12-31-8dc1d6ab",
       "fecha": "2026-12-31",
@@ -35586,10 +35995,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "discusion",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35639,10 +36045,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35668,12 +36071,6 @@
           "valor": 2613200.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "584 entradas",
-          "valor": 584.0,
-          "unidad": "entradas",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
@@ -35711,10 +36108,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35738,44 +36132,7 @@
         "Venezuela"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "€1.500",
-          "valor": 1500.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€1.164.942",
-          "valor": 1164942.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€207.000",
-          "valor": 207000.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$5,000",
-          "valor": 5000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "€14.200",
-          "valor": 14200.0,
-          "moneda": "€",
-          "campo": "resumen"
-        },
-        {
-          "texto": "918 inscripciones",
-          "valor": 918.0,
-          "unidad": "inscripciones",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Código Poker",
@@ -35828,9 +36185,7 @@
       "tipo_nota_origen": "completado por lote",
       "clasificacion": "confirmado",
       "seccion": "general",
-      "secciones": [
-        "mundial"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35886,10 +36241,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -35908,50 +36260,7 @@
         "Puerto Rico"
       ],
       "temas": [],
-      "cifras": [
-        {
-          "texto": "$1.476.200.000",
-          "valor": 1476200000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$2.200.000",
-          "valor": 2200000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$800.000.000",
-          "valor": 800000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$250.000.000",
-          "valor": 250000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$7,500",
-          "valor": 7500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$3,500",
-          "valor": 3500.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "68 jugadores",
-          "valor": 68.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
-        }
-      ],
+      "cifras": [],
       "fuentes": [
         {
           "nombre": "Poker Noticias",
@@ -35990,10 +36299,7 @@
       "tipo_nota_origen": "tipo del registro",
       "clasificacion": "confirmado",
       "seccion": "latam",
-      "secciones": [
-        "latam",
-        "eventos"
-      ],
+      "secciones": [],
       "salas": [],
       "jugadores": [
         {
@@ -36013,48 +36319,6 @@
           "valor": 180000000.0,
           "moneda": "$",
           "campo": "titulo"
-        },
-        {
-          "texto": "$1.500.000",
-          "valor": 1500000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$165.000.000",
-          "valor": 165000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$78.000.000",
-          "valor": 78000000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "$356.400.000",
-          "valor": 356400000.0,
-          "moneda": "$",
-          "campo": "resumen"
-        },
-        {
-          "texto": "110 entradas",
-          "valor": 110.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        },
-        {
-          "texto": "52 entradas",
-          "valor": 52.0,
-          "unidad": "entradas",
-          "campo": "resumen"
-        },
-        {
-          "texto": "33 jugadores",
-          "valor": 33.0,
-          "unidad": "jugadores",
-          "campo": "resumen"
         }
       ],
       "fuentes": [
