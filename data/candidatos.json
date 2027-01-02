@@ -1,7 +1,7 @@
 {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "ventana_dias": 30,
-  "hechos_revisados": 199,
+  "hechos_revisados": 195,
   "personalidades": [
     {
       "texto": "Chauncey Billups",
@@ -73,29 +73,6 @@
           "id": "2026-12-10-887379df",
           "titulo": "Xuan Liu y Jungleman Cates se enfrentan en Season 2 de Hellmuth's Home Game",
           "fecha": "2026-12-10"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Aloisio Dourado",
-      "clave": "aloisio dourado",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-12-02",
-      "ultima": "2026-12-25",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-25-2fe5d14a",
-          "titulo": "BSOP 2026: cinco momentos que definieron la temporada y qué esperar en 2027",
-          "fecha": "2026-12-25"
-        },
-        {
-          "id": "2026-12-02-8fe9470c",
-          "titulo": "Ax de Castro se proclama Campeón Brasileño de Poker 2026 tras BSOP Millions",
-          "fecha": "2026-12-02"
         }
       ],
       "nuevo": false
@@ -188,77 +165,6 @@
           "id": "2026-12-03-5bf153f7",
           "titulo": "Daniel Dvoress gana el premio Ivan Leow Player of the Year de Triton 2026 con dominio",
           "fecha": "2026-12-03"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Aristides Reyes",
-      "clave": "aristides reyes",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-12-02",
-      "ultima": "2026-12-03",
-      "paises": [
-        "República Dominicana"
-      ],
-      "ejemplos": [
-        {
-          "id": "2026-12-03-c0a431de",
-          "titulo": "Mariano Auteri, argentino, desafía a seis dominicanos en mesa final del CLSOP Main Event",
-          "fecha": "2026-12-03"
-        },
-        {
-          "id": "2026-12-02-e6990c50",
-          "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
-          "fecha": "2026-12-02"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Jhoen Hernández",
-      "clave": "jhoen hernandez",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 2,
-      "primera": "2026-12-02",
-      "ultima": "2026-12-03",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-03-c0a431de",
-          "titulo": "Mariano Auteri, argentino, desafía a seis dominicanos en mesa final del CLSOP Main Event",
-          "fecha": "2026-12-03"
-        },
-        {
-          "id": "2026-12-02-e6990c50",
-          "titulo": "CLSOP Poker Festival define su mesa final: Aristides Reyes lidera en República Dominicana",
-          "fecha": "2026-12-02"
-        }
-      ],
-      "nuevo": false
-    },
-    {
-      "texto": "Ax de Castro",
-      "clave": "ax de castro",
-      "apariciones": 2,
-      "dias": 2,
-      "fuentes": 1,
-      "primera": "2026-12-02",
-      "ultima": "2026-12-22",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-22-c4c4ac60",
-          "titulo": "Gabriel Medeiros [nacionalidad a confirmar] gana Main Event récord del BSOP ONE Neymar Jr. Edition por R$ 875.000",
-          "fecha": "2026-12-22"
-        },
-        {
-          "id": "2026-12-02-8fe9470c",
-          "titulo": "Ax de Castro se proclama Campeón Brasileño de Poker 2026 tras BSOP Millions",
-          "fecha": "2026-12-02"
         }
       ],
       "nuevo": false
@@ -397,24 +303,6 @@
       "nuevo": false
     },
     {
-      "texto": "José Gil Rodriguez",
-      "clave": "jose gil rodriguez",
-      "apariciones": 1,
-      "dias": 1,
-      "fuentes": 3,
-      "primera": "2026-12-02",
-      "ultima": "2026-12-02",
-      "paises": [],
-      "ejemplos": [
-        {
-          "id": "2026-12-02-276a3839",
-          "titulo": "José Gil Rodriguez gana el WSOP Circuit Sanremo Main Event con €200.000",
-          "fecha": "2026-12-02"
-        }
-      ],
-      "nuevo": false
-    },
-    {
       "texto": "David Sklansky",
       "clave": "david sklansky",
       "apariciones": 1,
@@ -536,6 +424,78 @@
           "id": "2026-12-27-3b0d1323",
           "titulo": "Yokosawa, Liu y Luther confirmadas para KPC Poker Jeju en enero",
           "fecha": "2026-12-27"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Tobias Eichenseher",
+      "clave": "tobias eichenseher",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-24",
+      "ultima": "2026-12-24",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-24-fbe8abd1",
+          "titulo": "Felipe Boianovsky finalista en GGMillion$ de GGPoker; cerca del segundo título",
+          "fecha": "2026-12-24"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Tom Wheaton",
+      "clave": "tom wheaton",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-21",
+      "ultima": "2026-12-21",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-21-58a8d89c",
+          "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Will Gross",
+      "clave": "will gross",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-21",
+      "ultima": "2026-12-21",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-21-58a8d89c",
+          "titulo": "Nueva York abre su primera sala legal de póker en Resorts World NYC; Tom Wheaton gana primer hand con 9-2",
+          "fecha": "2026-12-21"
+        }
+      ],
+      "nuevo": false
+    },
+    {
+      "texto": "Liv Boeree",
+      "clave": "liv boeree",
+      "apariciones": 1,
+      "dias": 1,
+      "fuentes": 2,
+      "primera": "2026-12-17",
+      "ultima": "2026-12-17",
+      "paises": [],
+      "ejemplos": [
+        {
+          "id": "2026-12-17-751b69c9",
+          "titulo": "Liv Boeree habla sobre IA, teoría de juegos y el futuro en podcast \"The Tough Call\"",
+          "fecha": "2026-12-17"
         }
       ],
       "nuevo": false
@@ -668,8 +628,8 @@
       "nuevo": false
     },
     {
-      "texto": "Casino Palace",
-      "clave": "casino palace",
+      "texto": "Posada Navideña",
+      "clave": "posada navidena",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,
@@ -691,8 +651,8 @@
       "nuevo": false
     },
     {
-      "texto": "Posada Navideña",
-      "clave": "posada navidena",
+      "texto": "Casino Palace",
+      "clave": "casino palace",
       "apariciones": 2,
       "dias": 2,
       "fuentes": 1,

@@ -1,0 +1,1080 @@
+{
+  "fecha": "2027-01-02",
+  "titulo": "2 de enero de 2027",
+  "corridas": [
+    {
+      "id": "2027-01-02T12:00:31Z",
+      "origen": "externo",
+      "estado": "ok",
+      "motivo": null,
+      "tarjetas": [
+        {
+          "clasificacion": "confirmado",
+          "fecha": "2 ene 2027",
+          "titulo": "PGT Last Chance comienza el 4 de enero en Las Vegas con seis torneos de $10.500",
+          "resumen": "La PokerGO Tour presenta su serie final de la temporada con seis eventos de $10.500 sin límite de Holdem en el PokerGO Studio de Las Vegas, del 4 al 9 de enero. El campeón del Main Event de la WSOP Lucas Jumalon busca mejorar su posición en el ranking Player of the Year, mientras Alex Foxen lidera con 2.623 puntos.",
+          "fuentes": [
+            {
+              "nombre": "PokerListings",
+              "fecha": "2027-01-02",
+              "url": "https://www.pokerlistings.com/news/pgt-last-chance-foxen-player-of-the-year-race",
+              "hora": "05:20"
+            }
+          ],
+          "cuerpo": "La PokerGO Tour presenta PGT Last Chance, su serie final de la temporada, con seis eventos de $10.500 sin límite de Holdem en el PokerGO Studio de Las Vegas. La serie corre del 4 al 9 de enero y determinará los ajustes finales en el ranking Player of the Year, además de definir a 40 de los participantes en el campeonato de $500.000.\n\nSegún la actualización del ranking del 21 de diciembre, Alex Foxen encabeza la clasificación con 2.623 puntos tras ganar el Super Main Event de WSOP Paradise por $8 millones. Sean Winter lo sigue con 2.240 puntos y Brock Wilson con 1.988.\n\nLa serie otorga un punto por cada $1.000 ganado, por lo que Winter necesitaría más de $383.000 en cobros para superar a Foxen incluso si este último no suma puntos adicionales. El PGT Championship freeroll de $500.000 comienza el 11 de enero, con cinco Dream Seat winners accediendo directo a la mesa final desde la serie Last Chance.",
+          "imagen": "https://www.pokerlistings.com/wp-content/uploads/2027/01/667bd695e6c7-1.webp",
+          "imagenes": [
+            {
+              "url": "https://www.pokerlistings.com/wp-content/uploads/2027/01/667bd695e6c7-1.webp",
+              "fuente": "PokerListings",
+              "enlace": "https://www.pokerlistings.com/news/pgt-last-chance-foxen-player-of-the-year-race"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "PGT Last Chance comienza el 4 de enero en Las Vegas con seis torneos de $10.500",
+            "resumen": "La PokerGO Tour presenta su serie final de la temporada con seis eventos de $10.500 sin límite de Holdem en el PokerGO Studio de Las Vegas, del 4 al 9 de enero. El campeón del Main Event de la WSOP Lucas Jumalon busca mejorar su posición en el ranking Player of the Year, mientras Alex Foxen lidera con 2.623 puntos.",
+            "cuerpo": "La PokerGO Tour presenta PGT Last Chance, su serie final de la temporada, con seis eventos de $10.500 sin límite de Holdem en el PokerGO Studio de Las Vegas. La serie corre del 4 al 9 de enero y determinará los ajustes finales en el ranking Player of the Year, además de definir a 40 de los participantes en el campeonato de $500.000.\n\nSegún la actualización del ranking del 21 de diciembre, Alex Foxen encabeza la clasificación con 2.623 puntos tras ganar el Super Main Event de WSOP Paradise por $8 millones. Sean Winter lo sigue con 2.240 puntos y Brock Wilson con 1.988.\n\nLa serie otorga un punto por cada $1.000 ganado, por lo que Winter necesitaría más de $383.000 en cobros para superar a Foxen incluso si este último no suma puntos adicionales. El PGT Championship freeroll de $500.000 comienza el 11 de enero, con cinco Dream Seat winners accediendo directo a la mesa final desde la serie Last Chance."
+          },
+          "version_notas": {
+            "titulo": "PGT Last Chance comienza el 4 de enero en Las Vegas con seis torneos de $10,500",
+            "resumen": "La serie final de la temporada de la PokerGO Tour, PGT Last Chance, se juega del 4 al 9 de enero en el PokerGO Studio de Las Vegas, con seis torneos de holdem sin límite de $10,500. Es la última oportunidad para asegurar un cupo en el PGT Championship, un freeroll de $500,000 que empieza el 11 de enero.",
+            "cuerpo": "PGT Last Chance arranca el lunes 4 de enero y reúne seis eventos de holdem sin límite de $10,500, todos en el PokerGO Studio de Las Vegas. El último día es un evento de un solo día. Jugar los seis torneos cuesta $63,000 sin re-entradas, de acuerdo con [PokerListings](https://www.pokerlistings.com/news/pgt-last-chance-foxen-player-of-the-year-race).\nLa serie llega con el ranking Player of the Year encabezado por Alex Foxen, que suma 2.623 puntos. Foxen pasó del cuarto al primer puesto en diciembre, gracias a su victoria de $8 millones en el WSOP Paradise Super Main Event. Lo siguen Sean Winter, con 2.240 puntos, y Brock Wilson, con 1.988.\nLucas Jumalon, campeón del Main Event de la WSOP, tiene 1.550 puntos, todos de ese título, y busca mejorar su posición en el ranking durante la semana. Lauri Saaskilahti, Naoya Kihara y Biao Ding, en cambio, optaron por no perseguir el cupo para el Championship.\nPara clasificar al Championship hacen falta cuatro cashes en la PGT, al menos uno en un evento que la gira posee y opera. Al 21 de diciembre, dieciséis jugadores dentro del top 40 no habían cumplido esas reglas. Los cinco mejores de Last Chance que aún no estén clasificados ganarán Dream Seats para el freeroll.\nLos Dream Seats ya se repartieron en otros circuitos: Daniel 'Donk' Hughes y Brian Winter ganaron los suyos en el RunGood Poker Series de California, con buy-ins de $300. Para los jugadores cerca del corte, la PokerGO Tour lo resume así: “enero ofrece seis torneos más para convertir una persecución cercana en un cupo”.",
+            "tipo_nota": "B",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 2,
+            "por_confirmar": [
+              "Día de cierre de la serie: la fuente dice «viernes 9 de enero» y también «sábado 9 de enero»; confirmar el día de la semana (el texto solo dice 9 de enero).",
+              "Año de la victoria de Lucas Jumalon en el Main Event de la WSOP: la fuente no lo da.",
+              "Nacionalidad de los jugadores mencionados: la fuente no la da, por eso no se escribe.",
+              "Año del evento y de la temporada: la fuente no lo indica.",
+              "Texto exacto de la cita de la PokerGO Tour: se tradujo el sentido desde la paráfrasis recibida; verificar contra el original."
+            ],
+            "costo_usd": 0.145057
+          }
+        },
+        {
+          "clasificacion": "confirmado",
+          "fecha": "2 ene 2027",
+          "titulo": "Los 10 premios más altos de 2026 superan los $61,7 millones, liderados por Lucas Jumalon",
+          "resumen": "El poker de 2026 registró 14 jugadores con más de $10 millones en cobros y más de 50 que superaron $5 millones, con 23 premios individuales superiores a $3 millones en una temporada de lucratividad.",
+          "fuentes": [
+            {
+              "nombre": "Código Poker",
+              "fecha": "2027-01-02",
+              "url": "https://codigopoker.com/noticias/fortunas-sobre-poker-2026"
+            }
+          ],
+          "cuerpo": "El 2026 quedará registrado como una de las temporadas más lucrativas del poker en vivo. Los grandes festivales internacionales, especialmente la WSOP y la Triton Poker Series, entregaron premios capaces de transformar carreras en pocos días.\n\nDurante el año, 14 jugadores acumularon más de $10 millones en cobros en torneos presenciales, mientras que más de 50 superaron los $5 millones. Se registraron 23 premios individuales superiores a los $3 millones, con los diez mayores cobros de la temporada sumando más de $61,7 millones.\n\nLucas Jumalon, con apenas 22 años, protagonizó la gran historia del año al conquistar el Main Event de la WSOP superando un field de 9.208 entradas y ganándose $10.000.000. Lo sorprendente es que antes de esa consagración en Las Vegas, su mayor cobro en un torneo presencial apenas alcanzaba los $16.170. Con su victoria, se convirtió en el segundo campeón mundial más joven de la historia después de Joe Cada, quien ganó el Main Event en 2009.",
+          "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/08/06110113/Lucas-Jumalon-2026-WSOP-Main-Event-Champion_WSOP-2026_Alicia-Skillman__AS25612_WR-1.jpg",
+          "imagenes": [
+            {
+              "url": "https://images.codigopoker.com/wp-content/uploads/2026/08/06110113/Lucas-Jumalon-2026-WSOP-Main-Event-Champion_WSOP-2026_Alicia-Skillman__AS25612_WR-1.jpg",
+              "fuente": "Código Poker",
+              "enlace": "https://codigopoker.com/noticias/fortunas-sobre-poker-2026"
+            }
+          ],
+          "version_hoy": {
+            "titulo": "Los 10 premios más altos de 2026 superan los $61,7 millones, liderados por Lucas Jumalon",
+            "resumen": "El poker de 2026 registró 14 jugadores con más de $10 millones en cobros y más de 50 que superaron $5 millones, con 23 premios individuales superiores a $3 millones en una temporada de lucratividad.",
+            "cuerpo": "El 2026 quedará registrado como una de las temporadas más lucrativas del poker en vivo. Los grandes festivales internacionales, especialmente la WSOP y la Triton Poker Series, entregaron premios capaces de transformar carreras en pocos días.\n\nDurante el año, 14 jugadores acumularon más de $10 millones en cobros en torneos presenciales, mientras que más de 50 superaron los $5 millones. Se registraron 23 premios individuales superiores a los $3 millones, con los diez mayores cobros de la temporada sumando más de $61,7 millones.\n\nLucas Jumalon, con apenas 22 años, protagonizó la gran historia del año al conquistar el Main Event de la WSOP superando un field de 9.208 entradas y ganándose $10.000.000. Lo sorprendente es que antes de esa consagración en Las Vegas, su mayor cobro en un torneo presencial apenas alcanzaba los $16.170. Con su victoria, se convirtió en el segundo campeón mundial más joven de la historia después de Joe Cada, quien ganó el Main Event en 2009."
+          },
+          "version_notas": {
+            "titulo": "Los 10 mayores cobros de 2026 suman más de $61,7 millones, encabezados por Lucas Jumalon",
+            "resumen": "Los diez mayores cobros de 2026 sumaron más de $61,7 millones, con los $10 millones de Lucas Jumalon, campeón del Main Event de la WSOP, a la cabeza.",
+            "cuerpo": "El recuento de [Código Poker](https://codigopoker.com/noticias/fortunas-sobre-poker-2026) deja una temporada de cifras muy altas: 14 jugadores acumularon más de $10 millones en cobros y más de 50 superaron los $5 millones. Además, se registraron 23 premios individuales superiores a los $3 millones.\nLucas Jumalon, de 22 años, ganó el Main Event de la WSOP ante un field de 9.208 entradas y se llevó $10 millones. Es el segundo campeón mundial más joven de la historia, solo por detrás de Joe Cada.\nAlex Foxen ganó el Super Main Event de $26,000 de la WSOP Paradise, con 2.033 entradas en Bahamas, y cobró $8 millones junto con su quinto brazalete. João Simão, por su parte, se quedó con el Triton Invitational de $200,000 en Jeju, Corea del Sur, y con $7,25 millones, en un field récord de 173 entradas.\nAdrián Mateos ganó $6,37 millones en el Triton Invitational de Montenegro y $4,334,411 al imponerse en el Super High Roller de $250,000 de la WSOP. Lauri Saaskilahti sumó $6 millones como subcampeón del Main Event de la WSOP, y Christoph Vogelsang ganó el torneo Pro-Am de $250,000 de la WSOP Paradise. Cabe recordar que las cifras son premios brutos y no necesariamente ganancias netas.\nEl caso de Jumalon lo ilustra bien: de sus $10 millones debe $3,990,826 en impuestos federales y de trabajo por cuenta propia, según detalló [PokerNews](https://www.pokernews.com/news/2026/08/wsop-main-event-final-table-taxes-52091.htm), por lo que le quedan $6,009,174 antes de pagar a sus backers. La redacción del medio resumió que el campeón “pagó muchísimo dinero en impuestos” por su victoria, en palabras de la Redacción de PokerNews. Por otro lado, en el ranking de fin de año de Card Player, recogido por [PokerTube](https://www.pokertube.com/article/largest-poker-paydays-2026), los diez premios en vivo más altos salieron de solo tres series: Triton Poker pagó cuatro, la WSOP de Las Vegas tres y la WSOP Paradise tres.",
+            "tipo_nota": "D",
+            "estado": "lista",
+            "parrafos": 5,
+            "errores": 0,
+            "avisos": 2,
+            "por_confirmar": [
+              "Nacionalidad de Lucas Jumalon, Alex Foxen, João Simão, Adrián Mateos, Lauri Saaskilahti y Christoph Vogelsang: la fuente no la da, por eso no se escribe.",
+              "Fechas de cada torneo y de la publicación de Código Poker: no constan en la fuente.",
+              "Fecha de la nota de PokerNews sobre los impuestos de Jumalon: no aparece en el texto recibido, por eso no se anota en el párrafo.",
+              "Cita de PokerNews: traducida del inglés («paid a heck of a lot of money in taxes»); revisar que el sentido esté bien resuelto.",
+              "Quiénes integran los diez premios: Código Poker y el ranking de Card Player (vía PokerTube) pueden no coincidir. El ranking de Card Player incluye a Ben Lamb, que no figura en los hechos de Código Poker.",
+              "Escritura del apellido Saaskilahti (Código Poker) frente a Sääskilahti (PokerTube).",
+              "El titular de la tarjeta dice «superan los $61,7 millones» y Código Poker dice «más de $61,7 millones»: confirmar el total exacto.",
+              "Las cifras de Mateos, Simão y Foxen están redondeadas a millones; confirmar si se prefiere el monto exacto.",
+              "Tipo de nota: se usa D (resumen) porque es un recuento anual de resultados y no una noticia de industria o polémica."
+            ],
+            "costo_usd": 0.044202
+          }
+        }
+      ],
+      "escena_latam": {
+        "tarjetas": [
+          {
+            "clasificacion": "confirmado",
+            "fecha": "2 ene 2027",
+            "titulo": "Gerardo Rodríguez cierra 2026 como número uno de Perú en el Global Poker Index",
+            "resumen": "El peruano Gerardo Rodríguez termina 2026 en el primer lugar del ranking nacional del Global Poker Index con 2.441,43 puntos, tras ganar un trofeo, un anillo y una mesa final en el QPC Winter de Hanói.",
+            "fuentes": [
+              {
+                "nombre": "Poker Noticias",
+                "fecha": "2027-01-02",
+                "url": "https://pokernoticias.com/gerardo-rodriguez-numero-uno-de-peru-en-2026-un-titulo-un-dud7/"
+              }
+            ],
+            "cuerpo": "Gerardo Rodríguez de Perú termina 2026 en el primer lugar del ranking nacional en el Global Poker Index (GPI), sumando 2.441,43 puntos según la tabla publicada por Perú All In el 31 de diciembre. Lo siguen Martín Carnero con 1.894,77 puntos y Juan Rodríguez con 1.102,60 puntos.\n\nRodríguez inició 2026 ganando el 2-Day High Roller de la BSOP Summer en Costa do Sauípe, Brasil, derrotando a 86 entradas y obteniéndose R$300.000 (aproximadamente $57,000). En abril ganó el Mystery Bounty de la WSOP Circuit en Aix-en-Provence, Francia, con lo que obtuvo un anillo de oro; en la ceremonia de premiación sonó el himno de Perú.\n\nSu último gran resultado llegó en diciembre en el Main Event del QPC Winter en Hanói, Vietnam. Rodríguez terminó cuarto entre 1.240 entradas, cobrando $81,585. En esa mano, con ciegas de 200.000/400.000, entró all-in con A♥5♥ por 11.100.000 fichas y fue pagado por el filipino Lester Edoc con un par de reyes. El flop fue 7♥4♥4♠, dándole un proyecto de color, pero ni el turn ni el river le ayudaron.",
+            "imagen": "https://pokernoticiascolombia.b-cdn.net/redes/claude-mye17gn65wlsuu45-864424130a3b0a04.webp",
+            "imagenes": [
+              {
+                "url": "https://pokernoticiascolombia.b-cdn.net/redes/claude-mye17gn65wlsuu45-864424130a3b0a04.webp",
+                "fuente": "Poker Noticias",
+                "enlace": "https://pokernoticias.com/gerardo-rodriguez-numero-uno-de-peru-en-2026-un-titulo-un-dud7/"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Gerardo Rodríguez cierra 2026 como número uno de Perú en el Global Poker Index",
+              "resumen": "El peruano Gerardo Rodríguez termina 2026 en el primer lugar del ranking nacional del Global Poker Index con 2.441,43 puntos, tras ganar un trofeo, un anillo y una mesa final en el QPC Winter de Hanói.",
+              "cuerpo": "Gerardo Rodríguez de Perú termina 2026 en el primer lugar del ranking nacional en el Global Poker Index (GPI), sumando 2.441,43 puntos según la tabla publicada por Perú All In el 31 de diciembre. Lo siguen Martín Carnero con 1.894,77 puntos y Juan Rodríguez con 1.102,60 puntos.\n\nRodríguez inició 2026 ganando el 2-Day High Roller de la BSOP Summer en Costa do Sauípe, Brasil, derrotando a 86 entradas y obteniéndose R$300.000 (aproximadamente $57,000). En abril ganó el Mystery Bounty de la WSOP Circuit en Aix-en-Provence, Francia, con lo que obtuvo un anillo de oro; en la ceremonia de premiación sonó el himno de Perú.\n\nSu último gran resultado llegó en diciembre en el Main Event del QPC Winter en Hanói, Vietnam. Rodríguez terminó cuarto entre 1.240 entradas, cobrando $81,585. En esa mano, con ciegas de 200.000/400.000, entró all-in con A♥5♥ por 11.100.000 fichas y fue pagado por el filipino Lester Edoc con un par de reyes. El flop fue 7♥4♥4♠, dándole un proyecto de color, pero ni el turn ni el river le ayudaron."
+            },
+            "version_notas": {
+              "titulo": "Gerardo Rodríguez cierra 2026 como número uno de Perú en el Global Poker Index",
+              "resumen": "Gerardo Rodríguez terminó 2026 en el primer lugar del ranking de Perú del Global Poker Index con 2.441,43 puntos, por delante de Martín Carnero, que suma 1.894,77.",
+              "cuerpo": "La tabla fue publicada el 31 de diciembre por Perú All In y la recoge [Poker Noticias](https://pokernoticias.com/gerardo-rodriguez-numero-uno-de-peru-en-2026-un-titulo-un-dud7/). Detrás de Rodríguez y Carnero aparece Juan Rodríguez, con 1.102,60 puntos. Los puntos todavía pueden cambiar hasta el cierre definitivo de la temporada.\nEl año de Rodríguez tuvo tres resultados que pesaron en la tabla. El 31 de enero ganó el 2-Day High Roller de la BSOP Summer, en Costa do Sauípe, Brasil: fue el mejor entre 86 entradas y se llevó R$300,000, unos $57,000.\nEn abril ganó el Mystery Bounty de la WSOP Circuit en Aix-en-Provence, Francia, y con ese título recibió un anillo de oro. Además, fue cuarto entre 1.240 entradas en el Main Event del QPC Winter, en Hanói, Vietnam, donde cobró $81,585.\nRodríguez ya había sido número uno de Perú en el GPI de 2025. En la lista de líderes por país de CodigoPoker, sólo lo superan Yuri Martins, Sebastián Toro y Nacho Barbero.\nRodríguez dijo que fue bastante emocionante, más teniendo en cuenta que es el único peruano en la premiación. También aseguró que no cree ser el mejor jugador live de Perú por ganar ese ranking y que juega y compite contra sí mismo, no para alcanzar a otros jugadores. Antes, GipsyTeam había publicado dos notas con él como protagonista, una en [marzo](https://latam.gipsyteam.com/news/13-03-2026/gerardo-rodriguez-me-motiva-mas-tratar-de-mejorar-que-un-ranking-iview) y otra en [abril](https://latam.gipsyteam.com/news/17-04-2026/fue-muy-emocionante-himno-mi-pais-poker-room-gerardo-rodriguez-iview).",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 2,
+              "por_confirmar": [
+                "Fecha del Main Event del QPC Winter en Hanói: la fuente no la da.",
+                "Nacionalidad de Martín Carnero y de Juan Rodríguez: la fuente no la precisa en la tabla; no se escribió ningún gentilicio para ellos.",
+                "Si el Juan Rodríguez del ranking es el del perfil con el tercer brazalete de Perú (WSOP 2026, $5,000 Seniors High Roller): no hay confirmación, por eso no se usó ese antecedente.",
+                "Año exacto de la BSOP Summer (31 de enero) y día del Mystery Bounty de la WSOP Circuit en abril: la fuente no los da.",
+                "Cifra de puntos: la página del GPI mostraba 2.406,91 en una actualización del 9 de diciembre; verificar 2.441,43 en el ranking actual antes de publicar.",
+                "Fecha del cierre definitivo de la temporada del GPI.",
+                "Clasificación de tipo: se usó C (resultado individual) y no D, porque la nota cubre el cierre de ranking anual de un jugador y no un festival."
+              ],
+              "costo_usd": 0.046853
+            }
+          },
+          {
+            "clasificacion": "confirmado",
+            "fecha": "2 ene 2027",
+            "titulo": "Yuri Martins Dzivielevski encabeza el ranking POY latinoamericano 2026 con 3.462,84 puntos",
+            "resumen": "El brasileño Yuri Martins Dzivielevski cierra 2026 como el mejor jugador de Latinoamérica en el Global Poker Index Player of the Year, ganando seis brazaletes en Las Vegas y un séptimo en WSOP Paradise.",
+            "fuentes": [
+              {
+                "nombre": "Código Poker",
+                "fecha": "2027-01-02",
+                "url": "https://codigopoker.com/noticias/gpi-2026-yuri-martins-lidera"
+              }
+            ],
+            "cuerpo": "Con datos actualizados al 23 de diciembre, Yuri Martins Dzivielevski es el mejor jugador latinoamericano en el ranking Player of the Year del Global Poker Index con 3.462,84 puntos. El brasileño también encabeza la tabla nacional brasileña y se ubica en el puesto 44 del ranking mundial, con una diferencia de 454,74 puntos sobre su más cercano perseguidor regional.\n\nMartins ganó su sexto brazalete en las WSOP de Las Vegas durante 2026 y su séptimo en el Super Main Event de WSOP Paradise en Bahamas. Detrás del brasileño en la clasificación regional aparece Sebastián Toro Henao de Colombia con 3.008,10 puntos, quien es además el segundo con más puntos entre los líderes de cada país de Latinoamérica.\n\nEl mejor argentino del año en el GPI POY es Nacho Barbero con 2.840,71 puntos, lo que le da el tercer lugar entre los líderes nacionales latinoamericanos.",
+            "imagen": "https://images.codigopoker.com/wp-content/uploads/2026/12/30130212/yuri-martins-nacho-barbero-sebastian-toro-gpi-2026.jpeg",
+            "imagenes": [
+              {
+                "url": "https://images.codigopoker.com/wp-content/uploads/2026/12/30130212/yuri-martins-nacho-barbero-sebastian-toro-gpi-2026.jpeg",
+                "fuente": "Código Poker",
+                "enlace": "https://codigopoker.com/noticias/gpi-2026-yuri-martins-lidera"
+              }
+            ],
+            "version_hoy": {
+              "titulo": "Yuri Martins Dzivielevski encabeza el ranking POY latinoamericano 2026 con 3.462,84 puntos",
+              "resumen": "El brasileño Yuri Martins Dzivielevski cierra 2026 como el mejor jugador de Latinoamérica en el Global Poker Index Player of the Year, ganando seis brazaletes en Las Vegas y un séptimo en WSOP Paradise.",
+              "cuerpo": "Con datos actualizados al 23 de diciembre, Yuri Martins Dzivielevski es el mejor jugador latinoamericano en el ranking Player of the Year del Global Poker Index con 3.462,84 puntos. El brasileño también encabeza la tabla nacional brasileña y se ubica en el puesto 44 del ranking mundial, con una diferencia de 454,74 puntos sobre su más cercano perseguidor regional.\n\nMartins ganó su sexto brazalete en las WSOP de Las Vegas durante 2026 y su séptimo en el Super Main Event de WSOP Paradise en Bahamas. Detrás del brasileño en la clasificación regional aparece Sebastián Toro Henao de Colombia con 3.008,10 puntos, quien es además el segundo con más puntos entre los líderes de cada país de Latinoamérica.\n\nEl mejor argentino del año en el GPI POY es Nacho Barbero con 2.840,71 puntos, lo que le da el tercer lugar entre los líderes nacionales latinoamericanos."
+            },
+            "version_notas": {
+              "titulo": "Yuri Martins Dzivielevski lidera el ranking POY latinoamericano del GPI con 3.462,84 puntos",
+              "resumen": "El brasileño Yuri Martins Dzivielevski encabeza el ranking latinoamericano del Global Poker Index Player of the Year 2026 con 3.462,84 puntos, según los datos al 23 de diciembre, y ocupa el puesto 44 del ranking mundial.",
+              "cuerpo": "Yuri Martins Dzivielevski es el mejor latinoamericano de la clasificación GPI POY y también lidera la tabla brasileña, según el repaso por países de [Código Poker](https://codigopoker.com/noticias/gpi-2026-yuri-martins-lidera). Su diferencia es de 454,74 puntos sobre su escolta regional. Sebastián Toro Henao, líder de Colombia con 3.008,10 puntos, queda justo a esa distancia.\nDetrás de los dos aparecen los mejores de cada país. Nacho Barbero es el mejor argentino con 2.840,71 puntos, Gerardo Rodríguez el peruano mejor ubicado con 2.406,91 y Nick Yunis encabeza la clasificación chilena con 2.369,65. Elvyn Bello Santos es el número uno dominicano con 2.308,91 puntos y Diego Ponce, el líder mexicano con 2.149,83.\nLa lista sigue con Hertsel Levy, que lidera la clasificación panameña con 1.753,77 puntos, y Aníbal Pabón, el puertorriqueño mejor ubicado con 1.544,40. Mario Alejandro del Valle encabeza la tabla guatemalteca con 1.376,52, Sergio Andrade es el mejor boliviano con 1.022,65, Mauricio Madrigal Rivas lidera Costa Rica con 787,40 y Marcelo Mereles Motta la clasificación paraguaya con 698,46.\nEl año de Martins Dzivielevski se explica en la WSOP. El 12 de junio de 2026 ganó el evento High Roller de $100,000 por $2,8 millones y llegó así a su sexto brazalete, según informó [Card Player](https://www.cardplayer.com/poker-news/1672223-yuri-dzivielevski-triumphs-in-wsop-100k-for-sixth-bracelet-and-2-8-million). Su séptimo brazalete llegó en un evento de ocho juegos de $10,000 de la WSOP Paradise, por $258,700. Fue su cuarto título y su séptima mesa final de 2026, y lo convirtió en el jugador número 19 con siete o más brazaletes, según [Card Player](https://www.cardplayer.com/poker-news/1799130-yuri-dzivielevski-wins-seventh-career-world-series-of-poker-bracelet). Está cuatro por encima de cualquier otro brasileño: su escolta más cercana, João Simão, tiene tres.\nToro Henao, por su parte, ganó este año el evento de $3,500 con $5 millones garantizados del Wynn Summer Classic 2026. La clasificación anual del GPI toma los 13 mejores resultados puntuables de cada jugador, y las cifras pueden modificarse antes del cierre definitivo de la temporada.",
+              "tipo_nota": "C",
+              "estado": "lista",
+              "parrafos": 5,
+              "errores": 0,
+              "avisos": 1,
+              "por_confirmar": [
+                "Fecha del séptimo brazalete de Yuri Martins Dzivielevski en la WSOP Paradise: las fuentes no la dan, por eso no figura en el texto.",
+                "La bajada de la tarjeta dice «seis brazaletes en Las Vegas y un séptimo en WSOP Paradise», pero Card Player habla de seis brazaletes de carrera, el sexto el 12 de junio de 2026, y de cuatro títulos en 2026. No se usó esa frase.",
+                "Código Poker no nombra a Toro Henao como escolta. Se lo presenta como líder de Colombia con 3.008,10 puntos y se señala que la distancia coincide con los 454,74 puntos de ventaja; conviene confirmar que es la escolta regional.",
+                "Hernán Novick: la fuente lo llama «número uno de esa zona», con 1.645,91 puntos, sin decir de qué país o zona. No se incluyó.",
+                "Fecha de cierre definitivo de la temporada GPI 2026 y si el ranking cambió después del 23 de diciembre.",
+                "La tarjeta no trae sala ni torneo o serie; por eso no hay bloque de sala ni enlaces a reseñas.",
+                "El premio de $335,000 por el 14.º puesto en el Super Main Event de la WSOP Paradise 2026 (Hendon Mob) no se usó: no se sabe su relación con el ranking. Se puede sumar si se confirma."
+              ],
+              "costo_usd": 0.062485
+            }
+          }
+        ],
+        "texto": null
+      },
+      "notas": [],
+      "uso": {
+        "tokens_entrada": 13820,
+        "tokens_cache_escritura": 36403,
+        "tokens_cache_lectura": 0,
+        "tokens_salida": 6106,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.089854
+      },
+      "recoleccion": {
+        "corte": "2027-01-01T09:00:36Z",
+        "motivo_corte": "última corrida exitosa (2027-01-01 12:00 UTC) menos 3 horas",
+        "descartes": {
+          "totales": {
+            "por_fecha": 146,
+            "por_orden": 111,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "ya_vistos": 1,
+            "por_tematica": 12
+          },
+          "por_fuente": {
+            "PokerNews": {
+              "modo": "fecha",
+              "por_fecha": 18,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 1,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Pokerfuse": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "GamblingNews": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 10,
+              "enviados": 0
+            },
+            "PokerNewsDaily": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerListings": {
+              "modo": "fecha",
+              "por_fecha": 1,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "CardPlayer": {
+              "modo": "fecha",
+              "por_fecha": 8,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 2,
+              "enviados": 0
+            },
+            "Poker Industry PRO": {
+              "modo": "fecha",
+              "por_fecha": 12,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "blog.gtowizard.com": {
+              "modo": "fecha",
+              "por_fecha": 15,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Media Australia": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "tightpoker.com": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews en español": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "PokerNews Brasil": {
+              "modo": "fecha",
+              "por_fecha": 20,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Noticias": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 23,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 1
+            },
+            "Código Poker": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 31,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Poker Red": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 24,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Circuito Argentino de Poker": {
+              "modo": "fecha",
+              "por_fecha": 10,
+              "por_orden": 0,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            },
+            "Casino Club Liga Patagónica": {
+              "modo": "orden",
+              "por_fecha": 0,
+              "por_orden": 33,
+              "por_tope": 0,
+              "por_dia1": 0,
+              "ya_vistos": 0,
+              "por_tematica": 0,
+              "enviados": 0
+            }
+          }
+        },
+        "titulares_recogidos": 273,
+        "titulares_nuevos": 3,
+        "titulares_enviados": 3,
+        "pendientes_enviados": 22,
+        "articulos_abiertos": 11,
+        "enlaces_compartidos": 0,
+        "fuentes_ok": 17,
+        "fuentes_con_fallo": 0,
+        "fuentes_en_pausa": 4,
+        "detalle": [
+          {
+            "fuente": "PokerNews",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 18,
+            "por_orden": 0,
+            "ya_vistos": 1,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 1,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Pokerfuse",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "WSOP.com",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "GamblingNews",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 0,
+            "por_fecha": 0,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": true,
+            "prioritarios": 0,
+            "por_tematica": 10,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNewsDaily",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerListings",
+            "resultado": "ok",
+            "titulares": 2,
+            "nuevos": 1,
+            "modo": "fecha",
+            "leidos": 2,
+            "por_fecha": 1,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "CardPlayer",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 8,
+            "por_fecha": 8,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 2,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker.org",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Poker Industry PRO",
+            "resultado": "ok",
+            "titulares": 12,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 12,
+            "por_fecha": 12,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Reddit r/poker",
+            "resultado": "en_pausa",
+            "motivo": "la dirección ya no existe (HTTP 404)"
+          },
+          {
+            "fuente": "Two Plus Two",
+            "resultado": "en_pausa",
+            "motivo": "bloqueo del sitio (HTTP 403)"
+          },
+          {
+            "fuente": "blog.gtowizard.com",
+            "resultado": "ok",
+            "titulares": 15,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 15,
+            "por_fecha": 15,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Media Australia",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "tightpoker.com",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews en español",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "PokerNews Brasil",
+            "resultado": "ok",
+            "titulares": 20,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 20,
+            "por_fecha": 20,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Noticias",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 1,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 23,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 1
+          },
+          {
+            "fuente": "Código Poker",
+            "resultado": "ok",
+            "titulares": 31,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 31,
+            "por_fecha": 0,
+            "por_orden": 31,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Poker Red",
+            "resultado": "ok",
+            "titulares": 24,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 24,
+            "por_fecha": 0,
+            "por_orden": 24,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Circuito Argentino de Poker",
+            "resultado": "ok",
+            "titulares": 10,
+            "nuevos": 0,
+            "modo": "fecha",
+            "leidos": 10,
+            "por_fecha": 10,
+            "por_orden": 0,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          },
+          {
+            "fuente": "Casino Club Liga Patagónica",
+            "resultado": "ok",
+            "titulares": 33,
+            "nuevos": 0,
+            "modo": "orden",
+            "leidos": 33,
+            "por_fecha": 0,
+            "por_orden": 33,
+            "ya_vistos": 0,
+            "por_tope": 0,
+            "por_dia1": 0,
+            "primera_vez": false,
+            "prioritarios": 0,
+            "por_tematica": 0,
+            "por_tope_total": 0,
+            "enviados": 0
+          }
+        ]
+      },
+      "controles": [
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews",
+          "modo": "fecha",
+          "por_fecha": 18,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 1,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Pokerfuse",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "GamblingNews",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 10,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNewsDaily",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerListings",
+          "modo": "fecha",
+          "por_fecha": 1,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "CardPlayer",
+          "modo": "fecha",
+          "por_fecha": 8,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 2,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Industry PRO",
+          "modo": "fecha",
+          "por_fecha": 12,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "blog.gtowizard.com",
+          "modo": "fecha",
+          "por_fecha": 15,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Media Australia",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "tightpoker.com",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews en español",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "PokerNews Brasil",
+          "modo": "fecha",
+          "por_fecha": 20,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Noticias",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 23,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 1
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Código Poker",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 31,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Poker Red",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 24,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Circuito Argentino de Poker",
+          "modo": "fecha",
+          "por_fecha": 10,
+          "por_orden": 0,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "motivo": "descartes",
+          "fuente": "Casino Club Liga Patagónica",
+          "modo": "orden",
+          "por_fecha": 0,
+          "por_orden": 33,
+          "por_tope": 0,
+          "por_dia1": 0,
+          "ya_vistos": 0,
+          "por_tematica": 0,
+          "enviados": 0
+        },
+        {
+          "titulo": "PGT Last Chance comienza el 4 de enero en Las Vegas con seis torneos de $10.500",
+          "motivo": "nombre corregido: «Texas Hold'» → «Hold» (se quitó: Texas)",
+          "fuentes": [
+            "PokerListings"
+          ]
+        },
+        {
+          "titulo": "2026 registra cifras históricas con campeón mundial de 22 años y record de participación",
+          "motivo": "nombre no presente en las fuentes: Lucas Jumalon",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "El poker enfrenta en 2027 desafíos en garantías, combate a la IA y protagonismo latinoamericano",
+          "motivo": "nota promocional",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "España cierra 2026 con hitos en premios, brazaletes y polémicas de seguridad",
+          "motivo": "sin dato concreto (nombre, monto o evento)",
+          "fuentes": [
+            "Poker Red"
+          ]
+        },
+        {
+          "titulo": "Los 10 premios más altos de 2026 superan los $61,7 millones, liderados por Lucas Jumalon",
+          "motivo": "superlativo quitado: «histórica»",
+          "fuentes": [
+            "Código Poker"
+          ]
+        },
+        {
+          "titulo": "El Campeonato de España de Poker reestructura su calendario y traslada la Gran Final a Barcelona",
+          "motivo": "repetida",
+          "fuentes": [
+            "Poker Red",
+            "Código Poker"
+          ],
+          "previo": "El Campeonato de España de Poker traslada su Gran Final a Barcelona en 2027"
+        },
+        {
+          "titulo": "Mateo Urretavizcaya (usuario Schyllae) baneado de CoinPoker por software indebido; Donk Orleone defiende al jugador",
+          "motivo": "repetida",
+          "fuentes": [
+            "Código Poker"
+          ],
+          "previo": "CoinPoker expulsa a jugadores por usar inteligencia artificial; Donk Orleone defiende a Schyllae"
+        },
+        {
+          "titulo": "Eugene Katchalov gana su primer torneo en vivo en más de una década",
+          "motivo": "resultado fuera de la regla de resultados (al archivo)"
+        },
+        {
+          "tema": "Tema: Lucas Jumalon",
+          "url": "https://www.pokernews.com/news/2027/01/pokernews-podcast-2026-highlights-top-stories-53093.htm",
+          "motivo": "oración quitada (nombre propio «Podcast»): «Entrevista en PokerNews Podcast sobre Lucas Jumalon como par»"
+        },
+        {
+          "tema": "Tema: Lucas Jumalon",
+          "url": "https://www.pokernews.com/news/2027/01/pokernews-podcast-2026-highlights-top-stories-53093.htm",
+          "motivo": "novedad sin datos rastreables en su fuente"
+        },
+        {
+          "motivo": "formato de dólares corregido en 1 tarjeta(s) (US$/USD → $)"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «Winamax»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «Winamax»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «Winamax»"
+        },
+        {
+          "motivo": "cambio en sala descartado: sala no vigilada «Winamax»"
+        }
+      ],
+      "meta": {
+        "meta": 10,
+        "publicadas_antes": 0,
+        "publicadas": 4,
+        "recuperacion": null
+      },
+      "uso_seleccion": {
+        "tokens_entrada": 4343,
+        "tokens_salida": 357,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.006128
+      },
+      "seleccion": {
+        "estado": "ok",
+        "hechos": 10,
+        "enviadas": 24,
+        "archivo": 2,
+        "rescatada": false,
+        "costo_usd": 0.006128,
+        "salas": 1
+      },
+      "documentos_sei": {
+        "estado": "completos",
+        "usados": [
+          "guia-traduccion-poker.md",
+          "reglas-comunes-sei.md",
+          "estandar-editorial-notas.md",
+          "redaccion-natural-anti-ia.md"
+        ],
+        "faltan": [],
+        "caracteres": 100701,
+        "aviso": ""
+      },
+      "uso_redaccion": {
+        "tokens_entrada": 9477,
+        "tokens_salida": 5749,
+        "tokens_cache_escritura": 36403,
+        "modelo": "claude-haiku-4-5",
+        "costo_usd": 0.083726
+      },
+      "registro": {
+        "hechos": 4,
+        "cambios_salas": 0,
+        "paises_confirmados": 0
+      },
+      "notas_tarjetas": {
+        "tarjetas": 4,
+        "hechas": 4,
+        "listas": 4,
+        "saltadas": {},
+        "costo_usd": 0.298597,
+        "investigacion_usd": 0.070793
+      }
+    }
+  ]
+}

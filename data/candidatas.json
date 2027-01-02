@@ -264,36 +264,6 @@
   ],
   "menciones": [
     {
-      "dominio": "pokercoaching.com",
-      "articulo": "https://www.cardplayer.com/poker-news/1804235-chahn-jung-wins-wpt-high-roller-days-after-bay-101-shooting-star-triumph",
-      "enlace": "https://cardplayer.pokercoaching.com/courses",
-      "fecha": "2026-12-19"
-    },
-    {
-      "dominio": "capoker.com.ar",
-      "articulo": "https://codigopoker.com/noticias/rubiolo-gran-final-cap",
-      "enlace": "https://capoker.com.ar",
-      "fecha": "2026-12-19"
-    },
-    {
-      "dominio": "bsop.com.br",
-      "articulo": "https://codigopoker.com/noticias/torneos/bsop/bsop-summer-primera-fecha-2027",
-      "enlace": "https://bsop.com.br/summer/?utm_source=chatgpt.com",
-      "fecha": "2026-12-19"
-    },
-    {
-      "dominio": "ignitionpoker.com",
-      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/ignition-poker-holiday-series",
-      "enlace": "https://www.ignitionpoker.com/es/poker?referral=vMmuEnLGkTgHt2ATjx-ES2Nd7ZgqdRLk&#038;affid=21938&#038;utm_medium=nota&#038;utm_source=21938&#038;m_id=&#038;b_id=21&#038;referrer=&#038;utm_campaign=nota",
-      "fecha": "2026-12-19"
-    },
-    {
-      "dominio": "bc.poker",
-      "articulo": "https://codigopoker.com/noticias/rooms-y-plataformas/bcpoker-rey-de-corazones",
-      "enlace": "https://bc.poker/a/CODIGOPOKER?ch=null#038;nullnull",
-      "fecha": "2026-12-19"
-    },
-    {
       "dominio": "bsop.com.br",
       "articulo": "https://codigopoker.com/noticias/torneos/bsop/fernando-romano-mesa-final-bsop-one-neymar",
       "enlace": "https://bsop.com.br/",
@@ -1012,6 +982,54 @@
       "articulo": "https://codigopoker.com/aprende-poker/estrategia-y-basicos/chi-pokerdna",
       "enlace": "https://www.pokerdna.cl/",
       "fecha": "2027-01-01"
+    },
+    {
+      "dominio": "pgt.com",
+      "articulo": "https://www.pokerlistings.com/news/pgt-last-chance-foxen-player-of-the-year-race",
+      "enlace": "https://www.pgt.com/news/alex-foxen-takes-pgt-lead-into-last-chance-after-december-leaderboard-shakeup",
+      "fecha": "2027-01-02"
+    },
+    {
+      "dominio": "pokertube.com",
+      "articulo": "https://www.pokerlistings.com/news/pgt-last-chance-foxen-player-of-the-year-race",
+      "enlace": "https://www.pokertube.com/article/pgt-championship-freeroll-top-40",
+      "fecha": "2027-01-02"
+    },
+    {
+      "dominio": "peruallin.com",
+      "articulo": "https://pokernoticias.com/gerardo-rodriguez-numero-uno-de-peru-en-2026-un-titulo-un-dud7/",
+      "enlace": "https://peruallin.com/poker/gerardo-rodriguez-lidera-la-lista-de-los-diez-mejores-peruanos-del-poker-en-2026/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "dominio": "somuchpoker.com",
+      "articulo": "https://pokernoticias.com/gerardo-rodriguez-numero-uno-de-peru-en-2026-un-titulo-un-dud7/",
+      "enlace": "https://somuchpoker.com/news/qpc-winter-2026-main-event-jiajun-xie-hanoi",
+      "fecha": "2027-01-02"
+    },
+    {
+      "dominio": "poker-red.com",
+      "articulo": "https://pokernoticias.com/gerardo-rodriguez-numero-uno-de-peru-en-2026-un-titulo-un-dud7/",
+      "enlace": "https://www.poker-red.com/noticias/gerardo-rodriguez-se-llevo-el-2-day-high-roller-de-la-bsop-summer",
+      "fecha": "2027-01-02"
+    },
+    {
+      "dominio": "codigopoker.com",
+      "articulo": "https://pokernoticias.com/gerardo-rodriguez-numero-uno-de-peru-en-2026-un-titulo-un-dud7/",
+      "enlace": "https://codigopoker.com/noticias/gpi-2026-yuri-martins-lidera",
+      "fecha": "2027-01-02"
+    },
+    {
+      "dominio": "wsop.com",
+      "articulo": "https://codigopoker.com/noticias/10-acontecimientos-marcaron-poker-2026",
+      "enlace": "https://www.wsop.com/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "dominio": "wsop.com",
+      "articulo": "https://codigopoker.com/noticias/10-grandes-desafios-poker-2027",
+      "enlace": "https://www.wsop.com/",
+      "fecha": "2027-01-02"
     }
   ]
 }
